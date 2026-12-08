@@ -10,7 +10,7 @@ aliases:
 - disque de frein ventilé
 lang: fr
 created_at: '2026-06-02'
-updated_at: '2026-10-21'
+updated_at: '2026-12-07'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -19,16 +19,15 @@ source_refs:
   captured_at: '2026-10-10'
   confidence: high
 - kind: raw
-  path: sources/auto-captures/disque-de-frein/fr-wikipedia-org-wl-disque-de-frein-wikipedia-fr-88f2cfa4.md
-  cid: sha256:7359136cb80c9e21948e7c393fc5a78c960d0a749ff8c08e4c16b92f1a76a296
+  path: sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-plaquette-de-frein-brembo-etriers-c18ae549.md
+  cid: sha256:05d748bc57eb1c952bb36141cc707b443b21bc4d0777356905e9a71b6aceb5a8
   captured_at: '2026-10-10'
-  confidence: low
-- kind: external_url
-  url: https://aftermarket.zf.com/us/aftermarket-portal/for-workshops/useful-tips/brakes/brake-judder/
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-plaquette-de-frein-brembo-origine-equival-ebb13203.md
+  cid: sha256:87deee38f48156b2fe7cffbf2080117358c4de7235b5b7883b78f9fa6bdeef1e
   captured_at: '2026-10-10'
-- kind: external_url
-  url: https://fr.wikipedia.org/wiki/Frein_%C3%A0_disque
-  captured_at: '2026-10-10'
+  confidence: high
 - kind: raw
   path: sources/auto-captures/disque-de-frein/hella-com-wl-hella-disques-20261021-eb410e50.md
   cid: sha256:665683c3441e6f45ae07ef85e393f48277fb5a7981ec94a5495539c55a51f7ca
@@ -39,6 +38,11 @@ source_refs:
   cid: sha256:04d85d5782f1cf454f0d8e58eddf3b7665f697c83f57639f3a53533c52212c1b
   captured_at: '2026-10-20'
   confidence: medium
+- kind: raw
+  path: sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml
+  cid: sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c
+  captured_at: '2026-12-02'
+  confidence: high
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
@@ -58,9 +62,38 @@ review_notes: 'Réécrite 2026-10-11 : chaque affirmation repose sur l''une de d
   couples de serrage, couronne ABS, VIN, revêtements anticorrosion, relation brake_noise_metallic
   et source bosch_fad_2020. Aucune valeur chiffrée n''est publiée. diagnostic_relations[]
   : deux hypothèses (brake_vibration_pedal, brake_noise_grinding), reviewed=false,
-  diagnostic_safe=false. Complément 2026-10-21 : deux sources primaires indépendantes
-  archivées pour MIN TH et remplacement par paire. Les anciennes entrées manual_review
-  ne sont pas levées. Droits des captures unknown.'
+  diagnostic_safe=false. Complément 2026-10-21 : deux pages d''équipementiers archivées
+  pour MIN TH et remplacement par paire. Les anciennes entrées manual_review ne sont
+  pas levées. Droits des captures unknown. Mandat 09 du 2026-11-30 : les deux références
+  external_url, copies des pages ZF et Wikipédia déjà archivées en RAW, sont retirées
+  (même document). Corps inchangé ; décision humaine de sécurité attendue, drapeaux
+  inchangés. Suite du 2026-12-02 : les 17 affirmations tirées de l''article d''encyclopédie
+  sont réexaminées, 7 réattribuées à des pages Brembo et HELLA archivées (reformulées
+  sur le passage), 10 retirées faute de preuve équipementier ; l''article n''est plus
+  cité. Bloc decision_brief retiré (5 erreurs de schéma ; archivé dans _audit/wiki-13-propositions-20261130/suite-20261202/).
+  Qualificatif « indépendants » retiré. content_hash recalculé. Décision humaine de
+  sécurité toujours attendue, aucune affirmation n''est validée par cette édition.
+  Mandat 09 du 2026-12-03 (lot RDW / EUR-Lex) : paragraphe « contrôle technique »
+  ajouté dans Entretien et limite d’usure, ancré sur la directive 2014/45/UE, annexe
+  I, point 1.1.14 (texte original FR archivé dans RAW, source eu_dir_2014_45_controle_technique
+  to_capture). Contrôle visuel seulement : aucune cote, aucun seuil de réparation,
+  aucune gravité. Corps antérieur inchangé, drapeaux de sécurité inchangés, décision
+  humaine de sécurité toujours attendue. Le 2026-12-03, attribution visible de la
+  directive ajoutée dans Provenance & qualité (© Union européenne, extraits reformulés).
+  Mandat 09, gamme 82, du 2026-12-07 : FAQ « voilé ? » réécrite (une vibration ne suffit
+  pas à conclure au voile ; variation d''épaisseur au micromètre en plusieurs points,
+  distincte du voile au comparateur sur plusieurs tours, page ZF/TRW active) et question
+  MIN TH ajoutée (pages Brembo et HELLA actives), entrées de carte ajoutées. Égalité avec
+  MIN TH non affirmée : seul le PDF HELLA du mandat la porte, page non capturée. Aucun
+  chiffre ajouté, drapeaux de sécurité inchangés, décision humaine de sécurité toujours
+  attendue. Suite du 2026-12-07 : pages HELLA (égalité avec la valeur de consigne)
+  et Delphi (variation d''épaisseur et voile) capturées dans RAW, inscrites au catalogue
+  en to_capture et laissées hors de la carte jusqu''à leur activation ; l''égalité
+  reste non affirmée tant que ces pages ne sont pas activées. Rectification du même jour :
+  la page Brembo « Indications et rodage » (capturée dans RAW, en to_capture) porte aussi
+  l''égalité ; elle est documentée par deux fabricants distincts, HELLA et Brembo, et non
+  par une seule source. Selon P10 du journal des principes,
+  le verrou des fiches de sécurité est fermé et aucune relecture humaine n''en tient lieu.'
 no_disputed_claims: true
 confidence_score: 0.65
 exportable:
@@ -119,46 +152,200 @@ entity_data:
       et les plaquettes.
     related_pages:
     - plaquette-de-frein
-  decision_brief:
-    function_oneliner: 'Le disque de frein, fixé sur le moyeu de la roue, est serré
-      par les plaquettes : le frottement crée le couple de freinage et transforme
-      l''énergie cinétique du véhicule en chaleur, qui doit être évacuée.'
-    selection_criteria_top:
-    - Plaquettes et disques se remplacent par essieu complet, pour des raisons de
-      sécurité.
-    - 'Les tolérances dépendent du véhicule : bien plus faibles sur les suspensions
-      modernes à bras multiples.'
-    - 'Au montage : moyeu propre, plan et sans excès de graisse.'
-    compatibility_summary: 'Choisir le disque à partir du véhicule : les tolérances
-      et les effets d''un défaut varient beaucoup d''un type de véhicule à l''autre.'
-    source_kind: web_research_oe
-    cross_check_status: SOURCED_OE
-content_hash: sha256:8b97f26fbe48c3281e9ca7c3f33ecd4ac380c0adeb3e498d355bdc44402f5698
+  editorial:
+    function:
+      content_md: 'La pression hydraulique venue du maître-cylindre agit sur les pistons de l''étrier, qui
+        poussent les plaquettes contre le disque. Le disque doit aussi dissiper la chaleur : quand il s''amincit,
+        sa capacité de dissipation diminue et il peut se déformer.'
+      source_ids:
+      - oem:brembo_epaisseur_disque_20261021
+      - oem:bremboparts_technologie_etriers
+      truth_level: sourced
+    failure_symptoms:
+      content_md: '> Un symptôme seul ne désigne pas le disque de frein : le broutement a souvent plusieurs
+        causes. La recherche de la cause relève de l''outil de diagnostic, pas de cette fiche.
+
+
+        **Broutement au freinage** — le broutement désigne des vibrations de rotation du volant qui apparaissent
+        au freinage, en général accompagnées d''un bruit sourd. Selon leur cause, on distingue le broutement
+        thermique, qui apparaît en décélérant depuis une vitesse élevée, et le broutement à froid, qui peut
+        apparaître à toute vitesse.
+
+
+        **Broutement thermique** — il se manifeste par un bruit sourd, dont l''intensité peut varier pendant
+        la décélération, par des vibrations dans le volant et par une pulsation dans la pédale de frein.
+        Son intensité dépend de la force de freinage exercée sur la pédale. Il se reconnaît en général à
+        des taches disposées en cercle sur les faces de friction du disque. Les pics de température locaux
+        au freinage provoquent un dépôt de matière de la plaquette sur le disque, ou une modification durable
+        de la structure du matériau du disque. La matière déposée part en général lors des freinages normaux.
+        Les zones dont la structure a changé sont plus dures que le reste du disque et ne s''enlèvent que
+        par usinage. Pour écarter tout risque, le mieux est de remplacer le disque.
+
+
+        **Broutement à froid** — il survient lors des freinages normaux et se reconnaît à une pulsation
+        dans la pédale de frein, à des à-coups de couple dans le volant ou à des vibrations des éléments
+        d''essieu et de châssis. À la différence du broutement thermique, il peut survenir presque à chaque
+        freinage, quelle que soit la température. Sa cause principale est la variation d''épaisseur du disque.
+        Des pièces de roulement défectueuses et un balourd des roues peuvent aussi en accentuer l''effet.
+
+
+        **D''où vient la variation d''épaisseur du disque ?**
+
+
+        - Un faux-rond dû à un mauvais montage met la plaquette en contact local avec le disque à chaque
+        tour de roue, même sans freiner : le disque perd de la matière à cet endroit, ce qui finit par provoquer
+        le broutement.
+
+        - Des plaquettes ou des pistons légèrement grippés, qui laissent la plaquette frotter en partie
+        sur le disque, sont souvent en cause.
+
+        - Autres causes : un montage incorrect (saleté, corrosion, serrage excessif à la clé à chocs), les
+        conditions d''utilisation, le style de conduite et les conditions de circulation.
+
+        - De longs trajets sur autoroute avec des freinages très légers peuvent créer une variation d''épaisseur
+        ; sur la plupart des disques, quelques freinages plus appuyés permettent de la résorber.
+
+
+        **Rechercher la cause pas à pas** — le broutement a le plus souvent plusieurs causes, ce qui rend
+        difficile d''en isoler une seule. Il faut donc procéder par étapes :
+
+
+        - déterminer d''abord si le broutement vient de l''essieu avant ou de l''essieu arrière ;
+
+        - contrôler ensuite les éléments de freinage, de la pédale au servofrein, au maître-cylindre, aux
+        conduites et aux flexibles de frein, jusqu''aux freins de roue ;
+
+        - contrôler aussi l''équilibrage des roues, leur voile, leur faux-rond et l''état de la bande de
+        roulement des pneus ;
+
+        - vérifier enfin la géométrie des trains, les suspensions de roue et les éléments de direction,
+        puis les régler ou les réparer si nécessaire.'
+      source_ids:
+      - oem:oem_zf_trw_brake_judder
+      truth_level: sourced
+    maintenance_interval:
+      content_md: 'Le disque s’use lui aussi : l’usure des plaquettes ne suffit donc pas à évaluer l’état
+        du freinage. La documentation technique précise que l’amincissement du disque réduit sa résistance
+        mécanique et sa capacité à dissiper la chaleur.
+
+
+        La mesure s’effectue en plusieurs points de la piste ; la plus faible épaisseur mesurée est comparée
+        à la limite MIN TH indiquée sur le disque. Si elle est inférieure à cette limite, le disque doit
+        être remplacé. Cette règle est décrite dans deux documents techniques d’équipementiers ; aucune
+        valeur universelle en millimètres n’est déduite.
+
+
+        Les deux documents demandent le remplacement des disques par paire sur le même essieu. Le guide
+        de réparation réserve les interventions à un personnel qualifié, avec les consignes de sécurité
+        et de maintenance du constructeur et les instructions propres au produit.'
+      source_ids:
+      - oem:brembo_epaisseur_disque_20261021
+      - oem:hella_disques_frein_20261021
+      truth_level: sourced
+    selection_criteria:
+      content_md: '- **Par essieu complet** — pour des raisons de sécurité, afin d''éviter un freinage inégal,
+        les plaquettes et les disques de frein se remplacent toujours par essieu complet.
+
+        - **Des tolérances propres au véhicule** — les suspensions modernes à bras multiples offrent plus
+        de confort et une meilleure dynamique de conduite, mais n''admettent que des tolérances bien plus
+        faibles sur chaque composant : la tolérance de voile latéral y a été réduite de plus de moitié par
+        rapport aux anciens trains avant à triangles. Cette fiche ne donne aucune cote ni tolérance chiffrée
+        : elles dépendent du véhicule.
+
+        - **Des véhicules plus exigeants** — les véhicules sont de plus en plus puissants, donc plus rapides,
+        et de plus en plus lourds avec la multiplication des équipements de sécurité et de confort : leurs
+        systèmes de freinage doivent être de plus en plus résistants. Certains véhicules sont plus sujets
+        au broutement en raison de la forte sollicitation de leur système de freinage.
+
+        - **Même défaut, effets différents** — les effets d''une variation d''épaisseur du disque varient
+        beaucoup d''un type de véhicule à l''autre, selon la capacité d''amortissement des pièces d''essieu,
+        de direction et de châssis.'
+      source_ids:
+      - oem:oem_zf_trw_brake_judder
+      truth_level: sourced
+    replacement_guidance:
+      content_md: '- **Moyeu propre et plan** — les surfaces d''appui et les portées doivent être propres
+        et en parfait état. Un réglet posé sur la face d''appui du moyeu permet de la contrôler vite et
+        simplement : si un jour de lumière apparaît, le moyeu doit être remplacé sans attendre. Le disque
+        ne peut être monté sereinement que si la surface du moyeu est plane.
+
+        - **Le moyeu peut causer le voile** — le moyeu peut lui aussi être responsable d''un voile excessif
+        du disque ; il se mesure, et en cas d''écart trop important, le moyeu ou le roulement de roue doit
+        être examiné et remplacé si nécessaire.
+
+        - **Conséquences d''un moyeu voilé ou sale** — disque voilé, broutement, disque chargé d''un seul
+        côté, répartition inégale de la température, usure accrue des rotules et des roulements de roue,
+        risque de desserrage des boulons de roue.
+
+        - **Pas d''excès de graisse** — si, après le remplacement des disques, on applique trop de graisse
+        sur le moyeu nettoyé, le disque ne repose pas bien à plat sur la bride : un léger voile apparaît
+        et s''accentue avec le temps, jusqu''à ce que le conducteur en ressente les symptômes.
+
+        - **Contrôle du voile** — le voile du disque se contrôle frein monté, au comparateur, sur plusieurs
+        tours de roue. Placer le disque sur le moyeu, par rapport aux trous de fixation, de façon à obtenir
+        la valeur mesurée la plus faible ; si nécessaire, échanger ou combiner les pièces en cause (moyeu,
+        disque, roulement).
+
+        - **Idée reçue** — il est faux qu''un disque doive avoir un léger voile pour que les plaquettes
+        s''en écartent après le freinage.
+
+        - **Erreur fréquente** — souvent, seuls les disques et les plaquettes sont remplacés, alors que
+        mesurer les composants, et les remplacer si besoin, permettrait dans une large mesure de localiser
+        et de supprimer le défaut.'
+      source_ids:
+      - oem:oem_zf_trw_brake_judder
+      truth_level: sourced
+    faq:
+      content_md: '**Le volant tremble au freinage : le disque est-il voilé ?** Pas forcément. Une vibration
+        au freinage ne suffit pas à conclure que le disque est voilé : la cause principale du broutement
+        à froid est la variation d''épaisseur du disque, et le broutement a le plus souvent plusieurs causes
+        (dépôt de matière ou zones durcies dues à des pics de température au freinage, faux-rond dû au montage,
+        pièces de roulement défectueuses, balourd des roues). Il faut rechercher la cause pas à pas. Ce
+        sont deux mesures distinctes : la variation d''épaisseur se mesure au micromètre en plusieurs points
+        de la circonférence du disque ; le voile, déplacement latéral de la face du disque, se contrôle
+        frein monté, au comparateur, sur plusieurs tours de roue. Demandez à l''atelier quelle mesure a
+        révélé un défaut avant de décider du remplacement.
+
+
+        **Que signifie MIN TH sur un disque de frein ?** MIN TH (Minimum Thickness) désigne l''épaisseur
+        minimale indiquée sur le disque lui-même : la limite est propre à ce disque. Demandez à l''atelier
+        cette limite et la plus faible épaisseur mesurée en plusieurs points de la piste. Si cette mesure
+        est inférieure à MIN TH, le disque doit être remplacé ; cette fiche ne donne aucune valeur universelle
+        en millimètres.
+
+
+        **Faut-il changer les deux disques d''un même essieu ?** Oui. Pour des raisons de sécurité, les
+        plaquettes et les disques de frein se remplacent toujours par essieu complet.
+
+
+        **Un disque doit-il avoir un léger voile pour que les plaquettes se dégagent ?** Non. C''est une
+        idée reçue répandue, mais fausse.
+
+
+        **Changer disques et plaquettes suffit-il à supprimer le broutement ?** Pas toujours. Souvent, seuls
+        les disques et les plaquettes sont remplacés, alors que mesurer les composants, et les remplacer
+        si besoin, permettrait de localiser et de supprimer le défaut.'
+      source_ids:
+      - oem:brembo_epaisseur_disque_20261021
+      - oem:hella_disques_frein_20261021
+      - oem:oem_zf_trw_brake_judder
+      truth_level: sourced
+content_hash: sha256:889169eb40b2fb426ac2ee35bd6dc5d1509df748909fc8f94211879fb77b5e59
 ---
 
 ## Définition
 
-Le disque de frein est l'élément du frein à disque contre lequel frottent les plaquettes. Dans ce système, le disque, fixé sur le moyeu de la roue, est serré par des plaquettes qui viennent frotter de chaque côté. Les plaquettes sont maintenues dans un étrier (frein fixe) ou une chape (frein coulissant), fixés au véhicule.
-
-Le frein à disque transforme l'énergie cinétique du véhicule en chaleur, qui doit être évacuée le plus rapidement possible.
+Le disque de frein est l'élément contre lequel l'étrier pousse les plaquettes pour ralentir ou arrêter le véhicule. Dans un étrier flottant, les pistons poussent directement une plaquette contre le disque et l'autre est poussée par le corps de l'étrier, qui glisse sur des guides ; dans un étrier fixe, deux pistons opposés ou plus actionnent les plaquettes.
 
 ## Rôle technique
 
-Un ou plusieurs pistons, en général soumis à une pression hydraulique sur les véhicules de tourisme, poussent les plaquettes contre le disque. La force de frottement entre les plaquettes et le disque crée le couple de freinage, mais aussi de la chaleur. Cette chaleur doit être évacuée le plus rapidement possible pour éviter une déformation du disque.
+La pression hydraulique venue du maître-cylindre agit sur les pistons de l'étrier, qui poussent les plaquettes contre le disque. Le disque doit aussi dissiper la chaleur : quand il s'amincit, sa capacité de dissipation diminue et il peut se déformer.
 
 ## Fonctionnement
 
-Une chaleur trop élevée, ou mal évacuée, expose le disque à deux défauts :
-
-- **Disque voilé** — le disque se déforme.
-- **Disque glacé** — son état de surface est altéré par une chaleur excessive : il prend une couleur légèrement bleutée et le mordant au freinage diminue.
-
-Deux conceptions de disque répondent à des contraintes particulières :
-
-- **Disque ventilé** — il est formé de deux disques légèrement séparés par des entretoises : l'air circule entre eux et refroidit le disque de l'intérieur.
-- **Disque perforé** — de petits trous à sa surface rompent le film d'eau qui se forme entre le disque et la plaquette sous la pluie. En contrepartie, la puissance de freinage diminue un peu par temps sec, car la surface de friction est légèrement réduite, et ces disques sont relativement fragiles.
-
-La fonte est de loin le matériau le plus utilisé pour les disques : elle rouille facilement et elle est assez lourde, mais elle est très économique et efficace à l'emploi.
+- **Disque ventilé** — les disques modernes peuvent comporter une chambre de ventilation, qui sert à dissiper la chaleur.
+- **Matériau** — la majorité des véhicules en circulation ont des disques en fonte ; ce mot couvre de nombreux alliages, dont la composition et les performances diffèrent.
+- **Disque voilé** — des défauts de planéité de la surface de contact peuvent déformer et voiler le disque.
 
 ## Symptômes & diagnostic
 
@@ -203,7 +390,9 @@ La fonte est de loin le matériau le plus utilisé pour les disques : elle rouil
 
 ## FAQ
 
-**Le volant tremble au freinage : le disque est-il voilé ?** Pas forcément. Le broutement a le plus souvent plusieurs causes : variation d'épaisseur du disque, dépôt de matière ou zones durcies dues à des pics de température au freinage, faux-rond dû au montage, pièces de roulement défectueuses, balourd des roues. Il faut rechercher la cause pas à pas.
+**Le volant tremble au freinage : le disque est-il voilé ?** Pas forcément. Une vibration au freinage ne suffit pas à conclure que le disque est voilé : la cause principale du broutement à froid est la variation d'épaisseur du disque, et le broutement a le plus souvent plusieurs causes (dépôt de matière ou zones durcies dues à des pics de température au freinage, faux-rond dû au montage, pièces de roulement défectueuses, balourd des roues). Il faut rechercher la cause pas à pas. Ce sont deux mesures distinctes : la variation d'épaisseur se mesure au micromètre en plusieurs points de la circonférence du disque ; le voile, déplacement latéral de la face du disque, se contrôle frein monté, au comparateur, sur plusieurs tours de roue. Demandez à l'atelier quelle mesure a révélé un défaut avant de décider du remplacement.
+
+**Que signifie MIN TH sur un disque de frein ?** MIN TH (Minimum Thickness) désigne l'épaisseur minimale indiquée sur le disque lui-même : la limite est propre à ce disque. Demandez à l'atelier cette limite et la plus faible épaisseur mesurée en plusieurs points de la piste. Si cette mesure est inférieure à MIN TH, le disque doit être remplacé ; cette fiche ne donne aucune valeur universelle en millimètres.
 
 **Faut-il changer les deux disques d'un même essieu ?** Oui. Pour des raisons de sécurité, les plaquettes et les disques de frein se remplacent toujours par essieu complet.
 
@@ -211,18 +400,16 @@ La fonte est de loin le matériau le plus utilisé pour les disques : elle rouil
 
 **Changer disques et plaquettes suffit-il à supprimer le broutement ?** Pas toujours. Souvent, seuls les disques et les plaquettes sont remplacés, alors que mesurer les composants, et les remplacer si besoin, permettrait de localiser et de supprimer le défaut.
 
-**À quoi sert un disque perforé ?** Ses petits trous rompent le film d'eau qui se forme entre le disque et la plaquette sous la pluie. En contrepartie, il freine un peu moins par temps sec et il est relativement fragile.
-
 ## Entretien et limite d’usure
 
 Le disque s’use lui aussi : l’usure des plaquettes ne suffit donc pas à évaluer l’état du freinage. La documentation technique précise que l’amincissement du disque réduit sa résistance mécanique et sa capacité à dissiper la chaleur.
 
-La mesure s’effectue en plusieurs points de la piste ; la plus faible épaisseur mesurée est comparée à la limite MIN TH indiquée sur le disque. Si elle est inférieure à cette limite, le disque doit être remplacé. Cette règle est décrite par deux équipementiers indépendants ; aucune valeur universelle en millimètres n’est déduite.
+La mesure s’effectue en plusieurs points de la piste ; la plus faible épaisseur mesurée est comparée à la limite MIN TH indiquée sur le disque. Si elle est inférieure à cette limite, le disque doit être remplacé. Cette règle est décrite dans deux documents techniques d’équipementiers ; aucune valeur universelle en millimètres n’est déduite.
 
 Les deux documents demandent le remplacement des disques par paire sur le même essieu. Le guide de réparation réserve les interventions à un personnel qualifié, avec les consignes de sécurité et de maintenance du constructeur et les instructions propres au produit.
 
+Au contrôle technique périodique, la directive européenne 2014/45/UE prévoit un contrôle visuel des disques et tambours de frein (annexe I, point 1.1.14). Elle y range parmi les défauts un disque « excessivement usé, excessivement rayé, fissuré, mal fixé ou cassé », un disque encrassé par de l’huile ou de la graisse, et l’absence de disque. Un contrôle visuel consiste à examiner les éléments et, le cas échéant, à les manipuler ou à évaluer le bruit, sans équipement. Ce point de la directive ne donne aucune cote d’épaisseur.
+
 ## Provenance & qualité
 
-Fiche **réécrite le 2026-10-11**. Chaque affirmation repose sur l'une de deux pages archivées dans RAW : une page d'atelier d'un équipementier consacrée au broutement, rédigée en anglais et reformulée ici en français, et un article d'encyclopédie en ligne sur le frein à disque, qui ne sert que de corroboration (confiance faible). Ont été **retirés**, faute de preuve archivée ou par règle de sécurité : les noms de marques et d'équipementiers, les prix, les cotes et tolérances chiffrées (variation d'épaisseur, voile, faux-rond, épaisseur minimale gravée), les températures et fréquences, l'homologation des disques de rechange, les couples de serrage, la compatibilité couronne ABS et VIN, les revêtements anticorrosion, et la relation `brake_noise_metallic`. Aucune valeur chiffrée n'est publiée. `review_status: proposed`, exports désactivés ; relations diagnostic à l'état d'hypothèses, `reviewed: false`, `diagnostic_safe: false`.
-
-Complément du 2026-10-21 : trois passages d’entretien ajoutés à partir des deux nouvelles captures de documentation technique. Les réserves et contrôles des passages historiques restent applicables.
+Fiche réécrite le 2026-10-11, complétée le 2026-10-21 et révisée le 2026-12-02. Chaque affirmation repose sur une page technique d'équipementier archivée dans RAW : une page d'atelier sur le broutement, deux pages sur l'épaisseur et le remplacement des disques, une page sur les étriers et une page sur les matériaux. Le 2026-12-02, les passages qui ne reposaient que sur un article d'encyclopédie ont été réattribués à ces pages quand un passage exact le permettait, retirés sinon : fixation au moyeu, conversion d'énergie et couple de freinage, disque glacé, disque perforé, propriétés de la fonte. L'indépendance éditoriale des sources n'est pas mesurée. Aucune valeur chiffrée n'est publiée. `review_status: proposed`, exports désactivés ; relations diagnostic à l'état d'hypothèses, `reviewed: false`, `diagnostic_safe: false`. Le 2026-12-03, un paragraphe sur le contrôle technique est ajouté d’après le texte original de la directive 2014/45/UE (annexe I, point 1.1.14), archivé dans RAW ([texte officiel](https://eur-lex.europa.eu/eli/dir/2014/45/oj), © Union européenne ; extraits reformulés) ; cette source attend son activation. Le 2026-12-07, la FAQ distingue la variation d'épaisseur du voile et ajoute une question sur MIN TH, d'après les pages déjà archivées (atelier sur le broutement, deux pages sur l'épaisseur) ; le remplacement à égalité avec MIN TH n'est pas affirmé : deux équipementiers distincts le disent, dans deux pages archivées dans RAW mais pas encore activées. Fiche de sécurité : aucune voie de promotion n'est ouverte aujourd'hui, et aucune relecture humaine n'en tient lieu.

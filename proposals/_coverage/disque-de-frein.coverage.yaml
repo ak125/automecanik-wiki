@@ -1,6 +1,6 @@
 fiche: disque-de-frein
 schema_version: 1.0.0
-generated_at: '2026-10-21'
+generated_at: '2026-12-07'
 coverage_entries:
   # --- Page d'atelier d'équipementier « Brake Judder » (oem_workshop, EN) — to_capture ---
   # Capture RAW : sources/auto-captures/disque-de-frein/aftermarket-zf-com-wl-disque-de-frein-zf-broutement-c38b7a9a.md
@@ -338,6 +338,113 @@ coverage_entries:
     source_policy: 1_high
     source_status: captured
 
+  # --- Mandat 09, gamme 82 (2026-12-07) : réponses FAQ vibration et MIN TH, sources déjà actives ---
+  # ZF : « The main cause of cold juddering is the thickness variation » ; « Axial runout … checked on the
+  # installed brakes … with a dial gage … measured over several wheel rotations » ; « precision micrometer …
+  # measured on eight points on the circumference » ; « measuring the components … could localize and remove the fault ».
+  - claim_id: disque-faq-vibration-ne-suffit-pas-voile
+    section: "## FAQ"
+    text_anchor: "Une vibration au freinage ne suffit pas à conclure que le disque est voilé"
+    source_slug: oem_zf_trw_brake_judder
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+
+  - claim_id: disque-faq-cause-principale-variation-epaisseur
+    section: "## FAQ"
+    text_anchor: "la cause principale du broutement à froid est la variation d'épaisseur du disque"
+    source_slug: oem_zf_trw_brake_judder
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+
+  - claim_id: disque-faq-variation-epaisseur-micrometre-plusieurs-points
+    section: "## FAQ"
+    text_anchor: "la variation d'épaisseur se mesure au micromètre en plusieurs points de la circonférence du disque"
+    source_slug: oem_zf_trw_brake_judder
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+
+  - claim_id: disque-faq-voile-deplacement-lateral-comparateur
+    section: "## FAQ"
+    text_anchor: "le voile, déplacement latéral de la face du disque, se contrôle frein monté, au comparateur, sur plusieurs tours de roue"
+    source_slug: oem_zf_trw_brake_judder
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+
+  - claim_id: disque-faq-demander-mesure-avant-remplacement
+    section: "## FAQ"
+    text_anchor: "Demandez à l'atelier quelle mesure a révélé un défaut avant de décider du remplacement"
+    source_slug: oem_zf_trw_brake_judder
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+
+  # Brembo : « valeur indiquée sur le disque … MIN TH = (Minimum Thickness) … Si la mesure effectuée donne des
+  # valeurs inférieures à MIN TH, il faut remplacer le disque » ; HELLA : « Comparer la valeur la plus faible à la
+  # valeur de consigne … Si l'épaisseur est inférieure à la valeur de consigne, le disque de frein doit être remplacé ».
+  # L'égalité (« inférieure ou égale ») n'est portée que par le PDF HELLA du mandat, non capturé : non affirmée.
+  - claim_id: disque-faq-min-th-hella-disques-frein-20261021
+    section: "## FAQ"
+    text_anchor: "MIN TH (Minimum Thickness) désigne l'épaisseur minimale indiquée sur le disque lui-même"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
+  - claim_id: disque-faq-min-th-brembo-epaisseur-disque-20261021
+    section: "## FAQ"
+    text_anchor: "MIN TH (Minimum Thickness) désigne l'épaisseur minimale indiquée sur le disque lui-même"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
+  - claim_id: disque-faq-plus-faible-mesure-hella-disques-frein-20261021
+    section: "## FAQ"
+    text_anchor: "la plus faible épaisseur mesurée en plusieurs points de la piste"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
+  - claim_id: disque-faq-plus-faible-mesure-brembo-epaisseur-disque-20261021
+    section: "## FAQ"
+    text_anchor: "la plus faible épaisseur mesurée en plusieurs points de la piste"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
+  - claim_id: disque-faq-remplacement-sous-min-th-hella-disques-frein-20261021
+    section: "## FAQ"
+    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
+  - claim_id: disque-faq-remplacement-sous-min-th-brembo-epaisseur-disque-20261021
+    section: "## FAQ"
+    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+
   - claim_id: disque-broutement-thermique-bruit-sourd
     section: "## Symptômes & diagnostic"
     text_anchor: "il se manifeste par un bruit sourd, dont l'intensité peut varier pendant la décélération"
@@ -491,162 +598,80 @@ coverage_entries:
     source_policy: 1_high
     source_status: captured
 
-  # --- Article d'encyclopédie « Frein à disque » (wiki_externe, FR) — to_capture ---
-  # Capture RAW : sources/auto-captures/disque-de-frein/fr-wikipedia-org-wl-disque-de-frein-wikipedia-fr-88f2cfa4.md
-  # Corroboration seulement : confiance plafonnée à low, ne prouve seule aucune affirmation.
-  - claim_id: disque-definition-moyeu-plaquettes
-    section: "## Définition"
-    text_anchor: "le disque, fixé sur le moyeu de la roue, est serré par des plaquettes qui viennent frotter de chaque côté"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+  # --- Pages d'équipementiers Brembo et HELLA : passages réattribués le 2026-12-02 ---
+  - claim_id: disque-definition-etrier-plaquettes
+    section: '## Définition'
+    text_anchor: Le disque de frein est l'élément contre lequel l'étrier pousse les plaquettes pour ralentir ou arrêter le véhicule
+    source_slug: bremboparts_technologie_etriers
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-definition-etrier-chape
-    section: "## Définition"
-    text_anchor: "Les plaquettes sont maintenues dans un étrier (frein fixe) ou une chape (frein coulissant), fixés au véhicule"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-energie-cinetique-chaleur
-    section: "## Définition"
-    text_anchor: "transforme l'énergie cinétique du véhicule en chaleur, qui doit être évacuée le plus rapidement possible"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+  - claim_id: disque-definition-etrier-flottant-fixe
+    section: '## Définition'
+    text_anchor: les pistons poussent directement une plaquette contre le disque et l'autre est poussée par le corps de l'étrier, qui glisse sur des guides
+    source_slug: bremboparts_technologie_etriers
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
     source_status: captured
 
   - claim_id: disque-pistons-pression-hydraulique
-    section: "## Rôle technique"
-    text_anchor: "en général soumis à une pression hydraulique sur les véhicules de tourisme, poussent les plaquettes contre le disque"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+    section: '## Rôle technique'
+    text_anchor: La pression hydraulique venue du maître-cylindre agit sur les pistons de l'étrier
+    source_slug: bremboparts_technologie_etriers
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-couple-freinage-chaleur
-    section: "## Rôle technique"
-    text_anchor: "La force de frottement entre les plaquettes et le disque crée le couple de freinage, mais aussi de la chaleur"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
+  # Passage RAW (848ff12) : sources/auto-captures/disque-de-frein/asia-bremboparts-com-wl-brembo-epaisseur-20261021-119a1c97.md l.25-27 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-chaleur-evite-deformation
-    section: "## Rôle technique"
-    text_anchor: "Cette chaleur doit être évacuée le plus rapidement possible pour éviter une déformation du disque"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+    section: '## Rôle technique'
+    text_anchor: quand il s'amincit, sa capacité de dissipation diminue et il peut se déformer
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-chaleur-voile
-    section: "## Fonctionnement"
-    text_anchor: "Disque voilé — le disque se déforme"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+  # Passage RAW (848ff12) : sources/auto-captures/disque-de-frein/hella-com-wl-hella-disques-20261021-eb410e50.md l.110 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
+  - claim_id: disque-voile-planeite
+    section: '## Fonctionnement'
+    text_anchor: des défauts de planéité de la surface de contact peuvent déformer et voiler le disque
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-chaleur-glace
-    section: "## Fonctionnement"
-    text_anchor: "il prend une couleur légèrement bleutée et le mordant au freinage diminue"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+  # Passage RAW (848ff12) : sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-plaquette-de-frein-brembo-origine-equival-ebb13203.md l.42 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
+  - claim_id: disque-ventile-chambre
+    section: '## Fonctionnement'
+    text_anchor: les disques modernes peuvent comporter une chambre de ventilation, qui sert à dissiper la chaleur
+    source_slug: bremboparts_oe_vs_equivalent
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-ventile-entretoises
-    section: "## Fonctionnement"
-    text_anchor: "il est formé de deux disques légèrement séparés par des entretoises : l'air circule entre eux et refroidit le disque de l'intérieur"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-perfore-film-eau
-    section: "## Fonctionnement"
-    text_anchor: "de petits trous à sa surface rompent le film d'eau qui se forme entre le disque et la plaquette sous la pluie"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-perfore-inconvenients
-    section: "## Fonctionnement"
-    text_anchor: "la puissance de freinage diminue un peu par temps sec, car la surface de friction est légèrement réduite"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
+  # Passage RAW (848ff12) : sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-plaquette-de-frein-brembo-origine-equival-ebb13203.md l.30 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-fonte-materiau
-    section: "## Fonctionnement"
-    text_anchor: "La fonte est de loin le matériau le plus utilisé pour les disques"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
+    section: '## Fonctionnement'
+    text_anchor: la majorité des véhicules en circulation ont des disques en fonte ; ce mot couvre de nombreux alliages
+    source_slug: bremboparts_oe_vs_equivalent
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-faq-perfore
-    section: "## FAQ"
-    text_anchor: "il freine un peu moins par temps sec et il est relativement fragile"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-perfore-fragilite
-    section: "## Fonctionnement"
-    text_anchor: "ces disques sont relativement fragiles"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-fonte-proprietes
-    section: "## Fonctionnement"
-    text_anchor: "elle rouille facilement et elle est assez lourde, mais elle est très économique et efficace à l'emploi"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-chaleur-deux-defauts
-    section: "## Fonctionnement"
-    text_anchor: "Une chaleur trop élevée, ou mal évacuée, expose le disque à deux défauts"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
-  - claim_id: disque-faq-perfore-film-eau
-    section: "## FAQ"
-    text_anchor: "Ses petits trous rompent le film d'eau qui se forme entre le disque et la plaquette sous la pluie"
-    source_slug: wikipedia_fr_frein_a_disque
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: manual_review
-    source_status: captured
-
+  # Passage RAW (848ff12) : sources/auto-captures/disque-de-frein/asia-bremboparts-com-wl-brembo-epaisseur-20261021-119a1c97.md l.22 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-entretien-1-brembo-epaisseur-disque-20261021
     section: '## Entretien et limite d’usure'
     text_anchor: 'Le disque s’use lui aussi : l’usure des plaquettes ne suffit donc
@@ -654,7 +679,7 @@ coverage_entries:
     source_slug: brembo_epaisseur_disque_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
-    source_policy: manual_review
+    source_policy: 1_high
     source_status: captured
   - claim_id: disque-entretien-2-hella-disques-frein-20261021
     section: '## Entretien et limite d’usure'
@@ -692,14 +717,60 @@ coverage_entries:
     confidence: medium
     source_policy: 2_medium_concordant
     source_status: captured
+  # Passage RAW (848ff12) : sources/auto-captures/disque-de-frein/hella-com-wl-hella-disques-20261021-eb410e50.md l.34 ; source oem active, page capturée :
+  # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-personnel-qualifie
     section: '## Entretien et limite d’usure'
     text_anchor: Le guide de réparation réserve les interventions à un personnel qualifié
     source_slug: hella_disques_frein_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
-    source_policy: manual_review
+    source_policy: 1_high
+    source_status: captured
+  # --- Directive 2014/45/UE, annexe I, point 1.1.14 (normative_standard, texte original FR) — to_capture (lot du 2026-12-03) ---
+  # Archive RAW : sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml ; contrôle technique visuel seulement, aucune cote.
+  - claim_id: disque-ct-controle-visuel
+    section: '## Entretien et limite d’usure'
+    text_anchor: la directive européenne 2014/45/UE prévoit un contrôle visuel des disques et tambours de frein (annexe I, point 1.1.14).
+    source_slug: eu_dir_2014_45_controle_technique
+    evidence_type: regulatory_text_paraphrase
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-ct-defauts
+    section: '## Entretien et limite d’usure'
+    text_anchor: « excessivement usé, excessivement rayé, fissuré, mal fixé ou cassé »
+    source_slug: eu_dir_2014_45_controle_technique
+    evidence_type: regulatory_text_quote
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-ct-encrasse-absence
+    section: '## Entretien et limite d’usure'
+    text_anchor: un disque encrassé par de l’huile ou de la graisse, et l’absence de disque.
+    source_slug: eu_dir_2014_45_controle_technique
+    evidence_type: regulatory_text_paraphrase
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-ct-methode-visuelle
+    section: '## Entretien et limite d’usure'
+    text_anchor: Un contrôle visuel consiste à examiner les éléments et, le cas échéant, à les manipuler ou à évaluer le bruit, sans équipement.
+    source_slug: eu_dir_2014_45_controle_technique
+    evidence_type: regulatory_text_paraphrase
+    confidence: high
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-ct-sans-cote
+    section: '## Entretien et limite d’usure'
+    text_anchor: Ce point de la directive ne donne aucune cote d’épaisseur.
+    source_slug: eu_dir_2014_45_controle_technique
+    evidence_type: regulatory_text_scope
+    confidence: high
+    source_policy: 1_high
     source_status: captured
 
-notes: ' Lot 2 : preuves concordantes HELLA/Brembo sur MIN TH et remplacement par
-  paire ; le reste ne change pas de statut.'
+notes: 'Lot 2 : preuves concordantes HELLA/Brembo sur MIN TH et remplacement par paire. Suite du 2026-12-02 :
+  les 17 entrées de l''article d''encyclopédie sont remplacées, 7 réattribuées à Brembo et HELLA, 10 retirées
+  avec leur texte. Aucune entrée n''est validée par un humain. Le 2026-12-08, les 6 entrées manual_review passent en 1_high :
+  chaque ancre a son passage dans une page oem active et capturée (ligne RAW en commentaire) ; confiance inchangée.'

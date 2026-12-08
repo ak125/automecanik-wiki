@@ -37,6 +37,15 @@ def git(root, *args):
     return result.stdout.strip()
 
 
+def git_blob(root, rev, name):
+    """Exact file content at a revision. Unlike git(), never stripped: a final YAML
+    `|` block keeps its newline, as when the same file is read from the work tree."""
+    result = subprocess.run(['git', '-C', str(root), 'show', f'{rev}:{name}'], capture_output=True)
+    if result.returncode:
+        raise ValueError('Git verification failed: show ' + name)
+    return result.stdout.decode()
+
+
 def entries(text):
     data = yaml.safe_load(text)
     if not isinstance(data, dict) or not isinstance(data.get('sources'), list):
@@ -83,7 +92,7 @@ def digest(files):
 
 def make_payload(root, base, raw_sha, gate_output):
     base = git(root, 'rev-parse', '--verify', base + '^{commit}')
-    before = entries(git(root, 'show', f'{base}:{CATALOG}'))
+    before = entries(git_blob(root, base, CATALOG))
     after = entries((root / CATALOG).read_text())
     return {'version': 1, 'wiki_base': base, 'raw_repo': 'ak125/automecanik-raw',
             'raw_sha': raw_sha, 'input_digest': digest(input_files(root)),

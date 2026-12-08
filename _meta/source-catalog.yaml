@@ -903,6 +903,61 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  - slug: hella_epaisseur_minimale_20261207
+    title: Contrôler l'épaisseur minimale du disque de frein
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-disque-de-frein-hella-epaisseur-minimale-202612-92c0c6d1.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-92c0c6d108f7911842803d67305e2833e2f576cdfc0bc052ef3af621fbcb5562
+      expected_sha256: sha256:b1b43226d6352c226e9dc731bc4566e9a36e9b02edc8e8aa959bfa4c5817b0a1
+    notes: Mandat 09, gamme 82 (2026-12-07). Capture level 2 du runner natif, droits
+      unknown, texte seul. Passage retenu « Si l'épaisseur est inférieure ou égale à la
+      valeur de consigne, le disque de frein doit être remplacé ». Même éditeur que
+      hella_disques_frein_20261021, qui dit « inférieure » ; pas une source indépendante.
+      Activation = geste owner après fusion RAW.
+
+  - slug: delphi_disques_voiles_20261207
+    title: Diagnostic de disques de frein voilés
+    publisher: 'Delphi Technologies'
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-disque-de-frein-delphi-disques-voiles-a4bf56bb.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a4bf56bb60e0cb2dfc1e1624b2312b41f683e075476e439ad390742d41b3bc07
+      expected_sha256: sha256:f953df11d6c283143e3a8520c143e23f81736c3bdc27f506ad5efbfcad34f824
+    notes: Mandat 09, gamme 82 (2026-12-07). Capture level 2 du runner natif, droits
+      unknown, texte seul, aucune image reprise. Passages retenus sur la variation
+      d'épaisseur (DTV), le diagnostic erroné de disque voilé et le contrôle du faux-rond
+      au comparateur. Activation = geste owner après fusion RAW.
+
+  - slug: brembo_indications_rodage_20261207
+    title: Indications et rodage
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-disque-de-frein-brembo-indications-rodage-7d2b1cca.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7d2b1cca39900db609c9ea2430b5200c46cfb805042b0e2af8ad8f415dc00145
+      expected_sha256: sha256:b6d6b4e8881db384a182ac2853ac0fddcd5e772f176a51ee426f99c2d1e3809d
+    notes: Mandat 09, gamme 82 (2026-12-07). Capture level 2 du runner natif, droits
+      unknown, texte seul. Passage retenu (paragraphe « Quand faut-il remplacer le disque
+      de frein ? ») « après avoir constaté que l'épaisseur du disque est inférieure ou
+      égale à l'épaisseur minimale indiquée sur le disque (en anglais, MIN TH pour MINimum
+      THickness) ». Deuxième fabricant, distinct d'HELLA, sur l'égalité à MIN TH ; même
+      éditeur que brembo_epaisseur_disque_20261021, qui dit « inférieures ». Activation =
+      geste owner après fusion RAW.
+
   - slug: dacia_histoire_officielle_20261021
     title: Histoire de la marque Dacia
     publisher: Dacia
@@ -1060,3 +1115,43 @@ sources:
       pas de quel filtre il s'agit : elle n'est pas retenue.
       Licence : la capture RAW porte license: null, license_status: unknown ;
       valeur alignée sur les autres captures (revue interne).
+
+  # ─── Lot RDW / EUR-Lex (mandat 09 du 2026-12-03) : texte officiel reçu, archivé par la voie official-originals ───
+  - slug: eu_dir_2014_45_controle_technique
+    title: 'Directive 2014/45/UE — contrôle technique périodique, annexe I (texte original, français)'
+    type: normative_standard                    # → max confidence: high
+    publisher: 'Parlement européen et Conseil de l''Union européenne'
+    year: 2014
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-ue-directive-2014-45-fr-jo-l127
+      expected_sha256: 'sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c'
+    archived_at: 'automecanik-raw/sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml'
+    status: to_capture
+    license: regulatory_public
+    notes: |
+      Texte français original du JO L 127 du 29.4.2014, p. 51 (CELEX 32014L0045,
+      ELI https://data.europa.eu/eli/dir/2014/45/oj), reçu le 2026-12-02 par
+      l'accès institutionnel de l'Office des publications (Cellar), archivé à
+      l'octet près avec son témoin de provenance
+      (sources/official-originals/ue-directive-2014-45-fr-jo-l127.provenance.json).
+      URL canonique : https://eur-lex.europa.eu/eli/dir/2014/45/oj
+      Passages retenus, annexe I : point 1.1.14 « Tambours de freins, disques de
+      freins », méthode « Contrôle visuel. », défauts « Disque ou tambour
+      excessivement usé, excessivement rayé, fissuré, mal fixé ou cassé. »,
+      « Tambours ou disques encrassés par de l'huile, de la graisse, etc. »,
+      « Absence de tambour ou de disque. » ; point 6.1.8 « Supports de moteur »,
+      « Contrôle visuel, le véhicule n'étant pas nécessairement placé au-dessus
+      d'une fosse ou sur un pont élévateur. », « Fixations détériorées,
+      manifestement gravement endommagées. », « Fixations desserrées ou
+      fêlées. » ; définition de la méthode visuelle (examiner, le cas échéant
+      manipuler, évaluer le bruit, sans équipement).
+      Portée : contrôle technique visuel seulement. Une source, deux ancres.
+      Points 1.1.14 et 6.1.8 comparés identiques dans la version consolidée
+      02014L0045-20230520 (vérification, non archivée).
+      Ne fonde PAS : seuil de réparation, cote d'usure, montage, procédure
+      d'atelier, compatibilité, diagnostic, gravité des défauts (colonnes non
+      interprétées) ; aucune application à la courroie d'accessoire.
+      Licence : acte officiel de l'Union réutilisable sauf mention spéciale
+      (décision 2011/833/UE) ; attribution « © Union européenne » et indication
+      des coupes ou paraphrases. Activation owner requise.

@@ -1,0 +1,16 @@
+# Bloc retiré de proposals/disque-de-frein.md le 2026-12-02. Optionnel au schéma ; source_kind et
+# cross_check_status hors énumérations et textes trop longs : 5 erreurs. Aucune valeur admise ne décrit
+# honnêtement sa provenance, il est donc retiré et non requalifié.
+decision_brief:
+  function_oneliner: 'Le disque de frein, fixé sur le moyeu de la roue, est serré
+    par les plaquettes : le frottement crée le couple de freinage et transforme l''énergie
+    cinétique du véhicule en chaleur, qui doit être évacuée.'
+  selection_criteria_top:
+  - Plaquettes et disques se remplacent par essieu complet, pour des raisons de sécurité.
+  - 'Les tolérances dépendent du véhicule : bien plus faibles sur les suspensions
+    modernes à bras multiples.'
+  - 'Au montage : moyeu propre, plan et sans excès de graisse.'
+  compatibility_summary: 'Choisir le disque à partir du véhicule : les tolérances
+    et les effets d''un défaut varient beaucoup d''un type de véhicule à l''autre.'
+  source_kind: web_research_oe
+  cross_check_status: SOURCED_OE

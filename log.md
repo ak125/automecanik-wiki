@@ -141,3 +141,9 @@
 - `proposals/filtre-a-huile.md` : révision déclarée du canon (`revision_of`, ADR-117) ; montage sans valeur de serrage, conduite devant le témoin de pression d'huile (trois notices), gants, filière des huiles usagées. Sources indexées dans RAW (`sources/web-research/filtre-a-huile/`, PR RAW #90).
 - `proposals/disque-de-frein.md` : remplacement à épaisseur inférieure ou égale à MIN TH, disque fissuré ou rayé, examen des autres organes, propreté, serrage au couple sans valeur, rodage.
 - Chaque ajout appuyé par deux groupes d'éditeurs distincts ; faits de sécurité soumis à la qualification du département 11. Aucune promotion, aucun seuil, export, catalogue ni canon modifié.
+
+### 2026-12-11 (soir) — Mandat HE, complément HE-4 : relecture Codex appliquée, sans promotion
+
+- `proposals/filtre-a-huile.md` : montage limité au filtre vissé (cartouche : notice) ; précautions à une seule source gardées avec leur portée et « à confirmer » (département 11) ; code moteur en case D.2 (deux sources) ; faits hérités du 2026-09-30 listés à part avec leur statut.
+- `proposals/disque-de-frein.md` : égalité avec MIN TH harmonisée ; comparaison « réduite de plus de moitié » marquée valeur chiffrée à une source, soumise au 11 ; précautions HELLA et Brembo à une source gardées avec leur portée ; faits hérités listés à part.
+- Gardes non vertes, laissées telles quelles : `symptom_unstructured` (« fuite », filtre) et `pollution` (nom d'équipementier, disque). Aucun seuil, export, catalogue ni canon modifié.

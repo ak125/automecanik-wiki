@@ -122,7 +122,7 @@ review_notes: 'Complément proposé le 2026-12-11 (session Claude Code sous le s
   par une seule source. Selon P10 du journal des principes,
   le verrou des fiches de sécurité est fermé et aucune relecture humaine n''en tient lieu.'
 no_disputed_claims: true
-confidence_score: 0.70
+confidence_score: 0.69
 exportable:
   rag: false
   seo: false

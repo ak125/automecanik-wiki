@@ -135,3 +135,9 @@
 ### 2026-10-21 — second lot candidat, sans promotion
 
 15 affirmations mal attribuees retirees des six vehicules ; courroie reecrite et couverture valide ; disque enrichi Hella/Brembo (3 editeurs) ; Scenic sans blocs moteur non prouves ; Dacia historique rapproche de la source officielle. 13 schemas valides ; 13 refus conserves ; aucune regle de promotion modifiee. Details : _audit/candidates-repair-20261021/lot2-native-dry-run.json.
+
+## 2026-12-11 — Mandat HE : révision proposée du filtre à huile, complément du disque de frein
+
+- `proposals/filtre-a-huile.md` : révision déclarée du canon (`revision_of`, ADR-117) ; montage sans valeur de serrage, conduite devant le témoin de pression d'huile (trois notices), gants, filière des huiles usagées. Sources indexées dans RAW (`sources/web-research/filtre-a-huile/`, PR RAW #90).
+- `proposals/disque-de-frein.md` : remplacement à épaisseur inférieure ou égale à MIN TH, disque fissuré ou rayé, examen des autres organes, propreté, serrage au couple sans valeur, rodage.
+- Chaque ajout appuyé par deux groupes d'éditeurs distincts ; faits de sécurité soumis à la qualification du département 11. Aucune promotion, aucun seuil, export, catalogue ni canon modifié.

@@ -10,7 +10,7 @@ aliases:
 - disque de frein ventilé
 lang: fr
 created_at: '2026-06-02'
-updated_at: '2026-12-07'
+updated_at: '2026-12-11'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -43,13 +43,31 @@ source_refs:
   cid: sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c
   captured_at: '2026-12-02'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-disque-de-frein-brembo-indications-rodage-7d2b1cca.md
+  cid: sha256:b6d6b4e8881db384a182ac2853ac0fddcd5e772f176a51ee426f99c2d1e3809d
+  captured_at: '2026-12-07'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/hella-com-wl-disque-de-frein-hella-epaisseur-minimale-202612-92c0c6d1.md
+  cid: sha256:b1b43226d6352c226e9dc731bc4566e9a36e9b02edc8e8aa959bfa4c5817b0a1
+  captured_at: '2026-12-07'
+  confidence: medium
+- kind: raw
+  path: sources/web-research/disque-de-frein/direct-20261211-source-index.json
+  cid: sha256:88efc339639a00015b3371d954e5680ed53cd76a55d98af8373f660c10eef921
+  captured_at: '2026-12-11'
+  confidence: medium
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/ti/pdf/indication-sur-le-rodage-des-disques-de-frein/indication-sur-le-rodage-des-disques-de-frein.pdf
+  captured_at: '2026-12-11'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Réécrite 2026-10-11 : chaque affirmation repose sur l''une de deux
+review_notes: 'Complément proposé le 2026-12-11 (session Claude Code sous le skill automecanik-digital-intelligence, pour le département 06) : remplacement à épaisseur inférieure ou égale à MIN TH (Brembo et HELLA), contrôle de l''épaisseur avant de monter des plaquettes neuves, disque fissuré ou profondément rayé, examen des autres organes avant remplacement, nettoyage et absence d''huile ou de graisse, serrage au couple et dans l''ordre prescrits (sans valeur), rodage et effets d''un rodage mal fait. Chaque ajout est appuyé par deux groupes d''éditeurs distincts ; deux captures déjà présentes dans RAW (Brembo indications et rodage, HELLA épaisseur minimale) sont ajoutées aux source_refs, leurs entrées du catalogue restent to_capture (activation = geste owner) ; la notice de rodage HELLA (PDF) n''est pas archivée et n''est citée que par URL, avec son passage dans automecanik-raw sources/web-research/disque-de-frein/direct-20261211-source-index.json (PR RAW #90, brouillon). Blocs entity_data.editorial inchangés. Aucune cote, couple ni intervalle chiffré. Faits de sécurité soumis à la qualification du département 11 ; drapeaux de sécurité inchangés, aucune promotion demandée. Notes antérieures : Réécrite 2026-10-11 : chaque affirmation repose sur l''une de deux
   pages archivées dans RAW (sources/auto-captures/disque-de-frein/, PR RAW #69) —
   une page d''atelier d''équipementier sur le broutement, rédigée en anglais et reformulée
   en français dans la fiche (la capture RAW reste dans sa langue d''origine), et un
@@ -95,7 +113,7 @@ review_notes: 'Réécrite 2026-10-11 : chaque affirmation repose sur l''une de d
   par une seule source. Selon P10 du journal des principes,
   le verrou des fiches de sécurité est fermé et aucune relecture humaine n''en tient lieu.'
 no_disputed_claims: true
-confidence_score: 0.65
+confidence_score: 0.70
 exportable:
   rag: false
   seo: false
@@ -330,7 +348,7 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:oem_zf_trw_brake_judder
       truth_level: sourced
-content_hash: sha256:889169eb40b2fb426ac2ee35bd6dc5d1509df748909fc8f94211879fb77b5e59
+content_hash: sha256:93faf69db4570fc565bcc5bcbd6e2ab2f78b4221aaeba33e07a3ae4d1be25bec
 ---
 
 ## Définition
@@ -385,6 +403,10 @@ La pression hydraulique venue du maître-cylindre agit sur les pistons de l'étr
 - **Conséquences d'un moyeu voilé ou sale** — disque voilé, broutement, disque chargé d'un seul côté, répartition inégale de la température, usure accrue des rotules et des roulements de roue, risque de desserrage des boulons de roue.
 - **Pas d'excès de graisse** — si, après le remplacement des disques, on applique trop de graisse sur le moyeu nettoyé, le disque ne repose pas bien à plat sur la bride : un léger voile apparaît et s'accentue avec le temps, jusqu'à ce que le conducteur en ressente les symptômes.
 - **Contrôle du voile** — le voile du disque se contrôle frein monté, au comparateur, sur plusieurs tours de roue. Placer le disque sur le moyeu, par rapport aux trous de fixation, de façon à obtenir la valeur mesurée la plus faible ; si nécessaire, échanger ou combiner les pièces en cause (moyeu, disque, roulement).
+- **Examiner avant de remplacer** — avant de remplacer un disque, examiner les surfaces de freinage et les autres composants (étriers, plaquettes, roulements) pour déceler une anomalie, et la résoudre avant le remplacement ([indications de remplacement d’un équipementier](https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374), [remplacement des disques et plaquettes](https://www.hella.com/techworld/be-fr/technique/frein-de-vehicule/disques-de-frein-et-etriers-de-frein/)).
+- **Disque propre** — nettoyer le disque après avoir monté l’étrier ([remplacement des disques et plaquettes](https://www.hella.com/techworld/be-fr/technique/frein-de-vehicule/disques-de-frein-et-etriers-de-frein/)) ; un disque encrassé d’huile ou de graisse est un défaut relevé au contrôle technique (directive 2014/45/UE).
+- **Serrage** — serrer les vis à la clé dynamométrique, au couple préconisé et dans l’ordre de serrage indiqué ([épaisseur minimale du disque](https://asia.bremboparts.com/europe/fr/support/car/entretien/l%27%C3%A9paisseur-minimale-du-disque-de-frein-212337), [remplacement des disques et plaquettes](https://www.hella.com/techworld/be-fr/technique/frein-de-vehicule/disques-de-frein-et-etriers-de-frein/)) ; un serrage excessif à la clé à chocs fait partie des montages incorrects qui créent une variation d’épaisseur ([page d’atelier sur le broutement](https://aftermarket.zf.com/us/aftermarket-portal/for-workshops/useful-tips/brakes/brake-judder/)). Aucune valeur de couple n’est donnée ici : elle dépend du véhicule.
+- **Rodage** — après le remplacement, effectuer des freinages brefs et doux pour que les surfaces des plaquettes s’alignent sur les disques, sans freinage violent ni prolongé ([indications de remplacement d’un équipementier](https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374), [notice de rodage](https://www.hella.com/techworld/fr/ti/pdf/indication-sur-le-rodage-des-disques-de-frein/indication-sur-le-rodage-des-disques-de-frein.pdf)). Un rodage mal fait peut laisser des dépôts irréguliers sur les surfaces de friction et provoquer des vibrations ou des bruits ([notice de rodage](https://www.hella.com/techworld/fr/ti/pdf/indication-sur-le-rodage-des-disques-de-frein/indication-sur-le-rodage-des-disques-de-frein.pdf)) ; des freinages trop brusques peuvent faire surchauffer le matériel ([indications de remplacement d’un équipementier](https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374)).
 - **Idée reçue** — il est faux qu'un disque doive avoir un léger voile pour que les plaquettes s'en écartent après le freinage.
 - **Erreur fréquente** — souvent, seuls les disques et les plaquettes sont remplacés, alors que mesurer les composants, et les remplacer si besoin, permettrait dans une large mesure de localiser et de supprimer le défaut.
 
@@ -404,7 +426,9 @@ La pression hydraulique venue du maître-cylindre agit sur les pistons de l'étr
 
 Le disque s’use lui aussi : l’usure des plaquettes ne suffit donc pas à évaluer l’état du freinage. La documentation technique précise que l’amincissement du disque réduit sa résistance mécanique et sa capacité à dissiper la chaleur.
 
-La mesure s’effectue en plusieurs points de la piste ; la plus faible épaisseur mesurée est comparée à la limite MIN TH indiquée sur le disque. Si elle est inférieure à cette limite, le disque doit être remplacé. Cette règle est décrite dans deux documents techniques d’équipementiers ; aucune valeur universelle en millimètres n’est déduite.
+La mesure s’effectue en plusieurs points de la piste ; la plus faible épaisseur mesurée est comparée à la limite MIN TH indiquée sur le disque. Si elle est inférieure ou égale à cette limite, le disque doit être remplacé ([indications de remplacement d’un équipementier](https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374), [contrôle de l’épaisseur minimale, second équipementier](https://www.hella.com/techworld/fr/ti/controler-l-epaisseur-minimale-du-disque-de-frein/)). Des plaquettes neuves ne se montent que sur un disque dont l’épaisseur n’est pas inférieure à cette valeur minimale ([contrôle de l’épaisseur minimale, second équipementier](https://www.hella.com/techworld/fr/ti/controler-l-epaisseur-minimale-du-disque-de-frein/)) ; le disque s’use avec le temps sous l’effet du même frottement que les plaquettes ([épaisseur minimale du disque](https://asia.bremboparts.com/europe/fr/support/car/entretien/l%27%C3%A9paisseur-minimale-du-disque-de-frein-212337)). Aucune valeur universelle en millimètres n’est déduite.
+
+Un disque qui présente des fissures radiales ou des rayures circulaires profondes se remplace ([indications de remplacement d’un équipementier](https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374)) ; la directive 2014/45/UE range aussi le disque fissuré ou excessivement rayé parmi les défauts du contrôle technique (voir ci-dessous).
 
 Les deux documents demandent le remplacement des disques par paire sur le même essieu. Le guide de réparation réserve les interventions à un personnel qualifié, avec les consignes de sécurité et de maintenance du constructeur et les instructions propres au produit.
 
@@ -412,4 +436,4 @@ Au contrôle technique périodique, la directive européenne 2014/45/UE prévoit
 
 ## Provenance & qualité
 
-Fiche réécrite le 2026-10-11, complétée le 2026-10-21 et révisée le 2026-12-02. Chaque affirmation repose sur une page technique d'équipementier archivée dans RAW : une page d'atelier sur le broutement, deux pages sur l'épaisseur et le remplacement des disques, une page sur les étriers et une page sur les matériaux. Le 2026-12-02, les passages qui ne reposaient que sur un article d'encyclopédie ont été réattribués à ces pages quand un passage exact le permettait, retirés sinon : fixation au moyeu, conversion d'énergie et couple de freinage, disque glacé, disque perforé, propriétés de la fonte. L'indépendance éditoriale des sources n'est pas mesurée. Aucune valeur chiffrée n'est publiée. `review_status: proposed`, exports désactivés ; relations diagnostic à l'état d'hypothèses, `reviewed: false`, `diagnostic_safe: false`. Le 2026-12-03, un paragraphe sur le contrôle technique est ajouté d’après le texte original de la directive 2014/45/UE (annexe I, point 1.1.14), archivé dans RAW ([texte officiel](https://eur-lex.europa.eu/eli/dir/2014/45/oj), © Union européenne ; extraits reformulés) ; cette source attend son activation. Le 2026-12-07, la FAQ distingue la variation d'épaisseur du voile et ajoute une question sur MIN TH, d'après les pages déjà archivées (atelier sur le broutement, deux pages sur l'épaisseur) ; le remplacement à égalité avec MIN TH n'est pas affirmé : deux équipementiers distincts le disent, dans deux pages archivées dans RAW mais pas encore activées. Fiche de sécurité : aucune voie de promotion n'est ouverte aujourd'hui, et aucune relecture humaine n'en tient lieu.
+Fiche réécrite le 2026-10-11, complétée le 2026-10-21 et révisée le 2026-12-02. Chaque affirmation repose sur une page technique d'équipementier archivée dans RAW : une page d'atelier sur le broutement, deux pages sur l'épaisseur et le remplacement des disques, une page sur les étriers et une page sur les matériaux. Le 2026-12-02, les passages qui ne reposaient que sur un article d'encyclopédie ont été réattribués à ces pages quand un passage exact le permettait, retirés sinon : fixation au moyeu, conversion d'énergie et couple de freinage, disque glacé, disque perforé, propriétés de la fonte. L'indépendance éditoriale des sources n'est pas mesurée. Aucune valeur chiffrée n'est publiée. `review_status: proposed`, exports désactivés ; relations diagnostic à l'état d'hypothèses, `reviewed: false`, `diagnostic_safe: false`. Le 2026-12-03, un paragraphe sur le contrôle technique est ajouté d’après le texte original de la directive 2014/45/UE (annexe I, point 1.1.14), archivé dans RAW ([texte officiel](https://eur-lex.europa.eu/eli/dir/2014/45/oj), © Union européenne ; extraits reformulés) ; cette source attend son activation. Le 2026-12-07, la FAQ distingue la variation d'épaisseur du voile et ajoute une question sur MIN TH, d'après les pages déjà archivées (atelier sur le broutement, deux pages sur l'épaisseur) ; le remplacement à égalité avec MIN TH n'était pas encore affirmé. Le 2026-12-11, il l'est, appuyé par deux pages d’équipementiers distincts archivées dans RAW et toujours en attente d'activation au catalogue, avec le contrôle de l'épaisseur avant des plaquettes neuves, le disque fissuré ou rayé, l'examen des autres organes, la propreté du disque, le serrage au couple (sans valeur) et le rodage ; la notice de rodage d’un équipementier n'est citée que par URL. Fiche de sécurité : aucune voie de promotion n'est ouverte aujourd'hui, et aucune relecture humaine n'en tient lieu.

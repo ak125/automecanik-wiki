@@ -79,7 +79,7 @@ sources_missing            — source_refs vide
 sources_unresolvable       — au moins 1 source_ref ne résout pas
 sections_missing           — sections obligatoires manquantes
 slug_collision             — slug déjà présent dans entity-registry
-pollution_detected         — pollution scrape (Textar, Brembo, fragments HTML)
+pollution_detected         — pollution scrape (Textar, Brembo, fragments HTML) ; un nom de marque est admis seulement si sa phrase lie une source citée de la fiche éditée par cette marque (décision 277 du 2026-12-11)
 catalog_leak               — prix/stock/SKU/compatibilité exacte détectés
 commercial_promise         — promesse commerciale détectée
 safety_unsourced           — affirmation sécurité critique sans source haute confiance
@@ -91,7 +91,7 @@ human_review_pending       — ancien code conservé pour historique, non émis 
 
 # Gates ADR-033 §D1-§D3 (canon diagnostic_relations[])
 relation_to_part_missing   — entrée diagnostic_relations[] sans relation_to_part
-symptom_unstructured       — symptôme implicite dans le corps non miroité dans diagnostic_relations[]
+symptom_unstructured       — symptôme implicite dans une section de symptômes ou de diagnostic du corps, non miroité dans diagnostic_relations[] (décision 278 du 2026-12-11)
 confidence_overclaimed     — evidence.confidence: high mais source_type ne le permet pas (cf. source-policy.md §9.1)
 source_policy_violated     — source_policy: 1_high mais aucune source confidence: high ;
                              ou source_policy: 2_medium_concordant mais < 2 sources medium concordantes
@@ -122,7 +122,7 @@ Sinon → `blocked_reasons: [source_policy_violated]`.
 
 ### Détection des symptômes implicites (gate `symptom_unstructured`)
 
-Si le corps de la fiche contient un lexique de symptôme français (« bruit », « grincement », « vibration », « voyant », « fumée », « surchauffe », « fuite », « jeu », « broute », « claquement », « sifflement », « usure anormale ») **et** qu'aucune entrée `diagnostic_relations[]` ne couvre ce symptôme → `blocked_reasons: [symptom_unstructured]`.
+Si une section de symptômes ou de diagnostic du corps (titre H2 de `failure_symptoms` et ses alias dans `_scripts/editorial_sections.py`, ou titre H2 commençant par « Symptôme » ou « Diagnostic », jusqu'au H2 suivant ; le corps entier s'il n'a aucun titre H2) contient un lexique de symptôme français (« bruit », « grincement », « vibration », « voyant », « fumée », « surchauffe », « fuite », « jeu », « broute », « claquement », « sifflement », « usure anormale ») **et** qu'aucune entrée `diagnostic_relations[]` ne couvre ce symptôme → `blocked_reasons: [symptom_unstructured]`.
 
 Le rédacteur doit soit retirer la mention textuelle, soit ajouter une entrée structurée correspondante.
 

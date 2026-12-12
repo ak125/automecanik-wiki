@@ -151,3 +151,9 @@
 ### 2026-12-12 — Mandat HE, complément HE-10 : source liée à chaque mention de Brembo, sans promotion
 
 - `proposals/disque-de-frein.md` : les 8 mentions de Brembo de la note de révision et du tableau des faits hérités portent le lien vers la page Brembo citée qui les appuie (décision de l'owner du 2026-12-12 à 00:51, appliquant la décision 277). La seule source Brembo qui n'est pas au catalogue (document de montage) est citée par son lien, sans le nom de marque. Aucun fait, aucune précaution ni aucun statut modifié ; aucun seuil, export, catalogue ni canon modifié.
+
+### 2026-12-13 — Mandat HE, complément HE-13 : disque de frein, carte et texte réalignés, sans promotion
+
+- `proposals/_coverage/disque-de-frein.coverage.yaml` : entrées de remplacement à MIN TH (FAQ) réancrées sur « égale ou inférieure » et rattachées aux deux pages archivées dans RAW qui disent « inférieure ou égale » (`hella_epaisseur_minimale_20261207`, `brembo_indications_rodage_20261207`) ; deux entrées équivalentes pour la phrase de l'entretien ; ancre de la réserve professionnelle HELLA réalignée sur le texte. Les deux sources restent `to_capture` au catalogue (activation = reçu de l'owner).
+- `proposals/disque-de-frein.md` : note de revue alignée sur le texte (égalité affirmée, sources en attente d'activation) ; lien interne vers [[plaquette-de-frein]] ; dates retirées de la prose de Provenance (historique conservé ici) ; `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.69 → 0.89, lien interne résolu) ; `content_hash` recalculé sur le corps.
+- Aucun fait, précaution ni statut modifié ; aucun seuil, garde, export, catalogue ni canon modifié ; partie filtre à huile non touchée.

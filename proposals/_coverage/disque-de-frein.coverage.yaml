@@ -390,7 +390,7 @@ coverage_entries:
   # Brembo : « valeur indiquée sur le disque … MIN TH = (Minimum Thickness) … Si la mesure effectuée donne des
   # valeurs inférieures à MIN TH, il faut remplacer le disque » ; HELLA : « Comparer la valeur la plus faible à la
   # valeur de consigne … Si l'épaisseur est inférieure à la valeur de consigne, le disque de frein doit être remplacé ».
-  # L'égalité (« inférieure ou égale ») n'est portée que par le PDF HELLA du mandat, non capturé : non affirmée.
+  # Ces deux pages disent « inférieure » : elles appuient MIN TH et la mesure, pas l'égalité (voir les entrées de remplacement ci-dessous).
   - claim_id: disque-faq-min-th-hella-disques-frein-20261021
     section: "## FAQ"
     text_anchor: "MIN TH (Minimum Thickness) désigne l'épaisseur minimale indiquée sur le disque lui-même"
@@ -427,19 +427,24 @@ coverage_entries:
     source_policy: 2_medium_concordant
     source_status: captured
 
-  - claim_id: disque-faq-remplacement-sous-min-th-hella-disques-frein-20261021
+  # Égalité à MIN TH (mandat HE, HE-13) : deux pages d'éditeurs distincts archivées dans RAW (main d30be0b, #86) disent
+  # « inférieure ou égale » — HELLA : « Si l'épaisseur est inférieure ou égale à la valeur de consigne, le disque de frein
+  # doit être remplacé » ; Brembo : « l'épaisseur du disque est inférieure ou égale à l'épaisseur minimale indiquée sur
+  # le disque (en anglais, MIN TH […]) ». Les deux sources sont to_capture au catalogue : activation = reçu signé par
+  # l'owner (activate-sources.py) ; d'ici là, la preuve de promotion signale page_not_archived pour ces entrées.
+  - claim_id: disque-faq-remplacement-egal-ou-sous-min-th-hella-epaisseur-minimale-20261207
     section: "## FAQ"
-    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
-    source_slug: hella_disques_frein_20261021
+    text_anchor: "Si cette mesure est égale ou inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: hella_epaisseur_minimale_20261207
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 2_medium_concordant
     source_status: captured
 
-  - claim_id: disque-faq-remplacement-sous-min-th-brembo-epaisseur-disque-20261021
+  - claim_id: disque-faq-remplacement-egal-ou-sous-min-th-brembo-indications-rodage-20261207
     section: "## FAQ"
-    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
-    source_slug: brembo_epaisseur_disque_20261021
+    text_anchor: "Si cette mesure est égale ou inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: brembo_indications_rodage_20261207
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 2_medium_concordant
@@ -721,11 +726,28 @@ coverage_entries:
   # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-personnel-qualifie
     section: '## Entretien et limite d’usure'
-    text_anchor: Le guide de réparation réserve les interventions à un personnel qualifié
+    text_anchor: Le guide de réparation HELLA réserve l'intervention sur les systèmes de freinage à un personnel spécialisé et qualifié
     source_slug: hella_disques_frein_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 1_high
+    source_status: captured
+  # Égalité à MIN TH dans l'entretien : mêmes deux archives RAW que la FAQ (to_capture, activation = reçu owner).
+  - claim_id: disque-entretien-remplacement-egal-ou-sous-min-th-hella-epaisseur-minimale-20261207
+    section: '## Entretien et limite d’usure'
+    text_anchor: "Si elle est inférieure ou égale à cette limite, le disque doit être remplacé"
+    source_slug: hella_epaisseur_minimale_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-entretien-remplacement-egal-ou-sous-min-th-brembo-indications-rodage-20261207
+    section: '## Entretien et limite d’usure'
+    text_anchor: "Si elle est inférieure ou égale à cette limite, le disque doit être remplacé"
+    source_slug: brembo_indications_rodage_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
     source_status: captured
   # --- Directive 2014/45/UE, annexe I, point 1.1.14 (normative_standard, texte original FR) — to_capture (lot du 2026-12-03) ---
   # Archive RAW : sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml ; contrôle technique visuel seulement, aucune cote.

@@ -135,3 +135,30 @@
 ### 2026-10-21 — second lot candidat, sans promotion
 
 15 affirmations mal attribuees retirees des six vehicules ; courroie reecrite et couverture valide ; disque enrichi Hella/Brembo (3 editeurs) ; Scenic sans blocs moteur non prouves ; Dacia historique rapproche de la source officielle. 13 schemas valides ; 13 refus conserves ; aucune regle de promotion modifiee. Details : _audit/candidates-repair-20261021/lot2-native-dry-run.json.
+
+## 2026-12-11 — Mandat HE : révision proposée du filtre à huile, complément du disque de frein
+
+- `proposals/filtre-a-huile.md` : révision déclarée du canon (`revision_of`, ADR-117) ; montage sans valeur de serrage, conduite devant le témoin de pression d'huile (trois notices), gants, filière des huiles usagées. Sources indexées dans RAW (`sources/web-research/filtre-a-huile/`, PR RAW #90).
+- `proposals/disque-de-frein.md` : remplacement à épaisseur inférieure ou égale à MIN TH, disque fissuré ou rayé, examen des autres organes, propreté, serrage au couple sans valeur, rodage.
+- Chaque ajout appuyé par deux groupes d'éditeurs distincts ; faits de sécurité soumis à la qualification du département 11. Aucune promotion, aucun seuil, export, catalogue ni canon modifié.
+
+### 2026-12-11 (soir) — Mandat HE, complément HE-4 : relecture Codex appliquée, sans promotion
+
+- `proposals/filtre-a-huile.md` : montage limité au filtre vissé (cartouche : notice) ; précautions à une seule source gardées avec leur portée et « à confirmer » (département 11) ; code moteur en case D.2 (deux sources) ; faits hérités du 2026-09-30 listés à part avec leur statut.
+- `proposals/disque-de-frein.md` : égalité avec MIN TH harmonisée ; comparaison « réduite de plus de moitié » marquée valeur chiffrée à une source, soumise au 11 ; précautions HELLA et Brembo à une source gardées avec leur portée ; faits hérités listés à part.
+- Gardes non vertes, laissées telles quelles : `symptom_unstructured` (« fuite », filtre) et `pollution` (nom d'équipementier, disque). Aucun seuil, export, catalogue ni canon modifié.
+
+### 2026-12-12 — Mandat HE, complément HE-10 : source liée à chaque mention de Brembo, sans promotion
+
+- `proposals/disque-de-frein.md` : les 8 mentions de Brembo de la note de révision et du tableau des faits hérités portent le lien vers la page Brembo citée qui les appuie (décision de l'owner du 2026-12-12 à 00:51, appliquant la décision 277). La seule source Brembo qui n'est pas au catalogue (document de montage) est citée par son lien, sans le nom de marque. Aucun fait, aucune précaution ni aucun statut modifié ; aucun seuil, export, catalogue ni canon modifié.
+
+### 2026-12-13 — Mandat HE, complément HE-13 : disque de frein, carte et texte réalignés, sans promotion
+
+- `proposals/_coverage/disque-de-frein.coverage.yaml` : entrées de remplacement à MIN TH (FAQ) réancrées sur « égale ou inférieure » et rattachées aux deux pages archivées dans RAW qui disent « inférieure ou égale » (`hella_epaisseur_minimale_20261207`, `brembo_indications_rodage_20261207`) ; deux entrées équivalentes pour la phrase de l'entretien ; ancre de la réserve professionnelle HELLA réalignée sur le texte. Les deux sources restent `to_capture` au catalogue (activation = reçu de l'owner).
+- `proposals/disque-de-frein.md` : note de revue alignée sur le texte (égalité affirmée, sources en attente d'activation) ; lien interne vers [[plaquette-de-frein]] ; dates retirées de la prose de Provenance (historique conservé ici) ; `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.69 → 0.89, lien interne résolu) ; `content_hash` recalculé sur le corps.
+- Aucun fait, précaution ni statut modifié ; aucun seuil, garde, export, catalogue ni canon modifié ; partie filtre à huile non touchée.
+
+### 2026-12-13 — Mandat HE, complément HE-14 : index RAW ré-épinglés sur main de RAW, sans promotion
+
+- `proposals/disque-de-frein.md` et `proposals/filtre-a-huile.md` : `cid` de `sources/web-research/<slug>/direct-20261211-source-index.json` recalculé sur main de RAW (4b0be809, squash de RAW #90), à partir des octets du fichier. Les 11 autres références RAW des deux fiches concordaient déjà.
+- Aucun texte, fait, statut, score, seuil, garde, export, catalogue ni canon modifié.

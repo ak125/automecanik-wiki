@@ -157,3 +157,8 @@
 - `proposals/_coverage/disque-de-frein.coverage.yaml` : entrées de remplacement à MIN TH (FAQ) réancrées sur « égale ou inférieure » et rattachées aux deux pages archivées dans RAW qui disent « inférieure ou égale » (`hella_epaisseur_minimale_20261207`, `brembo_indications_rodage_20261207`) ; deux entrées équivalentes pour la phrase de l'entretien ; ancre de la réserve professionnelle HELLA réalignée sur le texte. Les deux sources restent `to_capture` au catalogue (activation = reçu de l'owner).
 - `proposals/disque-de-frein.md` : note de revue alignée sur le texte (égalité affirmée, sources en attente d'activation) ; lien interne vers [[plaquette-de-frein]] ; dates retirées de la prose de Provenance (historique conservé ici) ; `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.69 → 0.89, lien interne résolu) ; `content_hash` recalculé sur le corps.
 - Aucun fait, précaution ni statut modifié ; aucun seuil, garde, export, catalogue ni canon modifié ; partie filtre à huile non touchée.
+
+### 2026-12-13 — Mandat HE, complément HE-14 : index RAW ré-épinglés sur main de RAW, sans promotion
+
+- `proposals/disque-de-frein.md` et `proposals/filtre-a-huile.md` : `cid` de `sources/web-research/<slug>/direct-20261211-source-index.json` recalculé sur main de RAW (4b0be809, squash de RAW #90), à partir des octets du fichier. Les 11 autres références RAW des deux fiches concordaient déjà.
+- Aucun texte, fait, statut, score, seuil, garde, export, catalogue ni canon modifié.

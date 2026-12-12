@@ -55,7 +55,7 @@ source_refs:
   confidence: medium
 - kind: raw
   path: sources/web-research/disque-de-frein/direct-20261211-source-index.json
-  cid: sha256:88efc339639a00015b3371d954e5680ed53cd76a55d98af8373f660c10eef921
+  cid: sha256:025858bac541d5dcc12bd6ab386bb5d496609dd9aee5725cb163ca2ed854754f
   captured_at: '2026-12-11'
   confidence: medium
 - kind: external_url

@@ -39,7 +39,7 @@ source_refs:
   captured_at: '2026-09-14'
 - kind: raw
   path: sources/web-research/filtre-a-huile/direct-20261211-source-index.json
-  cid: sha256:f931cebd345725beb5bf9899e00c18854c8574cd74c051b3746f51018095ab56
+  cid: sha256:b4bfea68117bb06686f0020f2d352adbd3dd165f5b3cd5aee71cd54f58a65bb1
   captured_at: '2026-12-11'
   confidence: medium
 - kind: external_url

@@ -135,3 +135,8 @@
 ### 2026-10-21 — second lot candidat, sans promotion
 
 15 affirmations mal attribuees retirees des six vehicules ; courroie reecrite et couverture valide ; disque enrichi Hella/Brembo (3 editeurs) ; Scenic sans blocs moteur non prouves ; Dacia historique rapproche de la source officielle. 13 schemas valides ; 13 refus conserves ; aucune regle de promotion modifiee. Details : _audit/candidates-repair-20261021/lot2-native-dry-run.json.
+
+## 2026-12-17 — Signes diagnostic : révision proposée du signe « Voyant moteur allumé », sans promotion
+
+- `proposals/signs.md` : révision déclarée du canon `wiki/diagnostic/signs.md` (`revision_of`, ADR-117). Le détail du signe n'invite plus à entrer un code OBD dans l'outil, qui ne lit pas les codes défaut ; il renvoie vers un scanner OBD ou un professionnel.
+- Aucun autre signe, seuil, export, catalogue ni canon modifié. `review_status: in_review`, validation humaine attendue (département 11).

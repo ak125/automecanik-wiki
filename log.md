@@ -135,3 +135,9 @@
 ### 2026-10-21 — second lot candidat, sans promotion
 
 15 affirmations mal attribuees retirees des six vehicules ; courroie reecrite et couverture valide ; disque enrichi Hella/Brembo (3 editeurs) ; Scenic sans blocs moteur non prouves ; Dacia historique rapproche de la source officielle. 13 schemas valides ; 13 refus conserves ; aucune regle de promotion modifiee. Details : _audit/candidates-repair-20261021/lot2-native-dry-run.json.
+
+## 2026-12-20 — Mandat HE, complément HE-19 : filtre à huile recalé sur les neuf sources actives, sans promotion
+
+- `proposals/filtre-a-huile.md` : reprise de la révision de la PR #145 (tête 9995c66), partie filtre à huile seule, sur une branche neuve tirée de main. Les neuf pages RAW activées au catalogue (PR #147 et #149) entrent dans `source_refs` (`confidence: high`, `cid` recalculé sur main de RAW b792e22) ; les trois `external_url` qui doublaient les captures Filtron clapets, MAHLE conception et notice Renault Clio 5 sont retirées. Citations ajoutées là où un passage appuie la phrase ; aucune valeur chiffrée reprise ; précautions à un seul groupe d'éditeurs gardées « à confirmer » (département 11).
+- `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.87 → 0.92, égal au canon ; plus de `REVISION_REGRESSION`).
+- Complément disque de frein de #145 non repris ici. Aucun seuil, garde, export, catalogue ni canon modifié.

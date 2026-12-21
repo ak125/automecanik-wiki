@@ -594,12 +594,98 @@ def _declared_revision_pair(fm: dict, existing_path: str, current_path: Path) ->
             and (REPO_ROOT / "proposals").resolve() in current_path.resolve().parents)
 
 
-def gate_pollution(body: str) -> list[str]:
+# Décision 277 de l'owner (2026-12-11) : le nom d'un équipementier qui désigne la
+# source d'une précaution citée (« selon Brembo ») n'est pas de la pollution. Un nom
+# de cette table n'est accepté que si la phrase qui le porte lie une source citée de
+# la fiche dont l'éditeur (publisher du catalogue) est cette marque ; tout autre cas,
+# et tous les autres motifs de POLLUTION_PATTERNS, restent signalés.
+POLLUTION_BRAND_PATTERNS = {r"\bTextar\b": "Textar", r"\bBrembo\b": "Brembo"}
+
+_MD_LINK_URL_RE = re.compile(r"\]\((https?://[^)\s]+)\)")
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+
+
+def _normalize_url(url: str) -> str:
+    from urllib.parse import unquote, urlsplit
+    parts = urlsplit(unquote(url.strip()))
+    return f"{parts.scheme.lower()}://{parts.netloc.lower()}{parts.path.rstrip('/')}" + (
+        f"?{parts.query}" if parts.query else "")
+
+
+def _fm_cited_catalog_slugs(fm: dict, source_catalog: dict[str, dict]) -> set[str]:
+    """Catalog slugs this fiche cites : sources[] / citations[] of its sourced entries,
+    and source_refs[] of kind raw whose path is the catalog archive (archived_at)."""
+    slugs = set(cited_source_slugs(fm))
+    for _, entry in _sourced_entries(fm):
+        for s in entry.get("sources") or []:
+            if isinstance(s, str):
+                slugs.add(re.sub(r"_p\d+$", "", s))
+    by_archive = {str(e.get("archived_at", "")).removeprefix("automecanik-raw/"): slug
+                  for slug, e in source_catalog.items() if e.get("archived_at")}
+    for ref in fm.get("source_refs") or []:
+        if isinstance(ref, dict) and ref.get("kind") == "raw" and ref.get("path") in by_archive:
+            slugs.add(by_archive[ref["path"]])
+    return {s for s in slugs if s in source_catalog}
+
+
+def _brand_source_urls(brand: str, fm: dict, source_catalog: dict[str, dict]) -> tuple[set[str], list[str]]:
+    """(normalized source URLs, reasons) of the cited sources published by `brand`.
+
+    The URL is the `source_url` of the RAW archive pinned by raw_ref.expected_sha256 :
+    an archive that is absent, outside RAW or drifted gives no URL (fail-closed)."""
+    import hashlib
+    urls: set[str] = set()
+    reasons: list[str] = []
+    root = RAW_REPO_PATH
+    for slug in sorted(_fm_cited_catalog_slugs(fm, source_catalog)):
+        entry = source_catalog[slug]
+        if not re.search(rf"\b{re.escape(brand)}\b", str(entry.get("publisher", "")), re.IGNORECASE):
+            continue
+        rel = str(entry.get("archived_at", "")).removeprefix("automecanik-raw/")
+        path = (root / rel).resolve()
+        expected = (entry.get("raw_ref") or {}).get("expected_sha256")
+        if not rel or root not in path.parents or not path.is_file():
+            reasons.append(f"{slug}: archive RAW absente")
+            continue
+        data = path.read_bytes()
+        if not expected or "sha256:" + hashlib.sha256(data).hexdigest() != expected:
+            reasons.append(f"{slug}: archive RAW non conforme à raw_ref.expected_sha256")
+            continue
+        m = re.search(r"^source_url:\s*(\S+)\s*$", data.decode("utf-8", "replace"), re.MULTILINE)
+        if m:
+            urls.add(_normalize_url(m.group(1).strip("'\"")))
+        else:
+            reasons.append(f"{slug}: archive RAW sans source_url")
+    return urls, reasons
+
+
+def gate_pollution(body: str, fm: dict | None = None,
+                   source_catalog: dict[str, dict] | None = None) -> list[str]:
     issues = []
     for pat in POLLUTION_PATTERNS:
-        m = re.search(pat, body, re.IGNORECASE)
-        if m:
-            issues.append(f"pollution_detected: matched /{pat}/ → {m.group(0)!r}")
+        brand = POLLUTION_BRAND_PATTERNS.get(pat)
+        if brand is None or fm is None or source_catalog is None:
+            m = re.search(pat, body, re.IGNORECASE)
+            if m:
+                issues.append(f"pollution_detected: matched /{pat}/ → {m.group(0)!r}")
+            continue
+        urls, reasons = _brand_source_urls(brand, fm, source_catalog)
+        for line in body.splitlines():
+            for sentence in _SENTENCE_SPLIT_RE.split(line):
+                m = re.search(pat, sentence, re.IGNORECASE)
+                if not m:
+                    continue
+                linked = {_normalize_url(u) for u in _MD_LINK_URL_RE.findall(sentence)}
+                if linked & urls:
+                    continue
+                why = "; ".join(reasons) or "aucune source citée de la fiche, éditée par cette marque, liée dans la phrase"
+                issues.append(f"pollution_detected: matched /{pat}/ → {m.group(0)!r} "
+                              f"(nom de marque sans source liée, décision 277 : {why}) "
+                              f"dans « {sentence.strip()[:120]} »")
+                break
+            else:
+                continue
+            break
     return issues
 
 
@@ -922,6 +1008,30 @@ def gate_path_anti_patterns(path: Path) -> list[str]:
     return issues
 
 
+def _is_symptom_heading(title: str, known: set[str]) -> bool:
+    """H2 title of a symptom or diagnostic section : a known title, or any title
+    starting with « Symptôme » or « Diagnostic »."""
+    norm = " ".join(title.split()).casefold()
+    return norm in known or norm.startswith(("symptôme", "diagnostic"))
+
+
+def _symptom_passages(body: str) -> str:
+    """Décision 278 de l'owner (2026-12-11) : symptom_unstructured ne lit que les sections
+    de symptômes ou de diagnostic (H2, jusqu'au H2 suivant) ; un mot de symptôme dans une
+    consigne de montage, de contrôle ou de sécurité ne la déclenche plus. Un corps sans
+    aucun titre H2 n'a pas de section identifiable : il est lu en entier."""
+    parts = re.split(r"(?m)^##(?!#)[ \t]*(.*)$", body)
+    if len(parts) == 1:
+        return body
+    # Titres connus : failure_symptoms et ses alias de scoring (editorial_sections).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from editorial_sections import GAMME_SCORING_ALIASES, SECTION_SPEC
+    known = {t.casefold() for t in (SECTION_SPEC["failure_symptoms"][0][3:], "Symptômes d'usure",
+                                     *GAMME_SCORING_ALIASES["Symptômes d'usure"])}
+    return "\n".join(parts[i + 1] for i in range(1, len(parts) - 1, 2)
+                     if _is_symptom_heading(parts[i], known))
+
+
 def gate_symptom_unstructured(fm: dict, body: str) -> list[str]:
     """Detect implicit symptoms in body not mirrored in diagnostic_relations[]."""
     if fm.get("entity_type") != "gamme":
@@ -933,8 +1043,9 @@ def gate_symptom_unstructured(fm: dict, body: str) -> list[str]:
         if isinstance(r, dict)
     )
     detected = []
+    passages = _symptom_passages(body)
     for pat in IMPLICIT_SYMPTOM_LEXICON:
-        m = re.search(pat, body, re.IGNORECASE)
+        m = re.search(pat, passages, re.IGNORECASE)
         if m:
             term = m.group(0).lower()
             base = re.sub(r"s$", "", term)  # singular
@@ -1014,7 +1125,7 @@ def run_gates(path: Path, registry: dict, source_catalog: dict[str, dict]) -> tu
     failures += gate_slug_collision(fm, registry, path)
     failures += gate_catalog_leak(body)
     failures += gate_commercial_promise(body)
-    warnings += gate_pollution(body)
+    warnings += gate_pollution(body, fm, source_catalog)
 
     # §5.bis ADR-033 + ADR-032 gates
     failures += gate_diagnostic_relations(fm, source_catalog)

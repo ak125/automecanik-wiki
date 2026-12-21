@@ -29,7 +29,9 @@ def run_risk_gate(target: Path) -> GateResult:
     violations: list[GateViolation] = []
 
     # Body-only gates
-    violations.extend(violations_from_legacy_strings("pollution", legacy.gate_pollution(body)))
+    violations.extend(violations_from_legacy_strings(
+        "pollution", legacy.gate_pollution(body, fm, legacy.load_source_catalog())
+    ))
     violations.extend(
         violations_from_legacy_strings("catalog_leak", legacy.gate_catalog_leak(body))
     )

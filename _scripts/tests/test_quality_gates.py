@@ -98,3 +98,107 @@ def test_slug_collision_admits_only_the_declared_revision_pair(
     assert bool(failures) is collides, failures
     if collides:
         assert failures[0].startswith("slug_collision:")
+
+
+# --- Décision 277 (2026-12-11) : nom d'équipementier lié à une source citée ---
+
+_BREMBO_URL = "https://www.bremboparts.com/europe/fr/support/car/entretien/indications-et-rodage-90374"
+
+
+@pytest.fixture
+def brand_source(tmp_path, monkeypatch):
+    """A RAW archive of a Brembo page, pinned by the catalog and cited by the fiche."""
+    import hashlib
+    rel = "sources/auto-captures/disque-de-frein/brembo-indications.md"
+    archive = tmp_path / rel
+    archive.parent.mkdir(parents=True)
+    archive.write_text(f"---\nsource_url: {_BREMBO_URL}\n---\nIndications et rodage\n", encoding="utf-8")
+    digest = "sha256:" + hashlib.sha256(archive.read_bytes()).hexdigest()
+    monkeypatch.setattr(qg, "RAW_REPO_PATH", tmp_path.resolve())
+    catalog = {"brembo_indications": {
+        "slug": "brembo_indications", "publisher": "Brembo", "type": "oem_workshop",
+        "status": "to_capture", "archived_at": f"automecanik-raw/{rel}",
+        "raw_ref": {"repo": "automecanik-raw", "expected_sha256": digest}}}
+    fm = {"source_refs": [{"kind": "raw", "path": rel, "cid": digest}]}
+    return fm, catalog, archive
+
+
+def test_pollution_brand_accepted_when_sentence_links_cited_source(brand_source):
+    fm, catalog, _ = brand_source
+    body = (f"Le rodage se fait en douceur. Selon Brembo, des freinages violents peuvent "
+            f"faire surchauffer le disque ([indications]({_BREMBO_URL})).\n")
+    assert qg.gate_pollution(body, fm, catalog) == []
+
+
+def test_pollution_brand_refused_without_linked_source(brand_source):
+    fm, catalog, _ = brand_source
+    issues = qg.gate_pollution("Brembo recommande ce disque.\n", fm, catalog)
+    assert len(issues) == 1 and "décision 277" in issues[0]
+
+
+def test_pollution_page_fragment_still_refused(brand_source):
+    fm, catalog, _ = brand_source
+    body = f"Skip to main content\nSelon Brembo, rodage doux ([indications]({_BREMBO_URL})).\n"
+    issues = qg.gate_pollution(body, fm, catalog)
+    assert len(issues) == 1 and "Skip to main content" in issues[0]
+
+
+@pytest.mark.parametrize("body, why", [
+    # La source est liée dans la phrase suivante, pas dans celle qui porte le nom.
+    (f"Selon Brembo, rodage doux. Voir ([indications]({_BREMBO_URL})).\n", "phrase"),
+    # Source éditée par Brembo : elle ne couvre pas un autre nom de la liste.
+    (f"Selon Textar, rodage doux ([indications]({_BREMBO_URL})).\n", "marque"),
+])
+def test_pollution_brand_limit_cases_refused(brand_source, body, why):
+    fm, catalog, _ = brand_source
+    assert qg.gate_pollution(body, fm, catalog), why
+
+
+def test_pollution_brand_refused_when_source_not_cited_or_archive_drifted(brand_source):
+    fm, catalog, archive = brand_source
+    body = f"Selon Brembo, rodage doux ([indications]({_BREMBO_URL})).\n"
+    assert qg.gate_pollution(body, {"source_refs": []}, catalog), "source non citée par la fiche"
+    archive.write_text(archive.read_text(encoding="utf-8") + "modifié\n", encoding="utf-8")
+    issues = qg.gate_pollution(body, fm, catalog)
+    assert issues and "expected_sha256" in issues[0]
+
+
+def test_pollution_without_fiche_context_keeps_legacy_behaviour():
+    assert qg.gate_pollution(f"Selon Brembo ([x]({_BREMBO_URL})).\n")
+
+
+# --- Décision 278 (2026-12-11) : symptom_unstructured limitée aux sections de symptômes ---
+
+_SYM_FM = {"entity_type": "gamme", "diagnostic_relations": []}
+
+
+def test_symptom_word_in_post_assembly_check_accepted():
+    body = ("## Symptômes & diagnostic\n\nUn filtre colmaté se remplace.\n\n"
+            "## Entretien & bonnes pratiques\n\n- **Après le montage** — faire tourner le "
+            "moteur et contrôler l'absence de fuite.\n")
+    assert qg.gate_symptom_unstructured(_SYM_FM, body) == []
+
+
+def test_symptom_word_unstructured_in_symptom_section_refused():
+    body = ("## Symptômes & diagnostic\n\nUne fuite d'huile au joint du filtre.\n\n"
+            "## FAQ\n\nAucune.\n")
+    issues = qg.gate_symptom_unstructured(_SYM_FM, body)
+    assert issues and "fuite" in issues[0]
+
+
+@pytest.mark.parametrize("body", [
+    # Sous-section H3 d'une section de symptômes : elle en fait partie.
+    "## Symptômes d'usure\n\n### Moteur\n\nUne fuite au joint.\n\n## FAQ\n\nRien.\n",
+    # Titre du gabarit, et section « Diagnostic ».
+    "## Symptômes système auxquels cette pièce peut contribuer\n\nfuite\n",
+    "## Diagnostic\n\nUne fuite au joint.\n",
+    # Corps sans aucun titre H2 : rien ne délimite les sections, il est lu en entier.
+    "Contrôler l'absence de fuite après le montage.\n",
+])
+def test_symptom_limit_cases_still_refused(body):
+    assert qg.gate_symptom_unstructured(_SYM_FM, body)
+
+
+def test_symptom_word_mirrored_in_relations_accepted():
+    fm = {"entity_type": "gamme", "diagnostic_relations": [{"symptom_slug": "fuite-huile"}]}
+    assert qg.gate_symptom_unstructured(fm, "## Symptômes & diagnostic\n\nUne fuite d'huile.\n") == []

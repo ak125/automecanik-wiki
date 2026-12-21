@@ -228,6 +228,44 @@ def test_producer_signs_only_after_success_and_preserves_failed_inputs(tree, tmp
         assert list((root / ar.RECEIPTS).glob('*.json')) == []
 
 
+def test_final_literal_block_keeps_its_newline_and_real_change_is_rejected(tree, tmp_path, monkeypatch):
+    # The requested source is the last catalog entry and ends with `notes: |`: its value keeps
+    # a final newline that the base read must not strip, or no receipt can ever verify.
+    root, _, key, receipt = tree
+    receipt.unlink()
+    (root / ar.CATALOG).write_text(
+        'sources:\n'
+        '  - slug: s\n'
+        '    status: to_capture\n'
+        '    raw_ref: {repo: automecanik-raw, manifest_id: m, expected_sha256: "sha256:' + 'a'*64 + '"}\n'
+        '    notes: |\n'
+        '      Activation owner requise.\n')
+    (root / '_scripts/quality-gates.py').write_text('print("PASS cross-repo")\n')
+    cmd(root, 'git', 'commit', '-qam', 'final literal block')
+    raw = tmp_path / 'raw'
+    raw.mkdir()
+    cmd(raw, 'git', 'init', '-q')
+    cmd(raw, 'git', 'config', 'user.email', 'test@example.invalid')
+    cmd(raw, 'git', 'config', 'user.name', 'Test')
+    (raw / 'data').write_text('captured archive')
+    cmd(raw, 'git', 'add', '.')
+    cmd(raw, 'git', 'commit', '-qm', 'capture')
+    module = producer()
+    def qualify(folder, repo):
+        ar.assert_clean(folder)
+        return ar.git(folder, 'rev-parse', 'HEAD')
+    monkeypatch.setattr(module, 'qualified_main', qualify)
+    result = module.issue(root, raw, key, ['s'])
+    assert result['activated'] == ['s']
+    signed = json.loads(Path(result['receipt']).read_text())['payload']['transitions']['s']
+    assert signed['before']['notes'] == 'Activation owner requise.\n'
+    assert ar.verify_activation(root, result['wiki_base']) == ['s']
+    catalog = (root / ar.CATALOG).read_text()
+    (root / ar.CATALOG).write_text(catalog.replace('Activation owner requise.', 'Activation faite.'))
+    with pytest.raises(ValueError):
+        ar.verify_activation(root, result['wiki_base'])
+
+
 @pytest.mark.parametrize('case', ['success', 'missing', 'failed', 'running', 'wrong_sha'])
 def test_qualification_requires_fresh_sha_and_completed_ci(tree, monkeypatch, case):
     root, base, _, receipt = tree

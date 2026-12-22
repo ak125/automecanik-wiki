@@ -806,7 +806,7 @@ CANON_REVISION_APPROVALS_DIR = Path("_audit") / "canon-revision-approvals"
 CANON_REVISION_APPROVAL_KIND = "canon-revision-owner-approval"
 CANON_REVISION_APPROVAL_NAMESPACE = "canon-revision@automecanik.com"
 # Base protégée où se lisent les clés de confiance de l'owner (fusion sur main par l'owner).
-CANON_REVISION_TRUST_BASE = "origin/main"
+CANON_REVISION_TRUST_BASE = "refs/remotes/origin/main"
 # Base de régression d'une révision : le canon remplacé. NEW (base absente) ne passe pas.
 _REVISION_REGRESSION_PASS_VERDICTS = {"NEUTRAL", "IMPROVED"}
 _SHA256_HEX_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -890,10 +890,16 @@ _REVISION_IDENTITY_KEYS = ("id", "slug", "entity_type")
 # (`make`, `model`, `type_id`, `generation`, `motorizations`, `years`), constructeur (`name`,
 # `brand_aliases`, `models`), diagnostic (`system`).
 _REVISION_IDENTITY_DATA_KEYS = ("pg_id", "family", "dimensions", "make", "model", "type_id",
-                                "type_ids", "engine_code", "generation", "motorizations", "years",
+                                "type_ids", "generation", "motorizations", "years",
                                 "name", "brand_aliases", "models", "system")
-# Tout nombre, avec ou sans unité : un nombre absent du canon compte comme chiffre sans preuve.
-_REVISION_NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
+# Tout nombre, avec ou sans unité, se compare dans son contexte (ligne du corps ou chemin des
+# données) : une ligne ou une valeur chiffrée absente telle quelle du canon compte comme chiffre
+# sans preuve, ce qui couvre aussi les valeurs permutées ou reprises d'un autre champ.
+_REVISION_DIGIT = re.compile(r"\d")
+_REVISION_THOUSANDS = re.compile(r"(?<=\d)[ " + chr(0xA0) + chr(0x202F) + r"](?=\d{3}(?!\d))")
+# Portée moteur des blocs (schéma véhicule) : comparée comme identité.
+_REVISION_SCOPE_KEYS = ("applies_to", "excluded_from")
+_REVISION_ENGINE_MAPS = ("maintenance_by_engine", "known_issues_by_engine")
 _APPROVAL_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -927,21 +933,65 @@ def _revision_figures(fm: dict, body: str) -> list[str]:
                    for m in _REVISION_FIGURE.finditer(text)})
 
 
+def _revision_paths(value, path: str):
+    """Feuilles textuelles et numériques avec leur chemin (booléens exclus)."""
+    if isinstance(value, dict):
+        for key in sorted(value, key=str):
+            yield from _revision_paths(value[key], f"{path}.{key}")
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            yield from _revision_paths(item, f"{path}[{index}]")
+    elif isinstance(value, str) or (isinstance(value, (int, float)) and not isinstance(value, bool)):
+        yield path, str(value)
+
+
+def _revision_number_contexts(fm: dict, body: str) -> set[str]:
+    def norm(text: str) -> str:
+        return " ".join(_REVISION_THOUSANDS.sub("", text).split())
+    fm = fm if isinstance(fm, dict) else {}
+    contexts = {norm(line) for line in (body or "").splitlines() if _REVISION_DIGIT.search(line)}
+    for field in ("title", "entity_data", "diagnostic_relations"):
+        contexts |= {f"{path}={norm(leaf)}" for path, leaf in _revision_paths(fm.get(field), field)
+                     if _REVISION_DIGIT.search(leaf)}
+    return contexts
+
+
 def _revision_new_numbers(fm: dict, body: str, canon_fm, canon_body) -> list[str]:
-    """Nombres de la proposition absents du canon (texte et valeurs numériques des données) :
-    sans preuve par valeur, un nombre ajouté ou changé compte comme chiffre sans deux sources."""
-    def numbers(f, b):
-        return {m.group(0) for text in _revision_texts(f, b) for m in _REVISION_NUMBER.finditer(text)}
-    before = set() if canon_fm is None else numbers(canon_fm, canon_body)
-    return sorted(numbers(fm, body) - before)
+    """Lignes du corps et valeurs des données (chemin=valeur) portant un nombre, absentes telles
+    quelles du canon : sans preuve par valeur, chacune compte comme chiffre sans deux sources."""
+    before = set() if canon_fm is None else _revision_number_contexts(canon_fm, canon_body)
+    return sorted(_revision_number_contexts(fm, body) - before)
 
 
 def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:
     changed = [k for k in _REVISION_IDENTITY_KEYS if canon_fm.get(k) != fm.get(k)]
     cdata = canon_fm.get("entity_data") if isinstance(canon_fm.get("entity_data"), dict) else {}
     pdata = fm.get("entity_data") if isinstance(fm.get("entity_data"), dict) else {}
-    return changed + [f"entity_data.{k}" for k in _REVISION_IDENTITY_DATA_KEYS
-                      if cdata.get(k) != pdata.get(k)]
+    changed += [f"entity_data.{k}" for k in _REVISION_IDENTITY_DATA_KEYS
+                if cdata.get(k) != pdata.get(k)]
+    for k in _REVISION_ENGINE_MAPS:
+        ckeys = sorted(cdata[k]) if isinstance(cdata.get(k), dict) else cdata.get(k)
+        pkeys = sorted(pdata[k]) if isinstance(pdata.get(k), dict) else pdata.get(k)
+        if ckeys != pkeys:
+            changed.append(f"entity_data.{k}{{clés}}")
+
+    def scopes(data):
+        found: dict = {}
+        def walk(value, path):
+            if isinstance(value, dict):
+                for key in sorted(value, key=str):
+                    sub = f"{path}.{key}"
+                    if key in _REVISION_SCOPE_KEYS:
+                        found[sub] = value[key]
+                    walk(value[key], sub)
+            elif isinstance(value, list):
+                for index, item in enumerate(value):
+                    walk(item, f"{path}[{index}]")
+        walk(data, "entity_data")
+        return found
+    cscopes, pscopes = scopes(cdata), scopes(pdata)
+    changed += sorted(p for p in set(cscopes) | set(pscopes) if cscopes.get(p) != pscopes.get(p))
+    return changed
 
 
 def _revision_author_tokens(fm: dict) -> list[str]:
@@ -970,9 +1020,13 @@ def _approval_trust_text(wiki_root: Path) -> str:
     de la base : erreur, aucun reçu ne vaut (fail-closed)."""
     receipt = _load_module("_activation_receipt_trust", "activation_receipt.py")
     root = Path(wiki_root)
-    base = receipt.git_blob(root, CANON_REVISION_TRUST_BASE, receipt.TRUST)
-    if base is None:
-        raise ValueError(f"confiance absente de {CANON_REVISION_TRUST_BASE}")
+    # Ref entièrement qualifiée, résolue en commit : une étiquette ou une branche locale nommée
+    # « origin/main » ne peut pas prendre sa place.
+    sha = receipt.git(root, "rev-parse", "--verify", "--quiet",
+                      f"{CANON_REVISION_TRUST_BASE}^{{commit}}")
+    if not re.fullmatch(r"[0-9a-f]{40,64}", sha or ""):
+        raise ValueError(f"base de confiance introuvable : {CANON_REVISION_TRUST_BASE}")
+    base = receipt.git_blob(root, sha, receipt.TRUST)
     if receipt.git_blob(root, "HEAD", receipt.TRUST) != base:
         raise ValueError(f"confiance de HEAD différente de {CANON_REVISION_TRUST_BASE}")
     return base
@@ -2796,7 +2850,8 @@ def _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error) -> dict:
         figures = _revision_figures(fm, body)
         new_numbers = _revision_new_numbers(fm, body, canon_fm, canon_body)
         cases["unsourced_figure"] = bool(figures or new_numbers)
-        evidence["unsourced_figure"] = {"figures": figures, "new_numbers": new_numbers[:50],
+        evidence["unsourced_figure"] = {"figures": figures,
+                                        "new_numbers": [c[:160] for c in new_numbers[:50]],
                                         "new_numbers_count": len(new_numbers)}
     except Exception as exc:
         cases["unsourced_figure"] = True

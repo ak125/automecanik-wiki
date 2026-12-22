@@ -5004,7 +5004,12 @@ def test_p54_owner_trust_is_read_in_the_protected_base(tmp_path):
     with pytest.raises(ValueError):
         dec._approval_trust_text(tmp_path)
     git("update-ref", "refs/remotes/origin/main", "HEAD")
+    write_trust("ssh-ed25519 AAAA leurre")
+    git("checkout", "-qb", "leurre"); git("commit", "-qam", "leurre")
+    git("tag", "origin/main"); git("branch", "origin/main")
+    git("checkout", "-q", "-"); git("checkout", "-q", "--", ".")
     write_trust("ssh-ed25519 AAAA worktree")
+    # Ni l'arbre de travail, ni une étiquette, ni une branche locale « origin/main ».
     assert json.loads(dec._approval_trust_text(tmp_path))["keys"] == ["ssh-ed25519 AAAA base"]
     git("commit", "-qam", "clé ajoutée sur la branche")
     with pytest.raises(ValueError, match="HEAD"):
@@ -5022,10 +5027,10 @@ def test_p54_new_numbers_and_identity_paths_are_referred():
     assert same["cases"]["unsourced_figure"] is False
     added = dec._revision_owner_cases(base, "Remplacer tous les 15000.", base, "Remplacer.", None)
     assert added["cases"]["unsourced_figure"] is True
-    assert added["evidence"]["unsourced_figure"]["new_numbers"] == ["15000"]
+    assert added["evidence"]["unsourced_figure"]["new_numbers"] == ["Remplacer tous les 15000."]
     leaf = {**base, "entity_data": {**base["entity_data"], "maintenance": {"interval_km": 30000}}}
     numeric = dec._revision_owner_cases(leaf, "Neutre.", base, "Neutre.", None)
-    assert "30000" in numeric["evidence"]["unsourced_figure"]["new_numbers"]
+    assert "entity_data.maintenance.interval_km=30000" in numeric["evidence"]["unsourced_figure"]["new_numbers"]
     moved = {**base, "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [2]}}}}
     assert dec._revision_identity_changes(base, moved) == ["entity_data.dimensions"]
     vehicle = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
@@ -5033,3 +5038,45 @@ def test_p54_new_numbers_and_identity_paths_are_referred():
     assert dec._revision_identity_changes(
         vehicle, {**vehicle, "entity_data": {"make": "M", "motorizations": ["b"]}}) == [
         "entity_data.motorizations"]
+
+
+def test_p54_numbers_are_compared_in_context():
+    """Valeurs permutées entre deux lignes, nombre repris d'un autre champ, séparateur de milliers :
+    seul un contexte chiffré identique au canon ne compte pas."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme",
+          "entity_data": {"pg_id": 7, "a": {"km": 10000}, "b": {"km": 20000}}}
+    canon = "Huile : 10 000 km.\nFiltre : 20 000 km."
+    swapped = dec._revision_owner_cases(fm, "Huile : 20 000 km.\nFiltre : 10 000 km.", fm, canon, None)
+    assert swapped["cases"]["unsourced_figure"] is True
+    reflowed = dec._revision_owner_cases(fm, "Huile : 10" + chr(0x202F) + "000 km.\nFiltre : 20000 km.",
+                                         fm, canon, None)
+    # Les chiffres avec unité comptent toujours (« km ») ; seul le contexte numérique est comparé ici.
+    assert reflowed["evidence"]["unsourced_figure"]["new_numbers"] == []
+    moved = {**fm, "entity_data": {"pg_id": 7, "a": {"km": 20000}, "b": {"km": 10000}}}
+    reused = dec._revision_owner_cases(moved, canon, fm, canon, None)
+    assert reused["evidence"]["unsourced_figure"]["new_numbers"] == [
+        "entity_data.a.km=20000", "entity_data.b.km=10000"]
+
+
+def test_p54_engine_scope_is_identity():
+    """Clés des blocs par moteur et portée applies_to / excluded_from : changement d'identité.
+    Chaque clé d'identité nommée existe dans un schéma entity-data (pas de clé inventée)."""
+    import json
+    dec = _load_decision()
+    block = {"claim": "Contrôler la courroie.", "applies_to": {"engine_codes": ["K9K"]}}
+    fm = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
+          "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": block}}}
+    rescoped = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {
+        "fuel:diesel": {**block, "applies_to": {"engine_codes": ["K9K", "F9Q"]}}}}}
+    assert dec._revision_identity_changes(fm, rescoped) == [
+        "entity_data.maintenance_by_engine.fuel:diesel.applies_to"]
+    rekeyed = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:essence": block}}}
+    assert "entity_data.maintenance_by_engine{clés}" in dec._revision_identity_changes(fm, rekeyed)
+    reworded = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {
+        "fuel:diesel": {**block, "claim": "Contrôler la courroie souvent."}}}}
+    assert dec._revision_identity_changes(fm, reworded) == []
+    schemas = Path(__file__).resolve().parent.parent / "_meta" / "schema" / "entity-data"
+    text = " ".join(p.read_text(encoding="utf-8") for p in schemas.glob("*.schema.json"))
+    for key in (*dec._REVISION_IDENTITY_DATA_KEYS, *dec._REVISION_ENGINE_MAPS, *dec._REVISION_SCOPE_KEYS):
+        assert json.dumps(key) + ":" in text.replace('": ', '":'), key

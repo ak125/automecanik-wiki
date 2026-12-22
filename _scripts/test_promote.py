@@ -290,8 +290,9 @@ def test_apply_refuses_overwrite_of_approved_canon(tmp_path):
 
 @pytest.mark.parametrize("declared", [False, True])
 def test_cli_routes_only_a_declared_revision_past_the_approved_canon(tmp_path, monkeypatch, declared):
-    """ADR-117 D2 : sans `revision_of`, le canon approuvé saute la proposition ; avec, elle va au
-    décideur, qui la juge, et sous la constante vide (D5) rien n'est écrit."""
+    """Sans `revision_of`, le canon approuvé saute la proposition ; avec, elle va au décideur, qui
+    la juge (mécanisme d'origine : ADR-117 D2). Verrou ouvert sous P54, sans relecture de sens
+    indépendante (verrou (b)), la décision reste BLOCKED et rien n'est écrit."""
     import hashlib
     import yaml
     mod, source, _, _, invoke = _cli_snapshot_fixture(tmp_path, monkeypatch)
@@ -308,8 +309,10 @@ def test_cli_routes_only_a_declared_revision_past_the_approved_canon(tmp_path, m
         assert result.exit_code == 1, result.output
         assert entry["promotion_status"] == "BLOCKED"
         assert entry["canon_revision"]["revision_of"] == fm["revision_of"]
-        assert entry["canon_revision"]["policy"]["status"] == "not_ratified"
-        assert "CANON_REVISION_NOT_RATIFIED" in [r["code"] for r in entry["blocking_reasons"]]
+        assert entry["canon_revision"]["policy"] == {"canon_revision_rule": "P54", "status": "ratified"}
+        codes = [r["code"] for r in entry["blocking_reasons"]]
+        assert "REVISION_INDEPENDENT_REVIEW_MISSING" in codes
+        assert "CANON_REVISION_NOT_RATIFIED" not in codes
         assert "apply_refused" in entry
     else:
         assert result.exit_code == 0, result.output

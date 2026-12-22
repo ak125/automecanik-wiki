@@ -4900,6 +4900,9 @@ def test_p54_self_review_refused(tmp_path, monkeypatch, options, error):
     ("automecanik-agents[bot]", "automecanik-agents"),
     ("anthropic/claude-opus-5-5", "claude-opus-5-5"),
     ("Claude Code", "claude-code"),
+    ("Codex", "gpt-codex"),
+    ("gpt-5-codex", "gpt-5-codex"),
+    ("Opus 5.5", "claude-opus-5-5"),
     ("", None),
     (None, None),
 ])
@@ -4930,6 +4933,12 @@ def test_p54_revision_family_without_version_counts_as_self_review(monkeypatch):
     ("claude-sonnet-5-6", "claude-opus", False),
     ("claude-fable-5-2", "claude-opus-5-5", False),
     ("gpt-5", "claude-code", False),
+    ("gpt-5-codex", "codex", True),
+    ("codex", "gpt-5-codex", True),
+    ("claude-opus-5-5", "opus", True),
+    ("opus", "claude-opus-5-5", True),
+    ("relecteur-inconnu", "claude-opus-5-5", True),
+    ("relecteur-inconnu", "t", True),
 ])
 def test_p54_revision_partial_model_names_count_as_self_review(monkeypatch, reviewer, author,
                                                                 same):
@@ -4969,6 +4978,37 @@ def test_p54_revision_git_authors_follows_renames(tmp_path, monkeypatch):
     proposal = tmp_path / "proposals" / "fiche.md"
     found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
     assert "claude-opus-5-5" in found["authors"] and len(found["commits"]) == 2
+
+
+def test_p54_revision_git_authors_reads_merge_commits(tmp_path, monkeypatch):
+    """Une fusion qui modifie elle-même la proposition (résolution de conflit) compte parmi ses
+    auteurs : son modèle nommé est lu, même si `--follow` ne montre pas les fusions."""
+    import subprocess
+    dec = _load_decision()
+    git = ["git", "-C", str(tmp_path), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-b", "cote"], check=True, capture_output=True)
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-"], check=True, capture_output=True)
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"], check=True,
+                   capture_output=True)
+    proposal.write_text("v2 écrite dans la fusion\n", encoding="utf-8")
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "-m",
+                          "fusion\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>"],
+                   check=True, capture_output=True)
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+    assert len(found["commits"]) == 2
+    assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
 
 
 def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):

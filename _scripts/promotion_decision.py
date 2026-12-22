@@ -1082,6 +1082,8 @@ def _revision_author_tokens(fm: dict) -> list[str]:
 
 
 _REVISION_MODEL_FAMILIES = ("claude", "gpt", "codex", "gemini")
+_REVISION_FAMILY_ALIASES = {"codex": "gpt"}
+_REVISION_CLAUDE_TIERS = ("opus", "sonnet", "haiku", "fable")
 _REVISION_TRAILER = re.compile(r"^co-authored-by:[ \t]*(.+?)[ \t]*(?:<[^>\n]*>)?[ \t]*$",
                                re.IGNORECASE | re.MULTILINE)
 
@@ -1102,10 +1104,15 @@ def _revision_identity(name):
         if part in _REVISION_MODEL_FAMILIES:
             token = "-".join(parts[index:])
             break
+        # Gamme Claude nommée seule (« Opus 5.5 ») : famille Claude.
+        if part in _REVISION_CLAUDE_TIERS:
+            token = "-".join(["claude", *parts[index:]])
+            break
+    # Alias de famille : « codex » est un modèle GPT (« Codex » et « gpt-5-codex » se comparent).
+    head, _, tail = token.partition("-")
+    if head in _REVISION_FAMILY_ALIASES:
+        token = "-".join(t for t in (_REVISION_FAMILY_ALIASES[head], head, tail) if t)
     return token or None
-
-
-_REVISION_CLAUDE_TIERS = ("opus", "sonnet", "haiku", "fable")
 
 
 def _revision_model_parts(ident):
@@ -1125,11 +1132,16 @@ def _revision_same_identity(reviewer, authors) -> bool:
     l'un des deux ne précise pas ce qui permettrait de les distinguer : même famille de modèles
     et gamme ou version absente d'un côté (« Claude », « Claude Code », « Claude Opus »,
     « GPT »). Le doute vaut autorevue ; seules une famille, une gamme ou une version différentes
-    et toutes deux connues rendent le relecteur indépendant."""
+    et toutes deux connues rendent le relecteur indépendant. Un relecteur dont la famille n'est
+    pas reconnue n'est jamais tenu pour indépendant."""
     ident = _revision_identity(reviewer)
     if not ident:
         return False
     r_family, r_tier, r_version = _revision_model_parts(ident)
+    # Relecteur hors famille de modèles connue : son indépendance n'est pas vérifiable, le doute
+    # vaut autorevue (fail-closed).
+    if r_family is None:
+        return True
     for author in authors:
         if ident == author or ident.startswith(author + "-") or author.startswith(ident + "-"):
             return True
@@ -1172,7 +1184,16 @@ def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: byte
     # --follow : une proposition renommée garde les auteurs de son chemin d'origine.
     raw = _revision_git(wiki_root, "log", "--follow", "--format=%H%x00%an%x00%B%x1e", "HEAD",
                         "--", rel)
-    commits = [c for c in raw.split("\x1e") if c.strip()]
+    # Commits de fusion qui ont changé la proposition (résolution de conflit, fusion modifiée) :
+    # `--follow` ne les montre pas ; lus en plus, par parent (-m), dédoublonnés par SHA.
+    merges = _revision_git(wiki_root, "log", "--full-history", "-m", "--merges",
+                           "--format=%H%x00%an%x00%B%x1e", "HEAD", "--", rel)
+    commits, seen = [], set()
+    for record in (raw + "\x1e" + merges).split("\x1e"):
+        sha = record.strip("\n").split("\x00", 1)[0]
+        if record.strip() and sha not in seen:
+            seen.add(sha)
+            commits.append(record)
     if not commits:
         return {"error": "aucun commit n'a écrit la proposition"}
     authors: set = set()

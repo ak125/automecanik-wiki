@@ -1,0 +1,951 @@
+fiche: filtre-a-carburant
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+  # Révision du 2026-12-22 (mandat KT). Les sources en to_capture sont marquées
+  # pending_capture ; source_policy manual_review = affirmation à un seul éditeur,
+  # consigne divergente ou précaution portée par une seule source (à confirmer).
+  - claim_id: filtre-carburant-emplacement-circuit
+    section: "## Définition"
+    text_anchor: "Le carburant aspiré du réservoir par la pompe le traverse avant d'atteindre le moteur"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-emplacement-common-rail
+    section: "## Définition"
+    text_anchor: "sur un moteur diesel à rampe commune (Common Rail), il se trouve avant la pompe haute pression"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-retient-impuretes
+    section: "## Définition"
+    text_anchor: "Il retient les impuretés du carburant : saletés, rouille, copeaux métalliques, poussière et autres particules solides"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-retient-impuretes-hella
+    section: "## Définition"
+    text_anchor: "Il retient les impuretés du carburant : saletés, rouille, copeaux métalliques, poussière et autres particules solides"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-separe-eau-diesel
+    section: "## Définition"
+    text_anchor: "Sur un moteur diesel, il sépare aussi l'eau du gazole"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-separe-eau-diesel-kia
+    section: "## Définition"
+    text_anchor: "Sur un moteur diesel, il sépare aussi l'eau du gazole"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-diesel-et-essence
+    section: "## Définition"
+    text_anchor: "Il existe des filtres pour les moteurs diesel et pour les moteurs essence"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-diesel-et-essence-mahle
+    section: "## Définition"
+    text_anchor: "les règles de remplacement de MAHLE valent pour les deux"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-filtres-simples-ou-separateurs
+    section: "## Définition"
+    text_anchor: "MANN-FILTER distingue les filtres à carburant simples de ceux qui séparent aussi l'eau"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-impuretes-injecteurs-combustion
+    section: "## Rôle technique"
+    text_anchor: "Les impuretés et l'eau du carburant peuvent endommager les injecteurs ou perturber la combustion"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-impuretes-corrosion-composants
+    section: "## Rôle technique"
+    text_anchor: "peuvent mener à de la corrosion et à des dommages sur ses composants"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-common-rail-filtration-superieure
+    section: "## Rôle technique"
+    text_anchor: "Les systèmes d'injection Common Rail demandent un niveau de filtration supérieur pour garantir la longévité de leurs composants"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-common-rail-sensible-air-salete
+    section: "## Rôle technique"
+    text_anchor: "très sensibles à l'entrée d'air ou de saleté dans le carburant"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-separation-eau-importante
+    section: "## Rôle technique"
+    text_anchor: "Pour un filtre de moteur diesel, la séparation de l'eau est elle aussi importante"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-separation-eau-notice-kia
+    section: "## Rôle technique"
+    text_anchor: "Le filtre à carburant du moteur diesel joue un rôle important de séparation d'eau du carburant. Il accumule l'eau au fond du filtre."
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-separation-eau-systemes-recents
+    section: "## Rôle technique"
+    text_anchor: "les systèmes d'injection récents exigent une séparation efficace de l'eau contenue dans le gazole"
+    source_slug: filtron_separation_eau_filtre_carburant_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-usure-injection-sans-remplacement
+    section: "## Rôle technique"
+    text_anchor: "le système d'injection et les injecteurs s'usent anormalement et les performances baissent"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-risque-carburant-non-filtre
+    section: "## Rôle technique"
+    text_anchor: "le risque que du carburant non filtré atteigne le moteur augmente"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-salete-performances-moteur
+    section: "## Rôle technique"
+    text_anchor: "la saleté qui obstrue le filtre peut réduire les performances et même endommager le moteur"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-trajet-carburant-filtre
+    section: "## Fonctionnement"
+    text_anchor: "seul le carburant filtré poursuit son chemin"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-tenue-hautes-pressions-hella
+    section: "## Fonctionnement"
+    text_anchor: "ses filtres récents sont conçus pour supporter les hautes pressions des systèmes d'injection actuels"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-colmatage-progressif
+    section: "## Fonctionnement"
+    text_anchor: "Avec le temps, le filtre se charge de saletés et d'humidité et perd en efficacité"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-colmatage-restreint-passage
+    section: "## Fonctionnement"
+    text_anchor: "Un filtre colmaté restreint le passage du carburant"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-colmatage-restreint-passage-delphi
+    section: "## Fonctionnement"
+    text_anchor: "Un filtre colmaté restreint le passage du carburant"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-colmatage-mecanisme-common-rail
+    section: "## Fonctionnement"
+    text_anchor: "le débit de carburant est étranglé dès que la demande est importante"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-au-fond-du-filtre
+    section: "## Fonctionnement"
+    text_anchor: "l'eau séparée s'accumule au fond du filtre"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-decanteur
+    section: "## Fonctionnement"
+    text_anchor: "le plus souvent dans un décanteur"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-capteur-eau
+    section: "## Fonctionnement"
+    text_anchor: "De plus en plus de véhicules ont un capteur qui détecte l'excès d'eau dans le filtre"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-temoin-eau-kia
+    section: "## Fonctionnement"
+    text_anchor: "un témoin d'avertissement s'allume à la mise du contact quand l'eau s'accumule"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-message-eau-renault
+    section: "## Fonctionnement"
+    text_anchor: "indique la présence d'eau dans le filtre à gazole"
+    source_slug: renault_kangoo2024_messages_anomalie_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-condensation-reservoir
+    section: "## Fonctionnement"
+    text_anchor: "cette eau vient de la condensation de la vapeur d'eau dans l'air d'un réservoir non rempli"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-froid-gel-paraffine
+    section: "## Fonctionnement"
+    text_anchor: "l'eau restée dans le décanteur peut geler et endommager le filtre"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-biocomposants-materiaux
+    section: "## Fonctionnement"
+    text_anchor: "agit de façon beaucoup plus agressive sur certains matériaux et peut réagir avec eux"
+    source_slug: filtron_filtre_carburant_biocomposants_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-manque-puissance-delphi-cr
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Manque de puissance, surtout à forte charge"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-manque-puissance-delphi
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Manque de puissance, surtout à forte charge"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-manque-puissance-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Manque de puissance, surtout à forte charge"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-manque-puissance-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Manque de puissance, surtout à forte charge"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-demarrage-delphi
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Démarrage difficile ou impossible"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-demarrage-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Démarrage difficile ou impossible"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-demarrage-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Démarrage difficile ou impossible"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-hesitations-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Hésitations, à-coups ou calage"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-hesitations-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Hésitations, à-coups ou calage"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signe-calage-delphi
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Hésitations, à-coups ou calage"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-temoin-eau-conduite-kia
+    section: "## Symptômes & diagnostic"
+    text_anchor: "conduire la voiture dans un atelier professionnel pour faire vidanger l'eau et faire vérifier le système"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-message-eau-conduite-renault
+    section: "## Symptômes & diagnostic"
+    text_anchor: "demande de contacter un représentant de la marque dès que possible"
+    source_slug: renault_kangoo2024_messages_anomalie_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signes-mann-seul
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Une consommation de carburant nettement en hausse et un témoin d'alerte allumé"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-signes-delphi-seul
+    section: "## Symptômes & diagnostic"
+    text_anchor: "des défauts au niveau de la régulation ou du capteur de pression, avec leurs codes défaut"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-controle-atelier-delphi
+    section: "## Symptômes & diagnostic"
+    text_anchor: "mesurer la dépression ou la pression entre le filtre et la pompe haute pression avec un manomètre"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-odeur-carburant-conduite-renault
+    section: "## Symptômes & diagnostic"
+    text_anchor: "La notice du Renault Kangoo 2 phase 2 donne la conduite à tenir devant une odeur persistante"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-choix-manuel-vehicule
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Le manuel du véhicule ou du moteur dit quand changer le filtre et lequel monter"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-choix-comparer-ancien-neuf
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "deux filtres semblables à l'extérieur peuvent différer à l'intérieur"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-formes-de-filtre
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "qui réunit le boîtier et l'élément filtrant en un seul bloc"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-formes-de-filtre-mahle
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Trois formes sont nommées par deux fabricants"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-choix-separation-eau
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Certains filtres ne font que filtrer, d'autres séparent aussi l'eau"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-choix-decanteur-capteur
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "les filtres de moteur diesel ont le plus souvent un décanteur"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-filtre-origine-delphi
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Delphi conseille d'installer un filtre d'origine sur tous les systèmes d'injection Common Rail"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-pieces-atelier-kia
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "des pièces de rechange provenant d'un atelier professionnel"
+    source_slug: kia_ceed2021_remplacement_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-choix-biocomposants
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "les matériaux du filtre en contact avec le carburant doivent y résister"
+    source_slug: filtron_filtre_carburant_biocomposants_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-echeance-programme-entretien-delphi
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "aux échéances du programme d'entretien du constructeur du véhicule"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-echeance-programme-entretien-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "aux échéances du programme d'entretien du constructeur du véhicule"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-echeance-programme-entretien-mann
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "aux échéances du programme d'entretien du constructeur du véhicule"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-remplacement-soulage-pompe
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "un remplacement fait à temps soulage aussi la pompe à carburant"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-hiver-remplacer-vider-decanteur
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Filtron conseille de remplacer le filtre à carburant avant chaque début d'hiver"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-non-vidangee-degats
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "si l'eau accumulée dans le filtre à carburant n'est pas vidangée, elle peut causer des dégâts à des organes importants"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-message-renault-conduite
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Devant le message « Clean Diesel Filter », contacter un représentant de la marque dès que possible"
+    source_slug: renault_kangoo2024_messages_anomalie_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-eau-vidange-manuelle-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Vider le décanteur avant l'hiver, à la main si le véhicule n'a pas de capteur"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-intervention-professionnel-delphi
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "il vaut mieux laisser la tâche aux professionnels"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-intervention-atelier-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Kia renvoie à un atelier professionnel pour la vidange de l'eau et pour la cartouche"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-intervention-reseau-renault
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "réserve toute modification du circuit d'alimentation au personnel qualifié du réseau de la marque"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-lunettes-gants
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "lunettes de protection et gants obligatoires"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-pression-residuelle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "éliminer la pression résiduelle, souvent présente dans le système"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-projections-carburant
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "protéger les organes périphériques (alternateur, démarreur, supports du moteur, etc.) contre les projections de carburant"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-moteur-chaud-ventilateur
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le motoventilateur peut se mettre en route à tout instant"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-aucune-modification-circuit
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "aucune modification n'est permise sur un élément du circuit d'alimentation en carburant"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-odeur-persistante
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "arrêter le véhicule dès que les conditions de circulation le permettent et couper le contact"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-essence-dans-gazole
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas mélanger d'essence au gazole, même en petite quantité"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-eau-reservoir
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "veiller à ce qu'aucune eau n'entre accidentellement dans le réservoir pendant le remplissage"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-securite-additif-approuve
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "n'utiliser qu'un produit approuvé par les services techniques de la marque"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-proprete-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Travailler dans un environnement propre pour qu'aucune saleté n'entre dans le système"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-proprete-delphi
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Delphi demande le même soin pour toute mesure sur le circuit"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-pre-remplissage-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "MAHLE conseille de pré-remplir de carburant propre un filtre vissé"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-pre-remplissage-delphi
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "il y a des cas où pré-remplir le filtre neuf et des cas où ne pas le faire"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-pinces-conduite
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "poser des pinces avant de débrancher la conduite"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-bouchons-conduites
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne retirer les bouchons de transport du filtre neuf qu'au moment de le raccorder"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-vidanger-boitier
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "vidanger le carburant du boîtier"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-joints-neufs
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "toujours monter des joints neufs, enduits de carburant propre avant le montage"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-joints-non-vrilles
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas vriller les joints en caoutchouc et vérifier leur position"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-conduites-non-pliees
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas vriller ni plier les conduites de carburant au montage"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-purge-demarreur
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas insister au démarreur jusqu'à ce que le moteur démarre"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-essai-etancheite
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "finir par un essai de fonctionnement et d'étanchéité"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-pratique-carburant-usage
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "éliminer le carburant usagé dans le respect de l'environnement"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-reamorcage-panne-seche
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le circuit doit être réamorcé avant de redémarrer le moteur"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-reamorcage-poire
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "actionner la poire jusqu'à ce qu'elle durcisse et que le carburant circule dans les tuyaux"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-reamorcage-sans-poire
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "mettre le contact et attendre quelques minutes avant de démarrer, pour que le circuit s'amorce"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-origine-securite-circuit
+    section: "## Marques & qualité"
+    text_anchor: "pour la sécurité du circuit hydraulique"
+    source_slug: delphi_filtre_carburant_common_rail_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-pieces-atelier-kia-marques
+    section: "## Marques & qualité"
+    text_anchor: "demande des pièces de rechange provenant d'un atelier professionnel pour la cartouche de filtre"
+    source_slug: kia_ceed2021_remplacement_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-haute-mann
+    section: "## Marques & qualité"
+    text_anchor: "MANN-FILTER juge indispensable un filtre de haute qualité, pour que saletés et eau ne circulent pas avec le carburant"
+    source_slug: mann_filter_filtre_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-biocomposants-filtron
+    section: "## Marques & qualité"
+    text_anchor: "des matériaux résistants aux carburants contenant des biocomposants"
+    source_slug: filtron_filtre_carburant_biocomposants_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-qualite-hautes-pressions-hella
+    section: "## Marques & qualité"
+    text_anchor: "la tenue aux hautes pressions des systèmes d'injection actuels"
+    source_slug: hella_techworld_filtres_carburant_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-soi-meme-delphi
+    section: "## FAQ"
+    text_anchor: "l'opération peut être très salissante, avec un risque de déversement de carburant"
+    source_slug: delphi_remplacer_filtre_carburant_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-temoin-eau-kia
+    section: "## FAQ"
+    text_anchor: "l'eau non vidangée peut causer des dégâts au circuit d'alimentation"
+    source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-temoin-eau-renault
+    section: "## FAQ"
+    text_anchor: "Renault Kangoo : contacter un représentant de la marque dès que possible"
+    source_slug: renault_kangoo2024_messages_anomalie_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-panne-seche-renault
+    section: "## FAQ"
+    text_anchor: "La notice du Renault Kangoo 2 phase 2 décrit deux cas, avec ou sans poire d'amorçage manuelle"
+    source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-purge-demarreur-mahle
+    section: "## FAQ"
+    text_anchor: "il ne faut pas insister au démarreur"
+    source_slug: mahle_changer_filtre_carburant_proprete_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-carburant-faq-hiver-filtron
+    section: "## FAQ"
+    text_anchor: "ce fabricant conseille de vider le décanteur et de remplacer le filtre avant l'hiver"
+    source_slug: filtron_filtre_carburant_hiver_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture

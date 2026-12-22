@@ -5528,3 +5528,49 @@ def test_p54_numbers_in_headings_are_compared():
     dated = "## Remplacement tous les 15000 km\nSuivre le constructeur.\n"
     assert new(dated, dated) == []
     assert new("## Remplacement tous les 20000 km\nSuivre le constructeur.\n", dated)
+
+
+def test_p54_revision_git_authors_reads_copy_of_unmodified_draft(tmp_path, monkeypatch):
+    """Une proposition copiée d'un brouillon resté inchangé dans le même commit garde
+    l'auteur du brouillon (détection des copies sur tous les fichiers, pas seulement
+    les fichiers modifiés)."""
+    import shutil
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    draft = tmp_path / "brouillons" / "fiche.md"
+    draft.parent.mkdir()
+    draft.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    shutil.copy(draft, tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_ignores_local_rename_limit(tmp_path, monkeypatch):
+    """La détection des renommages ne dépend pas de diff.renameLimit du dépôt local : des
+    renommages avec modification (non exacts), plus nombreux que la limite, restent suivis."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    for name in ("a", "b", "ancienne"):
+        (tmp_path / "proposals" / (name + ".md")).write_text(
+            name + "\nligne stable a\nligne stable b\nligne stable c\nligne stable d\n",
+            encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["config", "diff.renameLimit", "1"])
+    (tmp_path / "suite").mkdir()
+    _p54_run(git + ["mv", "proposals/a.md", "suite/a.md"])
+    _p54_run(git + ["mv", "proposals/b.md", "suite/b.md"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    for moved in ("suite/a.md", "suite/b.md", "proposals/fiche.md"):
+        with open(tmp_path / moved, "a", encoding="utf-8") as handle:
+            handle.write("ligne ajoutee au renommage\n")
+    _git_commit_all(tmp_path, "renommages\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]

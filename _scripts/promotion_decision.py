@@ -1200,8 +1200,9 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
             if not parents or parents[0] != sha:
                 return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
             for parent in parents[1:]:
-                fields = _revision_git_raw(wiki_root, "diff-tree", "-r", "-M", "-C", "--name-status",
-                                           "-z", parent, sha).split(b"\x00")
+                fields = _revision_git_raw(
+                    wiki_root, "diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
+                    "--name-status", "-z", parent, sha).split(b"\x00")
                 i = 0
                 while i < len(fields) and fields[i]:
                     status = fields[i].decode("ascii", "replace")

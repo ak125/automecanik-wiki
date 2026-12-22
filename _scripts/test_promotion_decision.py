@@ -5753,3 +5753,34 @@ def test_p54_revision_git_authors_kept_draft_beside_closer_decoy_on_creation(tmp
     found = _p54_draft_beside_closer_decoy(tmp_path, create=True)
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_reexamines_commit_when_older_name_found_later(tmp_path, monkeypatch):
+    """C2 touche la fiche et crée O2, copie du brouillon d'un autre auteur ; O2 n'est reconnu
+    comme ancien nom qu'au troisième tour (C4 copie O sur la fiche, C3 a tiré O de O2), et le
+    brouillon a été réécrit entre-temps (C2b). C2, déjà vu au premier tour, doit être réexaminé."""
+    dec = _load_decision()
+    _p54_git(tmp_path)
+    a = ["ligne a%02d du gabarit commun de la fiche\n" % n for n in range(20)]
+    b = ["ligne b%02d ajoutée pendant la reprise\n" % n for n in range(8)]
+    c = ["ligne c%02d propre à la fiche finale\n" % n for n in range(8)]
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "brouillons" / "d.md").write_text("".join(a), encoding="utf-8")
+    _git_commit_all(tmp_path, "C0\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("fiche d'origine\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "C1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("fiche v2\n", encoding="utf-8")
+    (tmp_path / "brouillons" / "o2.md").write_text("".join(a), encoding="utf-8")
+    _git_commit_all(tmp_path, "C2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "d.md").write_text(
+        "".join("texte sans rapport numéro %02d pour le test\n" % n for n in range(20)), encoding="utf-8")
+    _git_commit_all(tmp_path, "C2b\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "o.md").write_text("".join(a[:12] + b), encoding="utf-8")
+    _git_commit_all(tmp_path, "C3\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("".join(b + a[:4] + c), encoding="utf-8")
+    _git_commit_all(tmp_path, "C4\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

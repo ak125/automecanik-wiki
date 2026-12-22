@@ -1228,7 +1228,13 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
     l'on recommence jusqu'à ce que la liste des noms ne change plus. Les noms restent en octets
     (os.fsdecode) : un nom non UTF-8 est relu à l'identique. Rien n'est tiré d'un texte libre."""
     paths = {rel}
-    examined: set = set()
+    # Chaque tour réexamine tous les commits listés avec la liste de noms courante : un commit
+    # vu avant qu'un ancien nom soit trouvé peut avoir écrit ce nom. Les sorties de Git sont
+    # gardées en mémoire par commit ; le succès n'est rendu qu'après un tour complet sans nom
+    # nouveau.
+    parents_of: dict = {}
+    diffs: dict = {}
+    sources_of: dict = {}
     for _ in range(64):
         listed = _revision_shas(_revision_git(
             wiki_root, "log", "--full-history", "-m", "--format=%H", "HEAD", "--", *sorted(paths)))
@@ -1237,10 +1243,10 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
         listed = list(dict.fromkeys(listed))
         grown = False
         for sha in listed:
-            if sha in examined:
-                continue
-            examined.add(sha)
-            parents = _revision_shas(_revision_git(wiki_root, "rev-list", "--parents", "-n", "1", sha))
+            if sha not in parents_of:
+                parents_of[sha] = _revision_shas(
+                    _revision_git(wiki_root, "rev-list", "--parents", "-n", "1", sha))
+            parents = parents_of[sha]
             if not parents or parents[0] != sha:
                 return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
             for parent in parents[1:]:
@@ -1257,9 +1263,11 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                 written: set = set()
                 for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder"),
                              ("-B", "-M", "-C", "--find-copies-harder")):
-                    fields = _revision_git_raw(
-                        wiki_root, "diff-tree", "-r", *opts, "-l0",
-                        "--name-status", "-z", parent, sha).split(b"\x00")
+                    if (parent, sha, opts) not in diffs:
+                        diffs[(parent, sha, opts)] = _revision_git_raw(
+                            wiki_root, "diff-tree", "-r", *opts, "-l0",
+                            "--name-status", "-z", parent, sha).split(b"\x00")
+                    fields = diffs[(parent, sha, opts)]
                     i = 0
                     while i < len(fields) and fields[i]:
                         status = fields[i].decode("ascii", "replace")
@@ -1283,7 +1291,10 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                                 deleted.add(name)
                             i += 2
                 if written:
-                    sources = _revision_overwrite_sources(wiki_root, parent, sha, written)
+                    key = (parent, sha, frozenset(written))
+                    if key not in sources_of:
+                        sources_of[key] = _revision_overwrite_sources(wiki_root, parent, sha, written)
+                    sources = sources_of[key]
                     if sources is None:
                         return {"error": f"commit {sha[:12]} illisible : sources de copie sans fin"}
                     deleted |= sources

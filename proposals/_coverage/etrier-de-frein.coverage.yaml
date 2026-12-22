@@ -1,0 +1,1044 @@
+fiche: etrier-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: etrier-0000-l-etrier-de-frein-est-la-piece-ate-etr
+  section: '## Définition'
+  text_anchor: L'étrier de frein est la pièce du frein à disque qui, à chaque appui sur la pédale, presse les plaquettes contre le disque pour ralentir ou
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0000-l-etrier-de-frein-est-la-piece-br-etr
+  section: '## Définition'
+  text_anchor: L'étrier de frein est la pièce du frein à disque qui, à chaque appui sur la pédale, presse les plaquettes contre le disque pour ralentir ou
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0000-l-etrier-de-frein-est-la-piece-br-use
+  section: '## Définition'
+  text_anchor: L'étrier de frein est la pièce du frein à disque qui, à chaque appui sur la pédale, presse les plaquettes contre le disque pour ralentir ou
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0001-c-est-un-composant-hydraulique-la-ate-etr
+  section: '## Définition'
+  text_anchor: 'C''est un composant hydraulique : la pression du liquide de frein agit sur ses pistons, qui poussent les plaquettes'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0001-c-est-un-composant-hydraulique-la-br-etr
+  section: '## Définition'
+  text_anchor: 'C''est un composant hydraulique : la pression du liquide de frein agit sur ses pistons, qui poussent les plaquettes'
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0001-c-est-un-composant-hydraulique-la-br-kitetr
+  section: '## Définition'
+  text_anchor: 'C''est un composant hydraulique : la pression du liquide de frein agit sur ses pistons, qui poussent les plaquettes'
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0100-etrier-flottant-ate-etr
+  section: '## Rôle technique'
+  text_anchor: 'le plus répandu sur les véhicules de série : son corps se déplace latéralement pour serrer le disque'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0100-etrier-flottant-br-etr
+  section: '## Rôle technique'
+  text_anchor: 'le plus répandu sur les véhicules de série : son corps se déplace latéralement pour serrer le disque'
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0101-etrier-fixe-ate-etr
+  section: '## Rôle technique'
+  text_anchor: il porte des pistons de chaque côté du disque et équipe surtout des véhicules sportifs ou haut de gamme
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0101-etrier-fixe-br-etr
+  section: '## Rôle technique'
+  text_anchor: il porte des pistons de chaque côté du disque et équipe surtout des véhicules sportifs ou haut de gamme
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0102-pieces-internes-zf-etr
+  section: '## Rôle technique'
+  text_anchor: un piston, ses protections en caoutchouc et, sur l'étrier flottant, un guidage sur lequel le corps coulisse
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0102-pieces-internes-br-kitetr
+  section: '## Rôle technique'
+  text_anchor: un piston, ses protections en caoutchouc et, sur l'étrier flottant, un guidage sur lequel le corps coulisse
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0102-pieces-internes-he-dis
+  section: '## Rôle technique'
+  text_anchor: un piston, ses protections en caoutchouc et, sur l'étrier flottant, un guidage sur lequel le corps coulisse
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0103-protection-du-piston-zf-etr
+  section: '## Rôle technique'
+  text_anchor: la saleté ou la corrosion sur le piston conduisent à son blocage, d'où le soin porté aux protections en caoutchouc
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0103-protection-du-piston-br-kitetr
+  section: '## Rôle technique'
+  text_anchor: la saleté ou la corrosion sur le piston conduisent à son blocage, d'où le soin porté aux protections en caoutchouc
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0104-ressorts-de-plaquettes-br-etr
+  section: '## Rôle technique'
+  text_anchor: ils maintiennent les plaquettes en position contre le piston
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0104-ressorts-de-plaquettes-zf-plq
+  section: '## Rôle technique'
+  text_anchor: ils maintiennent les plaquettes en position contre le piston
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0105-piece-de-securite-ate-etr
+  section: '## Rôle technique'
+  text_anchor: un étrier en mauvais état compromet le freinage, donc la sécurité du véhicule
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0105-piece-de-securite-br-kitetr
+  section: '## Rôle technique'
+  text_anchor: un étrier en mauvais état compromet le freinage, donc la sécurité du véhicule
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0201-grippage-zf-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: les défaillances de l'étrier décrites par ces sources tiennent au blocage du piston ou de son guidage
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0201-grippage-br-kitetr
+  section: '## Symptômes & diagnostic'
+  text_anchor: les défaillances de l'étrier décrites par ces sources tiennent au blocage du piston ou de son guidage
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0201-grippage-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: les défaillances de l'étrier décrites par ces sources tiennent au blocage du piston ou de son guidage
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0201-grippage-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: les défaillances de l'étrier décrites par ces sources tiennent au blocage du piston ou de son guidage
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0202-plaquettes-qui-restent-en-appui-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'quand le piston ne revient plus ou que le guidage se bloque, les plaquettes frottent en permanence : surchauffe du disque et usure'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0202-plaquettes-qui-restent-en-appui-br-kitetr
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'quand le piston ne revient plus ou que le guidage se bloque, les plaquettes frottent en permanence : surchauffe du disque et usure'
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0202-plaquettes-qui-restent-en-appui-br-use
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'quand le piston ne revient plus ou que le guidage se bloque, les plaquettes frottent en permanence : surchauffe du disque et usure'
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0202-plaquettes-qui-restent-en-appui-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'quand le piston ne revient plus ou que le guidage se bloque, les plaquettes frottent en permanence : surchauffe du disque et usure'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0203-freinage-d-un-seul-cote-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: un étrier grippé ou un guidage corrodé freine d'un seul côté, et le véhicule tire au freinage
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0203-freinage-d-un-seul-cote-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: un étrier grippé ou un guidage corrodé freine d'un seul côté, et le véhicule tire au freinage
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0204-pedale-molle-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'air resté dans le circuit hydraulique après une intervention ramollit la pédale, et la purge est alors à refaire
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0204-pedale-molle-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'air resté dans le circuit hydraulique après une intervention ramollit la pédale, et la purge est alors à refaire
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0205-etrier-grippe-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'on ne roule pas avec un étrier grippé : il compromet la sécurité du véhicule et l''intervention se fait sans délai'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: etrier-0206-en-cas-de-doute-ate-etr
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du freinage reviennent à un professionnel qualifié
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0206-en-cas-de-doute-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du freinage reviennent à un professionnel qualifié
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0206-en-cas-de-doute-br-kitetr
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du freinage reviennent à un professionnel qualifié
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0300-type-d-etrier-ate-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: 'il dépend du véhicule : flottant sur la plupart des véhicules de série, fixe sur des modèles sportifs ou haut de gamme'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0300-type-d-etrier-br-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: 'il dépend du véhicule : flottant sur la plupart des véhicules de série, fixe sur des modèles sportifs ou haut de gamme'
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0301-etrier-arriere-ate-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: certains étriers arrière intègrent le mécanisme du frein de stationnement
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0301-etrier-arriere-br-plq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: certains étriers arrière intègrent le mécanisme du frein de stationnement
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0302-neuf-ou-reconditionne-ate-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des étriers reconditionnés sont proposés à côté des étriers neufs
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0302-neuf-ou-reconditionne-zf-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des étriers reconditionnés sont proposés à côté des étriers neufs
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0302-neuf-ou-reconditionne-br-kitetr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des étriers reconditionnés sont proposés à côté des étriers neufs
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0303-qualite-annoncee-ate-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: leurs fabricants présentent les étriers reconditionnés comme équivalents au neuf, soumis aux mêmes exigences de qualité
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0303-qualite-annoncee-zf-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: leurs fabricants présentent les étriers reconditionnés comme équivalents au neuf, soumis aux mêmes exigences de qualité
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0304-kit-de-reparation-ate-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des kits de réparation et d'étanchéité sont proposés pour l'étrier
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0304-kit-de-reparation-br-kitetr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des kits de réparation et d'étanchéité sont proposés pour l'étrier
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0400-consignes-a-suivre-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0400-consignes-a-suivre-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0401-personnel-qualifie-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'intervention sur l'étrier revient à un personnel qualifié
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0401-personnel-qualifie-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'intervention sur l'étrier revient à un personnel qualifié
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0401-personnel-qualifie-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'intervention sur l'étrier revient à un personnel qualifié
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0402-etrier-jamais-suspendu-au-flexible-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un étrier déposé s'accroche au véhicule avec un support adapté, pour ne pas tirer sur le flexible ni l'endommager
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0402-etrier-jamais-suspendu-au-flexible-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un étrier déposé s'accroche au véhicule avec un support adapté, pour ne pas tirer sur le flexible ni l'endommager
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0402-etrier-jamais-suspendu-au-flexible-br-kit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un étrier déposé s'accroche au véhicule avec un support adapté, pour ne pas tirer sur le flexible ni l'endommager
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0403-flexible-sans-contrainte-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le flexible ne doit être ni tordu, ni plié, ni mis sous tension
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0403-flexible-sans-contrainte-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le flexible ne doit être ni tordu, ni plié, ni mis sous tension
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0404-piston-repousse-a-l-outil-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le piston se repousse avec l'outil prévu pour cela
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0404-piston-repousse-a-l-outil-br-kit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le piston se repousse avec l'outil prévu pour cela
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0404-piston-repousse-a-l-outil-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le piston se repousse avec l'outil prévu pour cela
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0405-niveau-du-liquide-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein dans le réservoir se surveille quand on repousse le piston
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0405-niveau-du-liquide-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein dans le réservoir se surveille quand on repousse le piston
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0406-protections-en-caoutchouc-zf-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'état des protections en caoutchouc du piston et du guidage se contrôle, et une protection défectueuse se remplace
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0406-protections-en-caoutchouc-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'état des protections en caoutchouc du piston et du guidage se contrôle, et une protection défectueuse se remplace
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0406-protections-en-caoutchouc-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'état des protections en caoutchouc du piston et du guidage se contrôle, et une protection défectueuse se remplace
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0407-rien-a-base-minerale-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'étrier et ses caoutchoucs ne doivent pas entrer en contact avec une huile ou une graisse à base minérale
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0407-rien-a-base-minerale-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'étrier et ses caoutchoucs ne doivent pas entrer en contact avec une huile ou une graisse à base minérale
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0408-guidage-nettoye-et-lubrifie-zf-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le guidage de l'étrier se nettoie puis se lubrifie avec un lubrifiant adapté
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0408-guidage-nettoye-et-lubrifie-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le guidage de l'étrier se nettoie puis se lubrifie avec un lubrifiant adapté
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0408-guidage-nettoye-et-lubrifie-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le guidage de l'étrier se nettoie puis se lubrifie avec un lubrifiant adapté
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0409-couples-de-serrage-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les fixations se serrent au couple prescrit par le constructeur du véhicule
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0409-couples-de-serrage-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les fixations se serrent au couple prescrit par le constructeur du véhicule
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0409-couples-de-serrage-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les fixations se serrent au couple prescrit par le constructeur du véhicule
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0410-purge-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un circuit hydraulique qui a été ouvert se purge avant la remise en route, pour en chasser l'air
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0410-purge-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un circuit hydraulique qui a été ouvert se purge avant la remise en route, pour en chasser l'air
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0411-piece-defectueuse-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: une pièce du frein trouvée endommagée pendant l'intervention se remplace avant la remise en service
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0411-piece-defectueuse-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: une pièce du frein trouvée endommagée pendant l'intervention se remplace avant la remise en service
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0412-verification-finale-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un contrôle de fonctionnement du freinage se fait après l'intervention, avant que le véhicule ne reprenne la route
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0412-verification-finale-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un contrôle de fonctionnement du freinage se fait après l'intervention, avant que le véhicule ne reprenne la route
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0412-verification-finale-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un contrôle de fonctionnement du freinage se fait après l'intervention, avant que le véhicule ne reprenne la route
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0413-air-dans-le-circuit-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'air resté dans le circuit est dangereux, car il rallonge les distances de freinage
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: etrier-0414-conduite-obturee-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la conduite de frein s'obture avec l'outil approprié avant la dépose de l'étrier, pour empêcher la vidange du circuit
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: etrier-0415-piston-corrode-zf-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un piston dont la surface est corrodée se remplace par un piston neuf
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0416-graisse-des-vis-de-positionnement-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: seules des graisses à base de silicone s'emploient, en couche fine, sur les surfaces de glissement des vis de positionnement
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0417-graisse-par-element-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: chaque élément de l'étrier demande une graisse qui lui est propre
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0418-vis-de-positionnement-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les vis de positionnement endommagées se remplacent impérativement
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0419-ressort-de-retenue-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le ressort de retenue de l'étrier est précontraint, et son relâchement brutal peut blesser
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0420-ressort-controle-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le ressort de retenue se contrôle au démontage et se remplace s'il présente un défaut
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0421-support-d-etrier-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les surfaces de guidage du support d'étrier se nettoient sans aucun endommagement mécanique
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0422-pedale-apres-remontage-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pédale ne s'enfonce pas jusqu'en butée après le remontage, au risque d'endommager le maître-cylindre
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0423-pedale-instable-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: tant que la pédale ne garde pas une course stable sous un effort constant, le frein ne s'utilise pas et tout le système de freinage se
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0424-coiffe-de-protection-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la coiffe de protection doit être correctement dimensionnée, pour laisser au piston sa course complète sans qu'il sorte de son logement
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0425-bagues-d-etancheite-br-kitetr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les caoutchoucs des bagues d'étanchéité doivent impérativement être compatibles avec le liquide de frein utilisé
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0426-pedale-au-repos-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: pendant le travail sur le freinage, on n'appuie ni sur la pédale de frein ni sur le frein de stationnement, au risque d'endommager le
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0427-accessoires-du-piston-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: aucun accessoire fixé au piston ne se démonte
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0428-retraction-du-piston-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le piston et ses joints ne doivent pas être abîmés pendant la rétraction
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0429-plusieurs-pistons-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un étrier à plusieurs pistons, tous les pistons se rétractent en même temps avec l'outillage correct
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0430-frein-de-stationnement-mecanique-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un frein qui associe un frein de stationnement mécanique et un dispositif de réglage, les pistons se repoussent en les tournant ou en
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0431-montage-radial-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un étrier à montage radial se remonte en serrant d'abord ses vis à la main, puis au couple prescrit par le constructeur après avoir
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0432-rattrapage-du-jeu-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un étrier à frein de stationnement ou à rattrapage automatique du jeu, le frein s'actionne plusieurs fois pour rétablir le jeu habituel
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0433-tuyau-non-debranche-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le tuyau d'arrivée du liquide ne se débranche pas de l'étrier pendant un remplacement de plaquettes
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0500-a-chaque-changement-de-plaquettes-ate-etr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'l''étrier se contrôle : piston, protections en caoutchouc et guidage'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0500-a-chaque-changement-de-plaquettes-zf-etr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'l''étrier se contrôle : piston, protections en caoutchouc et guidage'
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0500-a-chaque-changement-de-plaquettes-br-kitetr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'l''étrier se contrôle : piston, protections en caoutchouc et guidage'
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0500-a-chaque-changement-de-plaquettes-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'l''étrier se contrôle : piston, protections en caoutchouc et guidage'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0501-role-des-protections-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des protections en caoutchouc en bon état font barrage à l'eau et à la saleté, qui corrodent le piston ou le guidage
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0501-role-des-protections-br-kitetr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des protections en caoutchouc en bon état font barrage à l'eau et à la saleté, qui corrodent le piston ou le guidage
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0501-role-des-protections-br-etr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des protections en caoutchouc en bon état font barrage à l'eau et à la saleté, qui corrodent le piston ou le guidage
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0502-eau-et-humidite-ate-etr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: elles comptent parmi les causes de dégradation de l'étrier
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0502-eau-et-humidite-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: elles comptent parmi les causes de dégradation de l'étrier
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0503-sel-et-degraissants-br-kitetr
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le sel répandu sur les routes et les dégraissants chimiques employés au nettoyage du véhicule détériorent des composants de l'étrier
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: etrier-0600-a-quoi-sert-l-etrier-de-frein-ate-etr
+  section: '## FAQ'
+  text_anchor: il presse les plaquettes contre le disque quand le conducteur freine, sous l'effet de la pression du liquide de frein
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0600-a-quoi-sert-l-etrier-de-frein-br-etr
+  section: '## FAQ'
+  text_anchor: il presse les plaquettes contre le disque quand le conducteur freine, sous l'effet de la pression du liquide de frein
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0601-quelle-difference-entre-un-etrier-flottant-et-un-etrier-fixe-ate-etr
+  section: '## FAQ'
+  text_anchor: le flottant se déplace latéralement pour serrer le disque et équipe la plupart des véhicules de série ; le fixe porte des pistons de chaque
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0601-quelle-difference-entre-un-etrier-flottant-et-un-etrier-fixe-br-etr
+  section: '## FAQ'
+  text_anchor: le flottant se déplace latéralement pour serrer le disque et équipe la plupart des véhicules de série ; le fixe porte des pistons de chaque
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0602-comment-savoir-si-un-etrier-de-frein-est-grippe-ate-etr
+  section: '## FAQ'
+  text_anchor: les signes décrits sont un freinage d'un seul côté, un disque qui chauffe et des plaquettes qui s'usent trop vite ou inégalement ; en cas
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0602-comment-savoir-si-un-etrier-de-frein-est-grippe-he-dis
+  section: '## FAQ'
+  text_anchor: les signes décrits sont un freinage d'un seul côté, un disque qui chauffe et des plaquettes qui s'usent trop vite ou inégalement ; en cas
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0602-comment-savoir-si-un-etrier-de-frein-est-grippe-br-kitetr
+  section: '## FAQ'
+  text_anchor: les signes décrits sont un freinage d'un seul côté, un disque qui chauffe et des plaquettes qui s'usent trop vite ou inégalement ; en cas
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0603-pourquoi-un-etrier-de-frein-se-grippe-t-il-zf-etr
+  section: '## FAQ'
+  text_anchor: la corrosion et la saleté bloquent le piston ou le guidage quand leurs protections en caoutchouc ne font plus barrage
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0603-pourquoi-un-etrier-de-frein-se-grippe-t-il-he-dis
+  section: '## FAQ'
+  text_anchor: la corrosion et la saleté bloquent le piston ou le guidage quand leurs protections en caoutchouc ne font plus barrage
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0603-pourquoi-un-etrier-de-frein-se-grippe-t-il-br-kitetr
+  section: '## FAQ'
+  text_anchor: la corrosion et la saleté bloquent le piston ou le guidage quand leurs protections en caoutchouc ne font plus barrage
+  source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0604-peut-on-rouler-avec-un-etrier-de-frein-grippe-ate-etr
+  section: '## FAQ'
+  text_anchor: non, un étrier grippé compromet la sécurité du véhicule et l'intervention se fait sans délai
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: etrier-0605-faut-il-purger-apres-le-remplacement-d-un-etrier-ate-etr
+  section: '## FAQ'
+  text_anchor: 'oui, dès que le circuit hydraulique a été ouvert : la purge en chasse l''air'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0605-faut-il-purger-apres-le-remplacement-d-un-etrier-br-tamb
+  section: '## FAQ'
+  text_anchor: 'oui, dès que le circuit hydraulique a été ouvert : la purge en chasse l''air'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0606-etrier-neuf-ou-reconditionne-ate-etr
+  section: '## FAQ'
+  text_anchor: les deux existent, et les fabricants présentent leurs étriers reconditionnés comme équivalents au neuf en qualité
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0606-etrier-neuf-ou-reconditionne-zf-etr
+  section: '## FAQ'
+  text_anchor: les deux existent, et les fabricants présentent leurs étriers reconditionnés comme équivalents au neuf en qualité
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0607-quand-changer-un-etrier-de-frein-ate-etr
+  section: '## FAQ'
+  text_anchor: l'étrier se contrôle à chaque changement de plaquettes, et une pièce trouvée défectueuse se remplace
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0607-quand-changer-un-etrier-de-frein-zf-etr
+  section: '## FAQ'
+  text_anchor: l'étrier se contrôle à chaque changement de plaquettes, et une pièce trouvée défectueuse se remplace
+  source_slug: zf_pannes_etrier_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0607-quand-changer-un-etrier-de-frein-he-dis
+  section: '## FAQ'
+  text_anchor: l'étrier se contrôle à chaque changement de plaquettes, et une pièce trouvée défectueuse se remplace
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0608-a-quoi-servent-les-ressorts-des-plaquettes-dans-l-etrier-br-etr
+  section: '## FAQ'
+  text_anchor: les ressorts montés avec les plaquettes les maintiennent en position contre le piston
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: etrier-0608-a-quoi-servent-les-ressorts-des-plaquettes-dans-l-etrier-zf-plq
+  section: '## FAQ'
+  text_anchor: les ressorts montés avec les plaquettes les maintiennent en position contre le piston
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured

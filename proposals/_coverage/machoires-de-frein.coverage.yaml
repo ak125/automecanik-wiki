@@ -1,0 +1,1196 @@
+fiche: machoires-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: machoires-0000-les-machoires-de-frein-sont-les-ate-mach
+  section: '## Définition'
+  text_anchor: 'Les mâchoires de frein sont les pièces de friction du frein à tambour : chacune porte une garniture, le matériau de frottement, qui s''use'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0000-les-machoires-de-frein-sont-les-zf-tbloq
+  section: '## Définition'
+  text_anchor: 'Les mâchoires de frein sont les pièces de friction du frein à tambour : chacune porte une garniture, le matériau de frottement, qui s''use'
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0000-les-machoires-de-frein-sont-les-br-mach
+  section: '## Définition'
+  text_anchor: 'Les mâchoires de frein sont les pièces de friction du frein à tambour : chacune porte une garniture, le matériau de frottement, qui s''use'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0000-les-machoires-de-frein-sont-les-br-cyl
+  section: '## Définition'
+  text_anchor: 'Les mâchoires de frein sont les pièces de friction du frein à tambour : chacune porte une garniture, le matériau de frottement, qui s''use'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0001-quand-le-conducteur-appuie-sur-la-ate-mach
+  section: '## Définition'
+  text_anchor: Quand le conducteur appuie sur la pédale, les mâchoires se rapprochent du tambour et leur garniture frotte contre sa surface intérieure de
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0001-quand-le-conducteur-appuie-sur-la-ate-tamb
+  section: '## Définition'
+  text_anchor: Quand le conducteur appuie sur la pédale, les mâchoires se rapprochent du tambour et leur garniture frotte contre sa surface intérieure de
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0001-quand-le-conducteur-appuie-sur-la-br-tamb
+  section: '## Définition'
+  text_anchor: Quand le conducteur appuie sur la pédale, les mâchoires se rapprochent du tambour et leur garniture frotte contre sa surface intérieure de
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0001-quand-le-conducteur-appuie-sur-la-br-mach
+  section: '## Définition'
+  text_anchor: Quand le conducteur appuie sur la pédale, les mâchoires se rapprochent du tambour et leur garniture frotte contre sa surface intérieure de
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0100-frein-arriere-ate-mach
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour, et donc ses mâchoires, se rencontre à l'arrière du véhicule
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0100-frein-arriere-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour, et donc ses mâchoires, se rencontre à l'arrière du véhicule
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0100-frein-arriere-zf-tbloq
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour, et donc ses mâchoires, se rencontre à l'arrière du véhicule
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0101-stabilite-au-freinage-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: des freins à tambour en bon état comptent pour la stabilité du véhicule au freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0101-stabilite-au-freinage-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: des freins à tambour en bon état comptent pour la stabilité du véhicule au freinage
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0102-frein-de-stationnement-ate-mach
+  section: '## Rôle technique'
+  text_anchor: 'les mâchoires assurent aussi le frein de stationnement : le câble de frein à main s''y accroche'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0102-frein-de-stationnement-br-mach
+  section: '## Rôle technique'
+  text_anchor: 'les mâchoires assurent aussi le frein de stationnement : le câble de frein à main s''y accroche'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0102-frein-de-stationnement-zf-cmd
+  section: '## Rôle technique'
+  text_anchor: 'les mâchoires assurent aussi le frein de stationnement : le câble de frein à main s''y accroche'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0103-cylindre-de-roue-ate-mach
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour réunit les mâchoires et le cylindre de roue, organe hydraulique qui contient du liquide de frein
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0103-cylindre-de-roue-br-mach
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour réunit les mâchoires et le cylindre de roue, organe hydraulique qui contient du liquide de frein
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0103-cylindre-de-roue-br-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour réunit les mâchoires et le cylindre de roue, organe hydraulique qui contient du liquide de frein
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0104-reglage-du-jeu-br-mach
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour comporte un dispositif de réglage du jeu des mâchoires
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0104-reglage-du-jeu-br-machkit
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour comporte un dispositif de réglage du jeu des mâchoires
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0104-reglage-du-jeu-zf-tbloq
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour comporte un dispositif de réglage du jeu des mâchoires
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0105-piece-de-securite-ate-mach
+  section: '## Rôle technique'
+  text_anchor: les mâchoires comptent pour la sécurité du véhicule
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0105-piece-de-securite-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: les mâchoires comptent pour la sécurité du véhicule
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0105-piece-de-securite-br-mach
+  section: '## Rôle technique'
+  text_anchor: les mâchoires comptent pour la sécurité du véhicule
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0201-pieces-d-usure-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la garniture s''use : l''état des mâchoires se contrôle'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0201-pieces-d-usure-br-cyl
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la garniture s''use : l''état des mâchoires se contrôle'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0201-pieces-d-usure-br-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la garniture s''use : l''état des mâchoires se contrôle'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0202-course-de-la-pedale-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la course de la pédale dépend du jeu entre les mâchoires et le tambour : un jeu excessif l''allonge'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0202-course-de-la-pedale-br-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la course de la pédale dépend du jeu entre les mâchoires et le tambour : un jeu excessif l''allonge'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0203-garniture-souillee-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture souillée par du liquide de frein ou par de la graisse ne freine plus correctement
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0203-garniture-souillee-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture souillée par du liquide de frein ou par de la graisse ne freine plus correctement
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0203-garniture-souillee-br-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture souillée par du liquide de frein ou par de la graisse ne freine plus correctement
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0204-blocage-des-roues-arriere-zf-tbloq
+  section: '## Symptômes & diagnostic'
+  text_anchor: le blocage des roues arrière en roulant compte parmi les défaillances dangereuses du frein à tambour
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0204-blocage-des-roues-arriere-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: le blocage des roues arrière en roulant compte parmi les défaillances dangereuses du frein à tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0205-distances-d-arret-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: des mâchoires usées allongent dangereusement les distances d'arrêt
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: machoires-0206-poussieres-dans-le-tambour-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'accumulation de poussières à l'intérieur du tambour peut provoquer des blocages de roue imprévisibles
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: machoires-0207-en-cas-de-doute-br-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du frein à tambour reviennent à un professionnel qualifié
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0207-en-cas-de-doute-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du frein à tambour reviennent à un professionnel qualifié
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0300-reference-br-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après les données du véhicule, dont l'année de production, et d'après le système de freinage monté
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0300-reference-br-machkit
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après les données du véhicule, dont l'année de production, et d'après le système de freinage monté
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0300-reference-zf-tbloq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après les données du véhicule, dont l'année de production, et d'après le système de freinage monté
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0301-par-essieu-br-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires se remplacent sur les deux roues d'un même essieu
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0301-par-essieu-ate-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires se remplacent sur les deux roues d'un même essieu
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0301-par-essieu-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires se remplacent sur les deux roues d'un même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0302-seules-ou-en-kit-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires existent seules ou en kit prémonté, qui réunit les pièces du frein à tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0302-seules-ou-en-kit-ate-kit
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires existent seules ou en kit prémonté, qui réunit les pièces du frein à tambour
+  source_slug: ate_topkits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0302-seules-ou-en-kit-zf-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires existent seules ou en kit prémonté, qui réunit les pièces du frein à tambour
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0302-seules-ou-en-kit-br-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires existent seules ou en kit prémonté, qui réunit les pièces du frein à tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0303-etat-du-tambour-ate-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: 'le tambour se contrôle quand les mâchoires sont remplacées ou remontées : marques, usure'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0303-etat-du-tambour-br-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: 'le tambour se contrôle quand les mâchoires sont remplacées ou remontées : marques, usure'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0304-tambours-neufs-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: quand les tambours sont à remplacer, les mâchoires le sont de préférence aussi
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0304-tambours-neufs-zf-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: quand les tambours sont à remplacer, les mâchoires le sont de préférence aussi
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0400-consignes-a-suivre-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0400-consignes-a-suivre-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0400-consignes-a-suivre-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0401-personnel-qualifie-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le remplacement des mâchoires revient à un atelier ou à un personnel qualifié
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0401-personnel-qualifie-ate-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le remplacement des mâchoires revient à un atelier ou à un personnel qualifié
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0402-purge-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge après une intervention qui a ouvert le circuit hydraulique
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0402-purge-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge après une intervention qui a ouvert le circuit hydraulique
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0402-purge-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge après une intervention qui a ouvert le circuit hydraulique
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0402-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge après une intervention qui a ouvert le circuit hydraulique
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0403-cylindres-de-roue-et-composants-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les cylindres de roue et les autres composants du frein à tambour se contrôlent au remplacement des mâchoires
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0403-cylindres-de-roue-et-composants-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les cylindres de roue et les autres composants du frein à tambour se contrôlent au remplacement des mâchoires
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0404-cable-de-frein-a-main-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le câble de frein à main se contrôle ; usé ou détérioré, il se remplace
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0404-cable-de-frein-a-main-zf-cmd
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le câble de frein à main se contrôle ; usé ou détérioré, il se remplace
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0405-reglage-du-frein-a-main-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le frein à main se règle
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0405-reglage-du-frein-a-main-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le frein à main se règle
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0405-reglage-du-frein-a-main-zf-tbloq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le frein à main se règle
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0406-rodage-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un frein à tambour refait à neuf peut demander un rodage
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0406-rodage-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un frein à tambour refait à neuf peut demander un rodage
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0407-essai-final-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0407-essai-final-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0407-essai-final-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0408-pourquoi-les-deux-cotes-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: remplacer les deux côtés en même temps garde un freinage équilibré et évite que le véhicule ne dévie lors d'un arrêt d'urgence
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: machoires-0409-canalisations-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'état des canalisations de frein se vérifie au remplacement des mâchoires
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: machoires-0410-vehicule-immobilise-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le véhicule est empêché de se déplacer, soulevé, et sa stabilité vérifiée avant l'intervention
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0411-outils-adaptes-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: pour garantir la sécurité, des outils adaptés et fiables s'emploient toujours
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0412-une-roue-a-la-fois-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les roues se démontent une à la fois, l'autre restant la référence pour le remontage
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0413-pedale-de-frein-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pédale de frein ne s'actionne pas une fois le tambour déposé
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0414-poussieres-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le nettoyage ne soulève pas de poussières, nocives pour la santé si elles sont inhalées ; en milieu fermé, un masque se porte
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0415-liquide-de-frein-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le liquide de frein contenu dans les cylindres peut provoquer des dommages : il se manipule avec soin et ne se jette pas dans'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0416-graisse-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la graisse à point de fusion élevé va sur les pièces du plateau en contact avec les mâchoires, jamais sur le matériau de freinage ni sur la
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0417-materiau-de-friction-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'les graisses, huiles, autres lubrifiants et dégraissants à base d''huile minérale ne touchent pas le matériau de friction : ils peuvent'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0418-mecanismes-verifies-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: avant de remonter le tambour, le frein à main s'actionne légèrement pour vérifier le fonctionnement de tous les mécanismes et tringleries,
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0419-pas-de-modification-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'la pièce ne se modifie pas et ne sert à aucun autre usage que le sien : son fonctionnement et sa sécurité en seraient altérés'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0420-chocs-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pièce et ses composants ne se frappent pas violemment ; un composant endommagé se remplace
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0421-gants-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des gants se portent pour démonter et remonter les composants aux arêtes coupantes
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0422-contact-avec-la-peau-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le contact direct de la peau avec le matériau de friction s''évite : il peut provoquer des abrasions'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0423-outils-pointus-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les outils pointus ne s'emploient pas ; seul l'outillage spécifique sert
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0424-dommages-constates-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un dommage constaté pendant l'intervention sur le système de freinage se répare
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0425-pieces-remplacees-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les pièces remplacées s'éliminent selon les dispositions prévues par la loi
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0426-air-comprime-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'air comprimé ne s'emploie pas pour le nettoyage
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0427-joints-neufs-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les joints neufs se protègent de la saleté jusqu'à la fin du montage
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0428-mise-en-course-de-la-pedale-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: tambour remonté, la pédale s'actionne à plusieurs reprises pour rapprocher les mâchoires du tambour, jusqu'à ce que sa course soit correcte
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0429-niveau-du-liquide-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein se contrôle dans le réservoir après l'intervention, avec un appoint si nécessaire
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0430-parties-en-caoutchouc-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les parties en caoutchouc se contrôlent et se remplacent si elles sont endommagées
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0431-rodage-manque-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un mauvais rodage risque de compromettre l'efficacité du système de freinage
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0432-reperage-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: avant le démontage, la position des composants se repère pour garantir un remontage correct
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0500-controle-regulier-ate-mach
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des freins à tambour se contrôle régulièrement, garnitures comprises
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0500-controle-regulier-ate-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des freins à tambour se contrôle régulièrement, garnitures comprises
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0500-controle-regulier-zf-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des freins à tambour se contrôle régulièrement, garnitures comprises
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0501-cylindre-de-roue-qui-fuit-ate-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'une fuite au cylindre de roue est une défaillance critique : le liquide de frein contamine les garnitures et le freinage de la roue se'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: machoires-0502-longue-immobilisation-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'frein à main serré pendant une longue immobilisation, les mâchoires restent au contact des tambours : la corrosion peut les y coller et'
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0503-vehicule-deplace-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: pendant une longue immobilisation, déplacer régulièrement le véhicule sur une courte distance, en avant puis en arrière, en freinant
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0504-premiere-utilisation-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: à la première utilisation après une longue immobilisation, les freins se testent en freinant doucement
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0505-roues-bloquees-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: si des bruits persistent ou si les roues restent bloquées après une longue immobilisation, il faut s'adresser à un professionnel
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-0600-a-quoi-servent-les-machoires-de-frein-ate-mach
+  section: '## FAQ'
+  text_anchor: elles portent la garniture qui frotte contre le tambour quand le conducteur freine, et elles assurent aussi le frein de stationnement
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0600-a-quoi-servent-les-machoires-de-frein-br-tamb
+  section: '## FAQ'
+  text_anchor: elles portent la garniture qui frotte contre le tambour quand le conducteur freine, et elles assurent aussi le frein de stationnement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0600-a-quoi-servent-les-machoires-de-frein-br-mach
+  section: '## FAQ'
+  text_anchor: elles portent la garniture qui frotte contre le tambour quand le conducteur freine, et elles assurent aussi le frein de stationnement
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0600-a-quoi-servent-les-machoires-de-frein-zf-cmd
+  section: '## FAQ'
+  text_anchor: elles portent la garniture qui frotte contre le tambour quand le conducteur freine, et elles assurent aussi le frein de stationnement
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0601-quand-changer-les-machoires-de-frein-ate-mach
+  section: '## FAQ'
+  text_anchor: 'leur état se contrôle : une garniture usée appelle le remplacement'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0601-quand-changer-les-machoires-de-frein-br-cyl
+  section: '## FAQ'
+  text_anchor: 'leur état se contrôle : une garniture usée appelle le remplacement'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0601-quand-changer-les-machoires-de-frein-br-tamb
+  section: '## FAQ'
+  text_anchor: 'leur état se contrôle : une garniture usée appelle le remplacement'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0602-comment-savoir-si-les-machoires-de-frein-sont-usees-ate-mach
+  section: '## FAQ'
+  text_anchor: par un contrôle de l'état de la garniture ; une course de pédale qui s'allonge peut traduire un jeu excessif entre la garniture et le
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0602-comment-savoir-si-les-machoires-de-frein-sont-usees-br-cyl
+  section: '## FAQ'
+  text_anchor: par un contrôle de l'état de la garniture ; une course de pédale qui s'allonge peut traduire un jeu excessif entre la garniture et le
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0602-comment-savoir-si-les-machoires-de-frein-sont-usees-br-tamb
+  section: '## FAQ'
+  text_anchor: par un contrôle de l'état de la garniture ; une course de pédale qui s'allonge peut traduire un jeu excessif entre la garniture et le
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0603-comment-changer-des-machoires-de-frein-br-mach
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié, et
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0603-comment-changer-des-machoires-de-frein-br-machkit
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié, et
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0603-comment-changer-des-machoires-de-frein-he-dis
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié, et
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0603-comment-changer-des-machoires-de-frein-ate-tamb
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié, et
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0603-comment-changer-des-machoires-de-frein-zf-tbloq
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié, et
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0604-faut-il-changer-les-machoires-des-deux-cotes-br-mach
+  section: '## FAQ'
+  text_anchor: 'oui : elles se remplacent pour tout l''essieu'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0604-faut-il-changer-les-machoires-des-deux-cotes-br-machkit
+  section: '## FAQ'
+  text_anchor: 'oui : elles se remplacent pour tout l''essieu'
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0604-faut-il-changer-les-machoires-des-deux-cotes-ate-mach
+  section: '## FAQ'
+  text_anchor: 'oui : elles se remplacent pour tout l''essieu'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0605-faut-il-changer-le-tambour-avec-les-machoires-ate-mach
+  section: '## FAQ'
+  text_anchor: son état se contrôle à cette occasion ; en sens inverse, des tambours neufs se montent de préférence avec des mâchoires neuves
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0605-faut-il-changer-le-tambour-avec-les-machoires-br-cyl
+  section: '## FAQ'
+  text_anchor: son état se contrôle à cette occasion ; en sens inverse, des tambours neufs se montent de préférence avec des mâchoires neuves
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0605-faut-il-changer-le-tambour-avec-les-machoires-br-tamb
+  section: '## FAQ'
+  text_anchor: son état se contrôle à cette occasion ; en sens inverse, des tambours neufs se montent de préférence avec des mâchoires neuves
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0605-faut-il-changer-le-tambour-avec-les-machoires-zf-tamb
+  section: '## FAQ'
+  text_anchor: son état se contrôle à cette occasion ; en sens inverse, des tambours neufs se montent de préférence avec des mâchoires neuves
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0606-faut-il-purger-le-circuit-apres-le-remplacement-des-machoire-br-tamb
+  section: '## FAQ'
+  text_anchor: oui, dès que le circuit hydraulique a été ouvert
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0606-faut-il-purger-le-circuit-apres-le-remplacement-des-machoire-br-mach
+  section: '## FAQ'
+  text_anchor: oui, dès que le circuit hydraulique a été ouvert
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0606-faut-il-purger-le-circuit-apres-le-remplacement-des-machoire-ate-etr
+  section: '## FAQ'
+  text_anchor: oui, dès que le circuit hydraulique a été ouvert
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0606-faut-il-purger-le-circuit-apres-le-remplacement-des-machoire-ate-flex
+  section: '## FAQ'
+  text_anchor: oui, dès que le circuit hydraulique a été ouvert
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0607-peut-on-remplacer-les-machoires-de-frein-soi-meme-br-mach
+  section: '## FAQ'
+  text_anchor: 'l''intervention revient à un atelier ou à un personnel qualifié : les mâchoires comptent pour la sécurité du véhicule'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0607-peut-on-remplacer-les-machoires-de-frein-soi-meme-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'l''intervention revient à un atelier ou à un personnel qualifié : les mâchoires comptent pour la sécurité du véhicule'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0607-peut-on-remplacer-les-machoires-de-frein-soi-meme-ate-mach
+  section: '## FAQ'
+  text_anchor: 'l''intervention revient à un atelier ou à un personnel qualifié : les mâchoires comptent pour la sécurité du véhicule'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0608-machoires-seules-ou-kit-premonte-ate-tamb
+  section: '## FAQ'
+  text_anchor: les deux existent ; le kit prémonté réunit les pièces du frein à tambour et rend la réparation plus rapide
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0608-machoires-seules-ou-kit-premonte-ate-kit
+  section: '## FAQ'
+  text_anchor: les deux existent ; le kit prémonté réunit les pièces du frein à tambour et rend la réparation plus rapide
+  source_slug: ate_topkits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0608-machoires-seules-ou-kit-premonte-zf-tamb
+  section: '## FAQ'
+  text_anchor: les deux existent ; le kit prémonté réunit les pièces du frein à tambour et rend la réparation plus rapide
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0609-les-machoires-de-frein-servent-elles-au-frein-a-main-ate-mach
+  section: '## FAQ'
+  text_anchor: 'oui : le câble de frein à main s''accroche aux mâchoires, qui assurent le frein de stationnement'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0609-les-machoires-de-frein-servent-elles-au-frein-a-main-br-mach
+  section: '## FAQ'
+  text_anchor: 'oui : le câble de frein à main s''accroche aux mâchoires, qui assurent le frein de stationnement'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0609-les-machoires-de-frein-servent-elles-au-frein-a-main-zf-cmd
+  section: '## FAQ'
+  text_anchor: 'oui : le câble de frein à main s''accroche aux mâchoires, qui assurent le frein de stationnement'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0610-que-se-passe-t-il-si-du-liquide-de-frein-ou-de-la-graisse-at-ate-tamb
+  section: '## FAQ'
+  text_anchor: le freinage se dégrade ; des garnitures contaminées se remplacent
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0610-que-se-passe-t-il-si-du-liquide-de-frein-ou-de-la-graisse-at-ate-mach
+  section: '## FAQ'
+  text_anchor: le freinage se dégrade ; des garnitures contaminées se remplacent
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0610-que-se-passe-t-il-si-du-liquide-de-frein-ou-de-la-graisse-at-br-mach
+  section: '## FAQ'
+  text_anchor: le freinage se dégrade ; des garnitures contaminées se remplacent
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0611-faut-il-un-rodage-apres-le-remplacement-des-machoires-br-tamb
+  section: '## FAQ'
+  text_anchor: un rodage peut être demandé ; il suit les indications du constructeur
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0611-faut-il-un-rodage-apres-le-remplacement-des-machoires-ate-mach
+  section: '## FAQ'
+  text_anchor: un rodage peut être demandé ; il suit les indications du constructeur
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0611-faut-il-un-rodage-apres-le-remplacement-des-machoires-he-dis
+  section: '## FAQ'
+  text_anchor: un rodage peut être demandé ; il suit les indications du constructeur
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: machoires-0612-que-faire-apres-une-longue-immobilisation-du-vehicule-br-adh
+  section: '## FAQ'
+  text_anchor: à la première utilisation, il faut tester les freins en freinant doucement, et s'adresser à un professionnel si des bruits persistent ou si
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured

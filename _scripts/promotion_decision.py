@@ -899,6 +899,9 @@ _REVISION_DIGIT = re.compile(r"\d")
 _REVISION_THOUSANDS = re.compile(r"(?<=\d)[ " + chr(0xA0) + chr(0x202F) + r"](?=\d{3}(?!\d))")
 # Portée moteur des blocs (schéma véhicule) : comparée comme identité.
 _REVISION_SCOPE_KEYS = ("applies_to", "excluded_from")
+# Cachets de relecture (autorité, pas un chiffre publié) : régis par `no_human_authority` et la
+# règle des relations, ils ne comptent pas dans les contextes chiffrés.
+_REVISION_STAMP_KEYS = ("reviewed", "reviewed_by", "reviewed_at")
 _REVISION_ENGINE_MAPS = ("maintenance_by_engine", "known_issues_by_engine")
 _APPROVAL_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -945,43 +948,84 @@ def _revision_paths(value, path: str):
         yield path, str(value)
 
 
+def _revision_parent_contexts(value, path: str):
+    """Pour chaque valeur chiffrée des données : chemin de son objet parent et ses voisins
+    scalaires (libellés, unités et valeurs voisines compris), en JSON canonique."""
+    if isinstance(value, (dict, list)):
+        if isinstance(value, dict):
+            value = {k: v for k, v in value.items() if k not in _REVISION_STAMP_KEYS}
+        items = value.items() if isinstance(value, dict) else enumerate(value)
+        items = sorted(items, key=lambda kv: str(kv[0])) if isinstance(value, dict) else list(items)
+        numeric_child = False
+        for key, child in items:
+            sub = f"{path}.{key}" if isinstance(value, dict) else f"{path}[{key}]"
+            if isinstance(child, (dict, list)):
+                yield from _revision_parent_contexts(child, sub)
+            elif any(True for _, leaf in _revision_paths(child, sub) if _REVISION_DIGIT.search(leaf)):
+                numeric_child = True
+        if numeric_child:
+            # Voisins scalaires seulement (libellés, unités, valeurs) : les sous-objets ont leur
+            # propre contexte, sinon une clé numérique de tête (pg_id) engloberait tout.
+            scalars = ({k: v for k, v in value.items() if not isinstance(v, (dict, list))}
+                       if isinstance(value, dict) else
+                       [v for v in value if not isinstance(v, (dict, list))])
+            yield f"{path}=" + json.dumps(scalars, sort_keys=True, ensure_ascii=False, default=str)
+    elif any(True for _, leaf in _revision_paths(value, path) if _REVISION_DIGIT.search(leaf)):
+        yield f"{path}=" + json.dumps(value, ensure_ascii=False, default=str)
+
+
 def _revision_number_contexts(fm: dict, body: str) -> list[str]:
-    """Contextes chiffrés, dans l'ordre : chaque ligne du corps portant un nombre, liée à son
-    chemin de titres et à la ligne non vide qui la précède (libellé), puis chaque valeur des
-    données (chemin=valeur)."""
+    """Contextes chiffrés, dans l'ordre : chaque section du corps qui porte un chiffre, entière,
+    avec son chemin de titres (ATX et setext), tableaux et libellés compris ; puis chaque objet
+    des données qui porte une valeur chiffrée, entier."""
     def norm(text: str) -> str:
         return " ".join(_REVISION_THOUSANDS.sub("", text).split())
     fm = fm if isinstance(fm, dict) else {}
-    contexts: list[str] = []
+    lines = [norm(raw) for raw in (body or "").splitlines()]
+    sections: list[tuple[str, list[str]]] = []
     headings: list[str] = []
-    previous = ""
-    for raw in (body or "").splitlines():
-        line = norm(raw)
-        if not line:
-            continue
+    current: list[str] = []
+
+    def close():
+        if any(_REVISION_DIGIT.search(line) for line in current):
+            sections.append((" > ".join(h for h in headings if h), [l for l in current if l]))
+
+    index = 0
+    while index < len(lines):
+        line = lines[index]
         level = len(line) - len(line.lstrip("#"))
-        if 0 < level <= 6 and line[level:level + 1] == " ":
+        nxt = lines[index + 1] if index + 1 < len(lines) else ""
+        setext = bool(line) and bool(nxt) and set(nxt) <= {"="} or (
+            bool(line) and bool(nxt) and set(nxt) <= {"-"} and len(nxt) >= 2)
+        if (0 < level <= 6 and line[level:level + 1] == " ") or setext:
+            close()
+            current = []
+            if setext:
+                level = 1 if nxt.startswith("=") else 2
+                index += 1
             headings = headings[:level - 1] + [""] * max(0, level - 1 - len(headings)) + [line]
-        if _REVISION_DIGIT.search(line):
-            contexts.append(" > ".join(h for h in headings if h) + " | " + previous + " | " + line)
-        previous = line
+        else:
+            current.append(line)
+        index += 1
+    close()
+    contexts = [f"{path} | " + " / ".join(text) for path, text in sections]
     for field in ("title", "entity_data", "diagnostic_relations"):
-        contexts += [f"{path}={norm(leaf)}" for path, leaf in _revision_paths(fm.get(field), field)
-                     if _REVISION_DIGIT.search(leaf)]
+        contexts += list(_revision_parent_contexts(fm.get(field), field))
     return contexts
 
 
 def _revision_new_numbers(fm: dict, body: str, canon_fm, canon_body) -> list[str]:
-    """Contextes chiffrés de la proposition absents du canon, multiplicité comprise ; un même
-    ensemble dans un autre ordre compte aussi. Sans preuve par valeur, chacun compte comme
-    chiffre sans deux sources (fail-closed)."""
+    """Contextes chiffrés de la proposition qui diffèrent du canon (fail-closed) : la liste
+    ordonnée doit être identique, sinon chaque contexte ajouté ou changé est rapporté, et un
+    retrait ou un réordonnancement seul l'est aussi. Sans preuve par valeur, tout écart compte
+    comme chiffre sans deux sources."""
     import collections
     before = [] if canon_fm is None else _revision_number_contexts(canon_fm, canon_body)
     after = _revision_number_contexts(fm, body)
+    if after == before:
+        return []
     added = sorted((collections.Counter(after) - collections.Counter(before)).elements())
-    if not added and after != before and collections.Counter(after) == collections.Counter(before):
-        added = ["(ordre des contextes chiffrés changé)"]
-    return added
+    return added or ["(contextes chiffrés retirés ou réordonnés)"]
 
 
 def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:

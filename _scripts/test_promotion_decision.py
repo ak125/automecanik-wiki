@@ -5027,11 +5027,10 @@ def test_p54_new_numbers_and_identity_paths_are_referred():
     assert same["cases"]["unsourced_figure"] is False
     added = dec._revision_owner_cases(base, "Remplacer tous les 15000.", base, "Remplacer.", None)
     assert added["cases"]["unsourced_figure"] is True
-    assert added["evidence"]["unsourced_figure"]["new_numbers"] == [" | Remplacer. | Remplacer tous les 15000."] or \
-        added["evidence"]["unsourced_figure"]["new_numbers"] == [" |  | Remplacer tous les 15000."]
+    assert added["evidence"]["unsourced_figure"]["new_numbers"] == [" | Remplacer tous les 15000."]
     leaf = {**base, "entity_data": {**base["entity_data"], "maintenance": {"interval_km": 30000}}}
     numeric = dec._revision_owner_cases(leaf, "Neutre.", base, "Neutre.", None)
-    assert "entity_data.maintenance.interval_km=30000" in numeric["evidence"]["unsourced_figure"]["new_numbers"]
+    assert 'entity_data.maintenance={"interval_km": 30000}' in numeric["evidence"]["unsourced_figure"]["new_numbers"]
     moved = {**base, "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [2]}}}}
     assert dec._revision_identity_changes(base, moved) == ["entity_data.dimensions"]
     vehicle = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
@@ -5057,7 +5056,7 @@ def test_p54_numbers_are_compared_in_context():
     moved = {**fm, "entity_data": {"pg_id": 7, "a": {"km": 20000}, "b": {"km": 10000}}}
     reused = dec._revision_owner_cases(moved, canon, fm, canon, None)
     assert reused["evidence"]["unsourced_figure"]["new_numbers"] == [
-        "entity_data.a.km=20000", "entity_data.b.km=10000"]
+        'entity_data.a={"km": 20000}', 'entity_data.b={"km": 10000}']
 
 
 def test_p54_engine_scope_is_identity():
@@ -5103,3 +5102,27 @@ def test_p54_number_lines_keep_heading_label_and_multiplicity():
     assert new(canon + "\n20000\n")
     flat = "a 1\nb 2\n"
     assert dec._revision_new_numbers(fm, "b 2\na 1\n", fm, flat)
+
+
+def test_p54_numbers_strict_structure():
+    """Forme stricte : en-têtes de tableau permutés, titre setext, libellé deux lignes au-dessus,
+    permutation combinée à un retrait, libellés ou unité changés à côté d'une valeur inchangée."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    def new(body, canon):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    table = "| Huile | Filtre |\n|---|---|\n| 10000 | 20000 |\n"
+    assert new(table, table) == []
+    assert new("| Filtre | Huile |\n|---|---|\n| 10000 | 20000 |\n", table)
+    setext = "Huile\n=====\n\n10000\n\nFiltre\n------\n\n20000\n"
+    assert new(setext, setext) == []
+    assert new("Filtre\n=====\n\n10000\n\nHuile\n------\n\n20000\n", setext)
+    two = "Huile :\n(vidange)\n10000\n\nFiltre :\n(remplacement)\n20000\n"
+    assert new("Filtre :\n(vidange)\n10000\n\nHuile :\n(remplacement)\n20000\n", two)
+    three = "## A\n1\n## B\n2\n## C\n3\n"
+    assert new("## A\n1\n## C\n3\n", three) == ["(contextes chiffrés retirés ou réordonnés)"]
+    assert new("## C\n3\n## A\n1\n", three)
+    data = {**fm, "entity_data": {"pg_id": 7, "x": {"label": "huile", "km": 10000, "unit": "km"}}}
+    for change in ({"label": "filtre"}, {"unit": "mi"}):
+        moved = {**data, "entity_data": {"pg_id": 7, "x": {**data["entity_data"]["x"], **change}}}
+        assert dec._revision_new_numbers(moved, "", data, ""), change

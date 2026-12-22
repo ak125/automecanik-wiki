@@ -5672,3 +5672,45 @@ def test_p54_revision_git_authors_counts_draft_moved_over_existing_proposal(tmp_
     found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def _p54_copy_over_kept_draft(tmp_path, draft_text, fiche_text):
+    import shutil
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "proposals" / "fiche.md").write_text(fiche_text, encoding="utf-8")
+    _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(draft_text, encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    shutil.copy(tmp_path / "brouillons" / "autre.md", tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    before = _p54_objects(tmp_path)
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert _p54_objects(tmp_path) == before, "le contrôle a écrit dans le dépôt"
+    return found
+
+
+def _p54_objects(tmp_path):
+    import subprocess
+    return subprocess.run(["git", "-C", str(tmp_path), "count-objects", "-v"],
+                          check=True, capture_output=True, text=True).stdout
+
+
+def test_p54_revision_git_authors_reads_small_draft_copied_over_kept_in_place(tmp_path, monkeypatch):
+    """Un petit brouillon d'un autre auteur copié par-dessus une proposition existante, et
+    laissé en place : son auteur compte, et rien n'est écrit dans le dépôt."""
+    found = _p54_copy_over_kept_draft(tmp_path, "brouillon court\n", "fiche courte\n")
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_reads_template_draft_copied_over_kept_in_place(tmp_path, monkeypatch):
+    """Un brouillon qui partage presque tout son gabarit avec la proposition, copié par-dessus
+    et laissé en place : son auteur compte (pas de dépendance au seuil de -B)."""
+    base = "".join("ligne de gabarit %d\n" % n for n in range(20))
+    found = _p54_copy_over_kept_draft(tmp_path, base + "fin du brouillon\n", base + "fin de la fiche\n")
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

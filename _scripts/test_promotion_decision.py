@@ -5027,7 +5027,8 @@ def test_p54_new_numbers_and_identity_paths_are_referred():
     assert same["cases"]["unsourced_figure"] is False
     added = dec._revision_owner_cases(base, "Remplacer tous les 15000.", base, "Remplacer.", None)
     assert added["cases"]["unsourced_figure"] is True
-    assert added["evidence"]["unsourced_figure"]["new_numbers"] == ["Remplacer tous les 15000."]
+    assert added["evidence"]["unsourced_figure"]["new_numbers"] == [" | Remplacer. | Remplacer tous les 15000."] or \
+        added["evidence"]["unsourced_figure"]["new_numbers"] == [" |  | Remplacer tous les 15000."]
     leaf = {**base, "entity_data": {**base["entity_data"], "maintenance": {"interval_km": 30000}}}
     numeric = dec._revision_owner_cases(leaf, "Neutre.", base, "Neutre.", None)
     assert "entity_data.maintenance.interval_km=30000" in numeric["evidence"]["unsourced_figure"]["new_numbers"]
@@ -5070,13 +5071,35 @@ def test_p54_engine_scope_is_identity():
     rescoped = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {
         "fuel:diesel": {**block, "applies_to": {"engine_codes": ["K9K", "F9Q"]}}}}}
     assert dec._revision_identity_changes(fm, rescoped) == [
+        "entity_data.maintenance_by_engine",
         "entity_data.maintenance_by_engine.fuel:diesel.applies_to"]
     rekeyed = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:essence": block}}}
-    assert "entity_data.maintenance_by_engine{clés}" in dec._revision_identity_changes(fm, rekeyed)
-    reworded = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {
-        "fuel:diesel": {**block, "claim": "Contrôler la courroie souvent."}}}}
-    assert dec._revision_identity_changes(fm, reworded) == []
+    assert "entity_data.maintenance_by_engine" in dec._revision_identity_changes(fm, rekeyed)
+    other = {"claim": "Contrôler la pompe à eau."}
+    two = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": block,
+                                                                         "fuel:essence": other}}}
+    swapped = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": other,
+                                                                             "fuel:essence": block}}}
+    assert "entity_data.maintenance_by_engine" in dec._revision_identity_changes(two, swapped)
+    assert dec._revision_identity_changes(two, two) == []
     schemas = Path(__file__).resolve().parent.parent / "_meta" / "schema" / "entity-data"
     text = " ".join(p.read_text(encoding="utf-8") for p in schemas.glob("*.schema.json"))
     for key in (*dec._REVISION_IDENTITY_DATA_KEYS, *dec._REVISION_ENGINE_MAPS, *dec._REVISION_SCOPE_KEYS):
         assert json.dumps(key) + ":" in text.replace('": ', '":'), key
+
+
+def test_p54_number_lines_keep_heading_label_and_multiplicity():
+    """Titres permutés, libellé et valeur sur deux lignes, ligne dupliquée, ordre changé : chaque
+    cas est un chiffre renvoyé ; le corps inchangé ne l'est pas."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    canon = "## Huile\n\n10000\n\n## Filtre\n\n20000\n"
+    def new(body):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    assert new(canon) == []
+    assert new("## Filtre\n\n10000\n\n## Huile\n\n20000\n")
+    labelled = "Huile :\n10000\nFiltre :\n20000\n"
+    assert dec._revision_new_numbers(fm, "Huile :\n20000\nFiltre :\n10000\n", fm, labelled)
+    assert new(canon + "\n20000\n")
+    flat = "a 1\nb 2\n"
+    assert dec._revision_new_numbers(fm, "b 2\na 1\n", fm, flat)

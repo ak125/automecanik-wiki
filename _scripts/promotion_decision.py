@@ -945,22 +945,43 @@ def _revision_paths(value, path: str):
         yield path, str(value)
 
 
-def _revision_number_contexts(fm: dict, body: str) -> set[str]:
+def _revision_number_contexts(fm: dict, body: str) -> list[str]:
+    """Contextes chiffrés, dans l'ordre : chaque ligne du corps portant un nombre, liée à son
+    chemin de titres et à la ligne non vide qui la précède (libellé), puis chaque valeur des
+    données (chemin=valeur)."""
     def norm(text: str) -> str:
         return " ".join(_REVISION_THOUSANDS.sub("", text).split())
     fm = fm if isinstance(fm, dict) else {}
-    contexts = {norm(line) for line in (body or "").splitlines() if _REVISION_DIGIT.search(line)}
+    contexts: list[str] = []
+    headings: list[str] = []
+    previous = ""
+    for raw in (body or "").splitlines():
+        line = norm(raw)
+        if not line:
+            continue
+        level = len(line) - len(line.lstrip("#"))
+        if 0 < level <= 6 and line[level:level + 1] == " ":
+            headings = headings[:level - 1] + [""] * max(0, level - 1 - len(headings)) + [line]
+        if _REVISION_DIGIT.search(line):
+            contexts.append(" > ".join(h for h in headings if h) + " | " + previous + " | " + line)
+        previous = line
     for field in ("title", "entity_data", "diagnostic_relations"):
-        contexts |= {f"{path}={norm(leaf)}" for path, leaf in _revision_paths(fm.get(field), field)
-                     if _REVISION_DIGIT.search(leaf)}
+        contexts += [f"{path}={norm(leaf)}" for path, leaf in _revision_paths(fm.get(field), field)
+                     if _REVISION_DIGIT.search(leaf)]
     return contexts
 
 
 def _revision_new_numbers(fm: dict, body: str, canon_fm, canon_body) -> list[str]:
-    """Lignes du corps et valeurs des données (chemin=valeur) portant un nombre, absentes telles
-    quelles du canon : sans preuve par valeur, chacune compte comme chiffre sans deux sources."""
-    before = set() if canon_fm is None else _revision_number_contexts(canon_fm, canon_body)
-    return sorted(_revision_number_contexts(fm, body) - before)
+    """Contextes chiffrés de la proposition absents du canon, multiplicité comprise ; un même
+    ensemble dans un autre ordre compte aussi. Sans preuve par valeur, chacun compte comme
+    chiffre sans deux sources (fail-closed)."""
+    import collections
+    before = [] if canon_fm is None else _revision_number_contexts(canon_fm, canon_body)
+    after = _revision_number_contexts(fm, body)
+    added = sorted((collections.Counter(after) - collections.Counter(before)).elements())
+    if not added and after != before and collections.Counter(after) == collections.Counter(before):
+        added = ["(ordre des contextes chiffrés changé)"]
+    return added
 
 
 def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:
@@ -969,11 +990,9 @@ def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:
     pdata = fm.get("entity_data") if isinstance(fm.get("entity_data"), dict) else {}
     changed += [f"entity_data.{k}" for k in _REVISION_IDENTITY_DATA_KEYS
                 if cdata.get(k) != pdata.get(k)]
-    for k in _REVISION_ENGINE_MAPS:
-        ckeys = sorted(cdata[k]) if isinstance(cdata.get(k), dict) else cdata.get(k)
-        pkeys = sorted(pdata[k]) if isinstance(pdata.get(k), dict) else pdata.get(k)
-        if ckeys != pkeys:
-            changed.append(f"entity_data.{k}{{clés}}")
+    # Blocs par moteur comparés entiers : une clé, un bloc déplacé ou modifié change ce qui est dit
+    # de chaque motorisation (fail-closed ; renvoi à l'owner, pas un refus).
+    changed += [f"entity_data.{k}" for k in _REVISION_ENGINE_MAPS if cdata.get(k) != pdata.get(k)]
 
     def scopes(data):
         found: dict = {}

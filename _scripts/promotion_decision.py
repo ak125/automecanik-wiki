@@ -1181,25 +1181,31 @@ def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: byte
     current = _revision_git(wiki_root, "hash-object", "--stdin", data=candidate_bytes)
     if committed != current:
         return {"error": "proposition différente de sa version commitée : auteur réel inconnu"}
-    # --follow : une proposition renommée garde les auteurs de son chemin d'origine.
-    raw = _revision_git(wiki_root, "log", "--follow", "--format=%H%x00%an%x00%B%x1e", "HEAD",
-                        "--", rel)
+    # Chemins de la proposition dans tout son historique (renommages compris) : une fusion
+    # antérieure à un renommage est lue sur l'ancien chemin.
+    paths = {rel, *(p.strip("\n") for p in _revision_git(
+        wiki_root, "log", "--follow", "--name-only", "-z", "--format=", "HEAD", "--", rel
+    ).split("\x00") if p.strip("\n"))}
+    # SHA seuls, jamais un texte libre découpé : un message de commit ne peut ni injecter un
+    # enregistrement ni masquer un commit réel derrière un faux SHA.
+    listed = _revision_git(wiki_root, "log", "--follow", "--format=%H", "HEAD", "--", rel).split()
     # Commits de fusion qui ont changé la proposition (résolution de conflit, fusion modifiée) :
-    # `--follow` ne les montre pas ; lus en plus, par parent (-m), dédoublonnés par SHA.
-    merges = _revision_git(wiki_root, "log", "--full-history", "-m", "--merges",
-                           "--format=%H%x00%an%x00%B%x1e", "HEAD", "--", rel)
-    commits, seen = [], set()
-    for record in (raw + "\x1e" + merges).split("\x1e"):
-        sha = record.strip("\n").split("\x00", 1)[0]
-        if record.strip() and sha not in seen:
-            seen.add(sha)
-            commits.append(record)
-    if not commits:
+    # --follow ne les montre pas ; lus en plus, par parent (-m), sur tous ses chemins.
+    listed += _revision_git(wiki_root, "log", "--full-history", "-m", "--merges", "--format=%H",
+                            "HEAD", "--", *sorted(paths)).split()
+    full = list(dict.fromkeys(listed))
+    if not full:
         return {"error": "aucun commit n'a écrit la proposition"}
+    if any(not re.fullmatch(r"[0-9a-f]{40,64}", sha) for sha in full):
+        return {"error": "historique Git illisible : SHA inattendu"}
     authors: set = set()
     shas: list = []
-    for record in commits:
-        sha, author, message = (record.strip("\n").split("\x00", 2) + ["", ""])[:3]
+    for sha in full:
+        # Le message ne peut pas contenir d'octet nul : auteur et message se séparent sans ambiguïté.
+        author, sep, message = _revision_git(
+            wiki_root, "show", "-s", "--format=%an%x00%B", sha).partition("\x00")
+        if not sep:
+            return {"error": f"commit {sha[:12]} illisible : auteur réel inconnu"}
         shas.append(sha[:12])
         names = [author, *_REVISION_TRAILER.findall(message)]
         idents = {i for i in map(_revision_identity, names) if i}

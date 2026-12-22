@@ -5011,6 +5011,62 @@ def test_p54_revision_git_authors_reads_merge_commits(tmp_path, monkeypatch):
     assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
 
 
+def test_p54_revision_git_authors_resists_message_injection(tmp_path, monkeypatch):
+    """Un message de commit qui contient un séparateur et le SHA d'un commit antérieur ne masque
+    pas ce commit : son auteur réel reste lu."""
+    import subprocess
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    first = subprocess.run(["git", "-C", str(tmp_path), "rev-parse", "HEAD"], check=True,
+                           capture_output=True, text=True).stdout.strip()
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2\n\nCo-Authored-By: Claude Fable 5.2 <noreply@example.invalid>\n"
+                    + "\x1e" + first)
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-opus-5-5" in found["authors"]
+    assert len(found["commits"]) == 2
+    assert dec._revision_same_identity("claude-opus-5-5", set(found["authors"])) is True
+
+
+def test_p54_revision_git_authors_reads_merge_before_rename(tmp_path, monkeypatch):
+    """Une fusion qui a écrit la proposition sous son ancien chemin, renommée ensuite, compte
+    parmi ses auteurs."""
+    import subprocess
+    dec = _load_decision()
+    git = ["git", "-C", str(tmp_path), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-b", "cote"], check=True, capture_output=True)
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-"], check=True, capture_output=True)
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"], check=True,
+                   capture_output=True)
+    old.write_text("v2 écrite dans la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                   encoding="utf-8")
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "-m",
+                          "fusion\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>"],
+                   check=True, capture_output=True)
+    subprocess.run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"], check=True,
+                   capture_output=True)
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+    assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
+
+
 def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):
     """Auteurs réels lus dans Git : auteur de chaque commit qui a écrit la proposition et ses
     lignes Co-Authored-By. Proposition modifiée après son commit, absente de HEAD ou hors dépôt :

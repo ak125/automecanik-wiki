@@ -1,0 +1,1100 @@
+fiche: tambour-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: tambour-0000-le-tambour-de-frein-est-la-ate-tamb
+  section: '## Définition'
+  text_anchor: 'Le tambour de frein est la pièce du frein à tambour à l''intérieur de laquelle travaillent les mâchoires : sa paroi intérieure est sa'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0000-le-tambour-de-frein-est-la-br-tamb
+  section: '## Définition'
+  text_anchor: 'Le tambour de frein est la pièce du frein à tambour à l''intérieur de laquelle travaillent les mâchoires : sa paroi intérieure est sa'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0000-le-tambour-de-frein-est-la-br-mach
+  section: '## Définition'
+  text_anchor: 'Le tambour de frein est la pièce du frein à tambour à l''intérieur de laquelle travaillent les mâchoires : sa paroi intérieure est sa'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0001-quand-le-conducteur-freine-les-machoires-ate-tamb
+  section: '## Définition'
+  text_anchor: Quand le conducteur freine, les mâchoires se rapprochent du tambour et frottent contre cette paroi intérieure
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0001-quand-le-conducteur-freine-les-machoires-ate-mach
+  section: '## Définition'
+  text_anchor: Quand le conducteur freine, les mâchoires se rapprochent du tambour et frottent contre cette paroi intérieure
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0001-quand-le-conducteur-freine-les-machoires-br-tamb
+  section: '## Définition'
+  text_anchor: Quand le conducteur freine, les mâchoires se rapprochent du tambour et frottent contre cette paroi intérieure
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0100-frein-arriere-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour se rencontre à l'arrière du véhicule
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0100-frein-arriere-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour se rencontre à l'arrière du véhicule
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0100-frein-arriere-zf-tbloq
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour se rencontre à l'arrière du véhicule
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0101-stabilite-au-freinage-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: des freins à tambour en bon état comptent pour la stabilité du véhicule au freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0101-stabilite-au-freinage-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: des freins à tambour en bon état comptent pour la stabilité du véhicule au freinage
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0102-frein-de-stationnement-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour sert aussi de frein de stationnement, commandé par le frein à main
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0102-frein-de-stationnement-br-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour sert aussi de frein de stationnement, commandé par le frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0102-frein-de-stationnement-zf-tbloq
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour sert aussi de frein de stationnement, commandé par le frein à main
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0103-pieces-reunies-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour réunit le tambour, les mâchoires et le cylindre de roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0103-pieces-reunies-br-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour réunit le tambour, les mâchoires et le cylindre de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0104-roulement-de-roue-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: certains tambours intègrent le roulement de roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0104-roulement-de-roue-br-tamb
+  section: '## Rôle technique'
+  text_anchor: certains tambours intègrent le roulement de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0105-piece-de-securite-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le tambour compte pour la sécurité du véhicule
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0105-piece-de-securite-br-tamb
+  section: '## Rôle technique'
+  text_anchor: le tambour compte pour la sécurité du véhicule
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0105-piece-de-securite-zf-tamb
+  section: '## Rôle technique'
+  text_anchor: le tambour compte pour la sécurité du véhicule
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0201-etat-de-la-surface-de-travail-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'le tambour se marque et s''use : son état se contrôle, ovalisation et rayures comprises'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0201-etat-de-la-surface-de-travail-br-cyl
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'le tambour se marque et s''use : son état se contrôle, ovalisation et rayures comprises'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0201-etat-de-la-surface-de-travail-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'le tambour se marque et s''use : son état se contrôle, ovalisation et rayures comprises'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0202-course-de-la-pedale-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la course de la pédale dépend du jeu entre les mâchoires et le tambour : un jeu excessif l''allonge'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0202-course-de-la-pedale-br-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la course de la pédale dépend du jeu entre les mâchoires et le tambour : un jeu excessif l''allonge'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0203-blocage-des-roues-arriere-zf-tbloq
+  section: '## Symptômes & diagnostic'
+  text_anchor: le blocage des roues arrière en roulant compte parmi les défaillances dangereuses du frein à tambour
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0203-blocage-des-roues-arriere-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: le blocage des roues arrière en roulant compte parmi les défaillances dangereuses du frein à tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0204-distances-de-freinage-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: ignorer les signes d'alerte d'un frein à tambour risque de dégrader les distances de freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: tambour-0205-poussieres-dans-le-tambour-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'accumulation de poussières à l'intérieur du tambour peut provoquer des blocages de roue imprévisibles, particulièrement dangereux sur
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: tambour-0206-en-cas-de-doute-br-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du frein à tambour reviennent à un professionnel qualifié
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0206-en-cas-de-doute-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: le contrôle et la réparation du frein à tambour reviennent à un professionnel qualifié
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0300-reference-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après la marque, le modèle et les données du véhicule
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0300-reference-zf-tbloq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après la marque, le modèle et les données du véhicule
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0300-reference-br-mach
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la référence se choisit d'après la marque, le modèle et les données du véhicule
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0301-par-essieu-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les tambours se remplacent sur les deux roues d'un même essieu
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0301-par-essieu-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les tambours se remplacent sur les deux roues d'un même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0302-avec-ou-sans-roulement-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon le véhicule, le tambour se monte avec un roulement de roue intégré ou sur un moyeu séparé
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0302-avec-ou-sans-roulement-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon le véhicule, le tambour se monte avec un roulement de roue intégré ou sur un moyeu séparé
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0303-avec-les-machoires-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: quand les tambours sont à remplacer, les mâchoires le sont de préférence aussi
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0303-avec-les-machoires-zf-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: quand les tambours sont à remplacer, les mâchoires le sont de préférence aussi
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0304-kit-premonte-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires et leurs accessoires existent en kit prémonté, qui se monte avec les tambours
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0304-kit-premonte-ate-kit
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires et leurs accessoires existent en kit prémonté, qui se monte avec les tambours
+  source_slug: ate_topkits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0304-kit-premonte-zf-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les mâchoires et leurs accessoires existent en kit prémonté, qui se monte avec les tambours
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0305-tambour-marque-ou-use-br-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: un tambour marqué ou usé se remplace
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0305-tambour-marque-ou-use-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: un tambour marqué ou usé se remplace
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0306-protection-anticorrosion-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: un tambour neuf peut porter une protection contre la corrosion
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0306-protection-anticorrosion-br-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: un tambour neuf peut porter une protection contre la corrosion
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0400-consignes-a-suivre-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0400-consignes-a-suivre-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0400-consignes-a-suivre-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule et la notice de la pièce se suivent pendant toute l'intervention
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0401-personnel-qualifie-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le remplacement des tambours revient à un atelier ou à un personnel qualifié
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0401-personnel-qualifie-ate-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le remplacement des tambours revient à un atelier ou à un personnel qualifié
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0402-tambour-difficile-a-deposer-zf-tbloq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un tambour qui ne vient pas se libère en ramenant le dispositif de rattrapage du jeu en position initiale ; la marche à suivre dépend du
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0402-tambour-difficile-a-deposer-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un tambour qui ne vient pas se libère en ramenant le dispositif de rattrapage du jeu en position initiale ; la marche à suivre dépend du
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0403-cylindres-de-roue-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les cylindres de roue se contrôlent lors de l'intervention sur le frein à tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0403-cylindres-de-roue-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les cylindres de roue se contrôlent lors de l'intervention sur le frein à tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0404-couples-de-serrage-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les serrages suivent les couples prescrits
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0404-couples-de-serrage-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les serrages suivent les couples prescrits
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0404-couples-de-serrage-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les serrages suivent les couples prescrits
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0405-purge-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge si le circuit hydraulique a été ouvert
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0405-purge-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge si le circuit hydraulique a été ouvert
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0405-purge-ate-etr
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge si le circuit hydraulique a été ouvert
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0405-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage se purge si le circuit hydraulique a été ouvert
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0406-reglage-du-frein-a-main-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le jeu des mâchoires et le frein à main se règlent selon les prescriptions
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0406-reglage-du-frein-a-main-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le jeu des mâchoires et le frein à main se règlent selon les prescriptions
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0406-reglage-du-frein-a-main-zf-tbloq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remontage, le jeu des mâchoires et le frein à main se règlent selon les prescriptions
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0407-rodage-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des tambours neufs passent par un rodage
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0407-rodage-ate-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des tambours neufs passent par un rodage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0408-essai-final-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0408-essai-final-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0408-essai-final-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le freinage se vérifie par un essai avant de rendre le véhicule à la circulation
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0409-pourquoi-les-deux-cotes-ate-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: remplacer par paire les composants d'un même essieu évite un déséquilibre de trajectoire, en particulier lors d'un freinage d'urgence
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: tambour-0410-ne-pas-forcer-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: aucune force ne s'applique pour déposer le tambour, afin de ne pas endommager les moyeux, les roulements de roue, les capteurs et les
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0411-composants-avant-reutilisation-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les cylindres de roue, les mâchoires, les ressorts, les leviers et les supports se contrôlent avant leur réutilisation ; à défaut, ces
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0412-outils-prevus-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les outils spéciaux prévus s'emploient pour la dépose
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0413-frein-a-main-relache-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le frein à main est complètement relâché avant la dépose du tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0414-roulements-et-bagues-dentees-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les roulements de roue et les bagues dentées ne se réutilisent que s'ils ne présentent ni dommage ni défaut ; les éléments d'étanchéité des
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0415-bride-du-moyeu-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la surface de la bride du moyeu est propre, sans rouille ni bavure, et ne se prépare pas à la ponceuse d'angle
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0416-traitement-anticorrosion-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sauf indication contraire, le traitement anticorrosion d'un tambour neuf ne s'élimine que sur la surface de la bride et sur la surface de
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0417-serrage-en-croix-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le serrage se fait uniformément, en croix, au couple prescrit
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0418-parties-en-caoutchouc-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les parties en caoutchouc se contrôlent et se remplacent si elles sont endommagées
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0419-mise-en-course-de-la-pedale-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: tambour remonté, la pédale s'actionne à plusieurs reprises pour rapprocher les mâchoires du tambour, jusqu'à ce que sa course soit correcte
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0420-niveau-du-liquide-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein se contrôle dans le réservoir après l'intervention, avec un appoint si nécessaire
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0421-essai-sur-route-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: pendant l'essai sur route, les freinages brusques s'évitent ; l'essai sert à vérifier l'absence de bruits et de vibrations venant des freins
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0422-conduite-du-rodage-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le rodage se fait par des freinages doux et courts, sans faire intervenir l'antiblocage ; un mauvais rodage risque de compromettre
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0423-pas-de-modification-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'la pièce ne se modifie pas et ne sert à aucun autre usage que le sien : son fonctionnement et sa sécurité en seraient altérés'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0424-chocs-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pièce et ses composants ne se frappent pas violemment ; un composant endommagé se remplace
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0425-gants-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des gants se portent pour démonter et remonter les composants aux arêtes coupantes
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0426-contact-avec-la-peau-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le contact direct de la peau avec le matériau de friction des mâchoires s''évite : il peut provoquer des abrasions'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0427-poussieres-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des moyens appropriés s'emploient pour ne pas inhaler les poussières soulevées par le nettoyage des pièces
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0428-composants-electriques-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les composants électriques démontés se protègent de l'humidité, des charges électrostatiques et des chocs
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0429-contacts-electriques-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'les contacts électriques se rebranchent correctement et l''allumage des témoins se vérifie : un témoin défaillant peut aller avec une'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0430-pieces-remplacees-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les pièces remplacées s'éliminent selon les dispositions prévues par la loi
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0431-graisse-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la graisse ne s'applique ni sur le matériau de freinage ni sur la surface intérieure de travail du tambour, sous peine de compromettre le
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0432-pedale-de-frein-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pédale de frein ne s'actionne pas une fois le tambour déposé
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0433-air-comprime-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'air comprimé ne s'emploie pas pour le nettoyage du plateau et du tambour
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0434-vehicule-stabilise-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le véhicule est stabilisé sur chandelles avant la dépose des roues puis du tambour
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0500-controle-regulier-ate-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des freins à tambour se surveille et se vérifie
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0500-controle-regulier-zf-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des freins à tambour se surveille et se vérifie
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0501-cylindre-de-roue-qui-fuit-ate-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'une fuite au cylindre de roue est une défaillance critique : le liquide de frein contamine les garnitures et le freinage de la roue se'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: tambour-0502-longue-immobilisation-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: 'frein à main serré pendant une longue immobilisation, les mâchoires restent au contact des tambours : la corrosion peut les y coller et'
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0503-vehicule-deplace-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: pendant une longue immobilisation, déplacer régulièrement le véhicule sur une courte distance, en avant puis en arrière, en freinant
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0504-premiere-utilisation-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: à la première utilisation après une longue immobilisation, les freins se testent en freinant doucement
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0505-roues-bloquees-br-adh
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: si des bruits persistent ou si les roues restent bloquées après une longue immobilisation, il faut s'adresser à un professionnel
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-0600-a-quoi-sert-le-tambour-de-frein-ate-tamb
+  section: '## FAQ'
+  text_anchor: il offre aux mâchoires la surface contre laquelle elles frottent pour freiner la roue ; le frein à tambour sert aussi de frein de
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0600-a-quoi-sert-le-tambour-de-frein-br-tamb
+  section: '## FAQ'
+  text_anchor: il offre aux mâchoires la surface contre laquelle elles frottent pour freiner la roue ; le frein à tambour sert aussi de frein de
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0600-a-quoi-sert-le-tambour-de-frein-br-mach
+  section: '## FAQ'
+  text_anchor: il offre aux mâchoires la surface contre laquelle elles frottent pour freiner la roue ; le frein à tambour sert aussi de frein de
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0600-a-quoi-sert-le-tambour-de-frein-zf-tbloq
+  section: '## FAQ'
+  text_anchor: il offre aux mâchoires la surface contre laquelle elles frottent pour freiner la roue ; le frein à tambour sert aussi de frein de
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0601-quand-changer-un-tambour-de-frein-ate-mach
+  section: '## FAQ'
+  text_anchor: 'son état se contrôle : marqué ou usé, il se remplace'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0601-quand-changer-un-tambour-de-frein-br-cyl
+  section: '## FAQ'
+  text_anchor: 'son état se contrôle : marqué ou usé, il se remplace'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0601-quand-changer-un-tambour-de-frein-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'son état se contrôle : marqué ou usé, il se remplace'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0602-comment-savoir-si-un-tambour-de-frein-est-use-ate-mach
+  section: '## FAQ'
+  text_anchor: 'par un contrôle de sa surface de travail, tambour déposé : ovalisation, rayures, usure ; un symptôme seul ne le désigne pas'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0602-comment-savoir-si-un-tambour-de-frein-est-use-br-cyl
+  section: '## FAQ'
+  text_anchor: 'par un contrôle de sa surface de travail, tambour déposé : ovalisation, rayures, usure ; un symptôme seul ne le désigne pas'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0602-comment-savoir-si-un-tambour-de-frein-est-use-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'par un contrôle de sa surface de travail, tambour déposé : ovalisation, rayures, usure ; un symptôme seul ne le désigne pas'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0603-comment-changer-un-tambour-de-frein-br-tamb
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié,
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0603-comment-changer-un-tambour-de-frein-he-dis
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié,
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0603-comment-changer-un-tambour-de-frein-ate-tamb
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié,
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0603-comment-changer-un-tambour-de-frein-zf-tbloq
+  section: '## FAQ'
+  text_anchor: le remplacement suit les consignes du constructeur et la notice de la pièce ; il se fait pour tout l'essieu, par un personnel qualifié,
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0604-faut-il-changer-les-deux-tambours-en-meme-temps-br-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : les tambours se remplacent pour tout l''essieu'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0604-faut-il-changer-les-deux-tambours-en-meme-temps-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : les tambours se remplacent pour tout l''essieu'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0605-faut-il-changer-les-machoires-avec-les-tambours-br-tamb
+  section: '## FAQ'
+  text_anchor: c'est recommandé quand les tambours sont à remplacer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0605-faut-il-changer-les-machoires-avec-les-tambours-zf-tamb
+  section: '## FAQ'
+  text_anchor: c'est recommandé quand les tambours sont à remplacer
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0606-faut-il-changer-le-tambour-quand-on-change-les-machoires-ate-mach
+  section: '## FAQ'
+  text_anchor: 'pas systématiquement : son état se contrôle à cette occasion ; marqué ou usé, il se remplace'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0606-faut-il-changer-le-tambour-quand-on-change-les-machoires-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'pas systématiquement : son état se contrôle à cette occasion ; marqué ou usé, il se remplace'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0606-faut-il-changer-le-tambour-quand-on-change-les-machoires-br-cyl
+  section: '## FAQ'
+  text_anchor: 'pas systématiquement : son état se contrôle à cette occasion ; marqué ou usé, il se remplace'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0607-faut-il-purger-le-circuit-apres-le-remplacement-du-tambour-br-tamb
+  section: '## FAQ'
+  text_anchor: seulement si le circuit hydraulique a été ouvert
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0607-faut-il-purger-le-circuit-apres-le-remplacement-du-tambour-ate-etr
+  section: '## FAQ'
+  text_anchor: seulement si le circuit hydraulique a été ouvert
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0607-faut-il-purger-le-circuit-apres-le-remplacement-du-tambour-ate-flex
+  section: '## FAQ'
+  text_anchor: seulement si le circuit hydraulique a été ouvert
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0608-faut-il-un-rodage-apres-le-remplacement-des-tambours-br-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : des tambours neufs passent par un rodage'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0608-faut-il-un-rodage-apres-le-remplacement-des-tambours-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : des tambours neufs passent par un rodage'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0609-que-faire-si-le-tambour-ne-se-depose-pas-zf-tbloq
+  section: '## FAQ'
+  text_anchor: 'ne pas forcer : le dispositif de rattrapage du jeu se ramène en position initiale, selon une marche à suivre propre au dispositif monté'
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0609-que-faire-si-le-tambour-ne-se-depose-pas-br-machkit
+  section: '## FAQ'
+  text_anchor: 'ne pas forcer : le dispositif de rattrapage du jeu se ramène en position initiale, selon une marche à suivre propre au dispositif monté'
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0609-que-faire-si-le-tambour-ne-se-depose-pas-br-tamb
+  section: '## FAQ'
+  text_anchor: 'ne pas forcer : le dispositif de rattrapage du jeu se ramène en position initiale, selon une marche à suivre propre au dispositif monté'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0610-peut-on-remplacer-un-tambour-de-frein-soi-meme-br-tamb
+  section: '## FAQ'
+  text_anchor: 'l''intervention revient à un atelier ou à un personnel qualifié : le tambour compte pour la sécurité du véhicule'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0610-peut-on-remplacer-un-tambour-de-frein-soi-meme-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'l''intervention revient à un atelier ou à un personnel qualifié : le tambour compte pour la sécurité du véhicule'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: tambour-0611-que-faire-apres-une-longue-immobilisation-du-vehicule-br-adh
+  section: '## FAQ'
+  text_anchor: à la première utilisation, il faut tester les freins en freinant doucement, et s'adresser à un professionnel si des bruits persistent ou si
+  source_slug: brembo_blocage_adherence_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured

@@ -380,7 +380,7 @@ Suivre la notice du véhicule. Les notices Renault de l'Arkana et de la Megane S
 - La précaution de ZF sur la vidange des boîtes hybrides.
 - Les trois consignes des notices Renault (deux messages d'alerte, ajout d'huile).
 
-**Relation de diagnostic.** Aucune relation structurée n'est déclarée : le référentiel des symptômes n'a pas d'entrée pour des à-coups ou des passages de rapports dégradés sur une boîte automatique. Le manque est signalé au département 11.
+**Relation de diagnostic.** Aucune relation structurée n'est déclarée : la liste canonique des symptômes (`exports/diag-canon-slugs.json`) n'a pas d'entrée propre à la boîte automatique. Deux entrées voisines existent, `craquement_passage_vitesse` et `difficulte_passage_vitesses` ; cette fiche ne s'y rattache pas, parce qu'aucune page archivée ne parle de craquement et que la seconde entrée est rangée sous l'embrayage. Le choix (rattacher, créer une entrée, ou laisser sans relation) est remis au département 11.
 
 **Questions des internautes sans réponse sourcée.**
 

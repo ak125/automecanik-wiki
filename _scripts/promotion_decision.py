@@ -657,7 +657,8 @@ def capture_input_manifest(candidate_path, wiki_root, raw_root, baseline_path) -
         except Exception:  # noqa: BLE001 — absence de confiance capturée telle quelle
             trust_sha = None
         entries.append({"role": "owner_approval_trust",
-                        "path": "HEAD:_meta/source-activation-trust.json", "sha256": trust_sha})
+                        "path": f"{CANON_REVISION_TRUST_BASE}:_meta/source-activation-trust.json",
+                        "sha256": trust_sha})
 
     entries.sort(key=lambda e: (e["role"], e["path"]))
     return {
@@ -804,6 +805,8 @@ CANON_REVISION_OWNER_REFERRAL = "REVISION_OWNER_REFERRAL"
 CANON_REVISION_APPROVALS_DIR = Path("_audit") / "canon-revision-approvals"
 CANON_REVISION_APPROVAL_KIND = "canon-revision-owner-approval"
 CANON_REVISION_APPROVAL_NAMESPACE = "canon-revision@automecanik.com"
+# Base protégée où se lisent les clés de confiance de l'owner (fusion sur main par l'owner).
+CANON_REVISION_TRUST_BASE = "origin/main"
 # Base de régression d'une révision : le canon remplacé. NEW (base absente) ne passe pas.
 _REVISION_REGRESSION_PASS_VERDICTS = {"NEUTRAL", "IMPROVED"}
 _SHA256_HEX_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -882,14 +885,23 @@ _REVISION_FIGURE = re.compile(
     r"|km|%|mois|ans?|litres?|l|heures?|h|min|kg|g|V|A)(?!\w)", re.IGNORECASE)
 # Cas « changement d'identité (gamme ou véhicule) ».
 _REVISION_IDENTITY_KEYS = ("id", "slug", "entity_type")
-_REVISION_IDENTITY_DATA_KEYS = ("pg_id", "family", "make", "model", "type_id", "type_ids",
-                                "engine_code", "generation")
+# Chemins d'identité des schémas `_meta/schema/entity-data/` : gamme (`pg_id`, `family`,
+# `dimensions` entier, dont `compatibility_factors` et `motorisation_profiles`), véhicule
+# (`make`, `model`, `type_id`, `generation`, `motorizations`, `years`), constructeur (`name`,
+# `brand_aliases`, `models`), diagnostic (`system`).
+_REVISION_IDENTITY_DATA_KEYS = ("pg_id", "family", "dimensions", "make", "model", "type_id",
+                                "type_ids", "engine_code", "generation", "motorizations", "years",
+                                "name", "brand_aliases", "models", "system")
+# Tout nombre, avec ou sans unité : un nombre absent du canon compte comme chiffre sans preuve.
+_REVISION_NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 _APPROVAL_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
 def _revision_leaves(value):
     if isinstance(value, str):
         yield value
+    elif isinstance(value, (int, float)) and not isinstance(value, bool):
+        yield str(value)
     elif isinstance(value, dict):
         for item in value.values():
             yield from _revision_leaves(item)
@@ -913,6 +925,15 @@ def _revision_safety_markers(fm: dict, body: str) -> list[str]:
 def _revision_figures(fm: dict, body: str) -> list[str]:
     return sorted({m.group(0).strip() for text in _revision_texts(fm, body)
                    for m in _REVISION_FIGURE.finditer(text)})
+
+
+def _revision_new_numbers(fm: dict, body: str, canon_fm, canon_body) -> list[str]:
+    """Nombres de la proposition absents du canon (texte et valeurs numériques des données) :
+    sans preuve par valeur, un nombre ajouté ou changé compte comme chiffre sans deux sources."""
+    def numbers(f, b):
+        return {m.group(0) for text in _revision_texts(f, b) for m in _REVISION_NUMBER.finditer(text)}
+    before = set() if canon_fm is None else numbers(canon_fm, canon_body)
+    return sorted(numbers(fm, body) - before)
 
 
 def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:
@@ -942,10 +963,19 @@ def _approval_slug(slug) -> str:
 
 
 def _approval_trust_text(wiki_root: Path) -> str:
-    """Clés de confiance de l'owner lues dans le commit HEAD du WIKI, jamais dans l'arbre de
-    travail : un reçu ne peut pas apporter la clé qui le valide. Même fichier que l'activation."""
+    """Clés de confiance de l'owner lues dans la base protégée du WIKI
+    (`CANON_REVISION_TRUST_BASE`), jamais dans l'arbre de travail ni dans la branche évaluée :
+    un reçu ne peut pas apporter la clé qui le valide. Même fichier que l'activation, qui lit
+    aussi la confiance dans sa base. Base introuvable, ou confiance de HEAD différente de celle
+    de la base : erreur, aucun reçu ne vaut (fail-closed)."""
     receipt = _load_module("_activation_receipt_trust", "activation_receipt.py")
-    return receipt.git_blob(Path(wiki_root), "HEAD", receipt.TRUST)
+    root = Path(wiki_root)
+    base = receipt.git_blob(root, CANON_REVISION_TRUST_BASE, receipt.TRUST)
+    if base is None:
+        raise ValueError(f"confiance absente de {CANON_REVISION_TRUST_BASE}")
+    if receipt.git_blob(root, "HEAD", receipt.TRUST) != base:
+        raise ValueError(f"confiance de HEAD différente de {CANON_REVISION_TRUST_BASE}")
+    return base
 
 
 def _owner_approvals(wiki_root: Path, slug: str, expected: dict) -> dict:
@@ -2764,8 +2794,10 @@ def _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error) -> dict:
         evidence["safety"] = {"error": f"{type(exc).__name__}: {exc}"}
     try:
         figures = _revision_figures(fm, body)
-        cases["unsourced_figure"] = bool(figures)
-        evidence["unsourced_figure"] = {"figures": figures}
+        new_numbers = _revision_new_numbers(fm, body, canon_fm, canon_body)
+        cases["unsourced_figure"] = bool(figures or new_numbers)
+        evidence["unsourced_figure"] = {"figures": figures, "new_numbers": new_numbers[:50],
+                                        "new_numbers_count": len(new_numbers)}
     except Exception as exc:
         cases["unsourced_figure"] = True
         evidence["unsourced_figure"] = {"error": f"{type(exc).__name__}: {exc}"}

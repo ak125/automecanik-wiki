@@ -4982,17 +4982,54 @@ def test_p54_invalid_owner_approval_keeps_the_referral(tmp_path, monkeypatch, va
     assert dec._admitted_revision(decision) is None
 
 
-def test_p54_owner_trust_is_read_at_head_not_in_the_worktree(tmp_path):
-    """Les clés de confiance viennent du commit HEAD : une clé ajoutée dans l'arbre de travail
-    ne vaut pas tant qu'elle n'est pas commitée (fusion par l'owner)."""
+def test_p54_owner_trust_is_read_in_the_protected_base(tmp_path):
+    """Les clés de confiance viennent de la base protégée (origin/main) : une clé ajoutée dans
+    l'arbre de travail ne vaut pas ; une clé commitée sur la branche évaluée mais absente de la
+    base, ou une base introuvable, fait échouer la lecture (aucun reçu ne vaut)."""
     import json
     import subprocess
     dec = _load_decision()
     trust = tmp_path / "_meta" / "source-activation-trust.json"
     trust.parent.mkdir(parents=True)
-    trust.write_text(json.dumps({"principal": "source-activation", "keys": ["ssh-ed25519 AAAA head"]}))
-    for args in (["init", "-q"], ["add", "."],
-                 ["-c", "user.email=t@t", "-c", "user.name=t", "commit", "-qm", "trust"]):
-        subprocess.run(["git", "-C", str(tmp_path), *args], check=True)
-    trust.write_text(json.dumps({"principal": "source-activation", "keys": ["ssh-ed25519 AAAA worktree"]}))
-    assert json.loads(dec._approval_trust_text(tmp_path))["keys"] == ["ssh-ed25519 AAAA head"]
+
+    def git(*args):
+        subprocess.run(["git", "-C", str(tmp_path), "-c", "user.email=t@t", "-c", "user.name=t",
+                        *args], check=True, capture_output=True)
+
+    def write_trust(key):
+        trust.write_text(json.dumps({"principal": "source-activation", "keys": [key]}))
+
+    write_trust("ssh-ed25519 AAAA base")
+    git("init", "-q"); git("add", "."); git("commit", "-qm", "trust")
+    with pytest.raises(ValueError):
+        dec._approval_trust_text(tmp_path)
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
+    write_trust("ssh-ed25519 AAAA worktree")
+    assert json.loads(dec._approval_trust_text(tmp_path))["keys"] == ["ssh-ed25519 AAAA base"]
+    git("commit", "-qam", "clé ajoutée sur la branche")
+    with pytest.raises(ValueError, match="HEAD"):
+        dec._approval_trust_text(tmp_path)
+
+
+def test_p54_new_numbers_and_identity_paths_are_referred():
+    """Un nombre sans unité ou une valeur numérique des données, absents du canon, comptent comme
+    chiffre ; un nombre déjà au canon ne compte pas. Un changement de `entity_data.dimensions`
+    (facteurs de compatibilité) ou de `motorizations` est un changement d'identité."""
+    dec = _load_decision()
+    base = {"id": "gamme:filtre-a-huile", "slug": "filtre-a-huile", "entity_type": "gamme",
+            "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [1]}}}}
+    same = dec._revision_owner_cases(base, "Voir la référence 7.", base, "Voir la référence 7.", None)
+    assert same["cases"]["unsourced_figure"] is False
+    added = dec._revision_owner_cases(base, "Remplacer tous les 15000.", base, "Remplacer.", None)
+    assert added["cases"]["unsourced_figure"] is True
+    assert added["evidence"]["unsourced_figure"]["new_numbers"] == ["15000"]
+    leaf = {**base, "entity_data": {**base["entity_data"], "maintenance": {"interval_km": 30000}}}
+    numeric = dec._revision_owner_cases(leaf, "Neutre.", base, "Neutre.", None)
+    assert "30000" in numeric["evidence"]["unsourced_figure"]["new_numbers"]
+    moved = {**base, "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [2]}}}}
+    assert dec._revision_identity_changes(base, moved) == ["entity_data.dimensions"]
+    vehicle = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
+               "entity_data": {"make": "M", "motorizations": ["a"]}}
+    assert dec._revision_identity_changes(
+        vehicle, {**vehicle, "entity_data": {"make": "M", "motorizations": ["b"]}}) == [
+        "entity_data.motorizations"]

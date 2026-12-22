@@ -4336,20 +4336,30 @@ def test_relation_review_verdicts_cover_d1_relations_only():
     assert dec._relation_review_verdicts(decision) == {0: True, 2: False, 3: False}
 
 
-# --- ADR-117 : révision en place du canon écrit par le promoteur -----------------------------
+# --- P54 : révision en place d'un canon promu (mécanisme d'origine : ADR-117) ----------------
 _REVISION_CANON = "wiki/gamme/filtre-a-huile.md"
 
 
+# Relecteurs de sens de la clé courante (P54 (b)) : un modèle distinct de l'auteur déclaré.
+REVISION_REVIEWERS_OK = {"key": SEMANTIC_REVIEW_PASS["key"], "models": ["claude-reviewer-test"],
+                         "errors": []}
+REVISION_AUTHOR = {"ingested_by": "skill:wiki-proposal-writer"}
+
+
 def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body=None,
-                        review=False, **proposal):
+                        review=False, semantic=None, reviewers=None, **proposal):
     """Canon écrit par l'exécuteur à partir de la fiche de `_proof_candidate` (de
     `_review_candidate` si `review` : sa relation relue par la règle d'ADR-116, verrou refermé
     ensuite), puis la proposition qui déclare le réviser (ADR-117 D2) : le frontmatter proposé
     d'origine, l'`exportable` du canon et `revision_of` sur l'empreinte du canon. `canon` modifie
     le frontmatter du canon avant la déclaration ; `declare` remplace des clés de `revision_of` ;
     `body` remplace le corps proposé ; `proposal` remplace des clés de la proposition (None la
-    retire). Rend le module, la proposition, la racine RAW et le canon."""
+    retire). P54 (b) : la proposition déclare son auteur (`provenance`, sauf si `proposal` la
+    remplace), la relecture de sens rend `semantic` (PASS par défaut) et ses relecteurs sont
+    `reviewers` (un modèle distinct de l'auteur par défaut). Rend le module, la proposition, la
+    racine RAW et le canon."""
     import hashlib
+    proposal.setdefault("provenance", REVISION_AUTHOR)
     if review:
         dec, cand, raw, _relation = _review_candidate(tmp_path, monkeypatch)
         monkeypatch.setattr(dec, "RELATION_REVIEW_ADR", "ADR-116")
@@ -4375,6 +4385,10 @@ def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body
         else:
             fm[key] = value
     cand.write_text(dec._render_fiche(fm, pbody if body is None else body), encoding="utf-8")
+    review_state = dict(SEMANTIC_REVIEW_PASS if semantic is None else semantic)
+    monkeypatch.setattr(dec, "_semantic_review_local", lambda *a, **kw: dict(review_state))
+    reviewer_state = dict(REVISION_REVIEWERS_OK if reviewers is None else reviewers)
+    monkeypatch.setattr(dec, "_semantic_reviewers", lambda *a, **kw: dict(reviewer_state))
     return dec, cand, raw, path
 
 
@@ -4392,22 +4406,32 @@ def _canon_relation(**evidence):
     return lambda fm: fm.update(diagnostic_relations=[relation])
 
 
-def test_canon_revision_lock_is_an_empty_code_constant(monkeypatch):
-    """ADR-117 D5 : report-only tant que la constante est vide ; ni variable d'environnement ni
-    option ne la renseigne. Les conditions sont celles de D1 à D3, dans l'ordre de l'ADR, chacune
-    avec son code de refus sauf `fiche_eligible`, dont la décision porte déjà les motifs."""
+def test_canon_revision_lock_names_the_rule_p54(monkeypatch):
+    """Le verrou nomme la règle en vigueur, P54 ; ni variable d'environnement ni option ne le
+    change. Conditions de (a) et (b), chacune avec son code de refus sauf `fiche_eligible` ; les
+    quatre cas de (c) ; un espace de noms de signature distinct de l'activation des sources."""
+    monkeypatch.setenv("CANON_REVISION_RULE", "")
     monkeypatch.setenv("CANON_REVISION_ADR", "ADR-117")
     dec = _load_decision()
-    assert dec.CANON_REVISION_ADR is None
+    assert dec.CANON_REVISION_RULE == "P54"
+    assert not hasattr(dec, "CANON_REVISION_ADR")
     assert dec.CANON_REVISION_CONDITIONS == (
         "promoter_canon", "not_safety", "no_human_authority", "target_approved", "base_current",
-        "fiche_eligible", "regression_pass", "exportable_unchanged", "safety_rules_unchanged")
+        "fiche_eligible", "regression_pass", "exportable_unchanged", "safety_rules_unchanged",
+        "independent_review", "not_self_review")
     assert dec.CANON_REVISION_REFUSALS == {
         "promoter_canon": "REVISION_NOT_PROMOTER_CANON", "not_safety": "REVISION_SAFETY",
         "no_human_authority": "REVISION_HUMAN_AUTHORITY_PRESENT",
         "target_approved": "REVISION_TARGET_MISSING", "base_current": "REVISION_BASE_STALE",
         "regression_pass": "REVISION_REGRESSION", "exportable_unchanged": "REVISION_EXPORTABLE_CHANGED",
-        "safety_rules_unchanged": "REVISION_SAFETY_RULES_CHANGED"}
+        "safety_rules_unchanged": "REVISION_SAFETY_RULES_CHANGED",
+        "independent_review": "REVISION_INDEPENDENT_REVIEW_MISSING",
+        "not_self_review": "REVISION_SELF_REVIEW"}
+    assert dec.CANON_REVISION_OWNER_CASES == (
+        "disagreement", "safety", "unsourced_figure", "identity_change")
+    assert dec.CANON_REVISION_OWNER_REFERRAL == "REVISION_OWNER_REFERRAL"
+    receipt = dec._load_module("_activation_receipt_ns", "activation_receipt.py")
+    assert dec.CANON_REVISION_APPROVAL_NAMESPACE != receipt.NAMESPACE
 
 
 def test_canon_revision_without_declaration_changes_nothing(tmp_path, monkeypatch):
@@ -4415,7 +4439,6 @@ def test_canon_revision_without_declaration_changes_nothing(tmp_path, monkeypatc
     le canon est approved reste refusée par l'anti-écrasement, même verrou levé."""
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch, revision_of=None)
     before = canon.read_bytes()
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert "canon_revision" not in decision
     assert decision["eligible"] is True, decision
@@ -4430,13 +4453,15 @@ def test_canon_revision_report_only_traces_would_revise_and_blocks(tmp_path, mon
     `CANON_REVISION_NOT_RATIFIED`."""
     import hashlib
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", None)
     sha = hashlib.sha256(canon.read_bytes()).hexdigest()
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert decision["promotion_status"] == "BLOCKED" and decision["eligible"] is False
     assert _codes_of(decision) == ["CANON_REVISION_NOT_RATIFIED"]
     trace = decision["canon_revision"]
     assert trace["evaluated"] is True
-    assert trace["policy"] == {"canon_revision_adr": None, "status": "not_ratified"}
+    assert trace["policy"] == {"canon_revision_rule": None, "status": "not_ratified"}
+    assert trace["owner_referral"]["cases"] == [] and trace["owner_referral"]["would_refer"] is False
     assert trace["conditions"] == dict.fromkeys(dec.CANON_REVISION_CONDITIONS, True), trace
     assert trace["blocking_conditions"] == [] and trace["refusal_codes"] == []
     assert trace["would_revise"] is True
@@ -4455,6 +4480,7 @@ def test_canon_revision_empty_lock_writes_nothing(tmp_path, monkeypatch):
     l'anti-écrasement. Le canon garde ses octets, la proposition reste."""
     import copy
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", None)
     before = canon.read_bytes()
     decision = _review_decision(dec, cand, tmp_path, raw)
     with pytest.raises(dec.PromotionInputError, match="APPLY_NOT_ELIGIBLE"):
@@ -4506,8 +4532,8 @@ def test_canon_revision_refusal_codes(tmp_path, monkeypatch, code, condition, op
     rapportée bloquante avec son code, `would_revise` est faux, et la décision reste BLOCKED,
     verrou vide comme verrou levé."""
     dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch, **options)
-    for lock in (None, "ADR-117"):
-        monkeypatch.setattr(dec, "CANON_REVISION_ADR", lock)
+    for lock in (None, "P54"):
+        monkeypatch.setattr(dec, "CANON_REVISION_RULE", lock)
         decision = _review_decision(dec, cand, tmp_path, raw)
         trace = decision["canon_revision"]
         assert trace["conditions"][condition] is False, trace
@@ -4578,7 +4604,7 @@ def test_canon_revision_evaluation_error_fails_closed(tmp_path, monkeypatch):
     déclarée non évaluable n'est jamais admise et rien n'est écrit, même verrou levé."""
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
     before = canon.read_bytes()
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", "P54")
 
     def unreadable(fm):
         raise ValueError("autorité illisible")
@@ -4613,10 +4639,10 @@ def test_canon_revision_writes_in_place_once_the_lock_is_lifted(tmp_path, monkey
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
     replaced = {"path": _REVISION_CANON, "sha256": hashlib.sha256(canon.read_bytes()).hexdigest(),
                 "reviewed_by": dec._parse_markdown(canon)[0]["reviewed_by"]}
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", "P54")
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert decision["eligible"] is True, decision
-    assert decision["canon_revision"]["policy"] == {"canon_revision_adr": "ADR-117", "status": "ratified"}
+    assert decision["canon_revision"]["policy"] == {"canon_revision_rule": "P54", "status": "ratified"}
     pfm, pbody = dec._parse_markdown(cand)
     out = dec.apply_promotion(cand, tmp_path, decision, raw_root=raw)
     assert out == canon and not cand.exists()
@@ -4656,7 +4682,7 @@ def test_canon_revision_does_not_inherit_the_rule_stamp(tmp_path, monkeypatch, r
     assert old["evidence"]["reviewed_by"].startswith("rule:ADR-116@")
     [proposed] = dec._parse_markdown(cand)[0]["diagnostic_relations"]
     monkeypatch.setattr(dec, "RELATION_REVIEW_ADR", relation_lock)
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", "P54")
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert decision["canon_revision"]["details"]["no_human_authority"] == {"foreign_authority": []}
     assert decision["eligible"] is True, decision
@@ -4676,7 +4702,7 @@ def test_canon_revision_stale_base_at_apply_writes_nothing(tmp_path, monkeypatch
     avant puis après le staging, refuse `REVISION_BASE_STALE` (ADR-117 D2). Le canon garde les
     octets de l'autre écriture, la proposition reste, aucun fichier temporaire ne subsiste."""
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", "P54")
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert decision["eligible"] is True, decision
     other = canon.read_text(encoding="utf-8") + "\nÉcriture concurrente.\n"
@@ -4708,7 +4734,7 @@ def test_canon_revision_apply_writes_only_the_declared_canon(tmp_path, monkeypat
     import hashlib
     dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
     before = canon.read_bytes()
-    monkeypatch.setattr(dec, "CANON_REVISION_ADR", "ADR-117")
+    monkeypatch.setattr(dec, "CANON_REVISION_RULE", "P54")
     decision = _review_decision(dec, cand, tmp_path, raw)
     assert decision["eligible"] is True, decision
     victim = (tmp_path / declared).resolve()
@@ -4770,3 +4796,351 @@ def test_canon_revision_schema_admits_an_exportable_proposal_only_when_declared(
         (SCRIPTS.parent / "_meta" / "schema" / "frontmatter.schema.json").read_text(encoding="utf-8")))
     errors = [e.message for e in validator.iter_errors(fm)]
     assert (errors == []) is valid, errors
+
+
+# --- P54 (b) et (c) : relecteur indépendant, renvoi à l'owner, reçu signé --------------------
+def _owner_cases(dec, monkeypatch, **present):
+    """Cas de (c) calculés sur la fiche : ceux de `present` vrais, les autres faux."""
+    cases = {c: bool(present.get(c)) for c in ("safety", "unsourced_figure", "identity_change")}
+    monkeypatch.setattr(dec, "_revision_owner_cases",
+                        lambda *a, **kw: {"cases": dict(cases), "evidence": {"test": True}})
+
+
+def _throwaway_key(tmp_path):
+    import subprocess
+    key = tmp_path / "owner-key"
+    subprocess.run(["ssh-keygen", "-q", "-t", "ed25519", "-N", "", "-f", str(key)], check=True)
+    return key, key.with_suffix(".pub").read_text(encoding="utf-8").strip()
+
+
+def _trust(dec, monkeypatch, public_key):
+    import json
+    trust = {"principal": "source-activation", "keys": [public_key]}
+    monkeypatch.setattr(dec, "_approval_trust_text", lambda *a, **kw: json.dumps(trust))
+
+
+def _sign_receipt(dec, tmp_path, key, payload, namespace=None, name="r.json"):
+    import json
+    receipt_mod = dec._load_module("_activation_receipt_test", "activation_receipt.py")
+    receipt = receipt_mod.sign_payload(payload, key,
+                                       namespace=namespace or dec.CANON_REVISION_APPROVAL_NAMESPACE)
+    folder = tmp_path / "_audit" / "canon-revision-approvals" / payload["slug"]
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / name).write_text(json.dumps(receipt), encoding="utf-8")
+    return folder / name
+
+
+def _referral_payload(decision):
+    referral = decision["canon_revision"]["owner_referral"]
+    return {**referral["approval"]["expected"], "cases": referral["cases"]}
+
+
+@pytest.mark.parametrize("semantic, reviewers", [
+    ({"pass": False, "status": "ABSENT", "key": "0" * 64}, None),
+    ({"pass": False, "status": "STALE", "key": "0" * 64}, None),
+    (None, {"key": "0" * 64, "models": [], "errors": []}),
+    (None, {"key": "f" * 64, "models": ["claude-reviewer-test"], "errors": []}),
+])
+def test_p54_independent_review_missing(tmp_path, monkeypatch, semantic, reviewers):
+    """P54 (b) : sans verdict de relecture de sens sur la clé courante par des relecteurs
+    identifiés, la révision est refusée REVISION_INDEPENDENT_REVIEW_MISSING."""
+    dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch, semantic=semantic,
+                                                 reviewers=reviewers)
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    assert trace["conditions"]["independent_review"] is False
+    assert "REVISION_INDEPENDENT_REVIEW_MISSING" in _codes_of(decision)
+    assert trace["would_revise"] is False and dec._admitted_revision(decision) is None
+
+
+@pytest.mark.parametrize("options, error", [
+    ({"reviewers": {"key": "0" * 64, "models": ["Wiki-Proposal-Writer"], "errors": []}}, None),
+    ({"reviewers": {"key": "0" * 64, "models": ["skill:wiki-proposal-writer"], "errors": []}}, None),
+    ({"provenance": None}, "author_undeclared"),
+    ({"reviewers": {"key": "0" * 64, "models": ["claude-reviewer-test"], "errors": ["x: illisible"]}}, None),
+])
+def test_p54_self_review_refused(tmp_path, monkeypatch, options, error):
+    """P54 (b) : une autorevue ne compte pas. Relecteur = auteur déclaré, auteur non déclaré ou
+    relecteurs illisibles : REVISION_SELF_REVIEW, code dédié."""
+    dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch, **options)
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    assert trace["conditions"]["not_self_review"] is False, trace["details"]["not_self_review"]
+    assert "REVISION_SELF_REVIEW" in _codes_of(decision)
+    if error:
+        assert trace["details"]["not_self_review"]["error"] == error
+    assert trace["would_revise"] is False
+
+
+@pytest.mark.parametrize("case, setup", [
+    ("disagreement", {"semantic": {"pass": False, "status": "FAIL", "key": "0" * 64}}),
+    ("safety", {"cases": {"safety": True}}),
+    ("unsourced_figure", {"cases": {"unsourced_figure": True}}),
+    ("identity_change", {"cases": {"identity_change": True}}),
+])
+def test_p54_owner_referral_per_case(tmp_path, monkeypatch, case, setup):
+    """P54 (c) : chaque cas sort en renvoi à l'owner (REVISION_OWNER_REFERRAL, étape
+    OWNER_REFERRAL), distinct d'un refus, jamais en validation automatique, verrou levé."""
+    dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch, semantic=setup.get("semantic"))
+    _owner_cases(dec, monkeypatch, **setup.get("cases", {}))
+    before = canon.read_bytes()
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    assert trace["blocking_conditions"] == [], trace["blocking_conditions"]
+    assert trace["owner_referral"]["cases"] == [case]
+    assert trace["owner_referral"]["would_refer"] is True and trace["would_revise"] is False
+    assert _codes_of(decision) == ["REVISION_OWNER_REFERRAL"]
+    [reason] = decision["blocking_reasons"]
+    assert reason["owner_stage"] == "OWNER_REFERRAL" and reason["evidence"]["cases"] == [case]
+    assert decision["promotion_status"] == "BLOCKED"
+    with pytest.raises(dec.PromotionInputError):
+        dec.apply_promotion(cand, tmp_path, decision, raw_root=raw)
+    assert canon.read_bytes() == before and cand.exists()
+
+
+def test_p54_owner_cases_are_computed_on_the_fiche():
+    """Cas calculés : marqueur de précaution, chiffre avec unité, famille sécurité, identité
+    changée ; une fiche neutre n'en a aucun ; canon illisible = changement d'identité."""
+    dec = _load_decision()
+    base = {"id": "gamme:filtre-a-huile", "slug": "filtre-a-huile", "entity_type": "gamme",
+            "entity_data": {"pg_id": 7}}
+    neutral = dec._revision_owner_cases(base, "Une explication sourcée.", base, "", None)
+    assert neutral["cases"] == {"safety": False, "unsourced_figure": False, "identity_change": False}
+    marker = dec._revision_owner_cases(base, "Il faut s'arrêter et couper le contact.", base, "", None)
+    assert marker["cases"]["safety"] is True
+    assert "couper le contact" in marker["evidence"]["safety"]["proposal_markers"]
+    removed = dec._revision_owner_cases(base, "Neutre.", base, "Ne jamais rouler sans huile.", None)
+    assert removed["cases"]["safety"] is True, "une précaution retirée du canon compte"
+    figure = dec._revision_owner_cases(base, "Remplacer tous les 15 000 km.", base, "", None)
+    assert figure["cases"]["unsourced_figure"] is True
+    assert figure["evidence"]["unsourced_figure"]["figures"] == ["15 000 km"]
+    other = {**base, "entity_data": {"pg_id": 8}}
+    identity = dec._revision_owner_cases(other, "Neutre.", base, "", None)
+    assert identity["evidence"]["identity_change"]["changed"] == ["entity_data.pg_id"]
+    missing = dec._revision_owner_cases(base, "Neutre.", None, None, "canon absent")
+    assert missing["cases"]["identity_change"] is True and missing["cases"]["safety"] is True
+
+
+def test_p54_signed_owner_approval_lifts_the_referral(tmp_path, monkeypatch):
+    """Reçu de l'owner signé (primitive de l'activation, espace de noms des révisions) qui
+    couvre les cas renvoyés de cette révision exacte : le renvoi est levé, la révision est
+    admise et écrite. Le reçu entre au manifeste de la décision."""
+    dec, cand, raw, canon = _revision_candidate(tmp_path, monkeypatch)
+    _owner_cases(dec, monkeypatch, safety=True, unsourced_figure=True)
+    (tmp_path / "keys").mkdir()
+    key, public = _throwaway_key(tmp_path / "keys")
+    _trust(dec, monkeypatch, public)
+    payload = _referral_payload(_review_decision(dec, cand, tmp_path, raw))
+    assert payload["kind"] == "canon-revision-owner-approval" and payload["rule"] == "P54"
+    assert payload["cases"] == ["safety", "unsourced_figure"]
+    _sign_receipt(dec, tmp_path, key, payload)
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    referral = decision["canon_revision"]["owner_referral"]
+    assert referral["approval"]["covered"] is True and referral["would_refer"] is False, referral
+    assert decision["eligible"] is True, decision["blocking_reasons"]
+    roles = {e["role"] for e in decision["inputs"]["input_manifest"]}
+    assert {"owner_approval_receipt", "owner_approval_trust"} <= roles
+    out = dec.apply_promotion(cand, tmp_path, decision, raw_root=raw)
+    assert out == canon and not cand.exists()
+
+
+@pytest.mark.parametrize("variant", ["tampered", "activation_namespace", "cases_not_covered",
+                                     "proposal_changed", "untrusted_key"])
+def test_p54_invalid_owner_approval_keeps_the_referral(tmp_path, monkeypatch, variant):
+    """Un reçu falsifié, signé dans l'espace de noms de l'activation, qui ne couvre pas tous les
+    cas, d'une autre version de la proposition ou d'une clé hors confiance n'approuve rien : le
+    renvoi reste, l'erreur est rapportée."""
+    import json
+    (tmp_path / "keys").mkdir()
+    dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch)
+    _owner_cases(dec, monkeypatch, safety=True, unsourced_figure=True)
+    key, public = _throwaway_key(tmp_path / "keys")
+    _trust(dec, monkeypatch, public)
+    payload = _referral_payload(_review_decision(dec, cand, tmp_path, raw))
+    namespace = None
+    if variant == "cases_not_covered":
+        payload = {**payload, "cases": ["safety"]}
+    if variant == "activation_namespace":
+        namespace = dec._load_module("_ar_ns", "activation_receipt.py").NAMESPACE
+    if variant == "untrusted_key":
+        (tmp_path / "keys2").mkdir()
+        key, _other = _throwaway_key(tmp_path / "keys2")
+    path = _sign_receipt(dec, tmp_path, key, payload, namespace=namespace)
+    if variant == "tampered":
+        receipt = json.loads(path.read_text(encoding="utf-8"))
+        receipt["payload"]["cases"] = ["safety", "unsourced_figure", "identity_change"]
+        path.write_text(json.dumps(receipt), encoding="utf-8")
+    if variant == "proposal_changed":
+        cand.write_text(cand.read_text(encoding="utf-8") + "\nAjout après signature.\n",
+                        encoding="utf-8")
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    referral = decision["canon_revision"]["owner_referral"]
+    assert referral["would_refer"] is True and referral["approval"]["covered"] is False
+    assert "REVISION_OWNER_REFERRAL" in _codes_of(decision)
+    if variant != "cases_not_covered":
+        assert referral["approval"]["errors"], referral
+    assert dec._admitted_revision(decision) is None
+
+
+def test_p54_owner_trust_is_read_in_the_protected_base(tmp_path):
+    """Les clés de confiance viennent de la base protégée (origin/main) : une clé ajoutée dans
+    l'arbre de travail ne vaut pas ; une clé commitée sur la branche évaluée mais absente de la
+    base, ou une base introuvable, fait échouer la lecture (aucun reçu ne vaut)."""
+    import json
+    import subprocess
+    dec = _load_decision()
+    trust = tmp_path / "_meta" / "source-activation-trust.json"
+    trust.parent.mkdir(parents=True)
+
+    def git(*args):
+        subprocess.run(["git", "-C", str(tmp_path), "-c", "user.email=t@t", "-c", "user.name=t",
+                        *args], check=True, capture_output=True)
+
+    def write_trust(key):
+        trust.write_text(json.dumps({"principal": "source-activation", "keys": [key]}))
+
+    write_trust("ssh-ed25519 AAAA base")
+    git("init", "-q"); git("add", "."); git("commit", "-qm", "trust")
+    with pytest.raises(ValueError):
+        dec._approval_trust_text(tmp_path)
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
+    write_trust("ssh-ed25519 AAAA leurre")
+    git("checkout", "-qb", "leurre"); git("commit", "-qam", "leurre")
+    git("tag", "origin/main"); git("branch", "origin/main")
+    git("checkout", "-q", "-"); git("checkout", "-q", "--", ".")
+    write_trust("ssh-ed25519 AAAA worktree")
+    # Ni l'arbre de travail, ni une étiquette, ni une branche locale « origin/main ».
+    assert json.loads(dec._approval_trust_text(tmp_path))["keys"] == ["ssh-ed25519 AAAA base"]
+    git("commit", "-qam", "clé ajoutée sur la branche")
+    with pytest.raises(ValueError, match="HEAD"):
+        dec._approval_trust_text(tmp_path)
+
+
+def test_p54_new_numbers_and_identity_paths_are_referred():
+    """Un nombre sans unité ou une valeur numérique des données, absents du canon, comptent comme
+    chiffre ; un nombre déjà au canon ne compte pas. Un changement de `entity_data.dimensions`
+    (facteurs de compatibilité) ou de `motorizations` est un changement d'identité."""
+    dec = _load_decision()
+    base = {"id": "gamme:filtre-a-huile", "slug": "filtre-a-huile", "entity_type": "gamme",
+            "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [1]}}}}
+    same = dec._revision_owner_cases(base, "Voir la référence 7.", base, "Voir la référence 7.", None)
+    assert same["cases"]["unsourced_figure"] is False
+    added = dec._revision_owner_cases(base, "Remplacer tous les 15000.", base, "Remplacer.", None)
+    assert added["cases"]["unsourced_figure"] is True
+    assert added["evidence"]["unsourced_figure"]["new_numbers"] == [" | Remplacer tous les 15000."]
+    leaf = {**base, "entity_data": {**base["entity_data"], "maintenance": {"interval_km": 30000}}}
+    numeric = dec._revision_owner_cases(leaf, "Neutre.", base, "Neutre.", None)
+    assert 'entity_data.maintenance={"interval_km": 30000}' in numeric["evidence"]["unsourced_figure"]["new_numbers"]
+    moved = {**base, "entity_data": {"pg_id": 7, "dimensions": {"compatibility_factors": {"type_ids": [2]}}}}
+    assert dec._revision_identity_changes(base, moved) == ["entity_data.dimensions"]
+    vehicle = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
+               "entity_data": {"make": "M", "motorizations": ["a"]}}
+    assert dec._revision_identity_changes(
+        vehicle, {**vehicle, "entity_data": {"make": "M", "motorizations": ["b"]}}) == [
+        "entity_data.motorizations"]
+
+
+def test_p54_numbers_are_compared_in_context():
+    """Valeurs permutées entre deux lignes, nombre repris d'un autre champ, séparateur de milliers :
+    seul un contexte chiffré identique au canon ne compte pas."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme",
+          "entity_data": {"pg_id": 7, "a": {"km": 10000}, "b": {"km": 20000}}}
+    canon = "Huile : 10 000 km.\nFiltre : 20 000 km."
+    swapped = dec._revision_owner_cases(fm, "Huile : 20 000 km.\nFiltre : 10 000 km.", fm, canon, None)
+    assert swapped["cases"]["unsourced_figure"] is True
+    reflowed = dec._revision_owner_cases(fm, "Huile : 10" + chr(0x202F) + "000 km.\nFiltre : 20000 km.",
+                                         fm, canon, None)
+    # Les chiffres avec unité comptent toujours (« km ») ; seul le contexte numérique est comparé ici.
+    assert reflowed["evidence"]["unsourced_figure"]["new_numbers"] == []
+    moved = {**fm, "entity_data": {"pg_id": 7, "a": {"km": 20000}, "b": {"km": 10000}}}
+    reused = dec._revision_owner_cases(moved, canon, fm, canon, None)
+    assert reused["evidence"]["unsourced_figure"]["new_numbers"] == [
+        'entity_data.a={"km": 20000}', 'entity_data.b={"km": 10000}']
+
+
+def test_p54_engine_scope_is_identity():
+    """Clés des blocs par moteur et portée applies_to / excluded_from : changement d'identité.
+    Chaque clé d'identité nommée existe dans un schéma entity-data (pas de clé inventée)."""
+    import json
+    dec = _load_decision()
+    block = {"claim": "Contrôler la courroie.", "applies_to": {"engine_codes": ["K9K"]}}
+    fm = {"id": "vehicle:x", "slug": "x", "entity_type": "vehicle",
+          "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": block}}}
+    rescoped = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {
+        "fuel:diesel": {**block, "applies_to": {"engine_codes": ["K9K", "F9Q"]}}}}}
+    assert dec._revision_identity_changes(fm, rescoped) == [
+        "entity_data.maintenance_by_engine",
+        "entity_data.maintenance_by_engine.fuel:diesel.applies_to"]
+    rekeyed = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:essence": block}}}
+    assert "entity_data.maintenance_by_engine" in dec._revision_identity_changes(fm, rekeyed)
+    other = {"claim": "Contrôler la pompe à eau."}
+    two = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": block,
+                                                                         "fuel:essence": other}}}
+    swapped = {**fm, "entity_data": {"make": "M", "maintenance_by_engine": {"fuel:diesel": other,
+                                                                             "fuel:essence": block}}}
+    assert "entity_data.maintenance_by_engine" in dec._revision_identity_changes(two, swapped)
+    assert dec._revision_identity_changes(two, two) == []
+    schemas = Path(__file__).resolve().parent.parent / "_meta" / "schema" / "entity-data"
+    text = " ".join(p.read_text(encoding="utf-8") for p in schemas.glob("*.schema.json"))
+    for key in (*dec._REVISION_IDENTITY_DATA_KEYS, *dec._REVISION_ENGINE_MAPS, *dec._REVISION_SCOPE_KEYS):
+        assert json.dumps(key) + ":" in text.replace('": ', '":'), key
+
+
+def test_p54_number_lines_keep_heading_label_and_multiplicity():
+    """Titres permutés, libellé et valeur sur deux lignes, ligne dupliquée, ordre changé : chaque
+    cas est un chiffre renvoyé ; le corps inchangé ne l'est pas."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    canon = "## Huile\n\n10000\n\n## Filtre\n\n20000\n"
+    def new(body):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    assert new(canon) == []
+    assert new("## Filtre\n\n10000\n\n## Huile\n\n20000\n")
+    labelled = "Huile :\n10000\nFiltre :\n20000\n"
+    assert dec._revision_new_numbers(fm, "Huile :\n20000\nFiltre :\n10000\n", fm, labelled)
+    assert new(canon + "\n20000\n")
+    flat = "a 1\nb 2\n"
+    assert dec._revision_new_numbers(fm, "b 2\na 1\n", fm, flat)
+
+
+def test_p54_numbers_strict_structure():
+    """Forme stricte : en-têtes de tableau permutés, titre setext, libellé deux lignes au-dessus,
+    permutation combinée à un retrait, libellés ou unité changés à côté d'une valeur inchangée."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    def new(body, canon):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    table = "| Huile | Filtre |\n|---|---|\n| 10000 | 20000 |\n"
+    assert new(table, table) == []
+    assert new("| Filtre | Huile |\n|---|---|\n| 10000 | 20000 |\n", table)
+    setext = "Huile\n=====\n\n10000\n\nFiltre\n------\n\n20000\n"
+    assert new(setext, setext) == []
+    assert new("Filtre\n=====\n\n10000\n\nHuile\n------\n\n20000\n", setext)
+    two = "Huile :\n(vidange)\n10000\n\nFiltre :\n(remplacement)\n20000\n"
+    assert new("Filtre :\n(vidange)\n10000\n\nHuile :\n(remplacement)\n20000\n", two)
+    three = "## A\n1\n## B\n2\n## C\n3\n"
+    assert new("## A\n1\n## C\n3\n", three) == ["(contextes chiffrés retirés ou réordonnés)"]
+    assert new("## C\n3\n## A\n1\n", three)
+    data = {**fm, "entity_data": {"pg_id": 7, "x": {"label": "huile", "km": 10000, "unit": "km"}}}
+    for change in ({"label": "filtre"}, {"unit": "mi"}):
+        moved = {**data, "entity_data": {"pg_id": 7, "x": {**data["entity_data"]["x"], **change}}}
+        assert dec._revision_new_numbers(moved, "", data, ""), change
+
+
+def test_p54_numbers_in_headings_are_compared():
+    """Un chiffre ajouté ou changé seulement dans un titre ATX, un titre setext ou une ligne
+    suivie de « --- » est renvoyé, même si la section est vide ou sans chiffre."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    def new(body, canon):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    canon = "## Remplacement\nSuivre le constructeur.\n"
+    assert new(canon, canon) == []
+    assert new("## Remplacement tous les 15000 km\nSuivre le constructeur.\n", canon)
+    assert new("## Remplacement tous les 15000 km\n", canon)
+    assert new("Remplacement tous les 15000 km\n=====\n\nSuivre le constructeur.\n", canon)
+    assert new("Remplacement tous les 15000 km\n---\n\nSuivre le constructeur.\n", canon)
+    dated = "## Remplacement tous les 15000 km\nSuivre le constructeur.\n"
+    assert new(dated, dated) == []
+    assert new("## Remplacement tous les 20000 km\nSuivre le constructeur.\n", dated)

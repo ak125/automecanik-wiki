@@ -272,12 +272,14 @@ def _relation_review_verdicts(decision: dict):
 
 
 def _canon_revision_trace(bundle: dict, status: str):
-    """Révision du canon (ADR-117 D7), seulement si la proposition déclare `revision_of` : la
-    déclaration, la version remplacée, les conditions de D1 à D3, les conditions bloquantes et
-    leurs codes de refus, le verdict et le delta de régression, `would_revise` et l'état de la
-    politique. `fiche_eligible` (statut de la fiche avant ces motifs) et `regression_pass` (porte
-    de régression existante, le canon remplacé pour base) sont composées ici. Une condition
-    absente ou en erreur n'est jamais un succès. Aucune révision déclarée : None."""
+    """Révision du canon sous P54, seulement si la proposition déclare `revision_of` : la
+    déclaration, la version remplacée, les conditions de (a) et (b), les conditions bloquantes et
+    leurs codes de refus, le verdict et le delta de régression, le renvoi à l'owner de (c),
+    `would_revise` et l'état de la règle. Composées ici : `fiche_eligible` (statut de la fiche avant
+    ces motifs), `regression_pass` (le canon remplacé pour base), `independent_review` et
+    `not_self_review` (relecture de sens de la fiche et identités de ses relecteurs) et le cas
+    `disagreement` (relecture FAIL). Une condition ou un cas absent ou en erreur n'est jamais un
+    succès. Aucune révision déclarée : None. Mécanisme d'origine : ADR-117, historique."""
     local = bundle.get("canon_revision")
     if local is None:
         return None
@@ -293,17 +295,60 @@ def _canon_revision_trace(bundle: dict, status: str):
     details = dict(local.get("details") or {})
     details["regression_pass"] = {"verdict": verdict or None,
                                   "baseline_is_canon": computed.get("baseline_is_canon") is True}
+    # P54 (b) : relecteur indépendant de l'auteur. La relecture de sens tourne hors du contexte
+    # du producteur ; elle doit avoir rendu un verdict (PASS, ou FAIL qui part en désaccord)
+    # sur la clé courante, avec des relecteurs identifiés, dont aucun n'est l'auteur déclaré.
+    semantic = (bundle.get("substance") or {}).get("semantic_review")
+    semantic = semantic if isinstance(semantic, dict) else {}
+    semantic_status = semantic.get("status")
+    reviewers = local.get("reviewers") if isinstance(local.get("reviewers"), dict) else {}
+    models = sorted({m.casefold() for m in reviewers.get("models") or [] if isinstance(m, str)})
+    authors = [a for a in local.get("author") or [] if isinstance(a, str)]
+    reviewer_errors = list(reviewers.get("errors") or [])
+    if reviewers.get("error"):
+        reviewer_errors.append(reviewers["error"])
+    conditions["independent_review"] = (
+        ((semantic_status == "PASS" and semantic.get("pass") is True) or semantic_status == "FAIL")
+        and bool(models) and reviewers.get("key") == semantic.get("key"))
+    details["independent_review"] = {"semantic_status": semantic_status,
+                                     "semantic_key": semantic.get("key"),
+                                     "reviewers_key": reviewers.get("key"), "reviewers": models}
+    self_review = sorted(m for m in models if m in authors)
+    conditions["not_self_review"] = bool(authors) and not self_review and not reviewer_errors
+    details["not_self_review"] = {"author": authors or None, "reviewers": models,
+                                  "self_review": self_review,
+                                  **({"errors": reviewer_errors} if reviewer_errors else {}),
+                                  **({} if authors else {"error": "author_undeclared"})}
     blocking = [k for k in CANON_REVISION_CONDITIONS if conditions[k] is not True]
+    # P54 (c) : cas renvoyés à l'owner ; un cas non calculé vaut présent (fail-closed).
+    owner = local.get("owner") if isinstance(local.get("owner"), dict) else {}
+    cases = dict(owner.get("cases") or {})
+    cases["disagreement"] = semantic_status == "FAIL"
+    present = [c for c in CANON_REVISION_OWNER_CASES if cases.get(c, True) is not False]
+    approvals = local.get("approvals") if isinstance(local.get("approvals"), dict) else {}
+    verified = [v for v in approvals.get("verified") or [] if isinstance(v, dict)]
+    covered = bool(present) and any(set(present) <= set(v.get("cases") or []) for v in verified)
+    would_refer = bool(present) and not covered
     return {
         "evaluated": "error" not in local,
         "revision_of": local.get("revision_of"),
         "replaced": local.get("replaced"),
-        "policy": {"canon_revision_adr": CANON_REVISION_ADR,
-                   "status": "ratified" if CANON_REVISION_ADR else "not_ratified"},
+        "policy": {"canon_revision_rule": CANON_REVISION_RULE,
+                   "status": "ratified" if CANON_REVISION_RULE else "not_ratified"},
         "conditions": conditions,
         "blocking_conditions": blocking,
         "refusal_codes": [CANON_REVISION_REFUSALS[k] for k in blocking if k in CANON_REVISION_REFUSALS],
-        "would_revise": not blocking,
+        "owner_referral": {
+            "cases": present,
+            "evidence": {**(owner.get("evidence") or {}),
+                         "disagreement": {"semantic_status": semantic_status}},
+            "approval": {"expected": approvals.get("expected"),
+                         "receipts": list(approvals.get("receipts") or []),
+                         "verified": verified, "errors": list(approvals.get("errors") or []),
+                         "covered": covered},
+            "would_refer": would_refer,
+        },
+        "would_revise": not blocking and not would_refer,
         "regression": {"verdict": verdict or None, **(regression.get("evidence") or {})},
         "details": details,
         **({"error": local["error"]} if "error" in local else {}),
@@ -311,16 +356,26 @@ def _canon_revision_trace(bundle: dict, status: str):
 
 
 def _reasons_from_canon_revision(trace) -> list[dict]:
-    """Motifs d'une révision déclarée (ADR-117 D1 à D3, D5) : un par code de refus, et
-    `CANON_REVISION_NOT_RATIFIED` tant que `CANON_REVISION_ADR` est vide, même toutes conditions
-    prouvées. Aucune révision déclarée : aucun motif."""
+    """Motifs d'une révision déclarée sous P54 : un par code de refus de (a) et (b) ;
+    `REVISION_OWNER_REFERRAL` (renvoi à l'owner, distinct d'un refus) quand un cas de (c) n'est
+    couvert par aucun reçu vérifié de l'owner ; `CANON_REVISION_NOT_RATIFIED` tant que
+    `CANON_REVISION_RULE` est vide, même toutes conditions prouvées. Aucune révision déclarée :
+    aucun motif."""
     if trace is None:
         return []
     reasons = [blocking_reason(CANON_REVISION_REFUSALS[k], "POLICY_REVISION", _REVISION_DETECTOR, {
                    "condition": k, "revision_of": trace["revision_of"],
                    "detail": trace["details"].get(k)})
                for k in trace["blocking_conditions"] if k in CANON_REVISION_REFUSALS]
-    if not CANON_REVISION_ADR:
+    referral = trace.get("owner_referral") or {}
+    if referral.get("would_refer"):
+        reasons.append(blocking_reason(CANON_REVISION_OWNER_REFERRAL, "OWNER_REFERRAL",
+                                       _REVISION_DETECTOR, {
+                                           "revision_of": trace["revision_of"],
+                                           "cases": referral.get("cases"),
+                                           "receipts": (referral.get("approval") or {}).get("receipts"),
+                                           "errors": (referral.get("approval") or {}).get("errors")}))
+    if not CANON_REVISION_RULE:
         reasons.append(blocking_reason("CANON_REVISION_NOT_RATIFIED", "POLICY_REVISION",
                                        _REVISION_DETECTOR, {
                                            "revision_of": trace["revision_of"],
@@ -587,6 +642,23 @@ def capture_input_manifest(candidate_path, wiki_root, raw_root, baseline_path) -
         captures = []
     for capture in captures:
         add("semantic_review_capture", raw_root / capture["path"])
+    # P54 (c) : reçus de l'owner déposés pour la fiche (un reçu ajouté ou retiré change le
+    # verdict) et clés de confiance au commit HEAD, seulement pour une révision déclarée.
+    if _declares_revision(fm):
+        try:
+            approvals_dir = wiki_root / CANON_REVISION_APPROVALS_DIR / _approval_slug(fm.get("slug"))
+        except ValueError:
+            approvals_dir = None
+        if approvals_dir is not None and approvals_dir.is_dir():
+            for path in sorted(p for p in approvals_dir.rglob("*") if p.is_file()):
+                add("owner_approval_receipt", path)
+        try:
+            trust_sha = hashlib.sha256(_approval_trust_text(wiki_root).encode("utf-8")).hexdigest()
+        except Exception:  # noqa: BLE001 — absence de confiance capturée telle quelle
+            trust_sha = None
+        entries.append({"role": "owner_approval_trust",
+                        "path": f"{CANON_REVISION_TRUST_BASE}:_meta/source-activation-trust.json",
+                        "sha256": trust_sha})
 
     entries.sort(key=lambda e: (e["role"], e["path"]))
     return {
@@ -690,20 +762,25 @@ RELATION_REVIEW_CONDITIONS = ("fiche_eligible", "not_safety", "sources_raw_prove
 # autorité de relecture qu'une révision peut remplacer (ADR-117 D1).
 RELATION_REVIEW_STAMP_PREFIX = "rule:ADR-116@"
 
-# --- Révision en place du canon écrit par le promoteur (ADR-117) -------------------
-# Même verrou que les deux précédents : une constante de CODE, jamais une variable
-# d'environnement ni une option CLI. Vide : report-only, le décideur calcule D1 à D3 pour toute
-# proposition qui déclare `revision_of` et inscrit `would_revise` dans sa trace ; la décision
-# reste BLOCKED (`CANON_REVISION_NOT_RATIFIED`) et `apply_promotion` refuse l'écrasement (L4
-# d'ADR-093). La lever = PR WIKI dédiée qui y inscrit "ADR-117", recevable une fois ses
-# préconditions (a)-(e) fusionnées (ADR-117 D5). Le fichier entre dans
+# --- Révision en place d'un canon promu : règle P54 -----------------------------------------
+# Règle en vigueur : P54 du journal des principes du monorepo (.claude/governance/
+# journal-des-principes.md). Le mécanisme vient d'ADR-117, cité ici comme origine historique
+# seulement. Même verrou que les deux précédents : une constante de CODE, jamais une variable
+# d'environnement ni une option CLI. Vide : report-only, le décideur calcule les conditions et le
+# renvoi à l'owner pour toute proposition qui déclare `revision_of`, inscrit `would_revise` dans
+# sa trace, la décision reste BLOCKED (`CANON_REVISION_NOT_RATIFIED`) et `apply_promotion` refuse
+# l'écrasement. "P54" : une révision est écrite seulement sous les trois verrous de P54 :
+# (a) contrôles en code (conditions ci-dessous et motifs de la fiche) ; (b) relecture
+# indépendante de l'auteur (`independent_review`, `not_self_review`) ; (c) aucun cas de renvoi
+# (CANON_REVISION_OWNER_CASES) sans reçu de l'owner signé et vérifié. Le fichier entre dans
 # `decision_engine_revision` : changer la constante invalide toute décision déjà rendue
-# (STALE_DECISION). Refermer = la remettre à None (ADR-117 §Retour arrière).
-CANON_REVISION_ADR: str | None = None
-# Conditions d'ADR-117 D1 à D3, toutes exigées, dans l'ordre de l'ADR.
+# (STALE_DECISION). Refermer = la remettre à None.
+CANON_REVISION_RULE: str | None = "P54"
+# Conditions de (a) et (b), toutes exigées.
 CANON_REVISION_CONDITIONS = ("promoter_canon", "not_safety", "no_human_authority",
                              "target_approved", "base_current", "fiche_eligible",
-                             "regression_pass", "exportable_unchanged", "safety_rules_unchanged")
+                             "regression_pass", "exportable_unchanged", "safety_rules_unchanged",
+                             "independent_review", "not_self_review")
 # Code de refus de chaque condition. `fiche_eligible` n'en a pas : la décision porte déjà les
 # motifs qui la rendent non éligible.
 CANON_REVISION_REFUSALS = {
@@ -715,8 +792,22 @@ CANON_REVISION_REFUSALS = {
     "regression_pass": "REVISION_REGRESSION",
     "exportable_unchanged": "REVISION_EXPORTABLE_CHANGED",
     "safety_rules_unchanged": "REVISION_SAFETY_RULES_CHANGED",
+    "independent_review": "REVISION_INDEPENDENT_REVIEW_MISSING",
+    "not_self_review": "REVISION_SELF_REVIEW",
 }
-# Base de régression d'une révision : le canon remplacé. NEW (base absente) ne passe pas (D3).
+# P54 (c) : les quatre cas renvoyés à l'owner au lieu d'être validés automatiquement. Un cas
+# présent sans reçu de l'owner qui le couvre donne REVISION_OWNER_REFERRAL, distinct d'un refus.
+CANON_REVISION_OWNER_CASES = ("disagreement", "safety", "unsourced_figure", "identity_change")
+CANON_REVISION_OWNER_REFERRAL = "REVISION_OWNER_REFERRAL"
+# Reçu de l'owner : même primitive que l'activation des sources (activation_receipt.py, clé de
+# confiance lue dans le commit HEAD), autre espace de noms de signature, pour qu'une signature
+# d'activation ne vaille jamais approbation de révision.
+CANON_REVISION_APPROVALS_DIR = Path("_audit") / "canon-revision-approvals"
+CANON_REVISION_APPROVAL_KIND = "canon-revision-owner-approval"
+CANON_REVISION_APPROVAL_NAMESPACE = "canon-revision@automecanik.com"
+# Base protégée où se lisent les clés de confiance de l'owner (fusion sur main par l'owner).
+CANON_REVISION_TRUST_BASE = "refs/remotes/origin/main"
+# Base de régression d'une révision : le canon remplacé. NEW (base absente) ne passe pas.
 _REVISION_REGRESSION_PASS_VERDICTS = {"NEUTRAL", "IMPROVED"}
 _SHA256_HEX_RE = re.compile(r"^[0-9a-f]{64}$")
 # Les 5 contrôles qualité attendus, dans l'ordre de `_load_gates` (test de parité).
@@ -774,6 +865,278 @@ def _numeric_review_flags(body: str) -> dict:
         return {"block": block, "observe": observe}
     except Exception as exc:  # fail-closed : doute → revue humaine
         return {"block": [f"<erreur classif numérique: {exc}>"], "observe": []}
+
+
+# --- P54 (b) et (c) : identité de l'auteur, cas de renvoi, reçu de l'owner -----------------
+# Cas « affirmation de sécurité » : sur-inclusif par construction (fail-closed : un doute va à
+# l'owner, jamais en validation automatique). Famille sécurité, `safety_rules`, ou un marqueur de
+# précaution dans le texte publié de la proposition ou du canon (une précaution retirée compte).
+_REVISION_SAFETY_MARKER = re.compile(
+    r"\b(s[ée]curit[ée]|dang\w*|imp[ée]rativ\w*|s['’]arr[êe]t\w*"
+    r"|arr[êe]t(?:ez|er)?\s+(?:imm[ée]diat\w*|le\s+moteur|le\s+v[ée]hicule)"
+    r"|coup(?:er|ez)\s+(?:le\s+)?(?:contact|moteur)"
+    r"|ne\s+(?:jamais|pas|plus)\s+(?:rouler|conduire|d[ée]marrer|reprendre\s+la\s+route)"
+    r"|incendie|br[ûu]lure\w*|bless\w*|accident\w*|avertissement\w*"
+    r"|casse\s+(?:du\s+)?moteur|perte\s+de\s+contr[ôo]le)\b", re.IGNORECASE)
+# Cas « chiffre sans deux sources » : la provenance par valeur n'existe pas dans le modèle (voir
+# l'invariant ANTI-NUMBER-SWAPPING ci-dessus) ; toute valeur chiffrée avec unité va donc à l'owner.
+_REVISION_FIGURE = re.compile(
+    _NUM_PREFIX + r"(Nm|N·m|N\.m|daNm|m\.kg|mkg|bar|kPa|MPa|psi|mm|cm|µm|μm|microns?|°\s?C"
+    r"|km|%|mois|ans?|litres?|l|heures?|h|min|kg|g|V|A)(?!\w)", re.IGNORECASE)
+# Cas « changement d'identité (gamme ou véhicule) ».
+_REVISION_IDENTITY_KEYS = ("id", "slug", "entity_type")
+# Chemins d'identité des schémas `_meta/schema/entity-data/` : gamme (`pg_id`, `family`,
+# `dimensions` entier, dont `compatibility_factors` et `motorisation_profiles`), véhicule
+# (`make`, `model`, `type_id`, `generation`, `motorizations`, `years`), constructeur (`name`,
+# `brand_aliases`, `models`), diagnostic (`system`).
+_REVISION_IDENTITY_DATA_KEYS = ("pg_id", "family", "dimensions", "make", "model", "type_id",
+                                "type_ids", "generation", "motorizations", "years",
+                                "name", "brand_aliases", "models", "system")
+# Tout nombre, avec ou sans unité, se compare dans son contexte (ligne du corps ou chemin des
+# données) : une ligne ou une valeur chiffrée absente telle quelle du canon compte comme chiffre
+# sans preuve, ce qui couvre aussi les valeurs permutées ou reprises d'un autre champ.
+_REVISION_DIGIT = re.compile(r"\d")
+_REVISION_THOUSANDS = re.compile(r"(?<=\d)[ " + chr(0xA0) + chr(0x202F) + r"](?=\d{3}(?!\d))")
+# Portée moteur des blocs (schéma véhicule) : comparée comme identité.
+_REVISION_SCOPE_KEYS = ("applies_to", "excluded_from")
+# Cachets de relecture (autorité, pas un chiffre publié) : régis par `no_human_authority` et la
+# règle des relations, ils ne comptent pas dans les contextes chiffrés.
+_REVISION_STAMP_KEYS = ("reviewed", "reviewed_by", "reviewed_at")
+_REVISION_ENGINE_MAPS = ("maintenance_by_engine", "known_issues_by_engine")
+_APPROVAL_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+
+def _revision_leaves(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, (int, float)) and not isinstance(value, bool):
+        yield str(value)
+    elif isinstance(value, dict):
+        for item in value.values():
+            yield from _revision_leaves(item)
+    elif isinstance(value, (list, tuple)):
+        for item in value:
+            yield from _revision_leaves(item)
+
+
+def _revision_texts(fm: dict, body: str) -> list[str]:
+    """Texte publié qu'un lecteur voit : corps, titre, données éditoriales et relations."""
+    fm = fm if isinstance(fm, dict) else {}
+    return [body or "", *_revision_leaves([fm.get("title"), fm.get("entity_data"),
+                                         fm.get("diagnostic_relations")])]
+
+
+def _revision_safety_markers(fm: dict, body: str) -> list[str]:
+    return sorted({m.group(0).strip().casefold() for text in _revision_texts(fm, body)
+                   for m in _REVISION_SAFETY_MARKER.finditer(text)})
+
+
+def _revision_figures(fm: dict, body: str) -> list[str]:
+    return sorted({m.group(0).strip() for text in _revision_texts(fm, body)
+                   for m in _REVISION_FIGURE.finditer(text)})
+
+
+def _revision_paths(value, path: str):
+    """Feuilles textuelles et numériques avec leur chemin (booléens exclus)."""
+    if isinstance(value, dict):
+        for key in sorted(value, key=str):
+            yield from _revision_paths(value[key], f"{path}.{key}")
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            yield from _revision_paths(item, f"{path}[{index}]")
+    elif isinstance(value, str) or (isinstance(value, (int, float)) and not isinstance(value, bool)):
+        yield path, str(value)
+
+
+def _revision_parent_contexts(value, path: str):
+    """Pour chaque valeur chiffrée des données : chemin de son objet parent et ses voisins
+    scalaires (libellés, unités et valeurs voisines compris), en JSON canonique."""
+    if isinstance(value, (dict, list)):
+        if isinstance(value, dict):
+            value = {k: v for k, v in value.items() if k not in _REVISION_STAMP_KEYS}
+        items = value.items() if isinstance(value, dict) else enumerate(value)
+        items = sorted(items, key=lambda kv: str(kv[0])) if isinstance(value, dict) else list(items)
+        numeric_child = False
+        for key, child in items:
+            sub = f"{path}.{key}" if isinstance(value, dict) else f"{path}[{key}]"
+            if isinstance(child, (dict, list)):
+                yield from _revision_parent_contexts(child, sub)
+            elif any(True for _, leaf in _revision_paths(child, sub) if _REVISION_DIGIT.search(leaf)):
+                numeric_child = True
+        if numeric_child:
+            # Voisins scalaires seulement (libellés, unités, valeurs) : les sous-objets ont leur
+            # propre contexte, sinon une clé numérique de tête (pg_id) engloberait tout.
+            scalars = ({k: v for k, v in value.items() if not isinstance(v, (dict, list))}
+                       if isinstance(value, dict) else
+                       [v for v in value if not isinstance(v, (dict, list))])
+            yield f"{path}=" + json.dumps(scalars, sort_keys=True, ensure_ascii=False, default=str)
+    elif any(True for _, leaf in _revision_paths(value, path) if _REVISION_DIGIT.search(leaf)):
+        yield f"{path}=" + json.dumps(value, ensure_ascii=False, default=str)
+
+
+def _revision_number_contexts(fm: dict, body: str) -> list[str]:
+    """Contextes chiffrés, dans l'ordre : chaque section du corps qui porte un chiffre, entière,
+    avec son chemin de titres (ATX et setext), tableaux et libellés compris ; puis chaque objet
+    des données qui porte une valeur chiffrée, entier."""
+    def norm(text: str) -> str:
+        return " ".join(_REVISION_THOUSANDS.sub("", text).split())
+    fm = fm if isinstance(fm, dict) else {}
+    lines = [norm(raw) for raw in (body or "").splitlines()]
+    sections: list[tuple[str, list[str]]] = []
+    headings: list[str] = []
+    current: list[str] = []
+    heading = [""]
+
+    def close():
+        # Le titre de la section compte : un chiffre placé seulement dans un titre (ATX ou
+        # setext), même au-dessus d'une section vide, est comparé comme les autres.
+        if any(_REVISION_DIGIT.search(line) for line in [heading[0], *current]):
+            sections.append((" > ".join(h for h in headings if h), [l for l in current if l]))
+
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        level = len(line) - len(line.lstrip("#"))
+        nxt = lines[index + 1] if index + 1 < len(lines) else ""
+        setext = bool(line) and bool(nxt) and set(nxt) <= {"="} or (
+            bool(line) and bool(nxt) and set(nxt) <= {"-"} and len(nxt) >= 2)
+        if (0 < level <= 6 and line[level:level + 1] == " ") or setext:
+            close()
+            current = []
+            if setext:
+                level = 1 if nxt.startswith("=") else 2
+                index += 1
+            headings = headings[:level - 1] + [""] * max(0, level - 1 - len(headings)) + [line]
+            heading[0] = line
+        else:
+            current.append(line)
+        index += 1
+    close()
+    contexts = [f"{path} | " + " / ".join(text) for path, text in sections]
+    for field in ("title", "entity_data", "diagnostic_relations"):
+        contexts += list(_revision_parent_contexts(fm.get(field), field))
+    return contexts
+
+
+def _revision_new_numbers(fm: dict, body: str, canon_fm, canon_body) -> list[str]:
+    """Contextes chiffrés de la proposition qui diffèrent du canon (fail-closed) : la liste
+    ordonnée doit être identique, sinon chaque contexte ajouté ou changé est rapporté, et un
+    retrait ou un réordonnancement seul l'est aussi. Sans preuve par valeur, tout écart compte
+    comme chiffre sans deux sources."""
+    import collections
+    before = [] if canon_fm is None else _revision_number_contexts(canon_fm, canon_body)
+    after = _revision_number_contexts(fm, body)
+    if after == before:
+        return []
+    added = sorted((collections.Counter(after) - collections.Counter(before)).elements())
+    return added or ["(contextes chiffrés retirés ou réordonnés)"]
+
+
+def _revision_identity_changes(canon_fm: dict, fm: dict) -> list[str]:
+    changed = [k for k in _REVISION_IDENTITY_KEYS if canon_fm.get(k) != fm.get(k)]
+    cdata = canon_fm.get("entity_data") if isinstance(canon_fm.get("entity_data"), dict) else {}
+    pdata = fm.get("entity_data") if isinstance(fm.get("entity_data"), dict) else {}
+    changed += [f"entity_data.{k}" for k in _REVISION_IDENTITY_DATA_KEYS
+                if cdata.get(k) != pdata.get(k)]
+    # Blocs par moteur comparés entiers : une clé, un bloc déplacé ou modifié change ce qui est dit
+    # de chaque motorisation (fail-closed ; renvoi à l'owner, pas un refus).
+    changed += [f"entity_data.{k}" for k in _REVISION_ENGINE_MAPS if cdata.get(k) != pdata.get(k)]
+
+    def scopes(data):
+        found: dict = {}
+        def walk(value, path):
+            if isinstance(value, dict):
+                for key in sorted(value, key=str):
+                    sub = f"{path}.{key}"
+                    if key in _REVISION_SCOPE_KEYS:
+                        found[sub] = value[key]
+                    walk(value[key], sub)
+            elif isinstance(value, list):
+                for index, item in enumerate(value):
+                    walk(item, f"{path}[{index}]")
+        walk(data, "entity_data")
+        return found
+    cscopes, pscopes = scopes(cdata), scopes(pdata)
+    changed += sorted(p for p in set(cscopes) | set(pscopes) if cscopes.get(p) != pscopes.get(p))
+    return changed
+
+
+def _revision_author_tokens(fm: dict) -> list[str]:
+    """Identités de l'auteur déclarées par `provenance.ingested_by` (« skill:x@v1 » → la valeur,
+    « x@v1 », « x »). Non déclaré : liste vide, l'autorevue ne peut pas être écartée."""
+    provenance = fm.get("provenance") if isinstance(fm, dict) else None
+    author = provenance.get("ingested_by") if isinstance(provenance, dict) else None
+    if not isinstance(author, str) or not author.strip():
+        return []
+    full = author.strip().casefold()
+    rest = full.split(":", 1)[1] if ":" in full else full
+    return sorted(t for t in {full, rest, rest.split("@", 1)[0], rest.lstrip("@")} if t)
+
+
+def _approval_slug(slug) -> str:
+    if not isinstance(slug, str) or not _APPROVAL_SLUG_RE.match(slug):
+        raise ValueError(f"slug invalide pour un reçu d'owner: {slug!r}")
+    return slug
+
+
+def _approval_trust_text(wiki_root: Path) -> str:
+    """Clés de confiance de l'owner lues dans la base protégée du WIKI
+    (`CANON_REVISION_TRUST_BASE`), jamais dans l'arbre de travail ni dans la branche évaluée :
+    un reçu ne peut pas apporter la clé qui le valide. Même fichier que l'activation, qui lit
+    aussi la confiance dans sa base. Base introuvable, ou confiance de HEAD différente de celle
+    de la base : erreur, aucun reçu ne vaut (fail-closed)."""
+    receipt = _load_module("_activation_receipt_trust", "activation_receipt.py")
+    root = Path(wiki_root)
+    # Ref entièrement qualifiée, résolue en commit : une étiquette ou une branche locale nommée
+    # « origin/main » ne peut pas prendre sa place.
+    sha = receipt.git(root, "rev-parse", "--verify", "--quiet",
+                      f"{CANON_REVISION_TRUST_BASE}^{{commit}}")
+    if not re.fullmatch(r"[0-9a-f]{40,64}", sha or ""):
+        raise ValueError(f"base de confiance introuvable : {CANON_REVISION_TRUST_BASE}")
+    base = receipt.git_blob(root, sha, receipt.TRUST)
+    if receipt.git_blob(root, "HEAD", receipt.TRUST) != base:
+        raise ValueError(f"confiance de HEAD différente de {CANON_REVISION_TRUST_BASE}")
+    return base
+
+
+def _owner_approvals(wiki_root: Path, slug: str, expected: dict) -> dict:
+    """Reçus de l'owner déposés pour la fiche, chacun vérifié : même révision exacte (`expected` :
+    type, règle, fiche, empreintes de la proposition et du canon), cas connus, signature d'une clé
+    de confiance dans l'espace de noms des révisions. Un reçu invalide n'approuve rien ; son
+    erreur est rapportée."""
+    wiki_root = Path(wiki_root)
+    out: dict = {"receipts": [], "verified": [], "errors": []}
+    folder = wiki_root / CANON_REVISION_APPROVALS_DIR / slug
+    files = sorted(folder.glob("*.json")) if folder.is_dir() else []
+    out["receipts"] = [p.relative_to(wiki_root).as_posix() for p in files]
+    if not files:
+        return out
+    try:
+        trust = json.loads(_approval_trust_text(wiki_root))
+        verifier = _load_module("_activation_receipt_verify", "activation_receipt.py")
+    except Exception as exc:  # fail-closed : sans confiance, aucun reçu ne vaut
+        out["errors"].append(f"confiance illisible: {exc}")
+        return out
+    for path in files:
+        rel = path.relative_to(wiki_root).as_posix()
+        try:
+            if path.is_symlink() or path.stat().st_size > 1024 * 1024:
+                raise ValueError("reçu refusé : lien symbolique ou taille")
+            receipt = json.loads(path.read_text(encoding="utf-8"))
+            payload = receipt["payload"]
+            for key, value in expected.items():
+                if payload.get(key) != value:
+                    raise ValueError(f"reçu d'une autre révision : {key}")
+            cases = payload.get("cases")
+            if (not isinstance(cases, list) or not cases
+                    or any(c not in CANON_REVISION_OWNER_CASES for c in cases)):
+                raise ValueError("cas du reçu invalides")
+            verifier.verify_signature(receipt, trust, namespace=CANON_REVISION_APPROVAL_NAMESPACE)
+            out["verified"].append({"file": rel, "cases": [c for c in CANON_REVISION_OWNER_CASES
+                                                           if c in cases]})
+        except Exception as exc:
+            out["errors"].append(f"{rel}: {exc}")
+    return out
 
 
 FRONTMATTER_SEPARATOR = "---"
@@ -2440,7 +2803,8 @@ def _canon_revision_local(candidate_path, wiki_root: Path, manifest: dict, basel
     `canon_target` du manifeste. Une condition dont le calcul échoue est fausse et son erreur est
     rapportée ; un doute de classification vaut sécurité."""
     wiki_root = Path(wiki_root)
-    fm, _ = _parse_markdown(Path(candidate_path))
+    candidate_bytes = Path(candidate_path).read_bytes()
+    fm, body = _parse_markdown(Path(candidate_path), source_bytes=candidate_bytes)
     if not _declares_revision(fm):
         return None
     declared = fm.get("revision_of")
@@ -2453,12 +2817,12 @@ def _canon_revision_local(candidate_path, wiki_root: Path, manifest: dict, basel
     target_rel = target.relative_to(wiki_root.resolve()).as_posix()
     manifest_sha = [e.get("sha256") for e in (manifest or {}).get("input_manifest") or []
                     if e.get("role") == "canon_target"]
-    canon_fm = canon_sha = canon_error = None
+    canon_fm = canon_body = canon_sha = canon_error = None
     try:
         if target.is_file():
             canon_bytes = target.read_bytes()
             canon_sha = hashlib.sha256(canon_bytes).hexdigest()
-            canon_fm, _ = _parse_markdown(target, source_bytes=canon_bytes)
+            canon_fm, canon_body = _parse_markdown(target, source_bytes=canon_bytes)
         else:
             canon_error = "canon absent"
     except Exception as exc:  # fail-closed : canon illisible
@@ -2510,15 +2874,102 @@ def _canon_revision_local(candidate_path, wiki_root: Path, manifest: dict, basel
         details["safety_rules_unchanged"] = {"proposal_count": len(fm.get("safety_rules") or []),
                                              "canon_count": len(canon_fm.get("safety_rules") or [])}
         replaced = {"path": target_rel, "sha256": canon_sha, "reviewed_by": reviewed_by}
+    owner = _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error)
+    try:
+        reviewers = _semantic_reviewers(wiki_root, fm, body)
+    except Exception as exc:  # fail-closed : relecteurs inconnus
+        reviewers = {"error": f"{type(exc).__name__}: {exc}"}
+    expected = None
+    try:
+        slug = _approval_slug(fm.get("slug"))
+        expected = {"kind": CANON_REVISION_APPROVAL_KIND, "rule": CANON_REVISION_RULE, "slug": slug,
+                    "proposal": {"path": _repo_rel(Path(candidate_path), wiki_root),
+                                 "sha256": hashlib.sha256(candidate_bytes).hexdigest()},
+                    "canon": {"path": target_rel, "sha256": canon_sha}}
+        approvals = _owner_approvals(wiki_root, slug, expected)
+    except Exception as exc:  # fail-closed : aucun reçu ne vaut
+        approvals = {"receipts": [], "verified": [], "errors": [f"{type(exc).__name__}: {exc}"]}
+    approvals["expected"] = expected
     return {"revision_of": declared, "replaced": replaced, "conditions": conditions,
-            "details": details}
+            "details": details, "owner": owner, "reviewers": reviewers,
+            "author": _revision_author_tokens(fm), "approvals": approvals}
+
+
+def _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error) -> dict:
+    """Cas de P54 (c) calculables sur la proposition et le canon : `safety`, `unsourced_figure`,
+    `identity_change` (`disagreement` est composé avec la relecture de sens). Un calcul qui échoue
+    vaut cas présent, son erreur est rapportée."""
+    cases: dict = {}
+    evidence: dict = {}
+    try:
+        families = {"proposal": _is_safety_proposal(fm),
+                    "canon": True if canon_fm is None else _is_safety_proposal(canon_fm)}
+        rules = bool(fm.get("safety_rules")) or bool((canon_fm or {}).get("safety_rules"))
+        markers = _revision_safety_markers(fm, body)
+        canon_markers = [] if canon_fm is None else _revision_safety_markers(canon_fm, canon_body)
+        cases["safety"] = bool(any(families.values()) or rules or markers or canon_markers)
+        evidence["safety"] = {"families": families, "safety_rules": rules,
+                              "proposal_markers": markers, "canon_markers": canon_markers}
+    except Exception as exc:
+        cases["safety"] = True
+        evidence["safety"] = {"error": f"{type(exc).__name__}: {exc}"}
+    try:
+        figures = _revision_figures(fm, body)
+        new_numbers = _revision_new_numbers(fm, body, canon_fm, canon_body)
+        cases["unsourced_figure"] = bool(figures or new_numbers)
+        evidence["unsourced_figure"] = {"figures": figures,
+                                        "new_numbers": [c[:160] for c in new_numbers[:50]],
+                                        "new_numbers_count": len(new_numbers)}
+    except Exception as exc:
+        cases["unsourced_figure"] = True
+        evidence["unsourced_figure"] = {"error": f"{type(exc).__name__}: {exc}"}
+    if canon_fm is None:
+        cases["identity_change"] = True
+        evidence["identity_change"] = {"error": canon_error}
+    else:
+        try:
+            changed = _revision_identity_changes(canon_fm, fm)
+            cases["identity_change"] = bool(changed)
+            evidence["identity_change"] = {"changed": changed}
+        except Exception as exc:
+            cases["identity_change"] = True
+            evidence["identity_change"] = {"error": f"{type(exc).__name__}: {exc}"}
+    return {"cases": cases, "evidence": evidence}
+
+
+def _semantic_reviewers(wiki_root: Path, fm: dict, body: str) -> dict:
+    """Identités des relecteurs de sens de la clé courante (champ `models` des exécutions, modèle
+    de chaque passe et de chaque réfutation), lues dans les exécutions déjà au manifeste. Une
+    exécution illisible est rapportée : l'autorevue ne peut alors pas être écartée."""
+    review = _load_module("_semantic_review_reviewers", "semantic_review.py")
+    slug = review._check_slug(fm.get("slug"))
+    key, _ = review.review_key(_published_frontmatter(fm), body)
+    key_dir = Path(wiki_root) / review.REVIEW_DIR / slug / key
+    models: set = set()
+    errors: list = []
+    if key_dir.is_dir():
+        for path in sorted(key_dir.iterdir()):
+            try:
+                run = json.loads(path.read_text(encoding="utf-8"))
+                models |= {m for m in _revision_leaves(run.get("models")) if m.strip()}
+                for item in run.get("passes") or []:
+                    if isinstance(item, dict) and isinstance(item.get("model"), str):
+                        models.add(item["model"])
+                for candidate in run.get("candidates") or []:
+                    for refutation in (candidate or {}).get("refutations") or []:
+                        if isinstance(refutation, dict) and isinstance(refutation.get("model"), str):
+                            models.add(refutation["model"])
+            except Exception as exc:
+                errors.append(f"{path.name}: {type(exc).__name__}: {exc}")
+    return {"key": key, "models": sorted(models), "errors": errors}
 
 
 def _admitted_revision(decision: dict):
-    """Trace de la révision qu'`apply_promotion` peut écrire (ADR-117 D4/D5) : verrou levé et
-    `would_revise` vrai. Sinon None : l'anti-écrasement (L4) s'applique."""
+    """Trace de la révision qu'`apply_promotion` peut écrire sous P54 : verrou levé et
+    `would_revise` vrai (trois verrous passés, aucun renvoi à l'owner ouvert). Sinon None :
+    l'anti-écrasement (L4) s'applique."""
     trace = (decision or {}).get("canon_revision")
-    if (not CANON_REVISION_ADR or not isinstance(trace, dict) or trace.get("evaluated") is not True
+    if (not CANON_REVISION_RULE or not isinstance(trace, dict) or trace.get("evaluated") is not True
             or trace.get("would_revise") is not True):
         return None
     return trace

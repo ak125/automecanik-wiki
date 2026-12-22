@@ -100,29 +100,29 @@ def make_payload(root, base, raw_sha, gate_output):
             'gate_output': gate_output, 'gate_returncode': 0}
 
 
-def sign_payload(payload, key):
-    result = subprocess.run(['ssh-keygen', '-Y', 'sign', '-f', str(key), '-n', NAMESPACE],
+def sign_payload(payload, key, namespace=NAMESPACE):
+    result = subprocess.run(['ssh-keygen', '-Y', 'sign', '-f', str(key), '-n', namespace],
                             input=canonical(payload), capture_output=True, timeout=30)
     if result.returncode:
         raise ValueError('Activation receipt signing failed')
     return {'payload': payload, 'signature': result.stdout.decode('ascii')}
 
 
-def verify_signature(receipt, trust):
+def verify_signature(receipt, trust, namespace=NAMESPACE):
     if trust.get('principal') != PRINCIPAL or not trust.get('keys'):
         raise ValueError('Missing trusted activation signers in base')
     lines = []
     for key in trust['keys']:
         if not isinstance(key, str) or not re.fullmatch(r'ssh-ed25519 [A-Za-z0-9+/=]+(?: [^\r\n]*)?', key):
             raise ValueError('Invalid trusted activation key')
-        lines.append(f'{PRINCIPAL} namespaces="{NAMESPACE}" {key}')
+        lines.append(f'{PRINCIPAL} namespaces="{namespace}" {key}')
     with tempfile.TemporaryDirectory(prefix='wiki-receipt-') as folder:
         signers = Path(folder) / 'allowed'
         signature = Path(folder) / 'signature'
         signers.write_text('\n'.join(lines) + '\n')
         signature.write_text(receipt['signature'])
         result = subprocess.run(['ssh-keygen', '-Y', 'verify', '-f', str(signers),
-                                 '-I', PRINCIPAL, '-n', NAMESPACE, '-s', str(signature)],
+                                 '-I', PRINCIPAL, '-n', namespace, '-s', str(signature)],
                                 input=canonical(receipt['payload']), capture_output=True, timeout=30)
         if result.returncode:
             raise ValueError('Activation receipt signature not trusted')

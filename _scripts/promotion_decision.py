@@ -1200,25 +1200,42 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
             if not parents or parents[0] != sha:
                 return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
             for parent in parents[1:]:
-                # Deux détections, réunies : sans --find-copies-harder, un fichier ajouté est
-                # apparié au fichier supprimé (renommage) ; avec, il peut l'être à un fichier
-                # inchangé plus semblable, qui masquerait le vrai prédécesseur. Leur union
-                # garde les deux sources possibles.
-                for extra in ((), ("--find-copies-harder",)):
+                # Trois détections, réunies. Git ne donne qu'une source par fichier ajouté :
+                # avec -C, un fichier modifié plus semblable peut masquer le fichier supprimé ;
+                # avec --find-copies-harder, un fichier inchangé le peut aussi. -M seul n'apparie
+                # qu'aux fichiers supprimés. L'union garde toutes les sources possibles.
+                # Sans appariement sûr, fermé : quand le commit crée un nom de la proposition,
+                # chaque fichier qu'il supprime compte aussi comme prédécesseur possible. Un
+                # auteur de trop ne peut que rendre le refus plus probable.
+                created = False
+                deleted: set = set()
+                for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder")):
                     fields = _revision_git_raw(
-                        wiki_root, "diff-tree", "-r", "-M", "-C", *extra, "-l0",
+                        wiki_root, "diff-tree", "-r", *opts, "-l0",
                         "--name-status", "-z", parent, sha).split(b"\x00")
                     i = 0
                     while i < len(fields) and fields[i]:
                         status = fields[i].decode("ascii", "replace")
                         if status[:1] in "RC":
                             src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
-                            if dst in paths and src not in paths:
-                                paths.add(src)
-                                grown = True
+                            if dst in paths:
+                                created = True
+                                if src not in paths:
+                                    paths.add(src)
+                                    grown = True
+                            if status[:1] == "R":
+                                deleted.add(src)
                             i += 3
                         else:
+                            name = os.fsdecode(fields[i + 1])
+                            if status[:1] == "A" and name in paths:
+                                created = True
+                            elif status[:1] == "D":
+                                deleted.add(name)
                             i += 2
+                if created and deleted - paths:
+                    paths |= deleted
+                    grown = True
         if not grown:
             return {"shas": listed}
     return {"error": "historique Git illisible : renommages sans fin"}

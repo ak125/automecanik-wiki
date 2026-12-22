@@ -5602,3 +5602,52 @@ def test_p54_revision_git_authors_keeps_rename_source_beside_closer_unmodified_c
     found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_keeps_rename_source_beside_closer_modified_copy(tmp_path, monkeypatch):
+    """Un renommage avec modification reste suivi même quand un fichier d'un autre auteur,
+    modifié dans le même commit, est plus semblable à la proposition."""
+    import subprocess
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "leurre").mkdir()
+    stable = "".join("ligne stable %d\n" % n for n in range(8))
+    (tmp_path / "leurre" / "copie.md").write_text(stable + "fin du leurre a\nfin du leurre b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Haiku 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "ancienne.md").write_text(stable + "fin ancienne a\nfin ancienne b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        (tmp_path / "leurre" / "copie.md").read_text(encoding="utf-8"), encoding="utf-8")
+    with open(tmp_path / "leurre" / "copie.md", "a", encoding="utf-8") as handle:
+        handle.write("ligne ajoutee au leurre\n")
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    copies = subprocess.run(git + ["diff-tree", "-r", "-M", "-C", "-l0", "--name-status", "HEAD~1", "HEAD"],
+                            check=True, capture_output=True, text=True).stdout
+    assert "leurre/copie.md\tproposals/fiche.md" in copies, copies
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_counts_unpaired_deleted_file_when_proposal_created(tmp_path, monkeypatch):
+    """Quand le commit qui crée la proposition supprime un fichier que Git n'apparie pas
+    (trop différent, ou moins semblable qu'un autre), l'auteur de ce fichier compte : sans
+    appariement sûr, le contrôle d'autorevue reste fermé."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "proposals" / "ancienne.md").write_text("tout autre texte\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["rm", "-q", "proposals/ancienne.md"])
+    (tmp_path / "proposals").mkdir(exist_ok=True)
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        "".join("ligne nouvelle %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "remplacement\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+    assert "claude-opus-5-5" in found["authors"], found

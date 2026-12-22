@@ -1350,3 +1350,117 @@ sources:
       Licence : acte officiel de l'Union réutilisable sauf mention spéciale
       (décision 2011/833/UE) ; attribution « © Union européenne » et indication
       des coupes ou paraphrases. Activation owner requise.
+
+  - slug: ate_duree_vie_disque_20261222
+    title: "Durée de vie d’un disque de frein"
+    publisher: ATE (Continental)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-duree-vie-20261222-64ff635a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-64ff635ae14fc70c2b0c6953a8f7069b918ae2a4ea4a8887965f3d6702ccfa3c
+      expected_sha256: sha256:1003c9f90edccbd8dba564e455e544bd4c097d923fdd045c6eafd3d0990d62c7
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/duree-vie-disque-frein/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : remplacement par paire sur le même essieu, deux jeux de plaquettes « pas une règle absolue », rayures profondes ou cote MIN TH, frein moteur en descente. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_montage_disque_20261222
+    title: "Montage d’un disque de frein : guide et erreurs à éviter"
+    publisher: ATE (Continental)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-montage-20261222-61137c52.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-61137c52043ef09fc24ad410aec6c4fd82eb5f0931f6ac197ed9cda2360195d6
+      expected_sha256: sha256:472bb13caba34980498f070e56fb5375c42fffca8197f5cce2645f1290bd4f80
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/montage-disque-frein/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : moyeu nettoyé, jamais de graisse entre le moyeu et le disque, plaquettes neuves obligatoires avec un disque neuf, sens de montage des disques directionnels, pédale pompée et niveau de liquide contrôlé avant de rouler, purge si la pédale reste spongieuse. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_disque_voile_20261222
+    title: "Disque de frein voilé : symptômes, causes et solutions"
+    publisher: ATE (Continental)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-voile-20261222-e6e75dc5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e6e75dc54bdd286994f1bac0614e332bf0a3fe8af910b373788b99043485cc64
+      expected_sha256: sha256:df8d78e548389ab69097eea6f1cdac6f0964640a015659c94bff3c0a56a37d04
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/disque-voile/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : signes du disque voilé, surchauffe et choc thermique, fading, moyeu et serrage des vis de roue, MIN TH, disque trop fin qui risque de se fissurer, contrôle régulier des freins. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_remplacement_disque_20261222
+    title: "Instructions de remplacement du disque de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cd6ba18a8048c3c8e61c0b8588fa90d57bfc5dd68dc66e3b7b6b7a9c44b36600
+      expected_sha256: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : notice complète de remplacement : professionnel qualifié, remplacement des deux disques de l'essieu et des plaquettes, plans d'appui propres et sans huile ni graisse, étrier accroché au châssis, couples du constructeur, contrôles avant usage, essai et rodage. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_surchauffe_disque_20261222
+    title: "Pourquoi les disques de frein surchauffent-ils et comment l’éviter"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-surchauffe-20261222-c8915968.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c89159685a098104f990e8913b9d388974513b56a2ae54e765d79bbdace350e9
+      expected_sha256: sha256:451b44efb5297a6aa0cd0bceb62def29049c0fc517d2269c1cd20e0530821958
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/pourquoi-les-disques-de-frein-surchauffent-ils-et-comment-l-%C3%A9viter-335470), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : signes, causes et conséquences de la surchauffe (déformation, fissures thermiques, vapour lock), frein moteur en descente, contrôles réguliers. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_disques_ventiles_20261222
+    title: "Disques de frein avec ventilation à ailettes et à plots : les différences"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-ventilation-20261222-2560a022.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2560a02262efe8fd8cd631c7d3ddacfd6c071d7e25e76eae0c45bf67b7c481c3
+      expected_sha256: sha256:aa5685d8251067c19d23945152dd567b9d17d41f11c6f9af03dd76dc713efc75
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/comment-choisir-le-bon-produit/disques-de-frein-avec-ventilation-%C3%A0-ailettes-et-%C3%A0-plots-les-diff%C3%A9rences-204921), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : disques pleins et disques ventilés, répartition par essieu selon Brembo, disque droit et disque gauche pour les ailettes incurvées. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.

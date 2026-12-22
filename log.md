@@ -141,3 +141,10 @@
 - `proposals/filtre-a-huile.md` : reprise de la révision de la PR #145 (tête 9995c66), partie filtre à huile seule, sur une branche neuve tirée de main. Les neuf pages RAW activées au catalogue (PR #147 et #149) entrent dans `source_refs` (`confidence: high`, `cid` recalculé sur main de RAW b792e22) ; les trois `external_url` qui doublaient les captures Filtron clapets, MAHLE conception et notice Renault Clio 5 sont retirées. Citations ajoutées là où un passage appuie la phrase ; aucune valeur chiffrée reprise ; précautions à un seul groupe d'éditeurs gardées « à confirmer » (département 11).
 - `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.87 → 0.92, égal au canon ; plus de `REVISION_REGRESSION`).
 - Complément disque de frein de #145 non repris ici. Aucun seuil, garde, export, catalogue ni canon modifié.
+
+## 2026-12-22 — Mandat KV, lot Freinage : disque de frein complété sur six pages ATE et Brembo, sans promotion
+
+- `proposals/disque-de-frein.md` : reprise de la partie disque de la PR #145 (non fusionnée), sans ses appuis sur des domaines non admis, puis complément sur six pages capturées dans RAW le 2026-12-22 (ATE : montage, durée de vie, disque voilé ; Brembo : notice de remplacement, surchauffe, disques ventilés). Symptômes (surchauffe, disque voilé), critères de choix, montage, FAQ (8 questions) et entretien enrichis ; aucune valeur chiffrée reprise ; précautions portées par un seul équipementier gardées « à confirmer » (département 11).
+- `_meta/source-catalog.yaml` : six entrées `to_capture` (captures sur la branche RAW `claude/kv-freinage-captures-20261222`) ; aucune activation.
+- `proposals/_coverage/disque-de-frein.coverage.yaml` : une entrée retirée avec son texte (tolérance de voile, chiffre à une source), cinq ancres réalignées, 73 entrées ajoutées.
+- `confidence_score` recalculé par `compute-confidence-score.py --fix`. Aucun seuil, garde, export ni canon modifié ; rien n'est écrit dans `wiki/`.

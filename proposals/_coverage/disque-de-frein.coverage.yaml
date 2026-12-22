@@ -1,6 +1,6 @@
 fiche: disque-de-frein
 schema_version: 1.0.0
-generated_at: '2026-12-07'
+generated_at: '2026-12-22'
 coverage_entries:
   # --- Page d'atelier d'équipementier « Brake Judder » (oem_workshop, EN) — to_capture ---
   # Capture RAW : sources/auto-captures/disque-de-frein/aftermarket-zf-com-wl-disque-de-frein-zf-broutement-c38b7a9a.md
@@ -212,15 +212,6 @@ coverage_entries:
     source_policy: 1_high
     source_status: captured
 
-  - claim_id: disque-tolerances-bras-multiples
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "la tolérance de voile latéral y a été réduite de plus de moitié par rapport aux anciens trains avant à triangles"
-    source_slug: oem_zf_trw_brake_judder
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
   - claim_id: disque-vehicules-plus-exigeants
     section: "## Critères de choix selon le véhicule"
     text_anchor: "leurs systèmes de freinage doivent être de plus en plus résistants"
@@ -277,7 +268,7 @@ coverage_entries:
 
   - claim_id: disque-moyeu-exces-graisse
     section: "## Montage & erreurs fréquentes"
-    text_anchor: "le disque ne repose pas bien à plat sur la bride : un léger voile apparaît et s'accentue avec le temps"
+    text_anchor: "le disque ne repose pas bien à plat sur la bride ; un léger voile apparaît et s'accentue avec le temps"
     source_slug: oem_zf_trw_brake_judder
     evidence_type: oem_workshop_excerpt
     confidence: high
@@ -331,7 +322,7 @@ coverage_entries:
 
   - claim_id: disque-faq-causes-multiples
     section: "## FAQ"
-    text_anchor: "Le broutement a le plus souvent plusieurs causes"
+    text_anchor: "le broutement a le plus souvent plusieurs causes"
     source_slug: oem_zf_trw_brake_judder
     evidence_type: oem_workshop_excerpt
     confidence: high
@@ -390,7 +381,7 @@ coverage_entries:
   # Brembo : « valeur indiquée sur le disque … MIN TH = (Minimum Thickness) … Si la mesure effectuée donne des
   # valeurs inférieures à MIN TH, il faut remplacer le disque » ; HELLA : « Comparer la valeur la plus faible à la
   # valeur de consigne … Si l'épaisseur est inférieure à la valeur de consigne, le disque de frein doit être remplacé ».
-  # L'égalité (« inférieure ou égale ») n'est portée que par le PDF HELLA du mandat, non capturé : non affirmée.
+  # Ces deux pages disent « inférieure » : elles appuient MIN TH et la mesure, pas l'égalité (voir les entrées de remplacement ci-dessous).
   - claim_id: disque-faq-min-th-hella-disques-frein-20261021
     section: "## FAQ"
     text_anchor: "MIN TH (Minimum Thickness) désigne l'épaisseur minimale indiquée sur le disque lui-même"
@@ -427,19 +418,24 @@ coverage_entries:
     source_policy: 2_medium_concordant
     source_status: captured
 
-  - claim_id: disque-faq-remplacement-sous-min-th-hella-disques-frein-20261021
+  # Égalité à MIN TH (mandat HE, HE-13) : deux pages d'éditeurs distincts archivées dans RAW (main d30be0b, #86) disent
+  # « inférieure ou égale » — HELLA : « Si l'épaisseur est inférieure ou égale à la valeur de consigne, le disque de frein
+  # doit être remplacé » ; Brembo : « l'épaisseur du disque est inférieure ou égale à l'épaisseur minimale indiquée sur
+  # le disque (en anglais, MIN TH […]) ». Les deux sources sont to_capture au catalogue : activation = reçu signé par
+  # l'owner (activate-sources.py) ; d'ici là, la preuve de promotion signale page_not_archived pour ces entrées.
+  - claim_id: disque-faq-remplacement-egal-ou-sous-min-th-hella-epaisseur-minimale-20261207
     section: "## FAQ"
-    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
-    source_slug: hella_disques_frein_20261021
+    text_anchor: "Si cette mesure est égale ou inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: hella_epaisseur_minimale_20261207
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 2_medium_concordant
     source_status: captured
 
-  - claim_id: disque-faq-remplacement-sous-min-th-brembo-epaisseur-disque-20261021
+  - claim_id: disque-faq-remplacement-egal-ou-sous-min-th-brembo-indications-rodage-20261207
     section: "## FAQ"
-    text_anchor: "Si cette mesure est inférieure à MIN TH, le disque doit être remplacé"
-    source_slug: brembo_epaisseur_disque_20261021
+    text_anchor: "Si cette mesure est égale ou inférieure à MIN TH, le disque doit être remplacé"
+    source_slug: brembo_indications_rodage_20261207
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 2_medium_concordant
@@ -701,8 +697,7 @@ coverage_entries:
     source_status: captured
   - claim_id: disque-entretien-3-hella-disques-frein-20261021
     section: '## Entretien et limite d’usure'
-    text_anchor: Les deux documents demandent le remplacement des disques par paire
-      sur le même essieu.
+    text_anchor: Les disques se remplacent par paire sur le même essieu
     source_slug: hella_disques_frein_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
@@ -710,8 +705,7 @@ coverage_entries:
     source_status: captured
   - claim_id: disque-entretien-3-brembo-epaisseur-disque-20261021
     section: '## Entretien et limite d’usure'
-    text_anchor: Les deux documents demandent le remplacement des disques par paire
-      sur le même essieu.
+    text_anchor: Les disques se remplacent par paire sur le même essieu
     source_slug: brembo_epaisseur_disque_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
@@ -721,11 +715,28 @@ coverage_entries:
   # 1_high selon la règle owner de gen_coverage_map (l.17-23), confiance inchangée.
   - claim_id: disque-personnel-qualifie
     section: '## Entretien et limite d’usure'
-    text_anchor: Le guide de réparation réserve les interventions à un personnel qualifié
+    text_anchor: "L'intervention sur les freins est réservée à un professionnel qualifié"
     source_slug: hella_disques_frein_20261021
     evidence_type: technical_article_paraphrase
     confidence: medium
     source_policy: 1_high
+    source_status: captured
+  # Égalité à MIN TH dans l'entretien : mêmes deux archives RAW que la FAQ (to_capture, activation = reçu owner).
+  - claim_id: disque-entretien-remplacement-egal-ou-sous-min-th-hella-epaisseur-minimale-20261207
+    section: '## Entretien et limite d’usure'
+    text_anchor: "Si elle est inférieure ou égale à cette limite, le disque doit être remplacé"
+    source_slug: hella_epaisseur_minimale_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-entretien-remplacement-egal-ou-sous-min-th-brembo-indications-rodage-20261207
+    section: '## Entretien et limite d’usure'
+    text_anchor: "Si elle est inférieure ou égale à cette limite, le disque doit être remplacé"
+    source_slug: brembo_indications_rodage_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
     source_status: captured
   # --- Directive 2014/45/UE, annexe I, point 1.1.14 (normative_standard, texte original FR) — to_capture (lot du 2026-12-03) ---
   # Archive RAW : sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml ; contrôle technique visuel seulement, aucune cote.
@@ -770,7 +781,597 @@ coverage_entries:
     source_policy: 1_high
     source_status: captured
 
+  # --- Mandat KV, lot Freinage (2026-12-22) : six pages ATE et Brembo capturées dans RAW (branche
+  # claude/kv-freinage-captures-20261222), inscrites to_capture au catalogue ; une entrée par source et par ancre.
+  # Une ancre portée par un seul équipementier est une précaution écrite « à confirmer » dans la fiche. ---
+  - claim_id: disque-kv-surchauffe-deformation-vibrations-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Une surchauffe peut déformer la surface de freinage, ce qui se ressent par des vibrations dans la pédale de frein et dans le volant"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-deformation-vibrations-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Une surchauffe peut déformer la surface de freinage, ce qui se ressent par des vibrations dans la pédale de frein et dans le volant"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-fading-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Elle peut aussi réduire l'efficacité du freinage : c'est le fading"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-fading-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Elle peut aussi réduire l'efficacité du freinage : c'est le fading"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-fading-ate-montage-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Elle peut aussi réduire l'efficacité du freinage : c'est le fading"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-liquide-bulles-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Elle peut enfin faire bouillir le liquide de frein, où se forment des bulles"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-liquide-bulles-ate-montage-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Elle peut enfin faire bouillir le liquide de frein, où se forment des bulles"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-frein-moteur-descente-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "l'usage du frein moteur en descente limite l'échauffement"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-frein-moteur-descente-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "l'usage du frein moteur en descente limite l'échauffement"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-frein-moteur-descente-ate-duree-vie-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "l'usage du frein moteur en descente limite l'échauffement"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-disque-use-mince-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Un disque usé ou trop mince évacue moins bien la chaleur et chauffe plus vite"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-disque-use-mince-ate-montage-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Un disque usé ou trop mince évacue moins bien la chaleur et chauffe plus vite"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-teintes-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un disque surchauffé peut prendre des tons bleuâtres, mauves ou gris sombre"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-surchauffe-choc-thermique-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un choc thermique, par exemple une flaque d'eau traversée juste après un fort échauffement, peut déformer le disque"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-voile-signes-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un disque voilé se signale par des vibrations dans le volant au freinage et par des pulsations dans la pédale de frein"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-voile-signes-brembo-surchauffe-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un disque voilé se signale par des vibrations dans le volant au freinage et par des pulsations dans la pédale de frein"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-voile-signes-ate-montage-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un disque voilé se signale par des vibrations dans le volant au freinage et par des pulsations dans la pédale de frein"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-voile-rouler-deconseille-ate-disque-voile-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "rouler avec un disque voilé est déconseillé"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-voile-rouler-deconseille-ate-montage-disque-20261222
+    section: "## Symptômes & diagnostic"
+    text_anchor: "rouler avec un disque voilé est déconseillé"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-plaquettes-neuves-avec-disques-brembo-notice-remplacement-disque-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "à chaque remplacement des disques, les plaquettes se remplacent aussi"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-plaquettes-neuves-avec-disques-ate-montage-disque-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "à chaque remplacement des disques, les plaquettes se remplacent aussi"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-disques-pleins-repartition-brembo-disques-ventiles-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "les disques pleins sont majoritairement utilisés sur l'essieu arrière des berlines ou sur l'essieu avant des voitures compactes et citadines"
+    source_slug: brembo_disques_ventiles_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-disques-sens-rotation-brembo-disques-ventiles-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "certains disques ventilés, à ailettes orientées, existent en version droite et en version gauche"
+    source_slug: brembo_disques_ventiles_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-disques-sens-rotation-ate-montage-disque-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "certains disques ventilés, à ailettes orientées, existent en version droite et en version gauche"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-disques-sens-rotation-brembo-notice-remplacement-disque-20261222
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "certains disques ventilés, à ailettes orientées, existent en version droite et en version gauche"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-moyeu-depots-rouille-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Les dépôts et la rouille s'éliminent du plan d'appui du moyeu avant la pose du disque"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-moyeu-depots-rouille-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Les dépôts et la rouille s'éliminent du plan d'appui du moyeu avant la pose du disque"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-moyeu-sans-graisse-hella-disques-frein-20261021
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "trois équipementiers demandent de garder cette portée sans graisse"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-moyeu-sans-graisse-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "trois équipementiers demandent de garder cette portée sans graisse"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-moyeu-sans-graisse-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "trois équipementiers demandent de garder cette portée sans graisse"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-serrage-inegal-vis-roue-ate-disque-voile-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "un serrage inégal des vis de roue déforme légèrement le disque dès le montage"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-rodage-freinages-doux-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "pendant le rodage, les freinages volontaires sont brefs et doux"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-rodage-freinages-doux-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "pendant le rodage, les freinages volontaires sont brefs et doux"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-rodage-freinages-doux-brembo-indications-rodage-20261207
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "pendant le rodage, les freinages volontaires sont brefs et doux"
+    source_slug: brembo_indications_rodage_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-essai-sans-vibration-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Après le remplacement, un essai vérifie qu'aucune vibration ne se manifeste au freinage"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-essai-sans-vibration-ate-disque-voile-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Après le remplacement, un essai vérifie qu'aucune vibration ne se manifeste au freinage"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-pedale-avant-route-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "actionner plusieurs fois la pédale de frein pour ramener les pistons et les plaquettes au contact du disque"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-pedale-avant-route-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "actionner plusieurs fois la pédale de frein pour ramener les pistons et les plaquettes au contact du disque"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-pedale-avant-route-hella-disques-frein-20261021
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "actionner plusieurs fois la pédale de frein pour ramener les pistons et les plaquettes au contact du disque"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-niveau-liquide-avant-route-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "contrôler le niveau du liquide de frein dans son réservoir"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-niveau-liquide-avant-route-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "contrôler le niveau du liquide de frein dans son réservoir"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-niveau-liquide-avant-route-hella-disques-frein-20261021
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "contrôler le niveau du liquide de frein dans son réservoir"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-purge-pedale-spongieuse-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "ATE indique de purger le circuit si la pédale reste élastique ou spongieuse"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-professionnel-qualifie-montage-hella-disques-frein-20261021
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "l'intervention sur les freins est réservée à un professionnel qualifié"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-professionnel-qualifie-montage-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "l'intervention sur les freins est réservée à un professionnel qualifié"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-vehicule-leve-stable-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Le véhicule est levé et immobilisé en position stable avant l'intervention"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-vehicule-leve-stable-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "Le véhicule est levé et immobilisé en position stable avant l'intervention"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-etrier-jamais-suspendu-hella-disques-frein-20261021
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "L'étrier déposé ne reste jamais suspendu à son flexible"
+    source_slug: hella_disques_frein_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-etrier-jamais-suspendu-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "L'étrier déposé ne reste jamais suspendu à son flexible"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-garniture-sans-graisse-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "La garniture de friction des plaquettes ne reçoit jamais de graisse"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-garniture-sans-graisse-ate-montage-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "La garniture de friction des plaquettes ne reçoit jamais de graisse"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-pedale-pendant-intervention-brembo-notice-remplacement-disque-20261222
+    section: "## Montage & erreurs fréquentes"
+    text_anchor: "de ne jamais appuyer sur la pédale de frein ni actionner le frein de stationnement pendant l'intervention"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-faq-plaquettes-avec-disques-brembo-notice-remplacement-disque-20261222
+    section: "## FAQ"
+    text_anchor: "à chaque remplacement des disques, les plaquettes se remplacent aussi"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-faq-plaquettes-avec-disques-ate-montage-disque-20261222
+    section: "## FAQ"
+    text_anchor: "à chaque remplacement des disques, les plaquettes se remplacent aussi"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-faq-deux-jeux-plaquettes-brembo-epaisseur-disque-20261021
+    section: "## FAQ"
+    text_anchor: "En règle générale, un disque dure le temps de deux jeux de plaquettes"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-faq-deux-jeux-plaquettes-ate-duree-vie-disque-20261222
+    section: "## FAQ"
+    text_anchor: "En règle générale, un disque dure le temps de deux jeux de plaquettes"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-faq-frein-moteur-brembo-surchauffe-disque-20261222
+    section: "## FAQ"
+    text_anchor: "Utiliser le frein moteur en descente et éviter les freinages prolongés limite l'échauffement"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-faq-frein-moteur-ate-duree-vie-disque-20261222
+    section: "## FAQ"
+    text_anchor: "Utiliser le frein moteur en descente et éviter les freinages prolongés limite l'échauffement"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-fissures-rayures-brembo-indications-rodage-20261207
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque qui présente des fissures ou des rayures profondes se remplace"
+    source_slug: brembo_indications_rodage_20261207
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-fissures-rayures-ate-montage-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque qui présente des fissures ou des rayures profondes se remplace"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-fissures-rayures-ate-duree-vie-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque qui présente des fissures ou des rayures profondes se remplace"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-disque-mince-chaleur-brembo-epaisseur-disque-20261021
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque trop mince évacue moins bien la chaleur et chauffe plus vite"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-disque-mince-chaleur-ate-montage-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque trop mince évacue moins bien la chaleur et chauffe plus vite"
+    source_slug: ate_montage_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-disque-use-fissure-brembo-epaisseur-disque-20261021
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque trop usé risque aussi de se fissurer"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-disque-use-fissure-ate-disque-voile-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Un disque trop usé risque aussi de se fissurer"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-controle-regulier-brembo-epaisseur-disque-20261021
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Les freins se font contrôler régulièrement"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-controle-regulier-brembo-surchauffe-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Les freins se font contrôler régulièrement"
+    source_slug: brembo_surchauffe_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-controle-regulier-ate-disque-voile-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Les freins se font contrôler régulièrement"
+    source_slug: ate_disque_voile_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-paire-essieu-brembo-notice-remplacement-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Les disques se remplacent par paire sur le même essieu"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-paire-essieu-ate-duree-vie-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "Les disques se remplacent par paire sur le même essieu"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: disque-kv-entretien-professionnel-qualifie-brembo-notice-remplacement-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "L'intervention sur les freins est réservée à un professionnel qualifié"
+    source_slug: brembo_notice_remplacement_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-entretien-deux-jeux-ate-ate-duree-vie-disque-20261222
+    section: "## Entretien et limite d’usure"
+    text_anchor: "un disque supportant en règle générale deux jeux de plaquettes"
+    source_slug: ate_duree_vie_disque_20261222
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: disque-kv-entretien-deux-remplacements-brembo-brembo-epaisseur-disque-20261021
+    section: "## Entretien et limite d’usure"
+    text_anchor: "en règle générale les disques se remplacent tous les deux remplacements de plaquettes"
+    source_slug: brembo_epaisseur_disque_20261021
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+
 notes: 'Lot 2 : preuves concordantes HELLA/Brembo sur MIN TH et remplacement par paire. Suite du 2026-12-02 :
   les 17 entrées de l''article d''encyclopédie sont remplacées, 7 réattribuées à Brembo et HELLA, 10 retirées
   avec leur texte. Aucune entrée n''est validée par un humain. Le 2026-12-08, les 6 entrées manual_review passent en 1_high :
-  chaque ancre a son passage dans une page oem active et capturée (ligne RAW en commentaire) ; confiance inchangée.'
+  chaque ancre a son passage dans une page oem active et capturée (ligne RAW en commentaire) ; confiance inchangée. Le 2026-12-22 (mandat KV) :
+  entrée sur la tolérance de voile retirée avec son texte (chiffre à une source), cinq ancres réalignées sur le texte
+  repris, et entrées ajoutées pour six pages ATE et Brembo capturées dans RAW et inscrites to_capture.'

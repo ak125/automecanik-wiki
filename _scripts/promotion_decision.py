@@ -1171,12 +1171,14 @@ def _revision_git_raw(wiki_root: Path, *args: str, data: bytes | None = None,
     return result.stdout
 
 
-def _revision_overwrite_sources(wiki_root: Path, parent: str, sha: str, names: set) -> set:
-    """Sources possibles d'un nom de la proposition réécrit sur place (statut M ou T), par exemple
-    un brouillon copié par-dessus et resté en place : l'arbre du parent, privé de ces noms, est
-    reconstruit dans un index et un magasin d'objets temporaires (rien n'est écrit dans le dépôt),
-    puis comparé au commit avec la détection des copies sur tous les fichiers. Les noms y
-    paraissent ajoutés, et leurs copies possibles sont lues sans dépendre d'un seuil de -B."""
+def _revision_overwrite_sources(wiki_root: Path, parent: str, sha: str, names: set) -> set | None:
+    """Toutes les sources possibles des noms de la proposition écrits par le commit (création,
+    réécriture sur place, copie ou déplacement par-dessus). Git ne donne qu'une source par
+    fichier, la plus semblable ; un fichier plus proche (leurre) peut masquer le brouillon
+    réellement copié. L'arbre du parent, privé de ces noms puis de chaque source déjà trouvée,
+    est reconstruit dans un index et un magasin d'objets temporaires (rien n'est écrit dans le
+    dépôt) et comparé au commit avec la détection des copies sur tous les fichiers, jusqu'à ce
+    qu'aucune nouvelle source n'apparaisse. Au-delà de 32 tours : None (fermé, auteur illisible)."""
     objects = os.path.abspath(os.path.join(
         str(wiki_root), _revision_git(wiki_root, "rev-parse", "--git-path", "objects")))
     found: set = set()
@@ -1185,23 +1187,29 @@ def _revision_overwrite_sources(wiki_root: Path, parent: str, sha: str, names: s
                "GIT_OBJECT_DIRECTORY": os.path.join(tmp, "objects"),
                "GIT_ALTERNATE_OBJECT_DIRECTORIES": objects}
         os.mkdir(env["GIT_OBJECT_DIRECTORY"])
-        _revision_git_raw(wiki_root, "read-tree", parent, env=env)
-        _revision_git_raw(wiki_root, "update-index", "--force-remove", "--", *sorted(names), env=env)
-        tree = _revision_git(wiki_root, "write-tree", env=env)
-        fields = _revision_git_raw(
-            wiki_root, "diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
-            "--name-status", "-z", tree, sha, env=env).split(b"\x00")
-    i = 0
-    while i < len(fields) and fields[i]:
-        status = fields[i].decode("ascii", "replace")
-        if status[:1] in "RC":
-            src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
-            if dst in names:
-                found.add(src)
-            i += 3
-        else:
-            i += 2
-    return found
+        for _ in range(32):
+            _revision_git_raw(wiki_root, "read-tree", parent, env=env)
+            _revision_git_raw(wiki_root, "update-index", "--force-remove", "--",
+                              *sorted(names | found), env=env)
+            tree = _revision_git(wiki_root, "write-tree", env=env)
+            fields = _revision_git_raw(
+                wiki_root, "diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
+                "--name-status", "-z", tree, sha, env=env).split(b"\x00")
+            new: set = set()
+            i = 0
+            while i < len(fields) and fields[i]:
+                status = fields[i].decode("ascii", "replace")
+                if status[:1] in "RC":
+                    src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
+                    if dst in names and src not in found and src not in names:
+                        new.add(src)
+                    i += 3
+                else:
+                    i += 2
+            if not new:
+                return found
+            found |= new
+    return None
 
 
 def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None,
@@ -1246,7 +1254,7 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                 # le refus plus probable.
                 created = False
                 deleted: set = set()
-                rewritten: set = set()
+                written: set = set()
                 for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder"),
                              ("-B", "-M", "-C", "--find-copies-harder")):
                     fields = _revision_git_raw(
@@ -1259,6 +1267,7 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                             src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
                             if dst in paths:
                                 created = True
+                                written.add(dst)
                                 if src not in paths:
                                     paths.add(src)
                                     grown = True
@@ -1269,13 +1278,15 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                             name = os.fsdecode(fields[i + 1])
                             if status[:1] in "AMT" and name in paths:
                                 created = True
-                                if status[:1] in "MT":
-                                    rewritten.add(name)
+                                written.add(name)
                             elif status[:1] == "D":
                                 deleted.add(name)
                             i += 2
-                if rewritten:
-                    deleted |= _revision_overwrite_sources(wiki_root, parent, sha, rewritten)
+                if written:
+                    sources = _revision_overwrite_sources(wiki_root, parent, sha, written)
+                    if sources is None:
+                        return {"error": f"commit {sha[:12]} illisible : sources de copie sans fin"}
+                    deleted |= sources
                 if created and deleted - paths:
                     paths |= deleted
                     grown = True

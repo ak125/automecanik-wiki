@@ -5714,3 +5714,42 @@ def test_p54_revision_git_authors_reads_template_draft_copied_over_kept_in_place
     found = _p54_copy_over_kept_draft(tmp_path, base + "fin du brouillon\n", base + "fin de la fiche\n")
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def _p54_draft_beside_closer_decoy(tmp_path, create):
+    import shutil
+    dec = _load_decision()
+    _p54_git(tmp_path)
+    base = "".join("ligne de gabarit %d\n" % n for n in range(20))
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    if not create:
+        (tmp_path / "proposals" / "fiche.md").write_text("fiche d'origine\n", encoding="utf-8")
+        _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    # Le leurre précède le brouillon : il n'en est pas une copie, aucune chaîne ne les relie.
+    (tmp_path / "brouillons" / "leurre.md").write_text(base + "fin du leurre\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(base + "fin du brouillon\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    shutil.copy(tmp_path / "brouillons" / "leurre.md", tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    before = _p54_objects(tmp_path)
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert _p54_objects(tmp_path) == before, "le contrôle a écrit dans le dépôt"
+    return found
+
+
+def test_p54_revision_git_authors_kept_draft_beside_closer_decoy_on_rewrite(tmp_path, monkeypatch):
+    """Réécriture sur place : un leurre identique masque, pour Git, le brouillon d'un autre
+    auteur resté en place et presque identique. Toutes les sources sont énumérées."""
+    found = _p54_draft_beside_closer_decoy(tmp_path, create=False)
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_kept_draft_beside_closer_decoy_on_creation(tmp_path, monkeypatch):
+    """Création de la proposition par copie : même énumération que pour une réécriture."""
+    found = _p54_draft_beside_closer_decoy(tmp_path, create=True)
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

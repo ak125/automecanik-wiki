@@ -1,62 +1,420 @@
 fiche: filtre-a-air
 schema_version: 1.0.0
-generated_at: '2026-05-02'
+generated_at: '2026-12-22'
 coverage_entries:
-  - claim_id: filtre-air-perte-puissance
-    section: "## Symptômes d'usure"
-    text_anchor: "filtre colmaté réduisant le débit d'admission, dégradant la combustion"
-    source_slug: oem_filter_maintenance_general
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 2_medium_concordant
+  # Révision du 2026-12-22 (mandat KT). Les sources en to_capture sont marquées
+  # pending_capture ; source_policy manual_review = affirmation à un seul éditeur,
+  # consigne divergente ou précaution portée par une seule notice (à confirmer).
+  - claim_id: filtre-air-retient-impuretes
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, le pollen, la suie et les débris contenus dans l'air avant qu'ils n'entrent dans le moteur"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
     source_status: pending_capture
 
-  - claim_id: filtre-air-perte-puissance-corroboration
-    section: "## Symptômes d'usure"
-    text_anchor: "perte de puissance moteur progressive"
-    source_slug: bosch_fad_2020
+  - claim_id: filtre-air-retient-impuretes-hella
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, le pollen, la suie et les débris contenus dans l'air avant qu'ils n'entrent dans le moteur"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
     evidence_type: brochure_marketing
     confidence: medium
     source_policy: 2_medium_concordant
     source_status: pending_capture
 
-  - claim_id: filtre-air-definition
+  - claim_id: filtre-air-amont-debitmetre
     section: "## Définition"
-    text_anchor: "élément poreux situé sur le circuit d'admission moteur"
+    text_anchor: "il est placé en amont du débitmètre d'air, le capteur qui mesure la quantité d'air entrant dans le moteur"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-amont-debitmetre-hella
+    section: "## Définition"
+    text_anchor: "il est placé en amont du débitmètre d'air, le capteur qui mesure la quantité d'air entrant dans le moteur"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-air-cartouche-papier-sec
+    section: "## Définition"
+    text_anchor: "L'élément filtrant peut être une cartouche en papier sec logée dans un boîtier fermé par un couvercle"
+    source_slug: nissan_xtrail2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-cartouche-papier-wikipedia
+    section: "## Définition"
+    text_anchor: "Les filtres à air peuvent être en papier filtrant mis en forme de cartouches"
     source_slug: wikipedia_fr_filtre_a_air
     evidence_type: wikipedia_factual
     confidence: low
-    source_policy: 2_medium_concordant
+    source_policy: manual_review
     source_status: captured
 
-  - claim_id: filtre-air-intervalle-30000km
-    section: "## Critères de choix"
-    text_anchor: "remplacement typique tous les 30 000 km"
-    source_slug: oem_filter_maintenance_general
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 2_medium_concordant
+  - claim_id: filtre-air-protege-moteur
+    section: "## Rôle technique"
+    text_anchor: "Il empêche les débris, les saletés et les contaminants d'entrer dans le moteur"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
     source_status: pending_capture
 
-  - claim_id: filtre-air-types-cellulose-coton
-    section: "## Critères de choix"
-    text_anchor: "filtres à porosité progressive (cellulose imprégnée + grille support)"
-    source_slug: bosch_fad_2020
+  - claim_id: filtre-air-impuretes-pieces-internes
+    section: "## Rôle technique"
+    text_anchor: "Des impuretés qui atteignent le moteur peuvent endommager des pièces internes"
+    source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-impuretes-pieces-internes-hella
+    section: "## Rôle technique"
+    text_anchor: "Des impuretés qui atteignent le moteur peuvent endommager des pièces internes"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
     evidence_type: brochure_marketing
     confidence: medium
     source_policy: 2_medium_concordant
     source_status: pending_capture
 
-notes: |
-  Coverage map filtre-a-air — Phase 5.
-  5 claims couverts par 3 sources distinctes (2 medium + 1 low).
-  Source mix : oem_filter_maintenance_general (×2), bosch_fad_2020 (×2),
-  wikipedia_fr_filtre_a_air (×1).
+  - claim_id: filtre-air-protege-debitmetre
+    section: "## Rôle technique"
+    text_anchor: "Le filtre fait barrière pour garder ce capteur propre"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
 
-  Note : diagnostic_relations[].symptom_slug = perte_puissance_filtration
-  (id=55 DB existant) — pas de PR DB nécessaire pour cette fiche
-  (vs plaquette-de-frein qui dépend de PR monorepo #269 pour 2 nouveaux slugs).
+  - claim_id: filtre-air-protege-debitmetre-mann
+    section: "## Rôle technique"
+    text_anchor: "MANN-FILTER cite aussi le débitmètre parmi les composants sensibles que le filtre protège"
+    source_slug: mann_filter_filtre_air_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
 
-  Confidence_score impact prévu :
-  - mean(source_confidence) = (0.6×4 + 0.3×1) / 5 = 0.54
-  - 0.40 × 0.54 + 0.30 + 0.20 + 0.10 = 0.83 (medium tier).
+  - claim_id: filtre-air-pare-etincelles
+    section: "## Rôle technique"
+    text_anchor: "le filtre à air sert de pare-étincelles en cas de retour de flamme du moteur"
+    source_slug: nissan_xtrail2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-debitmetre-dosage
+    section: "## Fonctionnement"
+    text_anchor: "le débitmètre mesure la quantité d'air qui entre dans le moteur et la transmet au calculateur"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-colmatage-debit
+    section: "## Fonctionnement"
+    text_anchor: "Avec le temps, le filtre se colmate et freine le passage de l'air"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-air-colmatage-effets
+    section: "## Fonctionnement"
+    text_anchor: "des performances en baisse et une consommation de carburant en hausse"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-cartouche-encrassee-rendement
+    section: "## Fonctionnement"
+    text_anchor: "une cartouche encrassée diminue le rendement. Il faut la remplacer"
+    source_slug: renault_master3_conseils_entretien_antipollution_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-poussiere-colmatage
+    section: "## Fonctionnement"
+    text_anchor: "Rouler dans un environnement poussiéreux, sableux ou pollué accélère le colmatage"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-air-turbo-pression
+    section: "## Fonctionnement"
+    text_anchor: "un filtre à air colmaté empêche le turbocompresseur de donner toute sa pression de suralimentation"
+    source_slug: mahle_turbo_perte_puissance_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-turbo-causes-possibles
+    section: "## Fonctionnement"
+    text_anchor: "place les filtres à air restreints ou bouchés parmi les causes possibles à contrôler"
+    source_slug: garrett_diagnostic_turbo_20261022
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-controle-visuel
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un examen visuel du filtre montre s'il est sale"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-controle-visuel-qashqai
+    section: "## Symptômes & diagnostic"
+    text_anchor: "demande elle aussi de vérifier si la cartouche est sale"
+    source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-perte-puissance
+    section: "## Symptômes & diagnostic"
+    text_anchor: "le moteur répond moins bien, parce que le filtre colmaté laisse passer moins d'air"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-perte-puissance-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "le moteur répond moins bien, parce que le filtre colmaté laisse passer moins d'air"
+    source_slug: hella_techworld_filtres_air_gamme_20261022
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+
+  - claim_id: filtre-air-signes-delphi-seul
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un voyant moteur allumé, des ratés du moteur, des bruits inhabituels du moteur et une fumée noire excessive à l'échappement"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-turbo-garrett-causes
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Garrett cite les filtres à air restreints ou bouchés parmi plusieurs causes possibles"
+    source_slug: garrett_diagnostic_turbo_20261022
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-qualite-debitmetre
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "un filtre de mauvaise qualité peut laisser passer des impuretés jusqu'au débitmètre"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-filtres-huiles
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Delphi conseille d'éviter les filtres à air de rechange dits « haute performance » recouverts d'une couche d'huile"
+    source_slug: delphi_filtre_air_debitmetre_20261022
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-argument-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "une grande capacité de rétention de la poussière, une très faible résistance au passage de l'air"
+    source_slug: mann_filter_filtre_air_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-echeances-constructeur
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Le filtre à air se remplace aux échéances du programme d'entretien du constructeur du véhicule"
+    source_slug: renault_clio5p1_niveaux_filtres_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-echeances-constructeur-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Le filtre à air se remplace aux échéances du programme d'entretien du constructeur du véhicule"
+    source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-nettoyage-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Nettoyer le filtre mécaniquement, par exemple à l'air comprimé, n'améliore pas sa capacité de filtration : il la diminue"
+    source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-nettoyage-nissan-xtrail
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "l'élément de type papier sec peut être nettoyé et réutilisé, et le filtre se remplace selon le programme d'entretien"
+    source_slug: nissan_xtrail2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-nettoyage-nissan-qashqai
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "si la cartouche est sale, la secouer pour en retirer la poussière"
+    source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-contact-clio5
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "avant toute intervention dans le compartiment moteur, couper impérativement le contact"
+    source_slug: renault_clio5p1_niveaux_filtres_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-motoventilateur-clio5
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le motoventilateur peut se mettre en route à tout instant"
+    source_slug: renault_clio5p1_niveaux_filtres_20261115
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-sans-filtre-xtrail
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne jamais rouler lorsque le filtre à air a été retiré du véhicule"
+    source_slug: nissan_xtrail2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-carburant-papillon-xtrail
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne jamais verser de carburant sur le corps de papillon et ne pas essayer de démarrer le moteur lorsque le filtre à air est déposé"
+    source_slug: nissan_xtrail2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-depose-qashqai
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "remonter le filtre, le couvercle et le conduit dans l'ordre inverse du démontage"
+    source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-media-multicouche
+    section: "## Marques & qualité"
+    text_anchor: "c'est le média filtrant, à structure multicouche, qui assure la filtration, et un nettoyage l'endommage"
+    source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-conditions-poussiereuses-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "remplacer l'élément plus souvent que les intervalles habituels quand le véhicule fonctionne dans des conditions extrêmement poussiéreuses"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-nettoyage-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "La version française de la notice écrit « Il ne faut pas le nettoyer », puis « Nettoyer le filtre à l'air comprimé »"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-sans-filtre-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas conduire sans filtre à air : cela pourrait entraîner une usure excessive du moteur"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-poussiere-admission-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "veiller à ce qu'aucune poussière ou impureté ne pénètre dans l'admission d'air"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-precaution-piece-origine-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "selon la notice, une pièce non d'origine peut endommager le capteur de débit d'air"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+
+  - claim_id: filtre-air-depose-kia
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "desserrer les attaches du cache de filtre à air et ouvrir le cache"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+
+  - claim_id: filtre-air-faq-sans-filtre-kia
+    section: "## FAQ"
+    text_anchor: "ne pas conduire sans filtre à air, cela pourrait entraîner une usure excessive du moteur"
+    source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+    evidence_type: oem_owner_manual_excerpt
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture

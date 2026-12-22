@@ -1204,12 +1204,14 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                 # avec -C, un fichier modifié plus semblable peut masquer le fichier supprimé ;
                 # avec --find-copies-harder, un fichier inchangé le peut aussi. -M seul n'apparie
                 # qu'aux fichiers supprimés. L'union garde toutes les sources possibles.
-                # Sans appariement sûr, fermé : quand le commit crée un nom de la proposition,
-                # chaque fichier qu'il supprime compte aussi comme prédécesseur possible. Un
-                # auteur de trop ne peut que rendre le refus plus probable.
+                # Sans appariement sûr, fermé : quand le commit écrit un nom de la proposition
+                # (création, réécriture ou déplacement par-dessus), chaque fichier qu'il supprime
+                # compte aussi comme prédécesseur possible. Un auteur de trop ne peut que rendre
+                # le refus plus probable.
                 created = False
                 deleted: set = set()
-                for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder")):
+                for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder"),
+                             ("-B", "-M", "-C", "--find-copies-harder")):
                     fields = _revision_git_raw(
                         wiki_root, "diff-tree", "-r", *opts, "-l0",
                         "--name-status", "-z", parent, sha).split(b"\x00")
@@ -1228,7 +1230,7 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
                             i += 3
                         else:
                             name = os.fsdecode(fields[i + 1])
-                            if status[:1] == "A" and name in paths:
+                            if status[:1] in "AMT" and name in paths:
                                 created = True
                             elif status[:1] == "D":
                                 deleted.add(name)

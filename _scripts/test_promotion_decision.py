@@ -5651,3 +5651,24 @@ def test_p54_revision_git_authors_counts_unpaired_deleted_file_when_proposal_cre
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
     assert "claude-opus-5-5" in found["authors"], found
+
+
+def test_p54_revision_git_authors_counts_draft_moved_over_existing_proposal(tmp_path, monkeypatch):
+    """Un brouillon d'un autre auteur déplacé par-dessus une proposition existante (statut M
+    pour la proposition, D pour le brouillon) : l'auteur du brouillon compte."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        "".join("ligne fiche %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(
+        "".join("ligne brouillon %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "-f", "brouillons/autre.md", "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "remplacement\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

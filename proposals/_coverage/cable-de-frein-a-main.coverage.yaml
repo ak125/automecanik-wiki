@@ -1,0 +1,412 @@
+fiche: cable-de-frein-a-main
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: cable-0000-le-cable-de-frein-a-main-br-mach
+  section: '## Définition'
+  text_anchor: Le câble de frein à main fait partie de la commande du frein de stationnement ; sur un frein à tambour, il s'accroche au mécanisme des
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0000-le-cable-de-frein-a-main-br-machkit
+  section: '## Définition'
+  text_anchor: Le câble de frein à main fait partie de la commande du frein de stationnement ; sur un frein à tambour, il s'accroche au mécanisme des
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0000-le-cable-de-frein-a-main-zf-cmd
+  section: '## Définition'
+  text_anchor: Le câble de frein à main fait partie de la commande du frein de stationnement ; sur un frein à tambour, il s'accroche au mécanisme des
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0001-des-equipementiers-le-proposent-en-piece-ate-cable
+  section: '## Définition'
+  text_anchor: Des équipementiers le proposent en pièce de rechange, dans des variantes prévues pour les différents véhicules
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0001-des-equipementiers-le-proposent-en-piece-zf-cmd
+  section: '## Définition'
+  text_anchor: Des équipementiers le proposent en pièce de rechange, dans des variantes prévues pour les différents véhicules
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0100-action-sur-le-frein-a-tambour-br-mach
+  section: '## Rôle technique'
+  text_anchor: sur un frein à tambour, c'est par son câble que le frein à main agit sur les mâchoires
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0100-action-sur-le-frein-a-tambour-br-machkit
+  section: '## Rôle technique'
+  text_anchor: sur un frein à tambour, c'est par son câble que le frein à main agit sur les mâchoires
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0100-action-sur-le-frein-a-tambour-zf-cmd
+  section: '## Rôle technique'
+  text_anchor: sur un frein à tambour, c'est par son câble que le frein à main agit sur les mâchoires
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0101-etriers-arriere-a-mecanisme-integre-br-kit
+  section: '## Rôle technique'
+  text_anchor: certains étriers de frein arrière intègrent le mécanisme du frein de stationnement
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0101-etriers-arriere-a-mecanisme-integre-ate-etr
+  section: '## Rôle technique'
+  text_anchor: certains étriers de frein arrière intègrent le mécanisme du frein de stationnement
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0102-frein-de-stationnement-electrique-ate-epb
+  section: '## Rôle technique'
+  text_anchor: certains véhicules sont équipés d'un frein de stationnement électrique
+  source_slug: ate_frein_parking_electrique_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0102-frein-de-stationnement-electrique-he-dis
+  section: '## Rôle technique'
+  text_anchor: certains véhicules sont équipés d'un frein de stationnement électrique
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0201-cable-use-ou-deteriore-br-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: un câble de frein à main usé ou détérioré se remplace
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0201-cable-use-ou-deteriore-zf-cmd
+  section: '## Symptômes & diagnostic'
+  text_anchor: un câble de frein à main usé ou détérioré se remplace
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0202-frein-de-stationnement-mal-desserre-zf-cmd
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'un câble détérioré doit être remplacé, faute de quoi il n''assure plus un fonctionnement correct : le frein de stationnement peut mal se'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cable-0300-cable-prevu-pour-le-vehicule-ate-cable
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le câble de rechange est prévu pour le véhicule, dans sa longueur comme dans son type
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0300-cable-prevu-pour-le-vehicule-zf-cmd
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le câble de rechange est prévu pour le véhicule, dans sa longueur comme dans son type
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0301-tenue-a-la-corrosion-ate-cable
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la protection contre la corrosion fait partie des qualités annoncées pour la tenue du câble dans le temps
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0301-tenue-a-la-corrosion-zf-cmd
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la protection contre la corrosion fait partie des qualités annoncées pour la tenue du câble dans le temps
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0302-qualite-de-premiere-monte-ate-cable
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des équipementiers annoncent pour leurs câbles de rechange une qualité de première monte
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0302-qualite-de-premiere-monte-zf-cmd
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des équipementiers annoncent pour leurs câbles de rechange une qualité de première monte
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0400-tambour-depose-cable-decroche-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0400-tambour-depose-cable-decroche-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0400-tambour-depose-cable-decroche-zf-cmd
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0401-controle-au-decrochage-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remplacement des mâchoires, au moment de décrocher le câble du frein à main, contrôler qu'il n'est pas usé ; dans le cas contraire, le
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0402-frein-a-main-relache-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: avant de démonter un tambour de frein, le frein à main doit être complètement relâché
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0403-pedale-de-frein-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: ne pas agir sur la pédale de frein après avoir démonté le tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0404-frein-de-stationnement-pendant-les-travaux-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: ne jamais appuyer sur la pédale de frein ni actionner le frein de stationnement pendant que l'on travaille sur le système de freinage, au
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0405-reglage-du-jeu-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remontage d'un tambour, régler selon les prescriptions le jeu des mâchoires du frein de service et du frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0406-essai-avant-pieces-neuves-zf-cmd
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le fonctionnement du frein à main s'essaie toujours avant de poser des pièces neuves
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cable-0407-personnel-qualifie-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'installation des mâchoires de frein, au cours de laquelle le câble est décroché, revient à du personnel qualifié, formé ou expérimenté,
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-0500-sans-entretien-ate-cable
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des équipementiers donnent leurs câbles de frein à main de rechange pour sans entretien
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0500-sans-entretien-zf-cmd
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des équipementiers donnent leurs câbles de frein à main de rechange pour sans entretien
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0501-controle-lors-des-interventions-br-mach
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état du câble se contrôle quand on intervient sur le frein à tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0501-controle-lors-des-interventions-zf-cmd
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état du câble se contrôle quand on intervient sur le frein à tambour
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0600-a-quoi-sert-le-cable-de-frein-a-main-br-mach
+  section: '## FAQ'
+  text_anchor: il fait partie de la commande du frein de stationnement ; sur un frein à tambour, c'est par lui que le frein à main agit sur les mâchoires
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0600-a-quoi-sert-le-cable-de-frein-a-main-br-machkit
+  section: '## FAQ'
+  text_anchor: il fait partie de la commande du frein de stationnement ; sur un frein à tambour, c'est par lui que le frein à main agit sur les mâchoires
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0600-a-quoi-sert-le-cable-de-frein-a-main-zf-cmd
+  section: '## FAQ'
+  text_anchor: il fait partie de la commande du frein de stationnement ; sur un frein à tambour, c'est par lui que le frein à main agit sur les mâchoires
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0601-quand-changer-le-cable-de-frein-a-main-br-mach
+  section: '## FAQ'
+  text_anchor: quand il est usé ou détérioré ; son état se contrôle lors d'une intervention sur le frein à tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0601-quand-changer-le-cable-de-frein-a-main-zf-cmd
+  section: '## FAQ'
+  text_anchor: quand il est usé ou détérioré ; son état se contrôle lors d'une intervention sur le frein à tambour
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0602-comment-changer-le-cable-de-frein-a-main-br-mach
+  section: '## FAQ'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé ; le câble de rechange est celui prévu
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0602-comment-changer-le-cable-de-frein-a-main-br-machkit
+  section: '## FAQ'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé ; le câble de rechange est celui prévu
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0602-comment-changer-le-cable-de-frein-a-main-zf-cmd
+  section: '## FAQ'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé ; le câble de rechange est celui prévu
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0602-comment-changer-le-cable-de-frein-a-main-ate-cable
+  section: '## FAQ'
+  text_anchor: sur un frein à tambour, le câble se décroche du mécanisme des mâchoires une fois le tambour déposé ; le câble de rechange est celui prévu
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0603-comment-choisir-un-cable-de-frein-a-main-ate-cable
+  section: '## FAQ'
+  text_anchor: en prenant le câble prévu pour le véhicule, dans sa longueur comme dans son type ; la protection contre la corrosion fait partie des
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0603-comment-choisir-un-cable-de-frein-a-main-zf-cmd
+  section: '## FAQ'
+  text_anchor: en prenant le câble prévu pour le véhicule, dans sa longueur comme dans son type ; la protection contre la corrosion fait partie des
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0604-le-cable-de-frein-a-main-demande-t-il-un-entretien-ate-cable
+  section: '## FAQ'
+  text_anchor: les câbles de rechange sont donnés pour sans entretien ; leur état se contrôle lors des interventions sur le frein à tambour
+  source_slug: ate_cables_frein_main_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0604-le-cable-de-frein-a-main-demande-t-il-un-entretien-zf-cmd
+  section: '## FAQ'
+  text_anchor: les câbles de rechange sont donnés pour sans entretien ; leur état se contrôle lors des interventions sur le frein à tambour
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0604-le-cable-de-frein-a-main-demande-t-il-un-entretien-br-mach
+  section: '## FAQ'
+  text_anchor: les câbles de rechange sont donnés pour sans entretien ; leur état se contrôle lors des interventions sur le frein à tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cable-0605-que-risque-t-on-avec-un-cable-de-frein-a-main-deteriore-zf-cmd
+  section: '## FAQ'
+  text_anchor: le frein de stationnement peut mal se desserrer et, dans le pire des cas, rester grippé et immobiliser le véhicule ; un câble détérioré
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cable-0606-faut-il-relacher-le-frein-a-main-avant-de-demonter-un-tambou-br-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : le frein à main doit être complètement relâché avant de démonter le tambour de frein'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured

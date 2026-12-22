@@ -1,0 +1,508 @@
+fiche: maitre-cylindre-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: maitre-0000-le-maitre-cylindre-de-frein-genere-la-ate-mach
+  section: '## Définition'
+  text_anchor: Le maître-cylindre de frein génère la pression hydraulique du circuit de freinage
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0000-le-maitre-cylindre-de-frein-genere-la-br-etr
+  section: '## Définition'
+  text_anchor: Le maître-cylindre de frein génère la pression hydraulique du circuit de freinage
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0001-le-fonctionnement-des-freins-des-roues-ate-mach
+  section: '## Définition'
+  text_anchor: Le fonctionnement des freins des roues dépend de cette pression
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0001-le-fonctionnement-des-freins-des-roues-br-etr
+  section: '## Définition'
+  text_anchor: Le fonctionnement des freins des roues dépend de cette pression
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0100-pression-de-freinage-ate-mach
+  section: '## Rôle technique'
+  text_anchor: la pression hydraulique du maître-cylindre actionne les freins des roues
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0100-pression-de-freinage-br-etr
+  section: '## Rôle technique'
+  text_anchor: la pression hydraulique du maître-cylindre actionne les freins des roues
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0101-piece-de-securite-zf-cmd
+  section: '## Rôle technique'
+  text_anchor: le maître-cylindre compte parmi les pièces essentielles à la sécurité du véhicule
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0101-piece-de-securite-br-mc
+  section: '## Rôle technique'
+  text_anchor: le maître-cylindre compte parmi les pièces essentielles à la sécurité du véhicule
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0102-defaillance-zf-cmd
+  section: '## Rôle technique'
+  text_anchor: un maître-cylindre défaillant dégrade le freinage
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0102-defaillance-ate-mach
+  section: '## Rôle technique'
+  text_anchor: un maître-cylindre défaillant dégrade le freinage
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0201-freinage-degrade-zf-cmd
+  section: '## Symptômes & diagnostic'
+  text_anchor: un dysfonctionnement du maître-cylindre peut dégrader nettement les performances de freinage
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0201-freinage-degrade-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: un dysfonctionnement du maître-cylindre peut dégrader nettement les performances de freinage
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0202-frein-arriere-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: un maître-cylindre défaillant ne peut pas pousser les mâchoires du frein à tambour avec la force nécessaire, ce qui rend le frein arrière
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0203-piece-peu-visible-zf-cmd
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'le maître-cylindre fait partie des pièces peu visibles du système de freinage, souvent négligées : il est essentiel de les contrôler'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0300-marque-et-modele-du-vehicule-br-mc
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: avant le remplacement, il faut s'assurer que la pièce de rechange est adaptée à la marque et au modèle du véhicule
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0301-specifications-d-origine-zf-cmd
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il est essentiel de poser, en rechange, des pièces conformes aux spécifications de l'équipement d'origine
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0302-ni-modification-ni-autre-usage-br-mc
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: 'la pièce ne se modifie pas et ne s''emploie pas à un autre usage que celui pour lequel elle a été conçue : son fonctionnement et sa sécurité'
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0400-raccords-hydrauliques-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les raccords hydrauliques se serrent aux couples de serrage préconisés
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0400-raccords-hydrauliques-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les raccords hydrauliques se serrent aux couples de serrage préconisés
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0401-liquide-de-frein-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le liquide de frein employé est celui que prévoit le constructeur du véhicule
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0401-liquide-de-frein-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le liquide de frein employé est celui que prévoit le constructeur du véhicule
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0402-purge-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remplacement d'un composant hydraulique, le circuit de freinage se purge
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0402-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le remplacement d'un composant hydraulique, le circuit de freinage se purge
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0403-etancheite-et-essai-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'absence de fuite se vérifie, puis le freinage s'essaie avant la remise en circulation
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0403-etancheite-et-essai-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'absence de fuite se vérifie, puis le freinage s'essaie avant la remise en circulation
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0404-niveau-du-liquide-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein se contrôle en fin d'intervention
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0404-niveau-du-liquide-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein se contrôle en fin d'intervention
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0404-niveau-du-liquide-br-kit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le niveau du liquide de frein se contrôle en fin d'intervention
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0405-technicien-qualifie-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: en raison de sa nature technique, le maître-cylindre se remplace par un technicien qualifié ; la pièce, d'une importance fondamentale pour
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0406-liquide-et-reservoir-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remplacement du maître-cylindre, le liquide de frein se remplace entièrement, après un lavage soigneux du réservoir à l'alcool dénaturé
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0407-tuyaux-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: à la dépose, les tuyaux s'écartent du cylindre sans être pliés ni déformés
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0408-peinture-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: du liquide de frein renversé sur la peinture se lave immédiatement à l'eau
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0409-joint-et-tige-de-poussee-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: à la pose, le joint de sortie du servofrein, s'il existe, doit être correctement monté et en bon état, et la tige de poussée correctement
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0410-fixations-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les vis ou boulons de fixation endommagés se remplacent, et se serrent au couple recommandé par le constructeur du véhicule
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0411-filetages-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au raccordement des tuyaux de frein, le filetage des connecteurs et celui du cylindre doivent correspondre
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0412-antiblocage-et-purge-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: si le véhicule a un système antiblocage, toutes les instructions du constructeur du véhicule se suivent scrupuleusement ; la purge suit
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0413-installation-erronee-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: une installation inadéquate ou erronée, faute d'avoir suivi les instructions, peut engager la responsabilité de l'installateur pour les
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0414-chocs-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pièce et ses composants ne doivent être ni frappés ni endommagés, sous peine d'en réduire l'efficacité ; un composant endommagé se
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0415-gants-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des gants se portent au démontage et au remontage des composants à arêtes coupantes
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0416-pieces-remplacees-br-mc
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les pièces remplacées s'éliminent selon les dispositions prévues par la loi
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0417-pedale-en-butee-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après une intervention sur les freins, quand la pédale s'actionne pour remettre les pistons en position de travail, une pression jusqu'en
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0418-mauvaise-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'une mauvaise purge rend le freinage imprévisible et dangereux : la présence d''air ramollit la pédale et allonge les distances de freinage'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0500-niveau-du-liquide-de-frein-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le niveau du liquide de frein se contrôle et se complète si besoin, jusqu'au repère maximum
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0500-niveau-du-liquide-de-frein-br-kit
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le niveau du liquide de frein se contrôle et se complète si besoin, jusqu'au repère maximum
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0501-liquide-neuf-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le liquide de frein ajouté ou remplacé est un liquide neuf
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0501-liquide-neuf-br-kit
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le liquide de frein ajouté ou remplacé est un liquide neuf
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0502-liquide-non-remplace-zf-cmd
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: ne pas remplacer le liquide de frein peut entraîner, outre un dysfonctionnement général des freins, la corrosion des éléments en caoutchouc
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0503-liquide-sale-zf-cmd
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: un liquide de frein sale ou de couleur très foncée se remplace immédiatement, sous peine d'endommager le système de freinage
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0504-reperes-du-reservoir-br-plq
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le niveau du liquide de frein dans le réservoir doit rester à tout moment entre les repères minimum et maximum ; un niveau incorrect peut
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0600-a-quoi-sert-le-maitre-cylindre-de-frein-ate-mach
+  section: '## FAQ'
+  text_anchor: il génère la pression hydraulique dont dépend le fonctionnement des freins des roues
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0600-a-quoi-sert-le-maitre-cylindre-de-frein-br-etr
+  section: '## FAQ'
+  text_anchor: il génère la pression hydraulique dont dépend le fonctionnement des freins des roues
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0601-le-maitre-cylindre-est-il-une-piece-de-securite-zf-cmd
+  section: '## FAQ'
+  text_anchor: 'oui : il compte parmi les pièces essentielles à la sécurité du véhicule'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0601-le-maitre-cylindre-est-il-une-piece-de-securite-br-mc
+  section: '## FAQ'
+  text_anchor: 'oui : il compte parmi les pièces essentielles à la sécurité du véhicule'
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0602-comment-savoir-si-le-maitre-cylindre-de-frein-est-hs-zf-cmd
+  section: '## FAQ'
+  text_anchor: 'un maître-cylindre défaillant dégrade le freinage, mais un symptôme seul ne le désigne pas : la recherche de la cause relève du diagnostic'
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0602-comment-savoir-si-le-maitre-cylindre-de-frein-est-hs-ate-mach
+  section: '## FAQ'
+  text_anchor: 'un maître-cylindre défaillant dégrade le freinage, mais un symptôme seul ne le désigne pas : la recherche de la cause relève du diagnostic'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0603-comment-changer-un-maitre-cylindre-de-frein-br-mc
+  section: '## FAQ'
+  text_anchor: 'la notice confie ce remplacement à un technicien qualifié : une fois le maître-cylindre posé, le circuit se purge, l''absence de fuite et le'
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0604-peut-on-changer-le-maitre-cylindre-soi-meme-br-mc
+  section: '## FAQ'
+  text_anchor: la notice réserve ce remplacement à un technicien qualifié, en raison de la nature technique de la pièce
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: maitre-0605-faut-il-purger-le-circuit-apres-le-remplacement-du-maitre-cy-br-mc
+  section: '## FAQ'
+  text_anchor: 'oui : après le remplacement d''un composant hydraulique, le circuit de freinage se purge'
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0605-faut-il-purger-le-circuit-apres-le-remplacement-du-maitre-cy-ate-flex
+  section: '## FAQ'
+  text_anchor: 'oui : après le remplacement d''un composant hydraulique, le circuit de freinage se purge'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0606-quel-liquide-de-frein-utiliser-br-mc
+  section: '## FAQ'
+  text_anchor: celui que prévoit le constructeur du véhicule
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0606-quel-liquide-de-frein-utiliser-he-dis
+  section: '## FAQ'
+  text_anchor: celui que prévoit le constructeur du véhicule
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: maitre-0607-le-liquide-de-frein-peut-il-abimer-le-maitre-cylindre-zf-cmd
+  section: '## FAQ'
+  text_anchor: un liquide de frein qui n'est pas remplacé peut entraîner la corrosion des éléments en caoutchouc du maître-cylindre
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: maitre-0608-pourquoi-ne-pas-enfoncer-la-pedale-jusqu-en-butee-apres-une-he-dis
+  section: '## FAQ'
+  text_anchor: une pression de la pédale jusqu'en butée peut endommager le maître-cylindre
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured

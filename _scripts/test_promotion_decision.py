@@ -4344,7 +4344,8 @@ _REVISION_CANON = "wiki/gamme/filtre-a-huile.md"
 REVISION_REVIEWERS_OK = {"key": SEMANTIC_REVIEW_PASS["key"], "models": ["claude-reviewer-test"],
                          "errors": []}
 REVISION_AUTHOR = {"ingested_by": "skill:wiki-proposal-writer"}
-REVISION_GIT_AUTHOR_OK = {"authors": ["claude-author-test"], "commits": ["0" * 12]}
+# Auteur réel par défaut d'une autre famille que les relecteurs Claude des cas de test.
+REVISION_GIT_AUTHOR_OK = {"authors": ["codex-author-test"], "commits": ["0" * 12]}
 
 
 def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body=None,
@@ -4897,6 +4898,8 @@ def test_p54_self_review_refused(tmp_path, monkeypatch, options, error):
     ("us.anthropic.claude-opus-5-5-v1:0", "claude-opus-5-5"),
     ("claude-sonnet-5-6", "claude-sonnet-5-6"),
     ("automecanik-agents[bot]", "automecanik-agents"),
+    ("anthropic/claude-opus-5-5", "claude-opus-5-5"),
+    ("Claude Code", "claude-code"),
     ("", None),
     (None, None),
 ])
@@ -4914,6 +4917,58 @@ def test_p54_revision_family_without_version_counts_as_self_review(monkeypatch):
     assert dec._revision_same_identity("claude-sonnet-5-6", {"claude"}) is True
     assert dec._revision_same_identity("gpt-5", {"claude"}) is False
     assert dec._revision_same_identity("claude-sonnet-5-6", {"claude-opus-5-5"}) is False
+
+
+@pytest.mark.parametrize("reviewer, author, same", [
+    ("claude-opus-5-5", "claude-opus", True),
+    ("claude-opus-5-5", "claude-code", True),
+    ("anthropic/claude-opus-5-5", "claude-opus-5-5", True),
+    ("claude-opus-4-8", "claude-opus", True),
+    ("claude", "claude-opus-5-5", True),
+    ("gpt-5-codex", "gpt", True),
+    ("claude-opus-5-5", "claude-opus-4-8", False),
+    ("claude-sonnet-5-6", "claude-opus", False),
+    ("claude-fable-5-2", "claude-opus-5-5", False),
+    ("gpt-5", "claude-code", False),
+])
+def test_p54_revision_partial_model_names_count_as_self_review(monkeypatch, reviewer, author,
+                                                                same):
+    """Un nom partiel (« Claude Opus », « Claude Code », préfixe « anthropic/ ») ne permet pas
+    d'écarter un relecteur de même famille : seules une famille, une gamme ou une version
+    différentes et connues des deux côtés rendent le relecteur indépendant."""
+    dec = _load_decision()
+    assert dec._revision_same_identity(reviewer, {dec._revision_identity(author)}) is same
+
+
+def test_p54_revision_git_authors_bot_without_model_unknown(tmp_path, monkeypatch):
+    """Un commit d'un compte de robot sans ligne Co-Authored-By nommant un modèle : auteur réel
+    inconnu, erreur (l'autorevue ne peut pas être écartée)."""
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2 sans modèle nommé")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "robot sans modèle" in found["error"]
+
+
+def test_p54_revision_git_authors_follows_renames(tmp_path, monkeypatch):
+    """Une proposition renommée après son écriture garde l'auteur de son chemin d'origine."""
+    import subprocess
+    dec = _load_decision()
+    draft = tmp_path / "brouillons" / "fiche.md"
+    draft.parent.mkdir()
+    draft.write_text("".join(f"ligne {i} du texte\n" for i in range(40)), encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    subprocess.run(["git", "-C", str(tmp_path), "mv", "brouillons/fiche.md", "proposals/fiche.md"],
+                   check=True, capture_output=True)
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "claude-opus-5-5" in found["authors"] and len(found["commits"]) == 2
 
 
 def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):

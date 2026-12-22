@@ -1088,31 +1088,65 @@ _REVISION_TRAILER = re.compile(r"^co-authored-by:[ \t]*(.+?)[ \t]*(?:<[^>\n]*>)?
 
 def _revision_identity(name):
     """Identité normalisée d'un auteur ou d'un relecteur : « Claude Opus 5.5 (1M context) »,
-    « claude-opus-5-5[1m] », « claude-opus-5-5-20261201 » et « us.anthropic.claude-opus-5-5-v1:0 »
-    donnent tous « claude-opus-5-5 ». Chaîne vide ou non textuelle : None."""
+    « claude-opus-5-5[1m] », « claude-opus-5-5-20261201 », « us.anthropic.claude-opus-5-5-v1:0 »
+    et « anthropic/claude-opus-5-5 » donnent tous « claude-opus-5-5 » (préfixe de fournisseur
+    retiré jusqu'à la famille de modèles). Chaîne vide ou non textuelle : None."""
     if not isinstance(name, str):
         return None
     text = re.sub(r"\(.*?\)|\[.*?\]", " ", name.casefold()).strip()
-    text = re.sub(r"^(?:[a-z0-9-]+\.)*anthropic\.", "", text)
     text = re.sub(r"-v\d+(?::\d+)?$", "", text)
     token = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
     token = re.sub(r"-\d{8}$", "", token)
+    parts = token.split("-") if token else []
+    for index, part in enumerate(parts):
+        if part in _REVISION_MODEL_FAMILIES:
+            token = "-".join(parts[index:])
+            break
     return token or None
 
 
+_REVISION_CLAUDE_TIERS = ("opus", "sonnet", "haiku", "fable")
+
+
+def _revision_model_parts(ident):
+    """(famille, gamme, version) d'une identité normalisée ; famille None hors modèle connu.
+    Gamme : opus, sonnet, haiku ou fable pour Claude, None sinon ou si absente. Version : les
+    nombres de l'identité, None s'il n'y en a aucun."""
+    parts = (ident or "").split("-")
+    family = parts[0] if parts and parts[0] in _REVISION_MODEL_FAMILIES else None
+    rest = parts[1:] if family else []
+    tier = next((p for p in rest if p in _REVISION_CLAUDE_TIERS), None) if family == "claude" else None
+    version = "-".join(p for p in rest if p.isdigit()) or None
+    return family, tier, version
+
+
 def _revision_same_identity(reviewer, authors) -> bool:
-    """Un relecteur est l'auteur quand son identité normalisée est celle d'un auteur, ou quand un
-    auteur ne nomme qu'une famille de modèles sans version (« Claude ») et que le relecteur en
-    fait partie : le doute vaut autorevue."""
+    """Un relecteur est l'auteur quand son identité normalisée est celle d'un auteur, ou quand
+    l'un des deux ne précise pas ce qui permettrait de les distinguer : même famille de modèles
+    et gamme ou version absente d'un côté (« Claude », « Claude Code », « Claude Opus »,
+    « GPT »). Le doute vaut autorevue ; seules une famille, une gamme ou une version différentes
+    et toutes deux connues rendent le relecteur indépendant."""
     ident = _revision_identity(reviewer)
     if not ident:
         return False
+    r_family, r_tier, r_version = _revision_model_parts(ident)
     for author in authors:
-        if ident == author:
+        if ident == author or ident.startswith(author + "-") or author.startswith(ident + "-"):
             return True
-        if author in _REVISION_MODEL_FAMILIES and ident.startswith(author + "-"):
+        a_family, a_tier, a_version = _revision_model_parts(author)
+        if a_family is None or a_family != r_family:
+            continue
+        if a_family == "claude":
+            if a_tier is None or r_tier is None:
+                return True
+            if a_tier != r_tier:
+                continue
+        if a_version is None or r_version is None or a_version == r_version:
             return True
     return False
+
+
+_REVISION_BOT = re.compile(r"\bbot\b|\[bot\]", re.IGNORECASE)
 
 
 def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None) -> str:
@@ -1124,8 +1158,9 @@ def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None) -> str
 def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: bytes) -> dict:
     """P54 (b) : auteurs réels de la proposition, lus dans Git et non dans sa déclaration. Tous
     les commits qui ont écrit la proposition : auteur du commit et lignes `Co-Authored-By`,
-    ramenés à une identité normalisée. La proposition doit être identique à sa version commitée
-    et l'historique complet ; sinon erreur, et l'autorevue ne peut pas être écartée."""
+    ramenés à une identité normalisée, en suivant les renommages. La proposition doit être
+    identique à sa version commitée, l'historique complet, et chaque commit d'un compte de robot
+    doit nommer un modèle ; sinon erreur, et l'autorevue ne peut pas être écartée."""
     wiki_root = Path(wiki_root)
     rel = _repo_rel(Path(candidate_path), wiki_root)
     if _revision_git(wiki_root, "rev-parse", "--is-shallow-repository") != "false":
@@ -1134,7 +1169,9 @@ def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: byte
     current = _revision_git(wiki_root, "hash-object", "--stdin", data=candidate_bytes)
     if committed != current:
         return {"error": "proposition différente de sa version commitée : auteur réel inconnu"}
-    raw = _revision_git(wiki_root, "log", "--format=%H%x00%an%x00%B%x1e", "HEAD", "--", rel)
+    # --follow : une proposition renommée garde les auteurs de son chemin d'origine.
+    raw = _revision_git(wiki_root, "log", "--follow", "--format=%H%x00%an%x00%B%x1e", "HEAD",
+                        "--", rel)
     commits = [c for c in raw.split("\x1e") if c.strip()]
     if not commits:
         return {"error": "aucun commit n'a écrit la proposition"}
@@ -1143,10 +1180,14 @@ def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: byte
     for record in commits:
         sha, author, message = (record.strip("\n").split("\x00", 2) + ["", ""])[:3]
         shas.append(sha[:12])
-        for name in [author, *_REVISION_TRAILER.findall(message)]:
-            ident = _revision_identity(name)
-            if ident:
-                authors.add(ident)
+        names = [author, *_REVISION_TRAILER.findall(message)]
+        idents = {i for i in map(_revision_identity, names) if i}
+        # Un compte de robot ne dit pas qui a écrit : sans modèle nommé, auteur inconnu.
+        if _REVISION_BOT.search(author or "") and not any(
+                _revision_model_parts(i)[0] for i in idents):
+            return {"error": f"commit {sha[:12]} écrit par un robot sans modèle auteur nommé : "
+                             "auteur réel inconnu", "commits": shas}
+        authors |= idents
     return {"authors": sorted(authors), "commits": shas}
 
 

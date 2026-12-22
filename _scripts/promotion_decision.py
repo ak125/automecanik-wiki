@@ -313,10 +313,18 @@ def _canon_revision_trace(bundle: dict, status: str):
     details["independent_review"] = {"semantic_status": semantic_status,
                                      "semantic_key": semantic.get("key"),
                                      "reviewers_key": reviewers.get("key"), "reviewers": models}
-    self_review = sorted(m for m in models if m in authors)
-    conditions["not_self_review"] = bool(authors) and not self_review and not reviewer_errors
-    details["not_self_review"] = {"author": authors or None, "reviewers": models,
-                                  "self_review": self_review,
+    # L'auteur réel est lu dans Git (commits et lignes Co-Authored-By de la proposition) : la
+    # déclaration `provenance.ingested_by` nomme un skill, jamais le modèle qui a écrit.
+    real = local.get("real_author") if isinstance(local.get("real_author"), dict) else {
+        "error": "real_author_missing"}
+    real_authors = {a for a in real.get("authors") or [] if isinstance(a, str)}
+    author_ids = real_authors | {i for i in map(_revision_identity, authors) if i}
+    self_review = sorted(m for m in models
+                         if m in authors or _revision_same_identity(m, author_ids))
+    conditions["not_self_review"] = (bool(authors) and not self_review and not reviewer_errors
+                                     and not real.get("error"))
+    details["not_self_review"] = {"author": authors or None, "real_author": real,
+                                  "reviewers": models, "self_review": self_review,
                                   **({"errors": reviewer_errors} if reviewer_errors else {}),
                                   **({} if authors else {"error": "author_undeclared"})}
     blocking = [k for k in CANON_REVISION_CONDITIONS if conditions[k] is not True]
@@ -1071,6 +1079,75 @@ def _revision_author_tokens(fm: dict) -> list[str]:
     full = author.strip().casefold()
     rest = full.split(":", 1)[1] if ":" in full else full
     return sorted(t for t in {full, rest, rest.split("@", 1)[0], rest.lstrip("@")} if t)
+
+
+_REVISION_MODEL_FAMILIES = ("claude", "gpt", "codex", "gemini")
+_REVISION_TRAILER = re.compile(r"^co-authored-by:[ \t]*(.+?)[ \t]*(?:<[^>\n]*>)?[ \t]*$",
+                               re.IGNORECASE | re.MULTILINE)
+
+
+def _revision_identity(name):
+    """Identité normalisée d'un auteur ou d'un relecteur : « Claude Opus 5.5 (1M context) »,
+    « claude-opus-5-5[1m] », « claude-opus-5-5-20261201 » et « us.anthropic.claude-opus-5-5-v1:0 »
+    donnent tous « claude-opus-5-5 ». Chaîne vide ou non textuelle : None."""
+    if not isinstance(name, str):
+        return None
+    text = re.sub(r"\(.*?\)|\[.*?\]", " ", name.casefold()).strip()
+    text = re.sub(r"^(?:[a-z0-9-]+\.)*anthropic\.", "", text)
+    text = re.sub(r"-v\d+(?::\d+)?$", "", text)
+    token = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    token = re.sub(r"-\d{8}$", "", token)
+    return token or None
+
+
+def _revision_same_identity(reviewer, authors) -> bool:
+    """Un relecteur est l'auteur quand son identité normalisée est celle d'un auteur, ou quand un
+    auteur ne nomme qu'une famille de modèles sans version (« Claude ») et que le relecteur en
+    fait partie : le doute vaut autorevue."""
+    ident = _revision_identity(reviewer)
+    if not ident:
+        return False
+    for author in authors:
+        if ident == author:
+            return True
+        if author in _REVISION_MODEL_FAMILIES and ident.startswith(author + "-"):
+            return True
+    return False
+
+
+def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None) -> str:
+    result = subprocess.run(["git", "-C", str(wiki_root), *args], input=data,
+                            capture_output=True, check=True)
+    return result.stdout.decode("utf-8", "replace").strip()
+
+
+def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: bytes) -> dict:
+    """P54 (b) : auteurs réels de la proposition, lus dans Git et non dans sa déclaration. Tous
+    les commits qui ont écrit la proposition : auteur du commit et lignes `Co-Authored-By`,
+    ramenés à une identité normalisée. La proposition doit être identique à sa version commitée
+    et l'historique complet ; sinon erreur, et l'autorevue ne peut pas être écartée."""
+    wiki_root = Path(wiki_root)
+    rel = _repo_rel(Path(candidate_path), wiki_root)
+    if _revision_git(wiki_root, "rev-parse", "--is-shallow-repository") != "false":
+        return {"error": "historique Git tronqué : auteurs réels illisibles"}
+    committed = _revision_git(wiki_root, "rev-parse", "--verify", "--quiet", f"HEAD:{rel}")
+    current = _revision_git(wiki_root, "hash-object", "--stdin", data=candidate_bytes)
+    if committed != current:
+        return {"error": "proposition différente de sa version commitée : auteur réel inconnu"}
+    raw = _revision_git(wiki_root, "log", "--format=%H%x00%an%x00%B%x1e", "HEAD", "--", rel)
+    commits = [c for c in raw.split("\x1e") if c.strip()]
+    if not commits:
+        return {"error": "aucun commit n'a écrit la proposition"}
+    authors: set = set()
+    shas: list = []
+    for record in commits:
+        sha, author, message = (record.strip("\n").split("\x00", 2) + ["", ""])[:3]
+        shas.append(sha[:12])
+        for name in [author, *_REVISION_TRAILER.findall(message)]:
+            ident = _revision_identity(name)
+            if ident:
+                authors.add(ident)
+    return {"authors": sorted(authors), "commits": shas}
 
 
 def _approval_slug(slug) -> str:
@@ -2890,9 +2967,14 @@ def _canon_revision_local(candidate_path, wiki_root: Path, manifest: dict, basel
     except Exception as exc:  # fail-closed : aucun reçu ne vaut
         approvals = {"receipts": [], "verified": [], "errors": [f"{type(exc).__name__}: {exc}"]}
     approvals["expected"] = expected
+    try:
+        git_author = _revision_git_authors(wiki_root, candidate_path, candidate_bytes)
+    except Exception as exc:  # fail-closed : auteur réel inconnu
+        git_author = {"error": f"{type(exc).__name__}: {exc}"}
     return {"revision_of": declared, "replaced": replaced, "conditions": conditions,
             "details": details, "owner": owner, "reviewers": reviewers,
-            "author": _revision_author_tokens(fm), "approvals": approvals}
+            "author": _revision_author_tokens(fm), "real_author": git_author,
+            "approvals": approvals}
 
 
 def _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error) -> dict:

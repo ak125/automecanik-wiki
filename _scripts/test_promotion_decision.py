@@ -4344,10 +4344,12 @@ _REVISION_CANON = "wiki/gamme/filtre-a-huile.md"
 REVISION_REVIEWERS_OK = {"key": SEMANTIC_REVIEW_PASS["key"], "models": ["claude-reviewer-test"],
                          "errors": []}
 REVISION_AUTHOR = {"ingested_by": "skill:wiki-proposal-writer"}
+REVISION_GIT_AUTHOR_OK = {"authors": ["claude-author-test"], "commits": ["0" * 12]}
 
 
 def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body=None,
-                        review=False, semantic=None, reviewers=None, **proposal):
+                        review=False, semantic=None, reviewers=None, git_author=None,
+                        **proposal):
     """Canon écrit par l'exécuteur à partir de la fiche de `_proof_candidate` (de
     `_review_candidate` si `review` : sa relation relue par la règle d'ADR-116, verrou refermé
     ensuite), puis la proposition qui déclare le réviser (ADR-117 D2) : le frontmatter proposé
@@ -4356,8 +4358,9 @@ def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body
     `body` remplace le corps proposé ; `proposal` remplace des clés de la proposition (None la
     retire). P54 (b) : la proposition déclare son auteur (`provenance`, sauf si `proposal` la
     remplace), la relecture de sens rend `semantic` (PASS par défaut) et ses relecteurs sont
-    `reviewers` (un modèle distinct de l'auteur par défaut). Rend le module, la proposition, la
-    racine RAW et le canon."""
+    `reviewers` (un modèle distinct de l'auteur par défaut) ; l'auteur réel lu dans Git est
+    `git_author` (un modèle distinct des relecteurs par défaut ; « git » : lu dans le dépôt Git de
+    `tmp_path`, que le test crée). Rend le module, la proposition, la racine RAW et le canon."""
     import hashlib
     proposal.setdefault("provenance", REVISION_AUTHOR)
     if review:
@@ -4389,7 +4392,22 @@ def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body
     monkeypatch.setattr(dec, "_semantic_review_local", lambda *a, **kw: dict(review_state))
     reviewer_state = dict(REVISION_REVIEWERS_OK if reviewers is None else reviewers)
     monkeypatch.setattr(dec, "_semantic_reviewers", lambda *a, **kw: dict(reviewer_state))
+    if git_author != "git":
+        author_state = dict(REVISION_GIT_AUTHOR_OK if git_author is None else git_author)
+        monkeypatch.setattr(dec, "_revision_git_authors", lambda *a, **kw: dict(author_state))
     return dec, cand, raw, path
+
+
+def _git_commit_all(root, message):
+    """Dépôt Git dans `root` (créé au besoin) et commit de tout son contenu avec `message`."""
+    import subprocess
+    git = ["git", "-C", str(root), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    if not (Path(root) / ".git").exists():
+        subprocess.run(git + ["init", "-q"], check=True, capture_output=True)
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "--allow-empty", "-m", message], check=True,
+                   capture_output=True)
 
 
 def _codes_of(decision):
@@ -4870,6 +4888,101 @@ def test_p54_self_review_refused(tmp_path, monkeypatch, options, error):
     if error:
         assert trace["details"]["not_self_review"]["error"] == error
     assert trace["would_revise"] is False
+
+
+@pytest.mark.parametrize("name, identity", [
+    ("Claude Opus 5.5 (1M context)", "claude-opus-5-5"),
+    ("claude-opus-5-5[1m]", "claude-opus-5-5"),
+    ("claude-opus-5-5-20261201", "claude-opus-5-5"),
+    ("us.anthropic.claude-opus-5-5-v1:0", "claude-opus-5-5"),
+    ("claude-sonnet-5-6", "claude-sonnet-5-6"),
+    ("automecanik-agents[bot]", "automecanik-agents"),
+    ("", None),
+    (None, None),
+])
+def test_p54_revision_identity_normalizes_names(monkeypatch, name, identity):
+    """P54 (b) : une même identité de modèle, écrite de façons différentes dans un commit et dans
+    une exécution de relecture, est ramenée à une seule forme."""
+    dec = _load_decision()
+    assert dec._revision_identity(name) == identity
+
+
+def test_p54_revision_family_without_version_counts_as_self_review(monkeypatch):
+    """Un auteur qui ne nomme que sa famille (« Claude ») ne permet pas d'écarter un relecteur de
+    cette famille : le doute vaut autorevue. Une autre famille reste indépendante."""
+    dec = _load_decision()
+    assert dec._revision_same_identity("claude-sonnet-5-6", {"claude"}) is True
+    assert dec._revision_same_identity("gpt-5", {"claude"}) is False
+    assert dec._revision_same_identity("claude-sonnet-5-6", {"claude-opus-5-5"}) is False
+
+
+def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):
+    """Auteurs réels lus dans Git : auteur de chaque commit qui a écrit la proposition et ses
+    lignes Co-Authored-By. Proposition modifiée après son commit, absente de HEAD ou hors dépôt :
+    erreur, jamais une liste vide."""
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    other = tmp_path / "proposals" / "autre.md"
+    import subprocess
+    with pytest.raises(subprocess.CalledProcessError):  # hors dépôt : l'appelant rend une erreur
+        dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@example.invalid>")
+    other.write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: GPT-5 Codex <noreply@example.invalid>")
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2\n\nCo-Authored-By: Claude Fable 5.2 <noreply@example.invalid>\n"
+                    "Co-Authored-By: t <t@example.invalid>")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert found["authors"] == ["automecanik-agents", "claude-fable-5-2", "claude-opus-5-5", "t"]
+    assert len(found["commits"]) == 2
+    proposal.write_text("v3 non commitée\n", encoding="utf-8")
+    assert "commitée" in dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())["error"]
+    missing = tmp_path / "proposals" / "absente.md"
+    missing.write_text("y\n", encoding="utf-8")
+    with pytest.raises(subprocess.CalledProcessError):  # absente de HEAD
+        dec._revision_git_authors(tmp_path, missing, missing.read_bytes())
+
+
+@pytest.mark.parametrize("trailer, reviewers, refused", [
+    ("Claude Opus 5.5 (1M context)", ["claude-opus-5-5", "claude-sonnet-5-6"], True),
+    ("Claude Opus 5.5 (1M context)", ["claude-opus-5-5[1m]"], True),
+    ("Claude", ["claude-sonnet-5-6"], True),
+    ("Claude Opus 5.5 (1M context)", ["claude-sonnet-5-6", "claude-fable-5-2"], False),
+])
+def test_p54_real_author_reviewing_own_fiche_refused(tmp_path, monkeypatch, trailer, reviewers,
+                                                     refused):
+    """P54 (b), cas réel du filtre à huile : la déclaration `ingested_by` nomme un skill, mais la
+    fiche a été écrite par un modèle nommé dans les commits. Si ce modèle (ou, auteur sans
+    version, sa famille) figure parmi les relecteurs, REVISION_SELF_REVIEW ; des relecteurs
+    d'autres modèles restent indépendants."""
+    dec, cand, raw, _canon = _revision_candidate(
+        tmp_path, monkeypatch, git_author="git",
+        reviewers={"key": "0" * 64, "models": reviewers, "errors": []})
+    _git_commit_all(tmp_path, f"proposition\n\nCo-Authored-By: {trailer} <noreply@example.invalid>")
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    detail = trace["details"]["not_self_review"]
+    assert detail["author"] == ["skill:wiki-proposal-writer", "wiki-proposal-writer"]
+    assert "error" not in detail["real_author"], detail
+    assert trace["conditions"]["not_self_review"] is (not refused), detail
+    assert ("REVISION_SELF_REVIEW" in _codes_of(decision)) is refused
+    if refused:
+        assert detail["self_review"] and trace["would_revise"] is False
+
+
+def test_p54_real_author_unknown_is_self_review(tmp_path, monkeypatch):
+    """Auteur réel illisible (proposition modifiée après son dernier commit) : l'autorevue ne
+    peut pas être écartée, REVISION_SELF_REVIEW avec le motif dans la trace."""
+    dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch, git_author="git")
+    _git_commit_all(tmp_path, "proposition\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    cand.write_text(cand.read_text(encoding="utf-8") + "\nAjout non commité.\n", encoding="utf-8")
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    assert trace["conditions"]["not_self_review"] is False
+    assert "commitée" in trace["details"]["not_self_review"]["real_author"]["error"]
+    assert "REVISION_SELF_REVIEW" in _codes_of(decision)
 
 
 @pytest.mark.parametrize("case, setup", [

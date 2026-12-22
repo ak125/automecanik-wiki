@@ -1,6 +1,6 @@
 fiche: plaquette-de-frein
 schema_version: 1.0.0
-generated_at: '2026-10-11'
+generated_at: '2026-12-22'
 coverage_entries:
   # --- bremboparts_technologie_etriers (page technique étriers de frein) — source to_capture ---
   - claim_id: plaquette-definition-presse-contre-disque
@@ -547,6 +547,752 @@ coverage_entries:
     evidence_type: wikipedia_factual
     confidence: low
     source_policy: 2_medium_concordant
+    source_status: captured
+
+  # --- Mandat KV (2026-12-22) : entrées ajoutées par la révision, pages capturées dans RAW ---
+  - claim_id: kv-plaquette-0000-a-chaque-appui-sur-la-pedale-ate-plq
+    section: '## Définition'
+    text_anchor: 'À chaque appui sur la pédale de frein, les pistons de l''étrier pressent les plaquettes contre le disque : le frottement ralentit la roue et'
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0000-a-chaque-appui-sur-la-pedale-br-use
+    section: '## Définition'
+    text_anchor: 'À chaque appui sur la pédale de frein, les pistons de l''étrier pressent les plaquettes contre le disque : le frottement ralentit la roue et'
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-ate-plq
+    section: '## Définition'
+    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-br-use
+    section: '## Définition'
+    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-he-dis
+    section: '## Définition'
+    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0100-signes-d-une-plaquette-usee-ate-plq
+    section: '## Symptômes & diagnostic'
+    text_anchor: un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt qui s'allonge sont des signes
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0100-signes-d-une-plaquette-usee-br-use
+    section: '## Symptômes & diagnostic'
+    text_anchor: un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt qui s'allonge sont des signes
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0101-plaquettes-usees-et-disque-ate-plq
+    section: '## Symptômes & diagnostic'
+    text_anchor: des plaquettes trop usées allongent la distance d'arrêt et peuvent endommager le disque
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0101-plaquettes-usees-et-disque-br-use
+    section: '## Symptômes & diagnostic'
+    text_anchor: des plaquettes trop usées allongent la distance d'arrêt et peuvent endommager le disque
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0102-usure-inegale-br-use
+    section: '## Symptômes & diagnostic'
+    text_anchor: un étrier qui fonctionne mal peut user les plaquettes de façon inégale ou plus vite que la normale
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0102-usure-inegale-he-dis
+    section: '## Symptômes & diagnostic'
+    text_anchor: un étrier qui fonctionne mal peut user les plaquettes de façon inégale ou plus vite que la normale
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0103-il-faut-faire-verifier-les-plaquettes-br-use
+    section: '## Symptômes & diagnostic'
+    text_anchor: il faut faire vérifier les plaquettes sans attendre dès que la distance de freinage s'allonge
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0200-intervention-reservee-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0200-intervention-reservee-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0200-intervention-reservee-zf-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
+    source_slug: zf_installation_plaquettes
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0201-controle-prealable-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: avant l'intervention, les organes voisins du frein et de l'essieu se contrôlent, et toute pièce trouvée défectueuse ou endommagée se
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0201-controle-prealable-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: avant l'intervention, les organes voisins du frein et de l'essieu se contrôlent, et toute pièce trouvée défectueuse ou endommagée se
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0202-disque-controle-en-meme-temps-ate-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le disque se contrôle en même temps que les plaquettes
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0202-disque-controle-en-meme-temps-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le disque se contrôle en même temps que les plaquettes
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0203-etrier-depose-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: l'étrier déposé s'accroche au véhicule par un support adapté, sans jamais pendre à son flexible, et ce flexible n'est ni plié ni tordu
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0203-etrier-depose-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: l'étrier déposé s'accroche au véhicule par un support adapté, sans jamais pendre à son flexible, et ce flexible n'est ni plié ni tordu
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0204-ressorts-de-retenue-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: 'les ressorts de retenue du frein sont sous tension : ils se libèrent de façon contrôlée'
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0204-ressorts-de-retenue-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: 'les ressorts de retenue du frein sont sous tension : ils se libèrent de façon contrôlée'
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0205-recul-des-pistons-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les pistons se repoussent avec l'outil de rappel prévu pour cela
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0205-recul-des-pistons-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les pistons se repoussent avec l'outil de rappel prévu pour cela
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0206-niveau-du-liquide-pendant-le-recul-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: 'repousser les pistons fait monter le niveau du liquide de frein dans son réservoir : ce niveau se surveille pendant l''opération'
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0206-niveau-du-liquide-pendant-le-recul-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: 'repousser les pistons fait monter le niveau du liquide de frein dans son réservoir : ce niveau se surveille pendant l''opération'
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0207-protections-et-guidages-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les protections anti-poussière fissurées ou endommagées et les vis de guidage corrodées ou endommagées se remplacent
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0207-protections-et-guidages-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les protections anti-poussière fissurées ou endommagées et les vis de guidage corrodées ou endommagées se remplacent
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0208-indicateur-d-usure-electrique-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: l'indicateur d'usure électrique se raccorde de nouveau après la pose des plaquettes
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0208-indicateur-d-usure-electrique-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: l'indicateur d'usure électrique se raccorde de nouveau après la pose des plaquettes
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0209-liquide-de-frein-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: après l'intervention, le niveau du liquide de frein se contrôle et se complète si nécessaire, uniquement avec un liquide neuf et prévu pour
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0209-liquide-de-frein-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: après l'intervention, le niveau du liquide de frein se contrôle et se complète si nécessaire, uniquement avec un liquide neuf et prévu pour
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0210-controle-final-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: un contrôle du fonctionnement du freinage suit toujours l'intervention
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0210-controle-final-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: un contrôle du fonctionnement du freinage suit toujours l'intervention
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0211-des-plaquettes-neuves-ne-se-montent-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: des plaquettes neuves ne se montent que sur un disque dont l'épaisseur n'est pas passée sous sa valeur minimale
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0212-il-ne-faut-pas-enfoncer-la-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: il ne faut pas enfoncer la pédale jusqu'en butée en ramenant les plaquettes au contact du disque, au risque d'endommager le maître-cylindre
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0213-les-protections-en-caoutchouc-du-piston-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les protections en caoutchouc du piston et des guidages de l'étrier ne doivent toucher ni huile ni graisse à base minérale, qui les font
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0214-les-surfaces-de-glissement-des-vis-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les surfaces de glissement des vis de guidage de l'étrier ne reçoivent qu'une fine couche de graisse à base de silicone
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0215-les-surfaces-de-guidage-du-support-he-dis
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les surfaces de guidage du support d'étrier ne doivent subir aucun dommage mécanique pendant leur nettoyage
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0216-il-ne-faut-pas-utiliser-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: il ne faut pas utiliser de tournevis à percussion, et les vis, écrous et éléments de sécurité autobloquants se remplacent toujours
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0217-avant-la-pose-il-faut-s-assurer-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: avant la pose, il faut s'assurer que les plaquettes et toutes les autres pièces et matières utilisées conviennent à la marque et au modèle
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0218-une-piece-usagee-remplacee-ne-doit-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: une pièce usagée remplacée ne doit être ni réutilisée ni montée sur un autre véhicule, et s'élimine selon la réglementation en vigueur
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0219-le-niveau-du-liquide-de-frein-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le niveau du liquide de frein doit rester en permanence entre les repères minimum et maximum du réservoir, un niveau incorrect pouvant
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0220-le-liquide-de-frein-se-manipule-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le liquide de frein se manipule selon les instructions de son fabricant ; il irrite la peau et les yeux, et tout contact accidentel se
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0221-apres-la-pose-les-contacts-electriques-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: après la pose, les contacts électriques doivent être correctement raccordés et les feux de freinage doivent s'allumer au freinage ; s'ils
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0222-le-materiau-de-friction-les-disques-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le matériau de friction, les disques, les étriers et les conduites de frein ne doivent toucher ni graisse, ni huile, ni produit
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0223-les-fluides-et-les-materiaux-dangereux-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les fluides et les matériaux dangereux rencontrés pendant l'intervention se traitent, se recyclent ou s'éliminent selon la réglementation
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0224-les-pieces-se-manipulent-sans-choc-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les pièces se manipulent sans choc ni brutalité, et une pièce endommagée, qui peut entraîner un dysfonctionnement, se remplace
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0225-il-faut-porter-un-masque-filtrant-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: il faut porter un masque filtrant pour ne pas inhaler les poussières soulevées au nettoyage, porter des gants pour les pièces à arêtes
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0226-les-composants-electriques-demontes-se-protegent-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les composants électriques démontés se protègent des charges électrostatiques, des chocs et de l'humidité
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0227-avant-l-intervention-un-panneau-place-sur-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: avant l'intervention, un panneau placé sur le volant signale que le véhicule est en réparation, les roues non concernées sont calées et le
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0228-le-demontage-se-fait-sans-forcer-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le démontage se fait sans forcer mécaniquement
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0229-un-essieu-se-traite-un-frein-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: un essieu se traite un frein après l'autre, à l'identique des deux côtés, le frein encore monté servant de repère pour le remontage
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0230-le-tuyau-d-arrivee-du-liquide-a-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le tuyau d'arrivée du liquide à l'étrier ne se débranche pas pendant le remplacement des plaquettes
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0231-il-ne-faut-jamais-actionner-la-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: il ne faut jamais actionner la pédale de frein ni le frein de stationnement pendant l'intervention sur le système de freinage
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0232-la-position-de-chaque-composant-demonte-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: la position de chaque composant démonté se note pour assurer un remontage correct
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0233-les-composants-et-leurs-surfaces-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les composants et leurs surfaces de contact se nettoient avec un produit qui ne laisse pas de résidu, sans diluant nitro ni essence, qui
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0234-le-jeu-et-l-usure-de-la-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: le jeu et l'usure de la direction, de la suspension et des roulements de roue se vérifient à l'occasion du remplacement
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0235-une-fuite-ou-une-projection-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: une fuite ou une projection de liquide de frein s'absorbe aussitôt avec du papier et se nettoie à l'eau, le liquide pouvant endommager les
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0236-aucun-accessoire-fixe-au-piston-ne-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: aucun accessoire fixé au piston ne doit être démonté
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0237-les-ressorts-et-les-accessoires-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les ressorts et les accessoires de fixation des plaquettes se remplacent à chaque changement de plaquettes
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0238-les-cales-usees-ou-endommagees-se-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les cales usées ou endommagées se remplacent par des neuves
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0239-un-etrier-qui-presente-des-signes-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: un étrier qui présente des signes de contamination par le liquide de frein ou d'autres dommages se remplace par un étrier neuf
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0240-un-disque-dont-la-surface-presente-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: un disque dont la surface présente des craquelures ou des stries profondes se remplace
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0241-toute-trace-de-corrosion-s-elimine-des-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: toute trace de corrosion s'élimine des bords extérieur et intérieur de la surface de freinage du disque
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0242-sur-un-etrier-a-plusieurs-pistons-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: sur un étrier à plusieurs pistons, tous les pistons se rentrent en même temps avec l'outillage prévu, et sur un frein qui associe un frein
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0243-les-guides-de-l-etrier-flottant-se-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les guides de l'étrier flottant se lubrifient, si nécessaire, avec la graisse fournie, selon les instructions du constructeur du véhicule
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0244-les-plaquettes-mises-en-place-doivent-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: les plaquettes mises en place doivent pouvoir bouger librement sur leur siège, leurs ressorts être bien positionnés dans leurs logements,
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0245-une-plaquette-directionnelle-sans-marquage-se-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: une plaquette directionnelle sans marquage se remonte dans la même position que la plaquette d'origine
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0246-la-graisse-eventuellement-fournie-avec-les-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: la graisse éventuellement fournie avec les plaquettes ne s'applique que sur la partie métallique ou sur l'arrière des plaquettes, comme
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0247-sur-un-etrier-a-frein-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: sur un étrier à frein de stationnement ou à rattrapage automatique du jeu, le frein s'actionne plusieurs fois après le montage pour
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0248-sur-un-etrier-a-montage-radial-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: sur un étrier à montage radial, les vis de fixation se serrent d'abord à la main, le frein s'actionne plusieurs fois, puis les vis se
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0249-si-la-pression-a-la-pedale-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: si la pression à la pédale ne s'établit pas ou ne reste pas stable, tout le système de freinage doit être revérifié et le frein ne doit pas
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0250-l-etancheite-du-systeme-de-freinage-se-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: l'étanchéité du système de freinage se revérifie après le montage
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0251-apres-le-montage-des-essais-de-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: après le montage, des essais de freinage se font d'abord à faible vitesse
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0252-pendant-l-essai-et-le-rodage-il-br-plq
+    section: '## Montage & erreurs fréquentes'
+    text_anchor: pendant l'essai et le rodage, il faut modérer sa vitesse, éviter les freinages brusques ou prolongés et ne pas déclencher l'antiblocage,
+    source_slug: brembo_notice_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0300-controle-a-chaque-entretien-ate-plq
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: les plaquettes se contrôlent à chaque entretien du véhicule
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0300-controle-a-chaque-entretien-br-use
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: les plaquettes se contrôlent à chaque entretien du véhicule
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0301-trajets-qui-usent-davantage-ate-plq
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: la conduite en ville, avec ses arrêts répétés, et la conduite en montagne usent les plaquettes plus vite
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0301-trajets-qui-usent-davantage-br-use
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: la conduite en ville, avec ses arrêts répétés, et la conduite en montagne usent les plaquettes plus vite
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0302-pendant-une-longue-immobilisation-deplacer-regulierement-br-adh
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: pendant une longue immobilisation, déplacer régulièrement le véhicule sur une courte distance, en avant puis en arrière, en freinant
+    source_slug: brembo_blocage_adherence_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0303-a-la-premiere-utilisation-apres-une-br-adh
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: à la première utilisation après une longue immobilisation, il faut tester les freins en freinant doucement, la corrosion pouvant réduire
+    source_slug: brembo_blocage_adherence_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0304-si-ces-bruits-persistent-si-d-autres-br-adh
+    section: '## Entretien & bonnes pratiques'
+    text_anchor: si ces bruits persistent, si d'autres symptômes apparaissent ou si les roues restent bloquées, il faut s'adresser à un professionnel
+    source_slug: brembo_blocage_adherence_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
+    source_status: captured
+  - claim_id: kv-plaquette-0400-comment-reconnaitre-des-plaquettes-usees-ate-plq
+    section: '## FAQ'
+    text_anchor: Les signes les plus cités sont un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0400-comment-reconnaitre-des-plaquettes-usees-br-use
+    section: '## FAQ'
+    text_anchor: Les signes les plus cités sont un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0401-peut-on-rouler-avec-des-plaquettes-usees-ate-plq
+    section: '## FAQ'
+    text_anchor: 'Non : des plaquettes trop usées allongent la distance d''arrêt et peuvent endommager le disque'
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0401-peut-on-rouler-avec-des-plaquettes-usees-br-use
+    section: '## FAQ'
+    text_anchor: 'Non : des plaquettes trop usées allongent la distance d''arrêt et peuvent endommager le disque'
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0402-combien-de-kilometres-durent-des-plaquettes-ate-plq
+    section: '## FAQ'
+    text_anchor: 'Aucune durée ne vaut pour tous les véhicules : l''usure dépend surtout de la conduite et du type de trajet, la ville et la montagne usant'
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0402-combien-de-kilometres-durent-des-plaquettes-br-use
+    section: '## FAQ'
+    text_anchor: 'Aucune durée ne vaut pour tous les véhicules : l''usure dépend surtout de la conduite et du type de trajet, la ville et la montagne usant'
+    source_slug: brembo_plaquettes_usees_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0403-faut-il-controler-le-disque-en-changeant-les-plaquettes-ate-plq
+    section: '## FAQ'
+    text_anchor: 'Oui : le disque se contrôle en même temps que les plaquettes'
+    source_slug: ate_plaquettes_frein_20261222
+    evidence_type: oem_technical_page
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0403-faut-il-controler-le-disque-en-changeant-les-plaquettes-he-dis
+    section: '## FAQ'
+    text_anchor: 'Oui : le disque se contrôle en même temps que les plaquettes'
+    source_slug: hella_disques_frein_20261021
+    evidence_type: oem_workshop_excerpt
+    confidence: high
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: kv-plaquette-0404-que-faire-apres-une-longue-immobilisation-du-vehicule-br-adh
+    section: '## FAQ'
+    text_anchor: à la première utilisation, il faut tester les freins en freinant doucement, et s'adresser à un professionnel si des bruits persistent ou si
+    source_slug: brembo_blocage_adherence_plaquettes_20261222
+    evidence_type: oem_workshop_excerpt
+    confidence: medium
+    source_policy: 1_high
     source_status: captured
 
 notes: |

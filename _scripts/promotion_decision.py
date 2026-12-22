@@ -313,10 +313,18 @@ def _canon_revision_trace(bundle: dict, status: str):
     details["independent_review"] = {"semantic_status": semantic_status,
                                      "semantic_key": semantic.get("key"),
                                      "reviewers_key": reviewers.get("key"), "reviewers": models}
-    self_review = sorted(m for m in models if m in authors)
-    conditions["not_self_review"] = bool(authors) and not self_review and not reviewer_errors
-    details["not_self_review"] = {"author": authors or None, "reviewers": models,
-                                  "self_review": self_review,
+    # L'auteur réel est lu dans Git (commits et lignes Co-Authored-By de la proposition) : la
+    # déclaration `provenance.ingested_by` nomme un skill, jamais le modèle qui a écrit.
+    real = local.get("real_author") if isinstance(local.get("real_author"), dict) else {
+        "error": "real_author_missing"}
+    real_authors = {a for a in real.get("authors") or [] if isinstance(a, str)}
+    author_ids = real_authors | {i for i in map(_revision_identity, authors) if i}
+    self_review = sorted(m for m in models
+                         if m in authors or _revision_same_identity(m, author_ids))
+    conditions["not_self_review"] = (bool(authors) and not self_review and not reviewer_errors
+                                     and not real.get("error"))
+    details["not_self_review"] = {"author": authors or None, "real_author": real,
+                                  "reviewers": models, "self_review": self_review,
                                   **({"errors": reviewer_errors} if reviewer_errors else {}),
                                   **({} if authors else {"error": "author_undeclared"})}
     blocking = [k for k in CANON_REVISION_CONDITIONS if conditions[k] is not True]
@@ -1071,6 +1079,271 @@ def _revision_author_tokens(fm: dict) -> list[str]:
     full = author.strip().casefold()
     rest = full.split(":", 1)[1] if ":" in full else full
     return sorted(t for t in {full, rest, rest.split("@", 1)[0], rest.lstrip("@")} if t)
+
+
+_REVISION_MODEL_FAMILIES = ("claude", "gpt", "codex", "gemini")
+_REVISION_FAMILY_ALIASES = {"codex": "gpt"}
+_REVISION_CLAUDE_TIERS = ("opus", "sonnet", "haiku", "fable")
+_REVISION_TRAILER = re.compile(r"^co-authored-by:[ \t]*(.+?)[ \t]*(?:<[^>\n]*>)?[ \t]*$",
+                               re.IGNORECASE | re.MULTILINE)
+
+
+def _revision_identity(name):
+    """Identité normalisée d'un auteur ou d'un relecteur : « Claude Opus 5.5 (1M context) »,
+    « claude-opus-5-5[1m] », « claude-opus-5-5-20261201 », « us.anthropic.claude-opus-5-5-v1:0 »
+    et « anthropic/claude-opus-5-5 » donnent tous « claude-opus-5-5 » (préfixe de fournisseur
+    retiré jusqu'à la famille de modèles). Chaîne vide ou non textuelle : None."""
+    if not isinstance(name, str):
+        return None
+    text = re.sub(r"\(.*?\)|\[.*?\]", " ", name.casefold()).strip()
+    text = re.sub(r"-v\d+(?::\d+)?$", "", text)
+    token = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    token = re.sub(r"-\d{8}$", "", token)
+    parts = token.split("-") if token else []
+    for index, part in enumerate(parts):
+        if part in _REVISION_MODEL_FAMILIES:
+            token = "-".join(parts[index:])
+            break
+        # Gamme Claude nommée seule (« Opus 5.5 ») : famille Claude.
+        if part in _REVISION_CLAUDE_TIERS:
+            token = "-".join(["claude", *parts[index:]])
+            break
+    # Alias de famille : « codex » est un modèle GPT (« Codex » et « gpt-5-codex » se comparent).
+    head, _, tail = token.partition("-")
+    if head in _REVISION_FAMILY_ALIASES:
+        token = "-".join(t for t in (_REVISION_FAMILY_ALIASES[head], head, tail) if t)
+    return token or None
+
+
+def _revision_model_parts(ident):
+    """(famille, gamme, version) d'une identité normalisée ; famille None hors modèle connu.
+    Gamme : opus, sonnet, haiku ou fable pour Claude, None sinon ou si absente. Version : les
+    nombres de l'identité, None s'il n'y en a aucun."""
+    parts = (ident or "").split("-")
+    family = parts[0] if parts and parts[0] in _REVISION_MODEL_FAMILIES else None
+    rest = parts[1:] if family else []
+    tier = next((p for p in rest if p in _REVISION_CLAUDE_TIERS), None) if family == "claude" else None
+    version = "-".join(p for p in rest if p.isdigit()) or None
+    return family, tier, version
+
+
+def _revision_same_identity(reviewer, authors) -> bool:
+    """Un relecteur est l'auteur quand son identité normalisée est celle d'un auteur, ou quand
+    l'un des deux ne précise pas ce qui permettrait de les distinguer : même famille de modèles
+    et gamme ou version absente d'un côté (« Claude », « Claude Code », « Claude Opus »,
+    « GPT »). Le doute vaut autorevue ; seules une famille, une gamme ou une version différentes
+    et toutes deux connues rendent le relecteur indépendant. Un relecteur dont la famille n'est
+    pas reconnue n'est jamais tenu pour indépendant."""
+    ident = _revision_identity(reviewer)
+    if not ident:
+        return False
+    r_family, r_tier, r_version = _revision_model_parts(ident)
+    # Relecteur hors famille de modèles connue : son indépendance n'est pas vérifiable, le doute
+    # vaut autorevue (fail-closed).
+    if r_family is None:
+        return True
+    for author in authors:
+        if ident == author or ident.startswith(author + "-") or author.startswith(ident + "-"):
+            return True
+        a_family, a_tier, a_version = _revision_model_parts(author)
+        if a_family is None or a_family != r_family:
+            continue
+        if a_family == "claude":
+            if a_tier is None or r_tier is None:
+                return True
+            if a_tier != r_tier:
+                continue
+        if a_version is None or r_version is None or a_version == r_version:
+            return True
+    return False
+
+
+_REVISION_BOT = re.compile(r"\bbot\b|\[bot\]", re.IGNORECASE)
+
+
+def _revision_git_raw(wiki_root: Path, *args: str, data: bytes | None = None,
+                      env: dict | None = None) -> bytes:
+    # Chemins littéraux : un ancien nom de fichier commençant par « : » n'est jamais lu comme
+    # une pathspec magique (exclusion, glob).
+    result = subprocess.run(["git", "--literal-pathspecs", "-C", str(wiki_root), *args],
+                            input=data, capture_output=True, check=True,
+                            env=None if env is None else {**os.environ, **env})
+    return result.stdout
+
+
+def _revision_overwrite_sources(wiki_root: Path, parent: str, sha: str, names: set) -> set | None:
+    """Toutes les sources possibles des noms de la proposition écrits par le commit (création,
+    réécriture sur place, copie ou déplacement par-dessus). Git ne donne qu'une source par
+    fichier, la plus semblable ; un fichier plus proche (leurre) peut masquer le brouillon
+    réellement copié. L'arbre du parent, privé de ces noms puis de chaque source déjà trouvée,
+    est reconstruit dans un index et un magasin d'objets temporaires (rien n'est écrit dans le
+    dépôt) et comparé au commit avec la détection des copies sur tous les fichiers, jusqu'à ce
+    qu'aucune nouvelle source n'apparaisse. Au-delà de 32 tours : None (fermé, auteur illisible)."""
+    objects = os.path.abspath(os.path.join(
+        str(wiki_root), _revision_git(wiki_root, "rev-parse", "--git-path", "objects")))
+    found: set = set()
+    with tempfile.TemporaryDirectory() as tmp:
+        env = {"GIT_INDEX_FILE": os.path.join(tmp, "index"),
+               "GIT_OBJECT_DIRECTORY": os.path.join(tmp, "objects"),
+               "GIT_ALTERNATE_OBJECT_DIRECTORIES": objects}
+        os.mkdir(env["GIT_OBJECT_DIRECTORY"])
+        for _ in range(32):
+            _revision_git_raw(wiki_root, "read-tree", parent, env=env)
+            _revision_git_raw(wiki_root, "update-index", "--force-remove", "--",
+                              *sorted(names | found), env=env)
+            tree = _revision_git(wiki_root, "write-tree", env=env)
+            fields = _revision_git_raw(
+                wiki_root, "diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
+                "--name-status", "-z", tree, sha, env=env).split(b"\x00")
+            new: set = set()
+            i = 0
+            while i < len(fields) and fields[i]:
+                status = fields[i].decode("ascii", "replace")
+                if status[:1] in "RC":
+                    src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
+                    if dst in names and src not in found and src not in names:
+                        new.add(src)
+                    i += 3
+                else:
+                    i += 2
+            if not new:
+                return found
+            found |= new
+    return None
+
+
+def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None,
+                  env: dict | None = None) -> str:
+    return _revision_git_raw(wiki_root, *args, data=data, env=env).decode("utf-8", "replace").strip()
+
+
+def _revision_shas(text: str) -> list | None:
+    shas = text.split()
+    return shas if all(re.fullmatch(r"[0-9a-f]{40,64}", sha) for sha in shas) else None
+
+
+def _revision_history(wiki_root: Path, rel: str) -> dict:
+    """Tous les commits de HEAD qui ont écrit la proposition, sous tous ses noms. Les anciens
+    noms sont trouvés par détection de renommage contre chaque parent, fusions comprises, et
+    l'on recommence jusqu'à ce que la liste des noms ne change plus. Les noms restent en octets
+    (os.fsdecode) : un nom non UTF-8 est relu à l'identique. Rien n'est tiré d'un texte libre."""
+    paths = {rel}
+    # Chaque tour réexamine tous les commits listés avec la liste de noms courante : un commit
+    # vu avant qu'un ancien nom soit trouvé peut avoir écrit ce nom. Les sorties de Git sont
+    # gardées en mémoire par commit ; le succès n'est rendu qu'après un tour complet sans nom
+    # nouveau.
+    parents_of: dict = {}
+    diffs: dict = {}
+    sources_of: dict = {}
+    for _ in range(64):
+        listed = _revision_shas(_revision_git(
+            wiki_root, "log", "--full-history", "-m", "--format=%H", "HEAD", "--", *sorted(paths)))
+        if listed is None:
+            return {"error": "historique Git illisible : SHA inattendu"}
+        listed = list(dict.fromkeys(listed))
+        grown = False
+        for sha in listed:
+            if sha not in parents_of:
+                parents_of[sha] = _revision_shas(
+                    _revision_git(wiki_root, "rev-list", "--parents", "-n", "1", sha))
+            parents = parents_of[sha]
+            if not parents or parents[0] != sha:
+                return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
+            for parent in parents[1:]:
+                # Trois détections, réunies. Git ne donne qu'une source par fichier ajouté :
+                # avec -C, un fichier modifié plus semblable peut masquer le fichier supprimé ;
+                # avec --find-copies-harder, un fichier inchangé le peut aussi. -M seul n'apparie
+                # qu'aux fichiers supprimés. L'union garde toutes les sources possibles.
+                # Sans appariement sûr, fermé : quand le commit écrit un nom de la proposition
+                # (création, réécriture ou déplacement par-dessus), chaque fichier qu'il supprime
+                # compte aussi comme prédécesseur possible. Un auteur de trop ne peut que rendre
+                # le refus plus probable.
+                created = False
+                deleted: set = set()
+                written: set = set()
+                for opts in (("-M",), ("-M", "-C"), ("-M", "-C", "--find-copies-harder"),
+                             ("-B", "-M", "-C", "--find-copies-harder")):
+                    if (parent, sha, opts) not in diffs:
+                        diffs[(parent, sha, opts)] = _revision_git_raw(
+                            wiki_root, "diff-tree", "-r", *opts, "-l0",
+                            "--name-status", "-z", parent, sha).split(b"\x00")
+                    fields = diffs[(parent, sha, opts)]
+                    i = 0
+                    while i < len(fields) and fields[i]:
+                        status = fields[i].decode("ascii", "replace")
+                        if status[:1] in "RC":
+                            src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
+                            if dst in paths:
+                                created = True
+                                written.add(dst)
+                                if src not in paths:
+                                    paths.add(src)
+                                    grown = True
+                            if status[:1] == "R":
+                                deleted.add(src)
+                            i += 3
+                        else:
+                            name = os.fsdecode(fields[i + 1])
+                            if status[:1] in "AMT" and name in paths:
+                                created = True
+                                written.add(name)
+                            elif status[:1] == "D":
+                                deleted.add(name)
+                            i += 2
+                if written:
+                    key = (parent, sha, frozenset(written))
+                    if key not in sources_of:
+                        sources_of[key] = _revision_overwrite_sources(wiki_root, parent, sha, written)
+                    sources = sources_of[key]
+                    if sources is None:
+                        return {"error": f"commit {sha[:12]} illisible : sources de copie sans fin"}
+                    deleted |= sources
+                if created and deleted - paths:
+                    paths |= deleted
+                    grown = True
+        if not grown:
+            return {"shas": listed}
+    return {"error": "historique Git illisible : renommages sans fin"}
+
+
+def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: bytes) -> dict:
+    """P54 (b) : auteurs réels de la proposition, lus dans Git et non dans sa déclaration. Tous
+    les commits qui ont écrit la proposition : auteur du commit et lignes `Co-Authored-By`,
+    ramenés à une identité normalisée, en suivant les renommages. La proposition doit être
+    identique à sa version commitée, l'historique complet, et chaque commit d'un compte de robot
+    doit nommer un modèle ; sinon erreur, et l'autorevue ne peut pas être écartée."""
+    wiki_root = Path(wiki_root)
+    rel = _repo_rel(Path(candidate_path), wiki_root)
+    if _revision_git(wiki_root, "rev-parse", "--is-shallow-repository") != "false":
+        return {"error": "historique Git tronqué : auteurs réels illisibles"}
+    committed = _revision_git(wiki_root, "rev-parse", "--verify", "--quiet", f"HEAD:{rel}")
+    current = _revision_git(wiki_root, "hash-object", "--stdin", data=candidate_bytes)
+    if committed != current:
+        return {"error": "proposition différente de sa version commitée : auteur réel inconnu"}
+    history = _revision_history(wiki_root, rel)
+    if "error" in history:
+        return history
+    full = history["shas"]
+    if not full:
+        return {"error": "aucun commit n'a écrit la proposition"}
+    authors: set = set()
+    shas: list = []
+    for sha in full:
+        # Le message ne peut pas contenir d'octet nul : auteur et message se séparent sans ambiguïté.
+        author, sep, message = _revision_git(
+            wiki_root, "show", "-s", "--format=%an%x00%B", sha).partition("\x00")
+        if not sep:
+            return {"error": f"commit {sha[:12]} illisible : auteur réel inconnu"}
+        shas.append(sha[:12])
+        names = [author, *_REVISION_TRAILER.findall(message)]
+        idents = {i for i in map(_revision_identity, names) if i}
+        # Un compte de robot ne dit pas qui a écrit : sans modèle nommé, auteur inconnu.
+        if _REVISION_BOT.search(author or "") and not any(
+                _revision_model_parts(i)[0] for i in idents):
+            return {"error": f"commit {sha[:12]} écrit par un robot sans modèle auteur nommé : "
+                             "auteur réel inconnu", "commits": shas}
+        authors |= idents
+    return {"authors": sorted(authors), "commits": shas}
 
 
 def _approval_slug(slug) -> str:
@@ -2890,9 +3163,14 @@ def _canon_revision_local(candidate_path, wiki_root: Path, manifest: dict, basel
     except Exception as exc:  # fail-closed : aucun reçu ne vaut
         approvals = {"receipts": [], "verified": [], "errors": [f"{type(exc).__name__}: {exc}"]}
     approvals["expected"] = expected
+    try:
+        git_author = _revision_git_authors(wiki_root, candidate_path, candidate_bytes)
+    except Exception as exc:  # fail-closed : auteur réel inconnu
+        git_author = {"error": f"{type(exc).__name__}: {exc}"}
     return {"revision_of": declared, "replaced": replaced, "conditions": conditions,
             "details": details, "owner": owner, "reviewers": reviewers,
-            "author": _revision_author_tokens(fm), "approvals": approvals}
+            "author": _revision_author_tokens(fm), "real_author": git_author,
+            "approvals": approvals}
 
 
 def _revision_owner_cases(fm, body, canon_fm, canon_body, canon_error) -> dict:

@@ -4344,10 +4344,13 @@ _REVISION_CANON = "wiki/gamme/filtre-a-huile.md"
 REVISION_REVIEWERS_OK = {"key": SEMANTIC_REVIEW_PASS["key"], "models": ["claude-reviewer-test"],
                          "errors": []}
 REVISION_AUTHOR = {"ingested_by": "skill:wiki-proposal-writer"}
+# Auteur réel par défaut d'une autre famille que les relecteurs Claude des cas de test.
+REVISION_GIT_AUTHOR_OK = {"authors": ["codex-author-test"], "commits": ["0" * 12]}
 
 
 def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body=None,
-                        review=False, semantic=None, reviewers=None, **proposal):
+                        review=False, semantic=None, reviewers=None, git_author=None,
+                        **proposal):
     """Canon écrit par l'exécuteur à partir de la fiche de `_proof_candidate` (de
     `_review_candidate` si `review` : sa relation relue par la règle d'ADR-116, verrou refermé
     ensuite), puis la proposition qui déclare le réviser (ADR-117 D2) : le frontmatter proposé
@@ -4356,8 +4359,9 @@ def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body
     `body` remplace le corps proposé ; `proposal` remplace des clés de la proposition (None la
     retire). P54 (b) : la proposition déclare son auteur (`provenance`, sauf si `proposal` la
     remplace), la relecture de sens rend `semantic` (PASS par défaut) et ses relecteurs sont
-    `reviewers` (un modèle distinct de l'auteur par défaut). Rend le module, la proposition, la
-    racine RAW et le canon."""
+    `reviewers` (un modèle distinct de l'auteur par défaut) ; l'auteur réel lu dans Git est
+    `git_author` (un modèle distinct des relecteurs par défaut ; « git » : lu dans le dépôt Git de
+    `tmp_path`, que le test crée). Rend le module, la proposition, la racine RAW et le canon."""
     import hashlib
     proposal.setdefault("provenance", REVISION_AUTHOR)
     if review:
@@ -4389,7 +4393,22 @@ def _revision_candidate(tmp_path, monkeypatch, *, canon=None, declare=None, body
     monkeypatch.setattr(dec, "_semantic_review_local", lambda *a, **kw: dict(review_state))
     reviewer_state = dict(REVISION_REVIEWERS_OK if reviewers is None else reviewers)
     monkeypatch.setattr(dec, "_semantic_reviewers", lambda *a, **kw: dict(reviewer_state))
+    if git_author != "git":
+        author_state = dict(REVISION_GIT_AUTHOR_OK if git_author is None else git_author)
+        monkeypatch.setattr(dec, "_revision_git_authors", lambda *a, **kw: dict(author_state))
     return dec, cand, raw, path
+
+
+def _git_commit_all(root, message):
+    """Dépôt Git dans `root` (créé au besoin) et commit de tout son contenu avec `message`."""
+    import subprocess
+    git = ["git", "-C", str(root), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    if not (Path(root) / ".git").exists():
+        subprocess.run(git + ["init", "-q"], check=True, capture_output=True)
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "--allow-empty", "-m", message], check=True,
+                   capture_output=True)
 
 
 def _codes_of(decision):
@@ -4872,6 +4891,371 @@ def test_p54_self_review_refused(tmp_path, monkeypatch, options, error):
     assert trace["would_revise"] is False
 
 
+@pytest.mark.parametrize("name, identity", [
+    ("Claude Opus 5.5 (1M context)", "claude-opus-5-5"),
+    ("claude-opus-5-5[1m]", "claude-opus-5-5"),
+    ("claude-opus-5-5-20261201", "claude-opus-5-5"),
+    ("us.anthropic.claude-opus-5-5-v1:0", "claude-opus-5-5"),
+    ("claude-sonnet-5-6", "claude-sonnet-5-6"),
+    ("automecanik-agents[bot]", "automecanik-agents"),
+    ("anthropic/claude-opus-5-5", "claude-opus-5-5"),
+    ("Claude Code", "claude-code"),
+    ("Codex", "gpt-codex"),
+    ("gpt-5-codex", "gpt-5-codex"),
+    ("Opus 5.5", "claude-opus-5-5"),
+    ("", None),
+    (None, None),
+])
+def test_p54_revision_identity_normalizes_names(monkeypatch, name, identity):
+    """P54 (b) : une même identité de modèle, écrite de façons différentes dans un commit et dans
+    une exécution de relecture, est ramenée à une seule forme."""
+    dec = _load_decision()
+    assert dec._revision_identity(name) == identity
+
+
+def test_p54_revision_family_without_version_counts_as_self_review(monkeypatch):
+    """Un auteur qui ne nomme que sa famille (« Claude ») ne permet pas d'écarter un relecteur de
+    cette famille : le doute vaut autorevue. Une autre famille reste indépendante."""
+    dec = _load_decision()
+    assert dec._revision_same_identity("claude-sonnet-5-6", {"claude"}) is True
+    assert dec._revision_same_identity("gpt-5", {"claude"}) is False
+    assert dec._revision_same_identity("claude-sonnet-5-6", {"claude-opus-5-5"}) is False
+
+
+@pytest.mark.parametrize("reviewer, author, same", [
+    ("claude-opus-5-5", "claude-opus", True),
+    ("claude-opus-5-5", "claude-code", True),
+    ("anthropic/claude-opus-5-5", "claude-opus-5-5", True),
+    ("claude-opus-4-8", "claude-opus", True),
+    ("claude", "claude-opus-5-5", True),
+    ("gpt-5-codex", "gpt", True),
+    ("claude-opus-5-5", "claude-opus-4-8", False),
+    ("claude-sonnet-5-6", "claude-opus", False),
+    ("claude-fable-5-2", "claude-opus-5-5", False),
+    ("gpt-5", "claude-code", False),
+    ("gpt-5-codex", "codex", True),
+    ("codex", "gpt-5-codex", True),
+    ("claude-opus-5-5", "opus", True),
+    ("opus", "claude-opus-5-5", True),
+    ("relecteur-inconnu", "claude-opus-5-5", True),
+    ("relecteur-inconnu", "t", True),
+])
+def test_p54_revision_partial_model_names_count_as_self_review(monkeypatch, reviewer, author,
+                                                                same):
+    """Un nom partiel (« Claude Opus », « Claude Code », préfixe « anthropic/ ») ne permet pas
+    d'écarter un relecteur de même famille : seules une famille, une gamme ou une version
+    différentes et connues des deux côtés rendent le relecteur indépendant."""
+    dec = _load_decision()
+    assert dec._revision_same_identity(reviewer, {dec._revision_identity(author)}) is same
+
+
+def test_p54_revision_git_authors_bot_without_model_unknown(tmp_path, monkeypatch):
+    """Un commit d'un compte de robot sans ligne Co-Authored-By nommant un modèle : auteur réel
+    inconnu, erreur (l'autorevue ne peut pas être écartée)."""
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2 sans modèle nommé")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "robot sans modèle" in found["error"]
+
+
+def test_p54_revision_git_authors_follows_renames(tmp_path, monkeypatch):
+    """Une proposition renommée après son écriture garde l'auteur de son chemin d'origine."""
+    import subprocess
+    dec = _load_decision()
+    draft = tmp_path / "brouillons" / "fiche.md"
+    draft.parent.mkdir()
+    draft.write_text("".join(f"ligne {i} du texte\n" for i in range(40)), encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    subprocess.run(["git", "-C", str(tmp_path), "mv", "brouillons/fiche.md", "proposals/fiche.md"],
+                   check=True, capture_output=True)
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "claude-opus-5-5" in found["authors"] and len(found["commits"]) == 2
+
+
+def test_p54_revision_git_authors_reads_merge_commits(tmp_path, monkeypatch):
+    """Une fusion qui modifie elle-même la proposition (résolution de conflit) compte parmi ses
+    auteurs : son modèle nommé est lu, même si `--follow` ne montre pas les fusions."""
+    import subprocess
+    dec = _load_decision()
+    git = ["git", "-C", str(tmp_path), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-b", "cote"], check=True, capture_output=True)
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-"], check=True, capture_output=True)
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"], check=True,
+                   capture_output=True)
+    proposal.write_text("v2 écrite dans la fusion\n", encoding="utf-8")
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "-m",
+                          "fusion\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>"],
+                   check=True, capture_output=True)
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+    assert len(found["commits"]) == 2
+    assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
+
+
+def test_p54_revision_git_authors_resists_message_injection(tmp_path, monkeypatch):
+    """Un message de commit qui contient un séparateur et le SHA d'un commit antérieur ne masque
+    pas ce commit : son auteur réel reste lu."""
+    import subprocess
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    first = subprocess.run(["git", "-C", str(tmp_path), "rev-parse", "HEAD"], check=True,
+                           capture_output=True, text=True).stdout.strip()
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2\n\nCo-Authored-By: Claude Fable 5.2 <noreply@example.invalid>\n"
+                    + "\x1e" + first)
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-opus-5-5" in found["authors"]
+    assert len(found["commits"]) == 2
+    assert dec._revision_same_identity("claude-opus-5-5", set(found["authors"])) is True
+
+
+def test_p54_revision_git_authors_reads_merge_before_rename(tmp_path, monkeypatch):
+    """Une fusion qui a écrit la proposition sous son ancien chemin, renommée ensuite, compte
+    parmi ses auteurs."""
+    import subprocess
+    dec = _load_decision()
+    git = ["git", "-C", str(tmp_path), "-c", "user.name=automecanik-agents[bot]",
+           "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-b", "cote"], check=True, capture_output=True)
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["checkout", "-q", "-"], check=True, capture_output=True)
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    subprocess.run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"], check=True,
+                   capture_output=True)
+    old.write_text("v2 écrite dans la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                   encoding="utf-8")
+    subprocess.run(git + ["add", "-A"], check=True, capture_output=True)
+    subprocess.run(git + ["commit", "-q", "-m",
+                          "fusion\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>"],
+                   check=True, capture_output=True)
+    subprocess.run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"], check=True,
+                   capture_output=True)
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+    assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
+
+
+def _p54_git(root):
+    return ["git", "-C", str(root), "-c", "user.name=automecanik-agents[bot]",
+            "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+
+
+def _p54_run(cmd):
+    import subprocess
+    subprocess.run(cmd, check=True, capture_output=True)
+
+
+def test_p54_revision_git_authors_reads_side_branch_after_rename(tmp_path, monkeypatch):
+    """Une branche partie avant le renommage, qui écrit l'ancien chemin après lui puis est
+    fusionnée : son auteur compte."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["branch", "cote"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "cote"])
+    old.write_text("v2 de la branche\nligne stable a\nligne stable b\nligne stable c\n",
+                   encoding="utf-8")
+    _git_commit_all(tmp_path, "cote\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    _p54_run(git + ["merge", "-q", "--no-ff", "-m",
+                    "fusion\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>", "cote"])
+    proposal = tmp_path / "proposals" / "fiche.md"
+    assert proposal.read_text(encoding="utf-8").startswith("v2 de la branche")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_reads_rename_inside_merge(tmp_path, monkeypatch):
+    """Un renommage fait dans un commit de fusion ne coupe pas l'historique."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-b", "cote"])
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    _p54_run(git + ["commit", "-q", "-m",
+                    "fusion\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>"])
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def _p54_merge_edit(tmp_path, git, path_bytes, text, trailer):
+    """Branche à côté, puis fusion qui réécrit path_bytes : seul le commit de fusion l'écrit."""
+    import os
+    _p54_run(git + ["checkout", "-q", "-b", "cote"])
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"])
+    with open(os.fsencode(str(tmp_path)) + b"/" + path_bytes, "wb") as handle:
+        handle.write(text)
+    _p54_run(git + ["add", "-A"])
+    _p54_run(git + ["commit", "-q", "-m", "fusion\n\n" + trailer])
+
+
+def test_p54_revision_git_authors_old_path_is_literal(tmp_path, monkeypatch):
+    """Un ancien nom qui ressemble à une pathspec magique (« :(exclude)… ») est lu comme un
+    nom : il n'exclut pas la proposition de la recherche des fusions qui l'ont écrite."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old_dir = tmp_path / ":(exclude)proposals"
+    old_dir.mkdir()
+    (old_dir / "fiche.md").write_text("v1\nligne stable a\nligne stable b\nligne stable c\n",
+                                      encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    _p54_run(git + ["--literal-pathspecs", "mv", ":(exclude)proposals/fiche.md",
+                    "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_merge_edit(tmp_path, git, b"proposals/fiche.md",
+                    b"v2 de la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                    "Co-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_old_path_not_utf8(tmp_path, monkeypatch):
+    """Un ancien nom non UTF-8 est relu à l'identique : la fusion qui l'a écrit compte."""
+    import os
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    old = b"proposals/ancienne-\xff.md"
+    with open(os.fsencode(str(tmp_path)) + b"/" + old, "wb") as handle:
+        handle.write(b"v1\nligne stable a\nligne stable b\nligne stable c\n")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_merge_edit(tmp_path, git, old,
+                    b"v2 de la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                    "Co-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run([os.fsencode(x) for x in git] + [b"mv", old, b"proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):
+    """Auteurs réels lus dans Git : auteur de chaque commit qui a écrit la proposition et ses
+    lignes Co-Authored-By. Proposition modifiée après son commit, absente de HEAD ou hors dépôt :
+    erreur, jamais une liste vide."""
+    dec = _load_decision()
+    proposal = tmp_path / "proposals" / "fiche.md"
+    proposal.parent.mkdir()
+    proposal.write_text("v1\n", encoding="utf-8")
+    other = tmp_path / "proposals" / "autre.md"
+    import subprocess
+    with pytest.raises(subprocess.CalledProcessError):  # hors dépôt : l'appelant rend une erreur
+        dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@example.invalid>")
+    other.write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: GPT-5 Codex <noreply@example.invalid>")
+    proposal.write_text("v2\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v2\n\nCo-Authored-By: Claude Fable 5.2 <noreply@example.invalid>\n"
+                    "Co-Authored-By: t <t@example.invalid>")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert found["authors"] == ["automecanik-agents", "claude-fable-5-2", "claude-opus-5-5", "t"]
+    assert len(found["commits"]) == 2
+    proposal.write_text("v3 non commitée\n", encoding="utf-8")
+    assert "commitée" in dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())["error"]
+    missing = tmp_path / "proposals" / "absente.md"
+    missing.write_text("y\n", encoding="utf-8")
+    with pytest.raises(subprocess.CalledProcessError):  # absente de HEAD
+        dec._revision_git_authors(tmp_path, missing, missing.read_bytes())
+
+
+@pytest.mark.parametrize("trailer, reviewers, refused", [
+    ("Claude Opus 5.5 (1M context)", ["claude-opus-5-5", "claude-sonnet-5-6"], True),
+    ("Claude Opus 5.5 (1M context)", ["claude-opus-5-5[1m]"], True),
+    ("Claude", ["claude-sonnet-5-6"], True),
+    ("Claude Opus 5.5 (1M context)", ["claude-sonnet-5-6", "claude-fable-5-2"], False),
+])
+def test_p54_real_author_reviewing_own_fiche_refused(tmp_path, monkeypatch, trailer, reviewers,
+                                                     refused):
+    """P54 (b), cas réel du filtre à huile : la déclaration `ingested_by` nomme un skill, mais la
+    fiche a été écrite par un modèle nommé dans les commits. Si ce modèle (ou, auteur sans
+    version, sa famille) figure parmi les relecteurs, REVISION_SELF_REVIEW ; des relecteurs
+    d'autres modèles restent indépendants."""
+    dec, cand, raw, _canon = _revision_candidate(
+        tmp_path, monkeypatch, git_author="git",
+        reviewers={"key": "0" * 64, "models": reviewers, "errors": []})
+    _git_commit_all(tmp_path, f"proposition\n\nCo-Authored-By: {trailer} <noreply@example.invalid>")
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    detail = trace["details"]["not_self_review"]
+    assert detail["author"] == ["skill:wiki-proposal-writer", "wiki-proposal-writer"]
+    assert "error" not in detail["real_author"], detail
+    assert trace["conditions"]["not_self_review"] is (not refused), detail
+    assert ("REVISION_SELF_REVIEW" in _codes_of(decision)) is refused
+    if refused:
+        assert detail["self_review"] and trace["would_revise"] is False
+
+
+def test_p54_real_author_unknown_is_self_review(tmp_path, monkeypatch):
+    """Auteur réel illisible (proposition modifiée après son dernier commit) : l'autorevue ne
+    peut pas être écartée, REVISION_SELF_REVIEW avec le motif dans la trace."""
+    dec, cand, raw, _canon = _revision_candidate(tmp_path, monkeypatch, git_author="git")
+    _git_commit_all(tmp_path, "proposition\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    cand.write_text(cand.read_text(encoding="utf-8") + "\nAjout non commité.\n", encoding="utf-8")
+    decision = _review_decision(dec, cand, tmp_path, raw)
+    trace = decision["canon_revision"]
+    assert trace["conditions"]["not_self_review"] is False
+    assert "commitée" in trace["details"]["not_self_review"]["real_author"]["error"]
+    assert "REVISION_SELF_REVIEW" in _codes_of(decision)
+
+
 @pytest.mark.parametrize("case, setup", [
     ("disagreement", {"semantic": {"pass": False, "status": "FAIL", "key": "0" * 64}}),
     ("safety", {"cases": {"safety": True}}),
@@ -5144,3 +5528,259 @@ def test_p54_numbers_in_headings_are_compared():
     dated = "## Remplacement tous les 15000 km\nSuivre le constructeur.\n"
     assert new(dated, dated) == []
     assert new("## Remplacement tous les 20000 km\nSuivre le constructeur.\n", dated)
+
+
+def test_p54_revision_git_authors_reads_copy_of_unmodified_draft(tmp_path, monkeypatch):
+    """Une proposition copiée d'un brouillon resté inchangé dans le même commit garde
+    l'auteur du brouillon (détection des copies sur tous les fichiers, pas seulement
+    les fichiers modifiés)."""
+    import shutil
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    draft = tmp_path / "brouillons" / "fiche.md"
+    draft.parent.mkdir()
+    draft.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    shutil.copy(draft, tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_ignores_local_rename_limit(tmp_path, monkeypatch):
+    """La détection des renommages ne dépend pas de diff.renameLimit du dépôt local : des
+    renommages avec modification (non exacts), plus nombreux que la limite, restent suivis."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    for name in ("a", "b", "ancienne"):
+        (tmp_path / "proposals" / (name + ".md")).write_text(
+            name + "\nligne stable a\nligne stable b\nligne stable c\nligne stable d\n",
+            encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["config", "diff.renameLimit", "1"])
+    (tmp_path / "suite").mkdir()
+    _p54_run(git + ["mv", "proposals/a.md", "suite/a.md"])
+    _p54_run(git + ["mv", "proposals/b.md", "suite/b.md"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    for moved in ("suite/a.md", "suite/b.md", "proposals/fiche.md"):
+        with open(tmp_path / moved, "a", encoding="utf-8") as handle:
+            handle.write("ligne ajoutee au renommage\n")
+    _git_commit_all(tmp_path, "renommages\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_keeps_rename_source_beside_closer_unmodified_copy(tmp_path, monkeypatch):
+    """Un renommage avec modification reste suivi même quand un fichier inchangé d'un autre
+    auteur est plus semblable à la proposition : la détection des copies ne remplace pas
+    celle des renommages, les deux sont réunies."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "leurre").mkdir()
+    stable = "".join("ligne stable %d\n" % n for n in range(8))
+    (tmp_path / "leurre" / "copie.md").write_text(stable + "fin du leurre a\nfin du leurre b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Haiku 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "ancienne.md").write_text(stable + "fin ancienne a\nfin ancienne b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        (tmp_path / "leurre" / "copie.md").read_text(encoding="utf-8"), encoding="utf-8")
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    import subprocess
+    harder = subprocess.run(git + ["diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
+                                   "--name-status", "HEAD~1", "HEAD"],
+                            check=True, capture_output=True, text=True).stdout
+    assert "leurre/copie.md" in harder, harder
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_keeps_rename_source_beside_closer_modified_copy(tmp_path, monkeypatch):
+    """Un renommage avec modification reste suivi même quand un fichier d'un autre auteur,
+    modifié dans le même commit, est plus semblable à la proposition."""
+    import subprocess
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "leurre").mkdir()
+    stable = "".join("ligne stable %d\n" % n for n in range(8))
+    (tmp_path / "leurre" / "copie.md").write_text(stable + "fin du leurre a\nfin du leurre b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Haiku 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "ancienne.md").write_text(stable + "fin ancienne a\nfin ancienne b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        (tmp_path / "leurre" / "copie.md").read_text(encoding="utf-8"), encoding="utf-8")
+    with open(tmp_path / "leurre" / "copie.md", "a", encoding="utf-8") as handle:
+        handle.write("ligne ajoutee au leurre\n")
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    copies = subprocess.run(git + ["diff-tree", "-r", "-M", "-C", "-l0", "--name-status", "HEAD~1", "HEAD"],
+                            check=True, capture_output=True, text=True).stdout
+    assert "leurre/copie.md\tproposals/fiche.md" in copies, copies
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_counts_unpaired_deleted_file_when_proposal_created(tmp_path, monkeypatch):
+    """Quand le commit qui crée la proposition supprime un fichier que Git n'apparie pas
+    (trop différent, ou moins semblable qu'un autre), l'auteur de ce fichier compte : sans
+    appariement sûr, le contrôle d'autorevue reste fermé."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "proposals" / "ancienne.md").write_text("tout autre texte\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["rm", "-q", "proposals/ancienne.md"])
+    (tmp_path / "proposals").mkdir(exist_ok=True)
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        "".join("ligne nouvelle %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "remplacement\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+    assert "claude-opus-5-5" in found["authors"], found
+
+
+def test_p54_revision_git_authors_counts_draft_moved_over_existing_proposal(tmp_path, monkeypatch):
+    """Un brouillon d'un autre auteur déplacé par-dessus une proposition existante (statut M
+    pour la proposition, D pour le brouillon) : l'auteur du brouillon compte."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        "".join("ligne fiche %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(
+        "".join("ligne brouillon %d\n" % n for n in range(8)), encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "-f", "brouillons/autre.md", "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "remplacement\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def _p54_copy_over_kept_draft(tmp_path, draft_text, fiche_text):
+    import shutil
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "proposals" / "fiche.md").write_text(fiche_text, encoding="utf-8")
+    _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(draft_text, encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    shutil.copy(tmp_path / "brouillons" / "autre.md", tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    before = _p54_objects(tmp_path)
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert _p54_objects(tmp_path) == before, "le contrôle a écrit dans le dépôt"
+    return found
+
+
+def _p54_objects(tmp_path):
+    import subprocess
+    return subprocess.run(["git", "-C", str(tmp_path), "count-objects", "-v"],
+                          check=True, capture_output=True, text=True).stdout
+
+
+def test_p54_revision_git_authors_reads_small_draft_copied_over_kept_in_place(tmp_path, monkeypatch):
+    """Un petit brouillon d'un autre auteur copié par-dessus une proposition existante, et
+    laissé en place : son auteur compte, et rien n'est écrit dans le dépôt."""
+    found = _p54_copy_over_kept_draft(tmp_path, "brouillon court\n", "fiche courte\n")
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_reads_template_draft_copied_over_kept_in_place(tmp_path, monkeypatch):
+    """Un brouillon qui partage presque tout son gabarit avec la proposition, copié par-dessus
+    et laissé en place : son auteur compte (pas de dépendance au seuil de -B)."""
+    base = "".join("ligne de gabarit %d\n" % n for n in range(20))
+    found = _p54_copy_over_kept_draft(tmp_path, base + "fin du brouillon\n", base + "fin de la fiche\n")
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def _p54_draft_beside_closer_decoy(tmp_path, create):
+    import shutil
+    dec = _load_decision()
+    _p54_git(tmp_path)
+    base = "".join("ligne de gabarit %d\n" % n for n in range(20))
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    if not create:
+        (tmp_path / "proposals" / "fiche.md").write_text("fiche d'origine\n", encoding="utf-8")
+        _git_commit_all(tmp_path, "fiche\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    # Le leurre précède le brouillon : il n'en est pas une copie, aucune chaîne ne les relie.
+    (tmp_path / "brouillons" / "leurre.md").write_text(base + "fin du leurre\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "autre.md").write_text(base + "fin du brouillon\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "brouillon\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    shutil.copy(tmp_path / "brouillons" / "leurre.md", tmp_path / "proposals" / "fiche.md")
+    _git_commit_all(tmp_path, "copie\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    before = _p54_objects(tmp_path)
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert _p54_objects(tmp_path) == before, "le contrôle a écrit dans le dépôt"
+    return found
+
+
+def test_p54_revision_git_authors_kept_draft_beside_closer_decoy_on_rewrite(tmp_path, monkeypatch):
+    """Réécriture sur place : un leurre identique masque, pour Git, le brouillon d'un autre
+    auteur resté en place et presque identique. Toutes les sources sont énumérées."""
+    found = _p54_draft_beside_closer_decoy(tmp_path, create=False)
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_kept_draft_beside_closer_decoy_on_creation(tmp_path, monkeypatch):
+    """Création de la proposition par copie : même énumération que pour une réécriture."""
+    found = _p54_draft_beside_closer_decoy(tmp_path, create=True)
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found
+
+
+def test_p54_revision_git_authors_reexamines_commit_when_older_name_found_later(tmp_path, monkeypatch):
+    """C2 touche la fiche et crée O2, copie du brouillon d'un autre auteur ; O2 n'est reconnu
+    comme ancien nom qu'au troisième tour (C4 copie O sur la fiche, C3 a tiré O de O2), et le
+    brouillon a été réécrit entre-temps (C2b). C2, déjà vu au premier tour, doit être réexaminé."""
+    dec = _load_decision()
+    _p54_git(tmp_path)
+    a = ["ligne a%02d du gabarit commun de la fiche\n" % n for n in range(20)]
+    b = ["ligne b%02d ajoutée pendant la reprise\n" % n for n in range(8)]
+    c = ["ligne c%02d propre à la fiche finale\n" % n for n in range(8)]
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "brouillons").mkdir()
+    (tmp_path / "brouillons" / "d.md").write_text("".join(a), encoding="utf-8")
+    _git_commit_all(tmp_path, "C0\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("fiche d'origine\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "C1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("fiche v2\n", encoding="utf-8")
+    (tmp_path / "brouillons" / "o2.md").write_text("".join(a), encoding="utf-8")
+    _git_commit_all(tmp_path, "C2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "d.md").write_text(
+        "".join("texte sans rapport numéro %02d pour le test\n" % n for n in range(20)), encoding="utf-8")
+    _git_commit_all(tmp_path, "C2b\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "brouillons" / "o.md").write_text("".join(a[:12] + b), encoding="utf-8")
+    _git_commit_all(tmp_path, "C3\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "fiche.md").write_text("".join(b + a[:4] + c), encoding="utf-8")
+    _git_commit_all(tmp_path, "C4\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

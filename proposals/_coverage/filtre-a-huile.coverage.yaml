@@ -80,7 +80,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-role-contaminants
     section: "## Rôle technique"
-    text_anchor: "Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification"
+    text_anchor: "ses filtres à huile empêchent de façon fiable les impuretés d'entrer dans le circuit de lubrification"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -118,7 +118,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-remplacement-echeances-constructeur
     section: "## Entretien & bonnes pratiques"
-    text_anchor: "aux échéances d'entretien fixées par le constructeur du véhicule"
+    text_anchor: "aux échéances d'entretien fixées par les constructeurs automobiles"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -127,7 +127,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-montage-correct
     section: "## Entretien & bonnes pratiques"
-    text_anchor: "même un filtre de qualité ne fonctionne correctement que s'il a été bien monté"
+    text_anchor: "un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -136,7 +136,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-criteres-qualite-media-clapets
     section: "## Marques & qualité"
-    text_anchor: "le papier filtrant, le clapet de dérivation (by-pass) et le clapet anti-retour"
+    text_anchor: "son papier filtrant MICROSTAR, le clapet de dérivation (by-pass) et le clapet anti-retour"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -146,7 +146,7 @@ coverage_entries:
   # --- Notice Renault Clio 5 phase 1 (témoin de pression d'huile) — source to_capture ---
   - claim_id: filtre-huile-alerte-pression-clio5-consigne
     section: "## Symptômes & diagnostic"
-    text_anchor: "il faut s'arrêter impérativement et couper le contact, puis vérifier le niveau d'huile"
+    text_anchor: "arrêtez-vous impérativement et coupez le contact. Vérifiez le niveau d'huile"
     source_slug: renault_clio5p1_alerte_pression_huile
     evidence_type: oem_owner_manual_excerpt
     confidence: high
@@ -155,7 +155,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-alerte-niveau-normal-autre-cause
     section: "## Symptômes & diagnostic"
-    text_anchor: "Si le niveau est normal, l'alerte a une autre cause"
+    text_anchor: "Si le niveau est normal, cela provient d'une autre cause"
     source_slug: renault_clio5p1_alerte_pression_huile
     evidence_type: oem_owner_manual_excerpt
     confidence: high

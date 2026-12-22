@@ -6,7 +6,7 @@ coverage_entries:
   # Deux claims déjà contrôlés contre la capture (captured) — inchangés.
   - claim_id: filtre-huile-anti-retour-orientation
     section: "## Fonctionnement"
-    text_anchor: "Il est surtout indispensable quand le filtre est monté horizontalement ou tête en bas"
+    text_anchor: "il est requis dans un filtre vissé sur le côté ou sur le dessus du bloc moteur"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -14,8 +14,8 @@ coverage_entries:
     source_status: captured
 
   - claim_id: filtre-huile-bypass-huile-non-filtree
-    section: "## Symptômes & diagnostic"
-    text_anchor: "de l'huile non filtrée chargée de débris circule en permanence vers les organes en rotation"
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le by-pass s'ouvre alors pour continuer d'alimenter le moteur, avec une huile qui n'est plus filtrée"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high

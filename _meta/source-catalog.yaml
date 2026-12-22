@@ -546,6 +546,172 @@ sources:
       license_status: unknown. Valeur alignée sur les autres captures (revue
       interne).
 
+  # Filtre d'habitacle (pg_id 424) — révision du 2026-12-22 (mandat KT) : sept
+  # pages archivées dans RAW, en to_capture jusqu'à l'activation par l'owner.
+
+  - slug: mann_filter_filtre_habitacle_gamme_20261115
+    title: 'MANN-FILTER — Filtres d''habitacle (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-fcfcfed6dd0c19f47714c1a2a38af2eea310feb17850b2df7bd04cdab3559f43
+      expected_sha256: 'sha256:8453ef2d408f8945b629347b6b05389d6b25ffaaf8fd28100c9e43d756ec514a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/mann-filter-com-wl-filtre-d-habitacle-mann-produit-20261115-fcfcfed6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme du fabricant de filtres (français) (capture RAW 2026-11-15, sha256:8453ef2d…, déjà sur RAW main).
+      URL canonique : https://www.mann-filter.com/fr-fr/produits/filtre-habitacle.html
+      Type marketing : page de présentation de gamme.
+      Passages retenus : « Les filtres d'habitacle, ou filtres à pollen comme on les appelle également, rafraîchissent et purifient l'air de votre véhicule. » ; « Les filtres d'habitacle doivent être remplacés une fois par an ou tous les 15 000 km. » ; « Une mauvaise circulation de l'air est le signe d'un filtre d'habitacle obstrué. » ; « Soyez attentif aux bruits étranges. Ils peuvent être causés par des dépôts à l'intérieur du filtre » ; « Tous nos filtres d'habitacle utilisent des non-tissés plissés pour filtrer les particules »
+      Portée : autre nom (filtre à pollen), rôle, trois niveaux de filtres (CU, CUK, FP), non-tissés plissés, signes d'encrassement (bruits, odeurs, mauvaise circulation de l'air, vitres embuées), remplacement une fois par an ou tous les 15 000 km, vérification annuelle, notice de montage.
+      Ne fonde PAS : les pourcentages d'efficacité, la taille des particules, le volume d'air par heure, la comparaison chiffrée entre air intérieur et air extérieur, la gamme pour engins hors route.
+      Même groupe que Filtron : un seul éditeur de preuve avec filtron_pourquoi_remplacer_filtre_habitacle_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: valeo_filtres_habitacle_20261115
+    title: 'Valeo — Cabin filters (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Valeo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f4cdf2fee767bfe0a86a42551d3d9a51f83118bde122d0a7622611acf6b6d553
+      expected_sha256: 'sha256:6dbf79cd6700c60b742c5635ab95f0de0653861f34d0eae6721175f51e6a5fb1'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/valeo-com-wl-filtre-d-habitacle-valeo-20261115-f4cdf2fe.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme de l'équipementier (anglais) (capture RAW 2026-11-15, sha256:6dbf79cd…, déjà sur RAW main).
+      URL canonique : https://www.valeo.com/en/cabin-filters/
+      Type marketing : page de présentation de gamme.
+      Passages retenus : « To reduce the concentration of pollutants inside the car, most HVAC units comprise a filter that cleans the air drawn in from outside to the vehicle cabin. » ; « so it is necessary to change the filter (on average once a year, or every 15,000 kilometers, depending on the driving environment) » ; « The choice of filtering materials is always made in line with specifications from the automaker as well as installation conditions. »
+      Portée : rôle, présence dans la plupart des blocs de chauffage et de climatisation, trois types (particules, combinés à charbon actif, combinés à traitement au polyphénol), couches du filtre, colmatage, remplacement en moyenne une fois par an ou tous les 15 000 km selon l'environnement de conduite, choix des matériaux selon le cahier des charges du constructeur.
+      Ne fonde PAS : la taille des particules, le nombre de couches, la comparaison chiffrée entre air intérieur et air extérieur. La capture contient un jeton parasite (#v4l30_c0m#), sans rapport avec le contenu.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: mahle_filtre_habitacle_remplacement_20261222
+    title: 'MAHLE — Fresh filter, fresh air (filtre d''habitacle)'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7970a0bc6f48937938ef750414b20d570818a059887411cc24394024e58c0ae4
+      expected_sha256: 'sha256:13973487b128d807f38b93d76b73015d0772b1bbb8f32fc21444dcd21953ddf3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/workshop-heroes-mahle-com-wl-filtre-d-habitacle-remplacement-7970a0bc.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article technique de l'équipementier pour les ateliers (Workshop Heroes, anglais) (capture RAW 2026-12-22, sha256:13973487…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/fresh-filter-fresh-air
+      Type oem_manual : comme les autres articles MAHLE du catalogue.
+      Passages retenus : « Since they are installed upstream of the heating or HVAC system, they also protect these components against impurities in the air. » ; « As the contamination increases, so does the flow resistance of the filter. This leads to foggy windows and an increased load on the fan motor. » ; « However, replacement is generally recommended at least once a year and after 15,000 km. » ; « That's why the proper installation direction is crucial to ensure that as much dirt as possible will be absorbed. » ; « The impurities filtered from the air form an ideal breeding ground for mold and bacteria. »
+      Portée : ce que contient l'air aspiré, protection du chauffage et de la climatisation, moisissures et bactéries, résistance au passage de l'air (buée, charge du moteur du ventilateur), signes en hiver, remplacement au moins une fois par an et après 15 000 km, intervalles des constructeurs jusqu'à 24 mois, filtres LA et LAK, sens de montage (seule source : à confirmer).
+      Ne fonde PAS : les volumes d'air par heure, la comparaison chiffrée avec l'air du bord de route, les maladies citées, le nombre de couches.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_climatisation_entretien_20261115
+    title: 'Renault — Entretien de la climatisation (page de service)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3618c53cb4bd29d8bcd6f9ac6b187b4a3c78494767d1646531048a10c3167dc4
+      expected_sha256: 'sha256:97661f476e78769b9452b83dcab26307231dfecc6601661128dac1a3c6de52de'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-climatisation-20261-3618c53c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de service après-vente du constructeur (forfaits climatisation) (capture RAW 2026-11-15, sha256:97661f47…, déjà sur RAW main).
+      URL canonique : https://www.renault.fr/entretien/climatisation.html
+      Type marketing, par prudence : page commerciale de forfaits. La page voisine renault_entretien_revision_filtre_huile est typée oem_manual ; l'owner peut reclasser celle-ci à l'activation.
+      Passages retenus : « Il est conseillé de vérifier et remplacer le filtre d'habitacle tous les 15 000 à 20 000 km ou une fois par an, surtout si vous roulez souvent en ville ou en zone poussiéreuse. » ; « Renault peut installer un filtre anti-allergènes qui, en plus de filtrer les particules, neutralise ou bloque les allergènes » ; « Un nettoyage régulier élimine les bactéries, moisissures et allergènes »
+      Portée : remplacement du filtre d'habitacle dans l'entretien de la climatisation, vérification et remplacement tous les 15 000 à 20 000 km ou une fois par an (concordant avec web_carglass_filtre_habitacle_20260612), conduite en ville ou en zone poussiéreuse, nettoyage antibactérien, filtre anti-allergènes.
+      Ne fonde PAS : les pourcentages d'allergènes et de particules fines, les prix des forfaits, le caractère breveté du filtre.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_mag_climatisation_entretien_20261115
+    title: 'Renault — Climatisation auto : comment bien l''entretenir (magazine)'
+    type: blog_pro                      # → max confidence: medium
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2059fa6293b843e3e58b4b2f59a9f5f0228ae10f3ed9f1fac7badee6f82c6730
+      expected_sha256: 'sha256:7b962ebb7e33dab68e250720a1f1e9df246ad473fddbb43324d4d7ede081876c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-mag-clim-20261115-2059fa62.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article de conseil du magazine du constructeur, daté du 28/04/2021 (capture RAW 2026-11-15, sha256:7b962ebb…, déjà sur RAW main).
+      URL canonique : https://www.renault.fr/renault-mag/thematique-conseils/climatisation-auto-comment-bien-l-entretenir.html
+      Type blog_pro : article de magazine, ni notice ni page d'entretien.
+      Passages retenus : « il est donc conseillé de le changer au minimum une fois tous les deux ans et si possible tous les ans en fonction des préconisations d'entretien de votre véhicule » ; « Un filtre trop ancien risque de provoquer la formation de champignons, de bactéries et de mauvaises odeurs. » ; « Dans tous les cas, n'essayez pas d'intervenir sur le circuit de climatisation : ce dernier est sous pression et une mauvaise manipulation peut libérer un gaz nocif à la santé et à l'environnement s'il n'est pas récupéré dans les règles ! »
+      Portée : rôle du filtre (impuretés, pollens, allergènes), remplacement au minimum tous les deux ans et si possible tous les ans selon les préconisations du véhicule, champignons, bactéries et odeurs d'un filtre trop ancien, désembuage et sécurité, mise en garde sur le circuit de climatisation sous pression (seule source de cette précaution : à confirmer par le département 11), produits désinfectants en aérosol.
+      Ne fonde PAS : la fréquence d'emploi des produits désinfectants, les durées, pressions et températures de la page (hors du sujet de la pièce).
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: hella_techworld_filtres_habitacle_gamme_20261222
+    title: 'HELLA — Cabin air filters (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d395b42699bd4849396bf874380b1c73d3a347377d3bdc1122c7dbfadecd2571
+      expected_sha256: 'sha256:3e0016b194aa04a79af417d923f04003f384a454301ef65f7114f47796506c98'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/hella-com-wl-filtre-d-habitacle-gamme-hella-20261222-d395b426.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme de l'équipementier (HELLA Tech World, anglais) (capture RAW 2026-12-22, sha256:3e0016b1…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/car-parts/filters/cabin-air-filters/
+      Type marketing : page de gamme, comme hella_techworld_filtres_air_gamme_20261022.
+      Passages retenus : « Air Intake: Outside air is drawn into the HVAC system by the blower motor. » ; « Musty smells, especially when switching on the air conditioning, often indicate that the cabin filter needs replacement. » ; « A blocked filter reduces airflow, forcing the HVAC system to work harder, which can lead to premature wear of components such as blower motors and resistors. » ; « HELLA recommends following the vehicle manufacturer's maintenance schedule or replacing the filter annually for optimal performance. » ; « Positioned behind the glovebox or under the dashboard, the cabin filter is easily accessible for periodic replacement. »
+      Portée : trajet de l'air (soufflerie, filtre, habitacle), place dans le système de chauffage, de ventilation et de climatisation, trois technologies (standard, charbon actif, biofonctionnelle), odeur de moisi à la mise en marche de la climatisation, débit réduit et usure du moteur de soufflerie, plan d'entretien du constructeur ou remplacement annuel, emplacement derrière la boîte à gants ou sous la planche de bord (seule source : à confirmer).
+      Ne fonde PAS : le pourcentage d'efficacité ; l'adresse d'un distributeur présente dans la capture.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    title: 'Filtron — Why replace the cabin air filter'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b49670e0d363c96f9ac09eae2289dbf017a5a71a58369a07e320fc4a90ccad6f
+      expected_sha256: 'sha256:b1f200431152b1ddd0713045a2fecbccdf7047b4ca90c6c8d56fa171fd2f0988'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/filtron-eu-wl-filtre-d-habitacle-pourquoi-remplacer-filtron--b49670e0.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide du fabricant de filtres (anglais) (capture RAW 2026-12-22, sha256:b1f20043…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://filtron.eu/en/insights/filter-guide/why-replace-cabin-air-filter.html
+      Type marketing, par prudence : la page mêle conseils et promotion d'une gamme de marque.
+      Passages retenus : « The filter should be replaced at least once a year, or every 15,000km. » ; « With a clogged filter and poor airflow, driving safety is reduced, and the risk of accidents increases. » ; « When you fail to replace the cabin filter on regular basis, the volume of air fed into the passenger compartment is significantly reduced. » ; « Tiredness significantly decreases the concentration of the driver and increases the risk of accidents. »
+      Portée : rôle, remplacement au moins une fois par an ou tous les 15 000 km, colmatage et baisse du volume d'air, buée et sécurité de conduite, fatigue et concentration du conducteur, irritation des yeux et éternuements (seule source : à confirmer).
+      Ne fonde PAS : les maladies citées, les chiffres commerciaux, la technologie de marque et ses pourcentages.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_habitacle_gamme_20261115.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
   # ════════════════════════════════════════════════════════════════════
   # Filtre à huile (pg_id 7) — web-research RUN_TARGETED_RAW_TO_WIKI 2026-06-20
   # Sources PRIMARY équipementier/normatives extraites dans

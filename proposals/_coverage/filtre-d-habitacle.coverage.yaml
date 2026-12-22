@@ -1,0 +1,1303 @@
+fiche: filtre-d-habitacle
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+  # Révision du 2026-12-22 (mandat KT). Les sources en to_capture sont marquées
+  # pending_capture ; source_policy manual_review = affirmation à un seul éditeur,
+  # consigne divergente ou précaution portée par une seule source (à confirmer).
+  - claim_id: filtre-habitacle-autre-nom-filtre-pollen-mann
+    section: "## Définition"
+    text_anchor: "aussi appelé filtre à pollen"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-autre-nom-filtre-pollen-carglass
+    section: "## Définition"
+    text_anchor: "aussi appelé filtre à pollen"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-nettoie-air-entrant-mann
+    section: "## Définition"
+    text_anchor: "est l'élément filtrant qui nettoie l'air entrant dans l'habitacle par le système de ventilation"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-nettoie-air-entrant-carglass
+    section: "## Définition"
+    text_anchor: "est l'élément filtrant qui nettoie l'air entrant dans l'habitacle par le système de ventilation"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-nettoie-air-entrant-hella
+    section: "## Définition"
+    text_anchor: "est l'élément filtrant qui nettoie l'air entrant dans l'habitacle par le système de ventilation"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-partie-systeme-chauffage-clim-hella
+    section: "## Définition"
+    text_anchor: "Il fait partie du système de chauffage, de ventilation et de climatisation du véhicule"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-partie-systeme-chauffage-clim-valeo
+    section: "## Définition"
+    text_anchor: "Il fait partie du système de chauffage, de ventilation et de climatisation du véhicule"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-presence-plupart-systemes-valeo
+    section: "## Définition"
+    text_anchor: "la plupart de ces systèmes en comportent un, qui nettoie l'air aspiré de l'extérieur"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-presence-plupart-systemes-carglass
+    section: "## Définition"
+    text_anchor: "la plupart de ces systèmes en comportent un, qui nettoie l'air aspiré de l'extérieur"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-retient-poussieres-pollens-suies-mann
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, les pollens et les suies de l'air entrant"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-retient-poussieres-pollens-suies-valeo
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, les pollens et les suies de l'air entrant"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-retient-poussieres-pollens-suies-hella
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, les pollens et les suies de l'air entrant"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-retient-poussieres-pollens-suies-mahle
+    section: "## Définition"
+    text_anchor: "Il retient les poussières, les pollens et les suies de l'air entrant"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-charbon-actif-odeurs-gaz-mann
+    section: "## Définition"
+    text_anchor: "Les modèles à charbon actif retiennent en plus des odeurs et des gaz"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-charbon-actif-odeurs-gaz-valeo
+    section: "## Définition"
+    text_anchor: "Les modèles à charbon actif retiennent en plus des odeurs et des gaz"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-charbon-actif-odeurs-gaz-mahle
+    section: "## Définition"
+    text_anchor: "Les modèles à charbon actif retiennent en plus des odeurs et des gaz"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-charbon-actif-odeurs-gaz-carglass
+    section: "## Définition"
+    text_anchor: "Les modèles à charbon actif retiennent en plus des odeurs et des gaz"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-emplacement-a-cote-ventilation-carglass
+    section: "## Définition"
+    text_anchor: "Il est généralement monté à côté du système de ventilation ou de climatisation"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-emplacement-a-cote-ventilation-mahle
+    section: "## Définition"
+    text_anchor: "Il est généralement monté à côté du système de ventilation ou de climatisation"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-emplacement-amont-chauffage-mahle
+    section: "## Définition"
+    text_anchor: "en amont du chauffage ou de la climatisation"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-emplacement-amont-chauffage-carglass
+    section: "## Définition"
+    text_anchor: "en amont du chauffage ou de la climatisation"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-air-respire-occupants-filtron
+    section: "## Rôle technique"
+    text_anchor: "Le filtre purifie l'air que respirent le conducteur et les passagers"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-air-respire-occupants-hella
+    section: "## Rôle technique"
+    text_anchor: "Le filtre purifie l'air que respirent le conducteur et les passagers"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-reduit-poussieres-allergenes-mann
+    section: "## Rôle technique"
+    text_anchor: "Il réduit les poussières, les allergènes et les fumées qui circulent dans le système de climatisation"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-reduit-poussieres-allergenes-valeo
+    section: "## Rôle technique"
+    text_anchor: "Il réduit les poussières, les allergènes et les fumées qui circulent dans le système de climatisation"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-concentration-polluants-valeo
+    section: "## Rôle technique"
+    text_anchor: "abaisse la concentration de polluants dans l'espace clos de l'habitacle"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-concentration-polluants-mann
+    section: "## Rôle technique"
+    text_anchor: "abaisse la concentration de polluants dans l'espace clos de l'habitacle"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-air-vicie-carglass
+    section: "## Rôle technique"
+    text_anchor: "l'air entrant chargé de pollen ou de particules devient vicié s'il n'est pas purifié"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: captured
+  - claim_id: filtre-habitacle-contenu-air-aspire-mahle
+    section: "## Rôle technique"
+    text_anchor: "pollens, poussières, suie, fumée, poussières d'abrasion des pneus et des freins, ozone, gaz, composés du benzène et du soufre"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-pollens-allergenes-renault-mag
+    section: "## Rôle technique"
+    text_anchor: "le filtre arrête aussi les pollens et les autres éléments allergènes"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-pollens-allergenes-mann
+    section: "## Rôle technique"
+    text_anchor: "le filtre arrête aussi les pollens et les autres éléments allergènes"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-protege-chauffage-clim-mahle
+    section: "## Rôle technique"
+    text_anchor: "le filtre protège aussi ces organes des impuretés de l'air"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-protege-chauffage-clim-hella
+    section: "## Rôle technique"
+    text_anchor: "le filtre protège aussi ces organes des impuretés de l'air"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-duree-vie-climatisation-mann
+    section: "## Rôle technique"
+    text_anchor: "Il empêche les saletés de s'accumuler dans le système de climatisation et en prolonge la durée de vie"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-duree-vie-climatisation-hella
+    section: "## Rôle technique"
+    text_anchor: "Il empêche les saletés de s'accumuler dans le système de climatisation et en prolonge la durée de vie"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-remplacement-regulier-fonctionnement-mann
+    section: "## Rôle technique"
+    text_anchor: "l'entretien et le remplacement régulier du filtre améliorent le fonctionnement de la climatisation"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-remplacement-regulier-fonctionnement-valeo
+    section: "## Rôle technique"
+    text_anchor: "l'entretien et le remplacement régulier du filtre améliorent le fonctionnement de la climatisation"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-vitres-claires-concentration-mahle
+    section: "## Rôle technique"
+    text_anchor: "MAHLE associe un air propre et des vitres claires à la santé, au bien-être et à la capacité de concentration du conducteur"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-condensation-conduite-sure-hella
+    section: "## Rôle technique"
+    text_anchor: "ses filtres aident à éviter la condensation sur les vitres et réduisent l'humidité dans l'habitacle"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-desembuage-securite-renault-mag
+    section: "## Rôle technique"
+    text_anchor: "en hiver par un désembuage rapide et efficace du pare-brise et des vitres"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-buee-mahle
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "un filtre colmaté favorise la buée sur les vitres"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-buee-filtron
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "un filtre colmaté favorise la buée sur les vitres"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-repere-annuel-mann
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "repère donné par plusieurs fabricants : une fois par an ou tous les 15 000 km"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-repere-annuel-valeo
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "repère donné par plusieurs fabricants : une fois par an ou tous les 15 000 km"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-repere-annuel-mahle
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "repère donné par plusieurs fabricants : une fois par an ou tous les 15 000 km"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-bref-circuit-pression-renault-mag
+    section: "## En bref (facettes décisionnelles)"
+    text_anchor: "ne pas intervenir sur le circuit de climatisation, qui est sous pression (Renault)"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-trajet-air-soufflerie-hella
+    section: "## Fonctionnement"
+    text_anchor: "L'air extérieur est aspiré dans le système par le moteur de soufflerie"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-trajet-air-soufflerie-valeo
+    section: "## Fonctionnement"
+    text_anchor: "L'air extérieur est aspiré dans le système par le moteur de soufflerie"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-echanges-air-carglass
+    section: "## Fonctionnement"
+    text_anchor: "Carglass décrit des échanges réguliers entre l'air extérieur et celui de l'habitacle"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: captured
+  - claim_id: filtre-habitacle-non-tisses-plisses-mann
+    section: "## Fonctionnement"
+    text_anchor: "utilisent des non-tissés plissés pour retenir les particules"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-non-tisses-plisses-valeo
+    section: "## Fonctionnement"
+    text_anchor: "utilisent des non-tissés plissés pour retenir les particules"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-couche-charbon-actif-valeo
+    section: "## Fonctionnement"
+    text_anchor: "une couche adsorbante en non-tissé, qui contient des particules de charbon actif"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-couche-charbon-actif-mahle
+    section: "## Fonctionnement"
+    text_anchor: "une couche adsorbante en non-tissé, qui contient des particules de charbon actif"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-couche-charbon-actif-mann
+    section: "## Fonctionnement"
+    text_anchor: "une couche adsorbante en non-tissé, qui contient des particules de charbon actif"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-sens-passage-mahle
+    section: "## Fonctionnement"
+    text_anchor: "un filtre correctement monté retient d'abord les grosses particules, puis les plus fines"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-encrassement-temps-carglass
+    section: "## Fonctionnement"
+    text_anchor: "Avec le temps, tout filtre d'habitacle s'encrasse"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-encrassement-temps-filtron
+    section: "## Fonctionnement"
+    text_anchor: "Avec le temps, tout filtre d'habitacle s'encrasse"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-colmatage-air-ne-passe-plus-valeo
+    section: "## Fonctionnement"
+    text_anchor: "le filtre se colmate et l'air ne passe plus"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-colmatage-air-ne-passe-plus-filtron
+    section: "## Fonctionnement"
+    text_anchor: "le filtre se colmate et l'air ne passe plus"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-colmatage-air-ne-passe-plus-hella
+    section: "## Fonctionnement"
+    text_anchor: "le filtre se colmate et l'air ne passe plus"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-resistance-buee-ventilateur-mahle
+    section: "## Fonctionnement"
+    text_anchor: "ce qui entraîne de la buée sur les vitres et une charge accrue du moteur du ventilateur"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-resistance-buee-ventilateur-hella
+    section: "## Fonctionnement"
+    text_anchor: "ce qui entraîne de la buée sur les vitres et une charge accrue du moteur du ventilateur"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-usure-soufflerie-hella
+    section: "## Fonctionnement"
+    text_anchor: "ce qui peut user avant l'heure des composants comme le moteur de soufflerie et ses résistances"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-capacite-retention-mahle
+    section: "## Fonctionnement"
+    text_anchor: "un filtre colmaté n'a plus qu'une faible capacité de rétention"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-moisissures-bacteries-mahle
+    section: "## Fonctionnement"
+    text_anchor: "Les impuretés retenues forment un terrain favorable aux moisissures et aux bactéries"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-moisissures-bacteries-renault-mag
+    section: "## Fonctionnement"
+    text_anchor: "Les impuretés retenues forment un terrain favorable aux moisissures et aux bactéries"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-humidite-buee-filtron
+    section: "## Fonctionnement"
+    text_anchor: "l'humidité se dépose sur les impuretés retenues par un filtre usé, puis entre dans l'habitacle et embue les vitres"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-vitesse-ville-rural-carglass
+    section: "## Fonctionnement"
+    text_anchor: "en ville ou en zone rurale, le filtre s'encrasse plus ou moins vite"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-vitesse-ville-rural-renault-clim
+    section: "## Fonctionnement"
+    text_anchor: "en ville ou en zone rurale, le filtre s'encrasse plus ou moins vite"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-vitesse-regions-hella
+    section: "## Fonctionnement"
+    text_anchor: "il s'encrasse plus vite dans les régions poussiéreuses, polluées ou très humides"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-vitesse-regions-valeo
+    section: "## Fonctionnement"
+    text_anchor: "il s'encrasse plus vite dans les régions poussiéreuses, polluées ou très humides"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-odeurs-carglass
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Mauvaises odeurs dans l'habitacle"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-signe-odeurs-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Mauvaises odeurs dans l'habitacle"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-odeurs-mahle
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Mauvaises odeurs dans l'habitacle"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-odeurs-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Mauvaises odeurs dans l'habitacle"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-odeurs-renault-mag
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Mauvaises odeurs dans l'habitacle"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-debit-air-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Débit d'air réduit"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-debit-air-hella
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Débit d'air réduit"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-debit-air-filtron
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Débit d'air réduit"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-buee-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Vitres qui s'embuent"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-buee-mahle
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Vitres qui s'embuent"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-buee-filtron
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Vitres qui s'embuent"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-ventilation-bruyante-carglass
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Ventilation de plus en plus bruyante"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-signe-ventilation-bruyante-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Ventilation de plus en plus bruyante"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-chauffage-clim-mahle
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Chauffage ou climatisation moins performants"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-chauffage-clim-filtron
+    section: "## Symptômes & diagnostic"
+    text_anchor: "Chauffage ou climatisation moins performants"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-givre-panne-mahle
+    section: "## Symptômes & diagnostic"
+    text_anchor: "vitres givrées en hiver ; pour le chauffage et la climatisation, jusqu'à la panne complète"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-irritation-filtron
+    section: "## Symptômes & diagnostic"
+    text_anchor: "irritation des yeux, éternuements ou nez bouché à bord d'un véhicule dont le filtre est encrassé"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-signe-vitres-nettoyage-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "vitres difficiles à nettoyer"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-controle-annuel-mann
+    section: "## Symptômes & diagnostic"
+    text_anchor: "MANN-FILTER conseille de vérifier le filtre d'habitacle chaque année"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-controle-annuel-renault-clim
+    section: "## Symptômes & diagnostic"
+    text_anchor: "MANN-FILTER conseille de vérifier le filtre d'habitacle chaque année"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-controle-ancien-filtre-mahle
+    section: "## Symptômes & diagnostic"
+    text_anchor: "rien ne plaide mieux pour un filtre neuf que l'ancien"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-differentiel-fluide-refrigerant-renault-mag
+    section: "## Symptômes & diagnostic"
+    text_anchor: "un niveau de fluide réfrigérant trop bas empêche la climatisation de produire de l'air frais"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-choix-cahier-des-charges-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "le choix des matériaux filtrants suit toujours le cahier des charges du constructeur et les conditions de montage"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-choix-conditions-mahle-mahle
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "un élément filtrant ajusté exactement à son logement, un média filtrant de qualité, aux plis réguliers et stables"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-choix-ajustement-hella-hella
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "HELLA annonce un ajustement précis pour un large éventail de véhicules"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-trois-niveaux-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "MANN-FILTER, Valeo et HELLA distinguent chacun trois niveaux"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-trois-niveaux-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "MANN-FILTER, Valeo et HELLA distinguent chacun trois niveaux"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-trois-niveaux-hella
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "MANN-FILTER, Valeo et HELLA distinguent chacun trois niveaux"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-particules-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "il retient les particules : poussières, pollens, suies"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-particules-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "il retient les particules : poussières, pollens, suies"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-particules-mahle
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "il retient les particules : poussières, pollens, suies"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-charbon-actif-gaz-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "une couche de charbon actif retient des odeurs et des gaz : oxydes d'azote et ozone"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-charbon-actif-gaz-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "une couche de charbon actif retient des odeurs et des gaz : oxydes d'azote et ozone"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-charbon-actif-gaz-mahle
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "une couche de charbon actif retient des odeurs et des gaz : oxydes d'azote et ozone"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-charbon-actif-toluene-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "toluène et dioxyde de soufre"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-charbon-actif-toluene-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "toluène et dioxyde de soufre"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-charbon-actif-plus-efficace-carglass
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Carglass le dit le plus efficace des deux"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-charbon-actif-plus-efficace-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Carglass le dit le plus efficace des deux"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-polyphenol-valeo
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "un traitement de surface au polyphénol, qui neutralise les allergènes transmis par les pollens"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-polyphenol-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "un traitement de surface au polyphénol, qui neutralise les allergènes transmis par les pollens"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-antimicrobien-mann
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "un revêtement antimicrobien, qui empêche la propagation de moisissures et de bactéries à la surface du filtre"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-biofonctionnel-hella
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "HELLA parle de technologie biofonctionnelle"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-type-anti-allergenes-renault-renault-clim
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "Renault peut installer un filtre anti-allergènes qui, en plus de filtrer les particules, neutralise ou bloque les allergènes"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-entretien-regulier-mann
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Le remplacement du filtre d'habitacle est souvent fait dans le cadre de l'entretien régulier"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-entretien-regulier-renault-clim
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Le remplacement du filtre d'habitacle est souvent fait dans le cadre de l'entretien régulier"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-plan-constructeur-ou-annuel-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "HELLA recommande de suivre le plan d'entretien du constructeur ou de remplacer le filtre chaque année"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-plan-constructeur-ou-annuel-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "HELLA recommande de suivre le plan d'entretien du constructeur ou de remplacer le filtre chaque année"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-un-an-15000-mann
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Une fois par an ou tous les 15 000 km"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-un-an-15000-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Une fois par an ou tous les 15 000 km"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-un-an-15000-valeo
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Une fois par an ou tous les 15 000 km"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-un-an-15000-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Une fois par an ou tous les 15 000 km"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-un-an-15000-carglass
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Une fois par an ou tous les 15 000 km"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-intervalle-15000-20000-renault-clim
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Tous les 15 000 à 20 000 km ou une fois par an"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-15000-20000-carglass
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Tous les 15 000 à 20 000 km ou une fois par an"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-intervalle-deux-ans-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Jusqu'à deux ans selon le constructeur"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-intervalle-deux-ans-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Jusqu'à deux ans selon le constructeur"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-conditions-plus-souvent-carglass
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le filtre s'encrasse plus vite et se contrôle plus souvent"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-conditions-plus-souvent-renault-clim
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le filtre s'encrasse plus vite et se contrôle plus souvent"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-conditions-plus-souvent-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le filtre s'encrasse plus vite et se contrôle plus souvent"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-qualite-filtre-frequence-carglass
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "la fréquence dépend aussi de la qualité du filtre"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: captured
+  - claim_id: filtre-habitacle-saison-printemps-automne-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Le printemps et l'automne sont en général les moments les plus indiqués pour remplacer le filtre d'habitacle"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-acces-boite-a-gants-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "placé derrière la boîte à gants ou sous la planche de bord"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-notice-de-montage-mann
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "MANN-FILTER et MAHLE joignent une notice de montage à leurs filtres"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-notice-de-montage-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "MANN-FILTER et MAHLE joignent une notice de montage à leurs filtres"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-remplacement-atelier-renault-renault-clim
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Renault propose le remplacement en atelier, avec l'entretien de la climatisation"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-circuit-climatisation-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "ne pas essayer d'intervenir sur le circuit de climatisation"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-gaz-nocif-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "une mauvaise manipulation peut libérer un gaz nocif pour la santé et pour l'environnement"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-buee-accident-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "avec un filtre colmaté et un mauvais débit d'air, la sécurité de conduite diminue et le risque d'accident augmente"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-condensation-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "HELLA relie de même l'absence de condensation sur les vitres à une conduite plus sûre"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-moisissures-sante-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "les impuretés retenues par le filtre favorisent les moisissures et les bactéries, avec des odeurs et des risques pour la santé"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-moisissures-sante-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "les impuretés retenues par le filtre favorisent les moisissures et les bactéries, avec des odeurs et des risques pour la santé"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-fatigue-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "un air pollué dans l'habitacle cause inconfort et fatigue"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-fatigue-hella
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "un air pollué dans l'habitacle cause inconfort et fatigue"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-fatigue-accident-filtron
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "la fatigue réduit nettement la concentration du conducteur et augmente le risque d'accident"
+    source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-sens-montage-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "le sens de montage est déterminant pour que le filtre retienne le plus de saletés possible"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-securite-desinfectants-renault-mag
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "il existe des produits qui désinfectent et assainissent le circuit d'air"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-nettoyage-antibacterien-renault-clim
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "un nettoyage régulier élimine les bactéries, les moisissures et les allergènes"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-regarder-ancien-filtre-mahle
+    section: "## Entretien & bonnes pratiques"
+    text_anchor: "Regarder l'ancien filtre au moment de le déposer"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-mann-mann
+    section: "## Marques & qualité"
+    text_anchor: "filtre à particules de base (CU), filtre à charbon actif (CUK), filtre biofonctionnel haut de gamme (FP)"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-mahle-mahle
+    section: "## Marques & qualité"
+    text_anchor: "filtres à particules (LA) et filtres combinés à couche de charbon actif (LAK)"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-mahle-intervalles-mahle
+    section: "## Marques & qualité"
+    text_anchor: "ils sont conçus pour tenir les intervalles de remplacement prévus par les constructeurs"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-valeo-valeo
+    section: "## Marques & qualité"
+    text_anchor: "filtres à particules, filtres combinés, filtres combinés à fonctions supplémentaires"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-hella-hella
+    section: "## Marques & qualité"
+    text_anchor: "HELLA dit ses filtres fabriqués selon les standards de la première monte"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-marque-renault-renault-clim
+    section: "## Marques & qualité"
+    text_anchor: "filtre anti-allergènes posé en atelier"
+    source_slug: renault_climatisation_entretien_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-intervalle-mann
+    section: "## FAQ"
+    text_anchor: "plusieurs fabricants donnent le même repère : une fois par an ou tous les 15 000 km"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-intervalle-valeo
+    section: "## FAQ"
+    text_anchor: "plusieurs fabricants donnent le même repère : une fois par an ou tous les 15 000 km"
+    source_slug: valeo_filtres_habitacle_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-intervalle-mahle
+    section: "## FAQ"
+    text_anchor: "plusieurs fabricants donnent le même repère : une fois par an ou tous les 15 000 km"
+    source_slug: mahle_filtre_habitacle_remplacement_20261222
+    evidence_type: oem_technical_page
+    confidence: high
+    source_policy: 1_high
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-filtre-pollen-carglass
+    section: "## FAQ"
+    text_anchor: "« filtre à pollen » est un autre nom du filtre d'habitacle"
+    source_slug: web_carglass_filtre_habitacle_20260612
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: captured
+  - claim_id: filtre-habitacle-faq-filtre-pollen-mann
+    section: "## FAQ"
+    text_anchor: "« filtre à pollen » est un autre nom du filtre d'habitacle"
+    source_slug: mann_filter_filtre_habitacle_gamme_20261115
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: 2_medium_concordant
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-emplacement-hella-hella
+    section: "## FAQ"
+    text_anchor: "HELLA le situe derrière la boîte à gants ou sous la planche de bord"
+    source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+    evidence_type: brochure_marketing
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture
+  - claim_id: filtre-habitacle-faq-circuit-pression-renault-mag
+    section: "## FAQ"
+    text_anchor: "il ne faut pas intervenir sur le circuit de climatisation, qui est sous pression"
+    source_slug: renault_mag_climatisation_entretien_20261115
+    evidence_type: technical_article_paraphrase
+    confidence: medium
+    source_policy: manual_review
+    source_status: pending_capture

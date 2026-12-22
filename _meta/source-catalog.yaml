@@ -1350,3 +1350,157 @@ sources:
       Licence : acte officiel de l'Union réutilisable sauf mention spéciale
       (décision 2011/833/UE) ; attribution « © Union européenne » et indication
       des coupes ou paraphrases. Activation owner requise.
+  - slug: mann_filter_filtres_huile_boite_gamme_20261222
+    title: 'MANN-FILTER — Transmission oil filters (filtres à huile de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-21b8dca89c354e96ff7a873cd4a7abb585fbe64219aee9a55bcfd2411c401729
+      expected_sha256: 'sha256:28437853f54dfc98d9131fdec6e183081dfa98169421aff45a928c7d44ebdb5f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/mann-filter-com-wl-filtre-de-boite-auto-gamme-mann-20261222-21b8dca8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme MANN-FILTER (en anglais) sur les filtres à huile de boîte (capture RAW 2026-12-22, sha256:28437853…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html
+      Type marketing : page de gamme d'un fabricant, comme les autres pages MANN-FILTER du catalogue.
+      Passages retenus : « MANN-FILTER transmission oil filters keep contaminants out and clean oil flowing, protecting your most sensitive transmission components from premature wear. » ; « Left unchecked, dirty transmission oil means rough shifts, premature wear, and potentially a very costly transmission failure. » ; « Typical components – depending on the application – are: filter, gaskets and O-rings, drain plugs, magnets, mounting bolts, and oil pan. »
+      Portée : fonction du filtre, effet d'une huile sale, formes de filtre, contenu des kits, statut de pièce « à vie » et contrôle recommandé (sans le chiffre).
+      Ne fonde PAS : intervalle chiffré (le kilométrage de contrôle est porté par cette seule page : non repris), compatibilité véhicule, filtres pour essieux électriques (hors gamme), prix.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: zf_kits_vidange_boite_automatique_20261222
+    title: 'ZF Aftermarket — Oil & oil change kits (kits de vidange de boîte automatique)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c28d8fb7197d49a3bb9f38e9f0c2a9af374b2e7926aa9e3b5f106861fe3c0a34
+      expected_sha256: 'sha256:7d9cf36621378c20edebbc4029d123ec5205ececb22830298f6d1e59cb7fbe82'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-filtre-de-boite-auto-kit-vidange-zf-20-c28d8fb7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme ZF Aftermarket (en anglais) sur l'huile et les kits de vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:7d9cf366…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/
+      Type marketing : page de gamme d'un fabricant, comme les autres pages de gamme du catalogue.
+      Passages retenus : « The ZF oil change kits for automatic transmissions for cars and vans contain everything you need for a professional oil change - optimally matched to your transmission type. » ; « Kits include the following, depending on transmission type: Seal and separate oil filter plus the required screws or a complete plastic oil pan with integrated oil filter plus suitable seal and screw plug. » ; « An oil change on these hybrid transmissions must only be performed by a trained high voltage expert. »
+      Portée : contenu des kits, filtre séparé ou intégré au carter, huile accordée à la boîte, cas d'emploi des kits, précaution sur les boîtes hybrides (source unique, à confirmer).
+      Ne fonde PAS : compatibilité véhicule (les listes de boîtes et de véhicules ne sont pas reprises), spécification d'huile, intervalle, procédure, couple, volume.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: mahle_vidange_boite_automatique_atelier_20261222
+    title: 'MAHLE Workshop Heroes — Transmission oil service for workshops'
+    type: oem_manual                  # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1fa70a897aee25c5a5c53c08328636c6a03415b9f1419ad8c9b35fdf519d9ec8
+      expected_sha256: 'sha256:bf8b97f676586b5d5ef210c6886a48f5c865b05d22be5c2fb6bd1ac33b38082b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/workshop-heroes-mahle-com-wl-filtre-de-boite-auto-vidange-ma-1fa70a89.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article technique MAHLE pour les ateliers (en anglais) sur la vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:bf8b97f6…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/transmission-oil-service-for-workshops
+      Type oem_manual : comme les autres articles MAHLE du catalogue.
+      Passages retenus : « Abrasion and suspended particles in the oil prevent a clean frictional connection of the laminae clutch. » ; « If the oil film between the plates breaks off too late and only under increased oil pressure, this now closes abruptly instead of gently » ; « Unfortunately, most automatic transmissions are not exactly maintenance-friendly. »
+      Portée : à-coups liés à l'état de l'huile et du filtre, mécanisme (source unique, à confirmer), opération d'atelier, description de la station de vidange MAHLE.
+      Ne fonde PAS : intervalle (le kilométrage du filtre montré est un exemple : non repris), valeur de couple, volume, méthode pour un particulier, compatibilité véhicule.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: febi_kits_entretien_boite_automatique_20261222
+    title: 'febi — A service often overlooked, now made simple with febi (kits huile et filtre de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f913f2d47d2643f99399c95498c5e7c63ec1ac3cbe2625eae7cd418348044b55
+      expected_sha256: 'sha256:ff921d464aeced149177211c84e59c18eccba9897503ccdf1b1919a37b29d432'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-kit-service-febi-20261222-f913f2d4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Actualité febi (en anglais) présentant ses kits d'entretien « huile et filtre » de boîte (capture RAW 2026-12-22, sha256:ff921d46…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/info/news/a-service-often-overlooked-now-made-simple-with-febi
+      Type marketing : page de présentation de gamme d'un fabricant.
+      Passages retenus : « Transmission Oil and Filter Services are still overlooked in many workshops – often considered too complex, time-consuming, or difficult to organise. » ; « each kit contains all the necessary components for a complete service – from OE-matching filters and seals to the exact amount of high-quality transmission oil »
+      Portée : entretien « huile et filtre » présenté ensemble, contenu des kits (filtre, joints, huile), opération jugée complexe par les ateliers.
+      Ne fonde PAS : intervalle, spécification ou volume d'huile, compatibilité véhicule, procédure.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: febi_filtration_gamme_20261222
+    title: 'febi — Filtration (filtres de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5aa1e57dc7e75b03cd5f922126e15d668386afc7561652612d5fdbf9860e7bec
+      expected_sha256: 'sha256:468b78b74aaa68216b7636bfb51fd72b455d0ecb7dccff26ab089ca8b2c64f37'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-filtration-febi-20261222-5aa1e57d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme febi (en anglais) sur la filtration, section filtres de boîte (capture RAW 2026-12-22, sha256:468b78b7…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/car/filtration
+      Type marketing : page de gamme d'un fabricant.
+      Passages retenus : « In automatic transmissions, particles are generated by friction clutches. These particles must be effectively filtered out of the oil as unclean gear oil may lead to problems when shifting gears. » ; « Each febi transmission filter meets the specific requirements of its application and intended service life. » ; « engineered to maintain fluid flow rates even as wear debris accumulates »
+      Portée : origine des particules, effet d'une huile sale sur le passage des rapports, filtre accordé à son application, tenue du média filtrant.
+      Ne fonde PAS : le filtre hydraulique de coupleur décrit sur la même page (autre pièce), les passages sur les filtres du moteur, intervalle, compatibilité véhicule.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: renault_arkana_notice_boite_automatique_20261222
+    title: 'Renault — Notice Arkana : boîte de vitesses automatique'
+    type: oem_manual                  # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c278bdca6fd2886700617f598cabd1bb210a731a243c36f6d1642203c614509e
+      expected_sha256: 'sha256:535d1b0b083b4221898dacaac785a6e12fa0dbf119e018a5a3b36f00347ad6f3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-c278bdca.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation Renault Arkana (en français), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:535d1b0b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/fr/content/xjlph2/chapitre-2-la-conduite/boite-de-vitesses-automatique-levier-mecanique-14
+      Type oem_manual : notice d'utilisation d'un constructeur, comme les autres notices Renault du catalogue.
+      Passages retenus : « Reportez-vous au document d'entretien de votre véhicule ou consultez un représentant de la marque pour vérifier si la boîte de vitesses automatique nécessite un entretien périodique. Si elle ne nécessite pas d'entretien, vous ne devez pas faire d'ajout d'huile. » ; « si le message « Boîte vitesses à contrôler » s'affiche au tableau de bord, cela indique une défaillance. » ; « si le message « Boîte vitesses surchauffe » apparaît au tableau de bord, arrêtez-vous dès que possible pour laisser refroidir la boîte de vitesses »
+      Portée : renvoi au document d'entretien pour l'entretien périodique de la boîte, deux messages d'alerte et leur conduite à tenir, ajout d'huile (un seul éditeur avec l'autre notice Renault : à confirmer).
+      Ne fonde PAS : tout énoncé sur le filtre (la page ne le cite pas), intervalle, application à un autre modèle ou à une autre marque.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: renault_megane_sedan_notice_boite_automatique_20261222
+    title: 'Renault — Megane Sedan owner''s manual: automatic gearbox'
+    type: oem_manual                  # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-eda6e3d80524a15f4c62b561cdadd1df82a2c9e1eb4b9fc7ab9c911a608f2a96
+      expected_sha256: 'sha256:f32bc4600e74ec1ea9eae0c6d4c1078dbe650fc7c74ce62b4e3a201e349bf1a7'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-eda6e3d8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation Renault Megane Sedan (en anglais), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:f32bc460…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/gear-control/automatic-gearbox-1
+      Type oem_manual : notice d'utilisation d'un constructeur, comme les autres notices Renault du catalogue.
+      Passages retenus : « Refer to the maintenance document for your vehicle or consult an approved Dealer to check whether the automatic gearbox requires scheduled maintenance. If it does not need to be serviced, there is no need to top up the oil. » ; « if the message "Check gearbox" appears on the instrument panel, it indicates that there is a fault. Contact your approved dealer as soon as possible » ; « if the message "Gearbox overheating" appears on the instrument panel, stop as soon as possible to let the gearbox cool down and wait for the message to disappear »
+      Portée : mêmes trois énoncés que la notice Arkana, en anglais ; même éditeur, donc pas une seconde source indépendante.
+      Ne fonde PAS : tout énoncé sur le filtre (la page ne le cite pas), intervalle, application à un autre modèle ou à une autre marque.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).

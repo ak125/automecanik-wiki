@@ -5067,6 +5067,126 @@ def test_p54_revision_git_authors_reads_merge_before_rename(tmp_path, monkeypatc
     assert dec._revision_same_identity("claude-sonnet-5-6", set(found["authors"])) is True
 
 
+def _p54_git(root):
+    return ["git", "-C", str(root), "-c", "user.name=automecanik-agents[bot]",
+            "-c", "user.email=bot@example.invalid", "-c", "commit.gpgsign=false"]
+
+
+def _p54_run(cmd):
+    import subprocess
+    subprocess.run(cmd, check=True, capture_output=True)
+
+
+def test_p54_revision_git_authors_reads_side_branch_after_rename(tmp_path, monkeypatch):
+    """Une branche partie avant le renommage, qui écrit l'ancien chemin après lui puis est
+    fusionnée : son auteur compte."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["branch", "cote"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "cote"])
+    old.write_text("v2 de la branche\nligne stable a\nligne stable b\nligne stable c\n",
+                   encoding="utf-8")
+    _git_commit_all(tmp_path, "cote\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    _p54_run(git + ["merge", "-q", "--no-ff", "-m",
+                    "fusion\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>", "cote"])
+    proposal = tmp_path / "proposals" / "fiche.md"
+    assert proposal.read_text(encoding="utf-8").startswith("v2 de la branche")
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_reads_rename_inside_merge(tmp_path, monkeypatch):
+    """Un renommage fait dans un commit de fusion ne coupe pas l'historique."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old = tmp_path / "proposals" / "ancienne.md"
+    old.parent.mkdir()
+    old.write_text("v1\nligne stable a\nligne stable b\nligne stable c\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-b", "cote"])
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"])
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    _p54_run(git + ["commit", "-q", "-m",
+                    "fusion\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>"])
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def _p54_merge_edit(tmp_path, git, path_bytes, text, trailer):
+    """Branche à côté, puis fusion qui réécrit path_bytes : seul le commit de fusion l'écrit."""
+    import os
+    _p54_run(git + ["checkout", "-q", "-b", "cote"])
+    (tmp_path / "autre.md").write_text("x\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "autre\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["checkout", "-q", "-"])
+    (tmp_path / "troisieme.md").write_text("y\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "troisieme\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_run(git + ["merge", "-q", "--no-ff", "--no-commit", "cote"])
+    with open(os.fsencode(str(tmp_path)) + b"/" + path_bytes, "wb") as handle:
+        handle.write(text)
+    _p54_run(git + ["add", "-A"])
+    _p54_run(git + ["commit", "-q", "-m", "fusion\n\n" + trailer])
+
+
+def test_p54_revision_git_authors_old_path_is_literal(tmp_path, monkeypatch):
+    """Un ancien nom qui ressemble à une pathspec magique (« :(exclude)… ») est lu comme un
+    nom : il n'exclut pas la proposition de la recherche des fusions qui l'ont écrite."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    old_dir = tmp_path / ":(exclude)proposals"
+    old_dir.mkdir()
+    (old_dir / "fiche.md").write_text("v1\nligne stable a\nligne stable b\nligne stable c\n",
+                                      encoding="utf-8")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals").mkdir()
+    _p54_run(git + ["--literal-pathspecs", "mv", ":(exclude)proposals/fiche.md",
+                    "proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_merge_edit(tmp_path, git, b"proposals/fiche.md",
+                    b"v2 de la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                    "Co-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_old_path_not_utf8(tmp_path, monkeypatch):
+    """Un ancien nom non UTF-8 est relu à l'identique : la fusion qui l'a écrit compte."""
+    import os
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    old = b"proposals/ancienne-\xff.md"
+    with open(os.fsencode(str(tmp_path)) + b"/" + old, "wb") as handle:
+        handle.write(b"v1\nligne stable a\nligne stable b\nligne stable c\n")
+    _git_commit_all(tmp_path, "v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    _p54_merge_edit(tmp_path, git, old,
+                    b"v2 de la fusion\nligne stable a\nligne stable b\nligne stable c\n",
+                    "Co-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run([os.fsencode(x) for x in git] + [b"mv", old, b"proposals/fiche.md"])
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"]
+
+
 def test_p54_revision_git_authors_reads_commit_trailers(tmp_path, monkeypatch):
     """Auteurs réels lus dans Git : auteur de chaque commit qui a écrit la proposition et ses
     lignes Co-Authored-By. Proposition modifiée après son commit, absente de HEAD ou hors dépôt :

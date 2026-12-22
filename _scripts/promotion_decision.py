@@ -1161,10 +1161,61 @@ def _revision_same_identity(reviewer, authors) -> bool:
 _REVISION_BOT = re.compile(r"\bbot\b|\[bot\]", re.IGNORECASE)
 
 
+def _revision_git_raw(wiki_root: Path, *args: str, data: bytes | None = None) -> bytes:
+    # Chemins littéraux : un ancien nom de fichier commençant par « : » n'est jamais lu comme
+    # une pathspec magique (exclusion, glob).
+    result = subprocess.run(["git", "--literal-pathspecs", "-C", str(wiki_root), *args],
+                            input=data, capture_output=True, check=True)
+    return result.stdout
+
+
 def _revision_git(wiki_root: Path, *args: str, data: bytes | None = None) -> str:
-    result = subprocess.run(["git", "-C", str(wiki_root), *args], input=data,
-                            capture_output=True, check=True)
-    return result.stdout.decode("utf-8", "replace").strip()
+    return _revision_git_raw(wiki_root, *args, data=data).decode("utf-8", "replace").strip()
+
+
+def _revision_shas(text: str) -> list | None:
+    shas = text.split()
+    return shas if all(re.fullmatch(r"[0-9a-f]{40,64}", sha) for sha in shas) else None
+
+
+def _revision_history(wiki_root: Path, rel: str) -> dict:
+    """Tous les commits de HEAD qui ont écrit la proposition, sous tous ses noms. Les anciens
+    noms sont trouvés par détection de renommage contre chaque parent, fusions comprises, et
+    l'on recommence jusqu'à ce que la liste des noms ne change plus. Les noms restent en octets
+    (os.fsdecode) : un nom non UTF-8 est relu à l'identique. Rien n'est tiré d'un texte libre."""
+    paths = {rel}
+    examined: set = set()
+    for _ in range(64):
+        listed = _revision_shas(_revision_git(
+            wiki_root, "log", "--full-history", "-m", "--format=%H", "HEAD", "--", *sorted(paths)))
+        if listed is None:
+            return {"error": "historique Git illisible : SHA inattendu"}
+        listed = list(dict.fromkeys(listed))
+        grown = False
+        for sha in listed:
+            if sha in examined:
+                continue
+            examined.add(sha)
+            parents = _revision_shas(_revision_git(wiki_root, "rev-list", "--parents", "-n", "1", sha))
+            if not parents or parents[0] != sha:
+                return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
+            for parent in parents[1:]:
+                fields = _revision_git_raw(wiki_root, "diff-tree", "-r", "-M", "-C", "--name-status",
+                                           "-z", parent, sha).split(b"\x00")
+                i = 0
+                while i < len(fields) and fields[i]:
+                    status = fields[i].decode("ascii", "replace")
+                    if status[:1] in "RC":
+                        src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
+                        if dst in paths and src not in paths:
+                            paths.add(src)
+                            grown = True
+                        i += 3
+                    else:
+                        i += 2
+        if not grown:
+            return {"shas": listed}
+    return {"error": "historique Git illisible : renommages sans fin"}
 
 
 def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: bytes) -> dict:
@@ -1181,23 +1232,12 @@ def _revision_git_authors(wiki_root: Path, candidate_path, candidate_bytes: byte
     current = _revision_git(wiki_root, "hash-object", "--stdin", data=candidate_bytes)
     if committed != current:
         return {"error": "proposition différente de sa version commitée : auteur réel inconnu"}
-    # Chemins de la proposition dans tout son historique (renommages compris) : une fusion
-    # antérieure à un renommage est lue sur l'ancien chemin.
-    paths = {rel, *(p.strip("\n") for p in _revision_git(
-        wiki_root, "log", "--follow", "--name-only", "-z", "--format=", "HEAD", "--", rel
-    ).split("\x00") if p.strip("\n"))}
-    # SHA seuls, jamais un texte libre découpé : un message de commit ne peut ni injecter un
-    # enregistrement ni masquer un commit réel derrière un faux SHA.
-    listed = _revision_git(wiki_root, "log", "--follow", "--format=%H", "HEAD", "--", rel).split()
-    # Commits de fusion qui ont changé la proposition (résolution de conflit, fusion modifiée) :
-    # --follow ne les montre pas ; lus en plus, par parent (-m), sur tous ses chemins.
-    listed += _revision_git(wiki_root, "log", "--full-history", "-m", "--merges", "--format=%H",
-                            "HEAD", "--", *sorted(paths)).split()
-    full = list(dict.fromkeys(listed))
+    history = _revision_history(wiki_root, rel)
+    if "error" in history:
+        return history
+    full = history["shas"]
     if not full:
         return {"error": "aucun commit n'a écrit la proposition"}
-    if any(not re.fullmatch(r"[0-9a-f]{40,64}", sha) for sha in full):
-        return {"error": "historique Git illisible : SHA inattendu"}
     authors: set = set()
     shas: list = []
     for sha in full:

@@ -1,0 +1,660 @@
+fiche: temoin-d-usure
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: temoin-0000-le-temoin-d-usure-avertit-le-conducteur-de-tem
+  section: '## Définition'
+  text_anchor: Le témoin d'usure avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0000-le-temoin-d-usure-avertit-le-conducteur-br-use
+  section: '## Définition'
+  text_anchor: Le témoin d'usure avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0000-le-temoin-d-usure-avertit-le-conducteur-zf-plq
+  section: '## Définition'
+  text_anchor: Le témoin d'usure avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0000-le-temoin-d-usure-avertit-le-conducteur-ate-plq
+  section: '## Définition'
+  text_anchor: Le témoin d'usure avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0001-il-en-existe-deux-familles-zf-plq
+  section: '## Définition'
+  text_anchor: 'Il en existe deux familles : le témoin mécanique et le témoin électrique'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0001-il-en-existe-deux-familles-de-tem
+  section: '## Définition'
+  text_anchor: 'Il en existe deux familles : le témoin mécanique et le témoin électrique'
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0001-il-en-existe-deux-familles-ate-plq
+  section: '## Définition'
+  text_anchor: 'Il en existe deux familles : le témoin mécanique et le témoin électrique'
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0100-temoin-mecanique-zf-plq
+  section: '## Rôle technique'
+  text_anchor: quand la plaquette est usée, le témoin mécanique entre en contact avec le disque de frein et émet un signal sonore
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0100-temoin-mecanique-de-tem
+  section: '## Rôle technique'
+  text_anchor: quand la plaquette est usée, le témoin mécanique entre en contact avec le disque de frein et émet un signal sonore
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0100-temoin-mecanique-ate-plq
+  section: '## Rôle technique'
+  text_anchor: quand la plaquette est usée, le témoin mécanique entre en contact avec le disque de frein et émet un signal sonore
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0101-temoin-electrique-de-tem
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est un capteur qui déclenche une alerte au tableau de bord quand les plaquettes sont à remplacer
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0101-temoin-electrique-br-use
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est un capteur qui déclenche une alerte au tableau de bord quand les plaquettes sont à remplacer
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0101-temoin-electrique-ate-plq
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est un capteur qui déclenche une alerte au tableau de bord quand les plaquettes sont à remplacer
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0102-emplacement-zf-plq
+  section: '## Rôle technique'
+  text_anchor: le témoin est porté par la plaquette de frein, en règle générale celle placée côté piston
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0102-emplacement-he-dis
+  section: '## Rôle technique'
+  text_anchor: le témoin est porté par la plaquette de frein, en règle générale celle placée côté piston
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0103-nombre-de-temoins-zf-plq
+  section: '## Rôle technique'
+  text_anchor: 'toutes les plaquettes d''un jeu ne portent pas un témoin : leur nombre dépend de la conception du système de freinage'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0103-nombre-de-temoins-de-tem
+  section: '## Rôle technique'
+  text_anchor: 'toutes les plaquettes d''un jeu ne portent pas un témoin : leur nombre dépend de la conception du système de freinage'
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0104-liaison-electrique-he-dis
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est relié au véhicule par un câble et un connecteur
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0104-liaison-electrique-br-plq
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est relié au véhicule par un câble et un connecteur
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0104-liaison-electrique-de-tem
+  section: '## Rôle technique'
+  text_anchor: le témoin électrique est relié au véhicule par un câble et un connecteur
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0201-alerte-au-tableau-de-bord-de-tem
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'alerte du témoin électrique au tableau de bord indique que les plaquettes de frein sont à remplacer
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0201-alerte-au-tableau-de-bord-br-use
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'alerte du témoin électrique au tableau de bord indique que les plaquettes de frein sont à remplacer
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0201-alerte-au-tableau-de-bord-ate-plq
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'alerte du témoin électrique au tableau de bord indique que les plaquettes de frein sont à remplacer
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0202-signal-sonore-au-freinage-zf-plq
+  section: '## Symptômes & diagnostic'
+  text_anchor: le signal sonore du témoin mécanique indique des plaquettes de frein usées
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0202-signal-sonore-au-freinage-de-tem
+  section: '## Symptômes & diagnostic'
+  text_anchor: le signal sonore du témoin mécanique indique des plaquettes de frein usées
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0202-signal-sonore-au-freinage-ate-plq
+  section: '## Symptômes & diagnostic'
+  text_anchor: le signal sonore du témoin mécanique indique des plaquettes de frein usées
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0203-controle-de-l-epaisseur-ate-plq
+  section: '## Symptômes & diagnostic'
+  text_anchor: la mesure de l'épaisseur de garniture restante renseigne directement sur l'état des plaquettes
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0203-controle-de-l-epaisseur-br-use
+  section: '## Symptômes & diagnostic'
+  text_anchor: la mesure de l'épaisseur de garniture restante renseigne directement sur l'état des plaquettes
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0204-rouler-avec-des-plaquettes-usees-br-use
+  section: '## Symptômes & diagnostic'
+  text_anchor: continuer à rouler avec des plaquettes usées allonge la distance de freinage et peut endommager les disques de frein
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0204-rouler-avec-des-plaquettes-usees-ate-plq
+  section: '## Symptômes & diagnostic'
+  text_anchor: continuer à rouler avec des plaquettes usées allonge la distance de freinage et peut endommager les disques de frein
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0300-type-de-temoin-zf-plq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le témoin est mécanique ou électrique selon l'équipement du véhicule et de ses plaquettes
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0300-type-de-temoin-de-tem
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le témoin est mécanique ou électrique selon l'équipement du véhicule et de ses plaquettes
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0300-type-de-temoin-br-use
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le témoin est mécanique ou électrique selon l'équipement du véhicule et de ses plaquettes
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0301-integre-ou-rapporte-de-tem
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon le montage, le témoin fait partie de la plaquette ou forme une pièce rapportée, montée sur la plaquette
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0301-integre-ou-rapporte-zf-plq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon le montage, le témoin fait partie de la plaquette ou forme une pièce rapportée, montée sur la plaquette
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0301-integre-ou-rapporte-he-dis
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon le montage, le témoin fait partie de la plaquette ou forme une pièce rapportée, montée sur la plaquette
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0302-instructions-du-produit-zf-plq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les instructions de montage propres au produit sont à consulter
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0302-instructions-du-produit-he-dis
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les instructions de montage propres au produit sont à consulter
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0303-pieces-adaptees-au-vehicule-br-plq
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: avant de commencer l'installation, s'assurer que le produit et toutes les autres pièces et matériaux utilisés sont adaptés à la marque et
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0400-personnel-qualifie-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'intervention sur le système de freinage revient à un personnel qualifié
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0400-personnel-qualifie-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'intervention sur le système de freinage revient à un personnel qualifié
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0401-consignes-du-constructeur-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule sont à respecter
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0401-consignes-du-constructeur-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule sont à respecter
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0402-connecteur-debranche-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le connecteur du témoin se débranche avant la dépose des plaquettes
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0402-connecteur-debranche-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le connecteur du témoin se débranche avant la dépose des plaquettes
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0403-temoin-neuf-de-tem
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le témoin se remplace par un neuf quand les plaquettes sont changées
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0403-temoin-neuf-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le témoin se remplace par un neuf quand les plaquettes sont changées
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0404-raccordement-au-remontage-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remontage, le témoin est raccordé de nouveau
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0404-raccordement-au-remontage-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remontage, le témoin est raccordé de nouveau
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0405-fixation-dans-la-plaquette-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: veiller à la bonne fixation du témoin neuf dans la plaquette de frein
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0406-cable-dans-son-support-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: raccrocher le câble du témoin dans son support et enclipser de nouveau le câblage
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0407-contacts-electriques-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: toujours s'assurer, après l'installation, que les contacts électriques sont correctement raccordés
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0408-composants-electriques-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: ne pas soumettre les composants électriques à des charges électrostatiques ni à des chocs susceptibles d'endommager les pièces en plastique
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0409-humidite-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: protéger de l'humidité les composants électriques démontés
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0500-remplacement-avec-les-plaquettes-de-tem
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le témoin se remplace à chaque changement de plaquettes
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0500-remplacement-avec-les-plaquettes-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le témoin se remplace à chaque changement de plaquettes
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0501-controle-des-plaquettes-br-use
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les plaquettes de frein se contrôlent à chaque entretien
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0501-controle-des-plaquettes-ate-plq
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les plaquettes de frein se contrôlent à chaque entretien
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0502-controle-des-temoins-de-tem
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: inspecter régulièrement les témoins entre deux changements de plaquettes et les remplacer si nécessaire
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-0600-a-quoi-sert-le-temoin-d-usure-des-plaquettes-de-frein-de-tem
+  section: '## FAQ'
+  text_anchor: Il avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0600-a-quoi-sert-le-temoin-d-usure-des-plaquettes-de-frein-br-use
+  section: '## FAQ'
+  text_anchor: Il avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0600-a-quoi-sert-le-temoin-d-usure-des-plaquettes-de-frein-zf-plq
+  section: '## FAQ'
+  text_anchor: Il avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0600-a-quoi-sert-le-temoin-d-usure-des-plaquettes-de-frein-ate-plq
+  section: '## FAQ'
+  text_anchor: Il avertit le conducteur que les plaquettes de frein sont usées et doivent être remplacées
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0601-comment-fonctionne-le-temoin-d-usure-des-plaquettes-de-frein-zf-plq
+  section: '## FAQ'
+  text_anchor: Le témoin mécanique émet un signal sonore en touchant le disque de frein quand la plaquette est usée ; le témoin électrique est un capteur
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0601-comment-fonctionne-le-temoin-d-usure-des-plaquettes-de-frein-de-tem
+  section: '## FAQ'
+  text_anchor: Le témoin mécanique émet un signal sonore en touchant le disque de frein quand la plaquette est usée ; le témoin électrique est un capteur
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0601-comment-fonctionne-le-temoin-d-usure-des-plaquettes-de-frein-ate-plq
+  section: '## FAQ'
+  text_anchor: Le témoin mécanique émet un signal sonore en touchant le disque de frein quand la plaquette est usée ; le témoin électrique est un capteur
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0601-comment-fonctionne-le-temoin-d-usure-des-plaquettes-de-frein-br-use
+  section: '## FAQ'
+  text_anchor: Le témoin mécanique émet un signal sonore en touchant le disque de frein quand la plaquette est usée ; le témoin électrique est un capteur
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0602-que-faire-quand-le-temoin-d-usure-s-allume-de-tem
+  section: '## FAQ'
+  text_anchor: L'alerte signifie que les plaquettes de frein sont à remplacer ; continuer à rouler avec des plaquettes usées allonge la distance de
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0602-que-faire-quand-le-temoin-d-usure-s-allume-br-use
+  section: '## FAQ'
+  text_anchor: L'alerte signifie que les plaquettes de frein sont à remplacer ; continuer à rouler avec des plaquettes usées allonge la distance de
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0602-que-faire-quand-le-temoin-d-usure-s-allume-ate-plq
+  section: '## FAQ'
+  text_anchor: L'alerte signifie que les plaquettes de frein sont à remplacer ; continuer à rouler avec des plaquettes usées allonge la distance de
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0603-faut-il-changer-le-temoin-d-usure-a-chaque-changement-de-pla-de-tem
+  section: '## FAQ'
+  text_anchor: 'Oui : le témoin se remplace par un neuf quand les plaquettes sont changées'
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0603-faut-il-changer-le-temoin-d-usure-a-chaque-changement-de-pla-he-dis
+  section: '## FAQ'
+  text_anchor: 'Oui : le témoin se remplace par un neuf quand les plaquettes sont changées'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0604-ou-se-trouve-le-temoin-d-usure-zf-plq
+  section: '## FAQ'
+  text_anchor: Il est porté par la plaquette de frein, en règle générale celle placée côté piston ; toutes les plaquettes d'un jeu n'en portent pas
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0604-ou-se-trouve-le-temoin-d-usure-he-dis
+  section: '## FAQ'
+  text_anchor: Il est porté par la plaquette de frein, en règle générale celle placée côté piston ; toutes les plaquettes d'un jeu n'en portent pas
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0604-ou-se-trouve-le-temoin-d-usure-de-tem
+  section: '## FAQ'
+  text_anchor: Il est porté par la plaquette de frein, en règle générale celle placée côté piston ; toutes les plaquettes d'un jeu n'en portent pas
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0605-plaquettes-de-frein-avec-ou-sans-temoin-d-usure-zf-plq
+  section: '## FAQ'
+  text_anchor: 'Cela dépend de l''équipement du véhicule : le témoin est mécanique ou électrique et, selon le montage, il fait partie de la plaquette ou'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0605-plaquettes-de-frein-avec-ou-sans-temoin-d-usure-de-tem
+  section: '## FAQ'
+  text_anchor: 'Cela dépend de l''équipement du véhicule : le témoin est mécanique ou électrique et, selon le montage, il fait partie de la plaquette ou'
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0605-plaquettes-de-frein-avec-ou-sans-temoin-d-usure-br-use
+  section: '## FAQ'
+  text_anchor: 'Cela dépend de l''équipement du véhicule : le témoin est mécanique ou électrique et, selon le montage, il fait partie de la plaquette ou'
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0605-plaquettes-de-frein-avec-ou-sans-temoin-d-usure-he-dis
+  section: '## FAQ'
+  text_anchor: 'Cela dépend de l''équipement du véhicule : le témoin est mécanique ou électrique et, selon le montage, il fait partie de la plaquette ou'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0606-comment-changer-un-temoin-d-usure-br-plq
+  section: '## FAQ'
+  text_anchor: Le connecteur du témoin est débranché avant la dépose des plaquettes, puis un témoin neuf est posé et raccordé au remontage ;
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0606-comment-changer-un-temoin-d-usure-he-dis
+  section: '## FAQ'
+  text_anchor: Le connecteur du témoin est débranché avant la dépose des plaquettes, puis un témoin neuf est posé et raccordé au remontage ;
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: temoin-0606-comment-changer-un-temoin-d-usure-de-tem
+  section: '## FAQ'
+  text_anchor: Le connecteur du témoin est débranché avant la dépose des plaquettes, puis un témoin neuf est posé et raccordé au remontage ;
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured

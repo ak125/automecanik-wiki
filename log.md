@@ -141,3 +141,9 @@
 - `proposals/filtre-a-huile.md` : reprise de la révision de la PR #145 (tête 9995c66), partie filtre à huile seule, sur une branche neuve tirée de main. Les neuf pages RAW activées au catalogue (PR #147 et #149) entrent dans `source_refs` (`confidence: high`, `cid` recalculé sur main de RAW b792e22) ; les trois `external_url` qui doublaient les captures Filtron clapets, MAHLE conception et notice Renault Clio 5 sont retirées. Citations ajoutées là où un passage appuie la phrase ; aucune valeur chiffrée reprise ; précautions à un seul groupe d'éditeurs gardées « à confirmer » (département 11).
 - `confidence_score` recalculé par `compute-confidence-score.py --fix` (0.87 → 0.92, égal au canon ; plus de `REVISION_REGRESSION`).
 - Complément disque de frein de #145 non repris ici. Aucun seuil, garde, export, catalogue ni canon modifié.
+
+## 2026-12-22 — Mandat KV, lot Freinage : 24 captures inscrites `to_capture`, fiches proposées par une PR par gamme, sans promotion
+
+- `_meta/source-catalog.yaml` : 24 entrées ajoutées en statut `to_capture` (pages ATE, Brembo et ZF Aftermarket capturées par le runner natif sur la branche RAW `claude/kv-freinage-captures-20261222`, PR RAW #98 en brouillon). Aucune activation : elle reste un geste de l'owner après la fusion RAW.
+- Les fiches du lot (plaquette en révision sous P54, les autres en fiches nouvelles sous P10) arrivent chacune par sa PR en brouillon, tirée de cette branche ; elles ne modifient ni ce journal ni le catalogue. Le disque de frein suit la PR #157.
+- Aucune valeur chiffrée à une seule source reprise ; aucune écriture dans `wiki/` ; aucun seuil, garde, export ni canon modifié.

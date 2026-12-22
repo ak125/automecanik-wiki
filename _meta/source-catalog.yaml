@@ -1153,6 +1153,462 @@ sources:
       éditeur que brembo_epaisseur_disque_20261021, qui dit « inférieures ». Activation =
       geste owner après fusion RAW.
 
+  - slug: ate_frein_parking_electrique_20261222
+    title: "Freins de stationnement électriques"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-frein-parking-electrique-202-14a0fa26.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-14a0fa2672424358a12a7e3ffdd3ee31323aef62ba70fce0b5aa05001142c486
+      expected_sha256: sha256:69cc3be5830306a46f4ed1d9abf1f6904f1d66bdd0345003f36eb650f367a812
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/frein-de-parking-electrique/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_cables_frein_main_20261222
+    title: "Câbles de frein à main"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-produits-20261222-ebb44ff6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ebb44ff654668362dcd97a4e96208a8c26f5dff879528eb8ed33d7cf806855e4
+      expected_sha256: sha256:a84f9b822d1e72714ba3dc4d9ddbf0ae93ddbe52c4eee3900e229f48716b8dc3
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-dembrayage/cables-de-frein-a-main/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_cylindres_roue_20261222
+    title: "Cylindres de roue"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-kv-cylindre-roue-ate-produits-20261222-7a0309ef.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a0309efb73b914555ad183c139bbd6c48e06f2bbfcbf0fb83cda20d20d20b3b
+      expected_sha256: sha256:e9697daaa65b1472c13da2ed9308156dcc7cdf70a44a3a9039db9f8e206b693a
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/cylindres-de-roue/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_cylindres_roue_20261222
+    title: "Instructions pour remplacer les cylindres des roues"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/bremboparts-com-wl-kv-cylindre-roue-brembo-remplacement-2026-cce6a758.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cce6a758fb03262103e0f20ddfef3415c1598a89568ded41c76cf71765374290
+      expected_sha256: sha256:e4d097a90294e5096157e0ea16b05893b2031f274c20a3fb95933759ad73659e
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_pannes_etrier_20261222
+    title: "Bon à savoir - panne d'étriers"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/aftermarket-zf-com-wl-kv-etrier-zf-pannes-20261222-948d97fc.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-948d97fc0c8b54f49ee36da2f1710f9df2159943932280eb1df84d2588142d82
+      expected_sha256: sha256:f3919746216545c55026d2e330eaa5285bcd7c6179251459d77261cb6ce62137
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/bon-a-savoir-deceler-pannes-etrier/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_etriers_frein_20261222
+    title: "Étriers de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bb93b157122cd8e4fea678093e5cb6672f5b5290bbbccc3f1342fc66e0c9730c
+      expected_sha256: sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_kit_reparation_etriers_20261222
+    title: "Kit de réparation pour étriers de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-kv-etrier-brembo-kit-reparation-20261222-4701280c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4701280cb7bd08de776d10d0e30c8a4ec113c84c216d7ac2292e398434e3d900
+      expected_sha256: sha256:182f0dfacc734a50fbfa22184adbf32f9547e227485cfc54f199c31800fbd0f1
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/approfondissements/kit-de-r%C3%A9paration-pour-%C3%A9triers-de-frein-207813), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_remplacer_flexible_20261222
+    title: "Pourquoi remplacer les flexibles de frein ?"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/aftermarket-zf-com-wl-kv-flexible-zf-remplacer-20261222-a7ab669f.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a7ab669f590feba23ef99ef0d31454f862184de76ab4851ebc9a5bca9bcc442f
+      expected_sha256: sha256:7a902b62ad0a78120c2c017d714a342500d3f93ff9d6580c6009657925f78f6b
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/remplacer-un-flexible/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_flexibles_frein_20261222
+    title: "Flexibles de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/ate-freinage-fr-wl-kv-flexible-ate-produits-20261222-befa6252.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-befa62528a7956a2dbff8ed44288ad32a045a7f40c202ded2b34a443702d8c09
+      expected_sha256: sha256:59470c633bb2d6397112d4ccd831fa6f0c9ef66f31eb1bf7df0fc60b5a9f7044
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/flexibles-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_topkits_20261222
+    title: "TopKit et kits"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/ate-freinage-fr-wl-kv-kit-arriere-ate-topkits-20261222-3240821b.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3240821bdd79999fd286394e5081bc4cfbc125ead27506b5bdf542012b1e9aa0
+      expected_sha256: sha256:b8cf99b6507c6b7c4174ad02a3ac220dea95e75f273cd3fa4691416029b32a74
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/topkits/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_machoires_kit_20261222
+    title: "Instructions pour remplacer les mâchoires de frein en kit"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/bremboparts-com-wl-kv-kit-arriere-brembo-machoires-kit-20261-2b2f78ec.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2b2f78eccaf4e19bcb2e6ccc1ac7253569f6dfcafe62ae766f79f3f42402a5e8
+      expected_sha256: sha256:31c6c8e103d9163614e2b7e5bb3e97ada04125c71eaeadda216391bea94b7d0b
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_machoires_frein_20261222
+    title: "Mâchoires de frein à tambour"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/ate-freinage-fr-wl-kv-machoires-ate-produits-20261222-a2924f97.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a2924f9786caedafabd43cde0fafc06b187b11f75a0aab7d47122461ebc0396b
+      expected_sha256: sha256:f7a9110e2e65fdb98a6484c87b0953e3d5da7f14ce516a9b33863e3b3ce15e97
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/machoires-de-frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_machoires_20261222
+    title: "Instructions pour remplacer les mâchoires de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/bremboparts-com-wl-kv-machoires-brembo-remplacement-20261222-d11a5850.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d11a585060669c7638c3f3ccfdc5b0f8510032e2df7fb012dad50504f8d6b2ce
+      expected_sha256: sha256:77f253366818ab92f15119bb056302948151a3e7069dacd196ad01f1acbb270f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_systemes_commande_freinage_20261222
+    title: "Dispositifs de commande de freinage"
+    publisher: ZF Aftermarket (TRW)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/aftermarket-zf-com-wl-kv-maitre-cylindre-zf-commande-2026122-b8fcecc2.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b8fcecc28f2ee4acbb243ce2163710664df2c90d8cd35b4daa5e5f2e0138cdd8
+      expected_sha256: sha256:a73a316afacc40abe10d8532dd89bb4ddd54b279e37b14d0516bd8730b680385
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/notre-portefeuille/voitures-de-tourisme-et-vehicules-industriels-legers/produits/freins/systemes-de-commande/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_maitre_cylindre_20261222
+    title: "Instructions pour remplacer les maîtres-cylindres de frein ou les cylindres des maîtres-cylindres de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12243aac16b78e34e300853a00be01ea7bb764bb6b2199535dce9ea874eaeb2d
+      expected_sha256: sha256:2fa3ed4f707c1b6016c0e6cf051f6f4009b5efcf147e597bf9087b95a3583121
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_plaquettes_frein_20261222
+    title: "Plaquette de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-kv-plaquette-ate-produits-20261222-daf4fa8a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-daf4fa8a9ce61bcfc2d14ee6631fc4fcbfcfbaa5e4fa97addaf0673764eefa5a
+      expected_sha256: sha256:377baaee0d4e0fc8879b07e0f4f3ddad93ac0c0b902448ab5fbaa487b14ab94a
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/plaquettes-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_blocage_adherence_plaquettes_20261222
+    title: "Comment éviter le blocage par adhérence des plaquettes de frein : les conseils de Brembo"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-blocage-adherence-202-12414bab.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12414bab796925d79699609e83ad5d3b31564e51356b0164263a97c3614324de
+      expected_sha256: sha256:5352ec3e3149ea7db40740c087eb466937938b2b829a4aa5b83789a3a4480f95
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/comment-%C3%A9viter-le-blocage-par-adh%C3%A9rence-des-plaquettes-de-frein-les-conseils-de-brembo-252680), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_plaquettes_20261222
+    title: "Instructions pour le démontage et l'installation des plaquettes de frein pour voitures et utilitaires"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-instructions-20261222-6d5a1a3d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6d5a1a3d0f2a073f34b61bd5fc45065ef54c662d4f49b24ad2c198ac61d384d9
+      expected_sha256: sha256:a67b4ffbce927f16f65261270a4d7e9a2a0365b89f27ac5423728fa7855c158f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_correcteur_freinage_20261222
+    title: "Correcteur de freinage"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/repartiteur-de-frein/ate-freinage-fr-wl-kv-repartiteur-ate-correcteur-20261222-7327d231.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7327d23189d1ed3682bb179cd5457bd7e4289eaef8f610caca6b378918a40a10
+      expected_sha256: sha256:a48dae1210404563c18d8d3550aba7e4b1a3df4b58495fc1c62236d0eb957e5f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/correcteur-de-freinage/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_tambour_bloque_20261222
+    title: "Frein à tambour bloqué – démontage du tambour de frein"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-demonter-bloque-20261222-bb2b6996.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bb2b6996a4e7aa5b0e77c020faa17016a21ff2c407351539fc6bd7383bd3badb
+      expected_sha256: sha256:2cc32b89258b269dd8cf0714c2dba6b60ed3a7060bc8bf4e01bec1991f707eeb
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/centre-de-connaissances/demonter-un-frein-a-tambour-bloque/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_remplacer_frein_tambour_20261222
+    title: "Comment remplacer un frein à tambour"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-frein-a-tambour-20261222-cfdbfd9c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cfdbfd9cca3cd74f7b141cc2d234420f93d903102074b45495675db68e04de2e
+      expected_sha256: sha256:f5afe62bfa1df7e130a476de6903a1eacd06accd3a0b53f566ac63dac00872e8
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_freins_tambour_20261222
+    title: "Freins à tambour : l'exigence au service du freinage"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/ate-freinage-fr-wl-kv-tambour-ate-produits-20261222-5a3608d6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5a3608d6d3d88628d356f552243d66fac80dfef17cd5df1dc707982d1e2170f7
+      expected_sha256: sha256:d9f35bdf09d83324d2b2b1599e302b2e58d1ecba02c91d27ca0e2748d1d92a66
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/freins-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_freins_tambour_20261222
+    title: "Instructions pour remplacer les freins à tambour"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3617b5f6d0f10fff5c656f17763af147f5682667d4464ac5156a7f7ce03ce1ff
+      expected_sha256: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_plaquettes_usees_20261222
+    title: "Comment puis-je savoir si mes plaquettes de frein sont usées ?"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-kv-temoin-brembo-plaquettes-usees-2026122-c900b0b9.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c900b0b91400f4a6b5479ae51e59fd907a66fa6dde5e2a84ef23d6b59ba24b47
+      expected_sha256: sha256:6939f5418d56debf5116846de3df466f9666bfbecbf029918339749868adcb80
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/comment-puis-je-savoir-si-mes-plaquettes-de-frein-sont-us%C3%A9es-335458), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
   - slug: dacia_histoire_officielle_20261021
     title: Histoire de la marque Dacia
     publisher: Dacia

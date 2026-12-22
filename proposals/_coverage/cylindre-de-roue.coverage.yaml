@@ -1,0 +1,844 @@
+fiche: cylindre-de-roue
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: cylindre-0000-le-cylindre-de-roue-est-une-ate-tamb
+  section: '## Définition'
+  text_anchor: Le cylindre de roue est une pièce hydraulique du frein à tambour, où il côtoie les mâchoires, les ressorts et le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0000-le-cylindre-de-roue-est-une-br-tamb
+  section: '## Définition'
+  text_anchor: Le cylindre de roue est une pièce hydraulique du frein à tambour, où il côtoie les mâchoires, les ressorts et le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0000-le-cylindre-de-roue-est-une-zf-tambp
+  section: '## Définition'
+  text_anchor: Le cylindre de roue est une pièce hydraulique du frein à tambour, où il côtoie les mâchoires, les ressorts et le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0001-il-est-raccorde-a-une-canalisation-br-cyl
+  section: '## Définition'
+  text_anchor: Il est raccordé à une canalisation du circuit de freinage et contient du liquide de frein ; les mâchoires sont placées à son contact
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0001-il-est-raccorde-a-une-canalisation-br-mach
+  section: '## Définition'
+  text_anchor: Il est raccordé à une canalisation du circuit de freinage et contient du liquide de frein ; les mâchoires sont placées à son contact
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0001-il-est-raccorde-a-une-canalisation-br-machkit
+  section: '## Définition'
+  text_anchor: Il est raccordé à une canalisation du circuit de freinage et contient du liquide de frein ; les mâchoires sont placées à son contact
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0001-il-est-raccorde-a-une-canalisation-ate-mach
+  section: '## Définition'
+  text_anchor: Il est raccordé à une canalisation du circuit de freinage et contient du liquide de frein ; les mâchoires sont placées à son contact
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0100-freinage-par-les-machoires-br-tamb
+  section: '## Rôle technique'
+  text_anchor: quand la pédale de frein est actionnée, les mâchoires se rapprochent du tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0100-freinage-par-les-machoires-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: quand la pédale de frein est actionnée, les mâchoires se rapprochent du tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0101-freinage-arriere-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour, dont le cylindre de roue fait partie, est surtout employé pour le freinage arrière
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0101-freinage-arriere-zf-tambp
+  section: '## Rôle technique'
+  text_anchor: le frein à tambour, dont le cylindre de roue fait partie, est surtout employé pour le freinage arrière
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0102-pistons-joints-et-protection-zf-tambp
+  section: '## Rôle technique'
+  text_anchor: le cylindre de roue comporte des pistons, et son montage fait intervenir des joints et une protection anti-poussière
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0102-pistons-joints-et-protection-ate-tamb
+  section: '## Rôle technique'
+  text_anchor: le cylindre de roue comporte des pistons, et son montage fait intervenir des joints et une protection anti-poussière
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0102-pistons-joints-et-protection-br-cyl
+  section: '## Rôle technique'
+  text_anchor: le cylindre de roue comporte des pistons, et son montage fait intervenir des joints et une protection anti-poussière
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0103-etancheite-controlee-en-fabrication-ate-cyl
+  section: '## Rôle technique'
+  text_anchor: des équipementiers contrôlent l'étanchéité de leurs cylindres de roue en fabrication
+  source_slug: ate_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0103-etancheite-controlee-en-fabrication-zf-tambp
+  section: '## Rôle technique'
+  text_anchor: des équipementiers contrôlent l'étanchéité de leurs cylindres de roue en fabrication
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0104-limiteur-de-pression-ate-cyl
+  section: '## Rôle technique'
+  text_anchor: certains cylindres de roue intègrent un dispositif qui limite la pression envoyée au frein arrière
+  source_slug: ate_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0104-limiteur-de-pression-zf-tambp
+  section: '## Rôle technique'
+  text_anchor: certains cylindres de roue intègrent un dispositif qui limite la pression envoyée au frein arrière
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0201-un-etat-qui-se-verifie-frein-demonte-br-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'état des cylindres de roue se contrôle lors d'une intervention sur le frein à tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0201-un-etat-qui-se-verifie-frein-demonte-ate-mach
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'état des cylindres de roue se contrôle lors d'une intervention sur le frein à tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0202-defaut-d-etancheite-ate-tamb
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'un défaut d''étanchéité du cylindre de roue est une défaillance critique : le liquide de frein souille alors les garnitures et le freinage'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cylindre-0203-limiteur-de-pression-defaillant-zf-tambp
+  section: '## Symptômes & diagnostic'
+  text_anchor: sur un cylindre à limiteur de pression intégré, si la valve est défaillante et qu'un essieu arrière se bloque, le conducteur peut perdre le
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cylindre-0300-marque-et-modele-du-vehicule-br-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: avant le remplacement, il faut s'assurer que la pièce de rechange est adaptée à la marque et au modèle du véhicule
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0301-avec-ou-sans-limiteur-de-pression-ate-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon les références, le cylindre de roue intègre ou non un limiteur de pression pour le frein arrière
+  source_slug: ate_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0301-avec-ou-sans-limiteur-de-pression-zf-tambp
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: selon les références, le cylindre de roue intègre ou non un limiteur de pression pour le frein arrière
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0302-corps-en-aluminium-ate-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des cylindres de roue sont proposés en aluminium, un matériau qui allège la pièce
+  source_slug: ate_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0302-corps-en-aluminium-zf-tambp
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des cylindres de roue sont proposés en aluminium, un matériau qui allège la pièce
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0302-corps-en-aluminium-zf-cmd
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des cylindres de roue sont proposés en aluminium, un matériau qui allège la pièce
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0303-tenue-a-la-corrosion-ate-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les versions en aluminium résistent à la corrosion
+  source_slug: ate_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0303-tenue-a-la-corrosion-zf-tambp
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les versions en aluminium résistent à la corrosion
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0304-kits-de-frein-a-tambour-ate-tamb
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le cylindre de roue est aussi fourni dans des kits de frein à tambour, avec les mâchoires et leurs accessoires
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0304-kits-de-frein-a-tambour-zf-tambp
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le cylindre de roue est aussi fourni dans des kits de frein à tambour, avec les mâchoires et leurs accessoires
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0400-purge-du-circuit-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage est purgé après le remplacement d'un cylindre de roue
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0400-purge-du-circuit-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage est purgé après le remplacement d'un cylindre de roue
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0400-purge-du-circuit-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit de freinage est purgé après le remplacement d'un cylindre de roue
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0401-raccord-hydraulique-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le raccord hydraulique se serre au couple de serrage préconisé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0401-raccord-hydraulique-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le raccord hydraulique se serre au couple de serrage préconisé
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0402-filetages-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au raccordement du tuyau de frein, le filetage du cylindre et celui du raccord du tuyau doivent correspondre
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0403-liquide-de-frein-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le liquide de frein employé est celui que prévoit le constructeur du véhicule
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0403-liquide-de-frein-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le liquide de frein employé est celui que prévoit le constructeur du véhicule
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0404-etancheite-et-essai-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le montage, l'étanchéité est vérifiée et le freinage essayé avant de reprendre la route
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0404-etancheite-et-essai-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: après le montage, l'étanchéité est vérifiée et le freinage essayé avant de reprendre la route
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0405-autres-pieces-du-frein-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: lors de l'intervention, l'état des autres composants du frein à tambour se contrôle aussi
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0405-autres-pieces-du-frein-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: lors de l'intervention, l'état des autres composants du frein à tambour se contrôle aussi
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0405-autres-pieces-du-frein-ate-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: lors de l'intervention, l'état des autres composants du frein à tambour se contrôle aussi
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0406-remplacement-d-ensemble-ate-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: remplacer ensemble les éléments du frein à tambour, cylindres de roue compris, favorise un freinage équilibré entre les roues
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0406-remplacement-d-ensemble-zf-tambp
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: remplacer ensemble les éléments du frein à tambour, cylindres de roue compris, favorise un freinage équilibré entre les roues
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0407-mauvaise-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: une mauvaise purge rend le freinage totalement imprévisible et hautement dangereux ; la présence d'air ramollit la pédale et allonge
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cylindre-0408-personnel-qualifie-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le cylindre de roue doit être installé par du personnel qualifié, formé ou expérimenté, qui dispose de l'outillage adéquat
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0409-installation-erronee-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: une installation inadéquate ou erronée peut engager la responsabilité de l'installateur pour les dommages provoqués
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0410-vehicule-stabilise-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le véhicule est stabilisé sur des chevalets, parfaitement stable, avant la dépose des roues puis du tambour
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0411-reperage-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: avant de poursuivre le démontage, la position des différents composants est repérée pour garantir un remontage correct
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0412-depose-des-machoires-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les mâchoires, le ressort de retenue et les pièces du réglage automatique sont déposés avant le cylindre
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0413-tuyau-de-frein-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le raccord du tuyau de frein se dévisse du cylindre en veillant à ne pas endommager ni déformer le tuyau
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0414-les-deux-cotes-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: il est recommandé de remplacer les cylindres de roue des deux côtés en même temps
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0415-liquide-remplace-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le liquide de frein est vidé complètement, puis remplacé en totalité après un lavage soigneux du réservoir à l'alcool dénaturé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0416-plaque-de-support-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la plaque de support est nettoyée soigneusement avant la pose du cylindre neuf
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0417-cylindre-visse-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un cylindre vissé sur la plaque de support reçoit un joint neuf, et ses boulons de fixation se serrent au couple recommandé par le
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0418-cylindre-coulissant-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: sur un cylindre de type coulissant, seules les zones de coulissement de la plaque de support sont graissées, toutes les autres pièces
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0419-plaques-garniture-et-cable-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les plaques à enclencher sont fixées en s'assurant de leur bonne position, la garniture anti-poussière en caoutchouc est remise en place et
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0420-bagues-a-enclenchement-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un cylindre fixé par bagues à enclenchement se monte sur la plaque de support avec des joints neufs, les bagues correctement installées
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0421-vis-de-purge-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un système de purge neuf est monté s'il ne l'est pas déjà
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0422-machoires-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: au remontage du frein, l'usure des mâchoires est contrôlée attentivement, et il est conseillé d'en installer de nouvelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0423-tambour-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le tambour ne doit être ni marqué ni usé ; en cas de doute, il est remplacé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0424-verification-et-reglage-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le bon montage de toutes les pièces est vérifié, puis le système est réglé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0425-roues-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les roues sont remontées, le véhicule abaissé au sol et les vis de roue serrées avant l'essai sur route
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0426-liquide-des-cylindres-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le liquide de frein contenu dans les cylindres peut provoquer des dommages : il se manipule avec soin et ne se jette pas dans'
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0427-poussieres-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: lors du nettoyage du plateau, il ne faut pas soulever de poussières, nocives si elles sont inhalées ; en milieu fermé, un masque est utilisé
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0428-detergent-br-mach
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le plateau se nettoie sans détergent à base d'huile minérale
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0429-pedale-de-frein-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pédale de frein ne doit pas être enfoncée pendant les opérations
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0430-joints-neufs-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les joints neufs sont protégés de toute saleté jusqu'à la fin du montage
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0431-outils-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: pour garantir la sécurité, des outils adaptés et fiables sont toujours utilisés
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0432-air-comprime-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'air comprimé n'est pas utilisé pour les opérations de nettoyage
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0433-une-roue-a-la-fois-br-machkit
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le travail se fait une roue à la fois, en prenant pour exemple le montage existant sur la roue symétrique
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0434-aucune-modification-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le cylindre de roue ne doit être ni modifié, ni manipulé, ni utilisé à d''autres fins : son fonctionnement et sa sécurité en seraient'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0435-chocs-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: il faut éviter de frapper violemment ou d'endommager la pièce et ses composants ; un composant endommagé est remplacé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0436-gants-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: des gants sont portés pour démonter et remonter les composants qui présentent des arêtes coupantes
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0437-materiau-de-friction-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le contact direct de la peau avec le matériau de friction des mâchoires est à éviter, car il peut provoquer des abrasions
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0438-elimination-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les pièces remplacées sont éliminées selon les dispositions prévues par la loi
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0500-controle-a-chaque-intervention-br-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les cylindres de roue sont contrôlés à chaque intervention sur le frein à tambour, avant d'être réutilisés
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0500-controle-a-chaque-intervention-ate-mach
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les cylindres de roue sont contrôlés à chaque intervention sur le frein à tambour, avant d'être réutilisés
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0501-etancheite-et-canalisations-ate-mach
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: lors du remplacement des mâchoires, l'étanchéité des cylindres de roue et l'état des canalisations sont toujours vérifiés
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cylindre-0502-parfait-etat-ou-remplacement-br-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: tous les composants du frein à tambour, cylindres de roue compris, sont contrôlés avant réutilisation pour vérifier leur parfait état et
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0503-parties-en-caoutchouc-br-tamb
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les parties en caoutchouc ne doivent pas être endommagées ; si nécessaire, elles sont remplacées
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0504-liquide-de-frein-br-cyl
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le liquide de frein du circuit est celui que prévoit le constructeur du véhicule
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0504-liquide-de-frein-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le liquide de frein du circuit est celui que prévoit le constructeur du véhicule
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0600-a-quoi-sert-le-cylindre-de-roue-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'c''est la pièce hydraulique du frein à tambour : raccordé au circuit de freinage, il contient du liquide de frein, et les mâchoires, placées'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0600-a-quoi-sert-le-cylindre-de-roue-br-tamb
+  section: '## FAQ'
+  text_anchor: 'c''est la pièce hydraulique du frein à tambour : raccordé au circuit de freinage, il contient du liquide de frein, et les mâchoires, placées'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0600-a-quoi-sert-le-cylindre-de-roue-br-cyl
+  section: '## FAQ'
+  text_anchor: 'c''est la pièce hydraulique du frein à tambour : raccordé au circuit de freinage, il contient du liquide de frein, et les mâchoires, placées'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0600-a-quoi-sert-le-cylindre-de-roue-br-machkit
+  section: '## FAQ'
+  text_anchor: 'c''est la pièce hydraulique du frein à tambour : raccordé au circuit de freinage, il contient du liquide de frein, et les mâchoires, placées'
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0601-quand-changer-un-cylindre-de-roue-br-tamb
+  section: '## FAQ'
+  text_anchor: 'les sources retenues ne donnent pas d''échéance de remplacement : l''état des cylindres de roue se contrôle lors des interventions sur le'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0601-quand-changer-un-cylindre-de-roue-ate-mach
+  section: '## FAQ'
+  text_anchor: 'les sources retenues ne donnent pas d''échéance de remplacement : l''état des cylindres de roue se contrôle lors des interventions sur le'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0602-comment-savoir-si-un-cylindre-de-roue-est-mort-br-tamb
+  section: '## FAQ'
+  text_anchor: 'un symptôme seul ne le désigne pas : son état se vérifie lors d''une intervention sur le frein à tambour, et la recherche de la cause relève'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0602-comment-savoir-si-un-cylindre-de-roue-est-mort-ate-mach
+  section: '## FAQ'
+  text_anchor: 'un symptôme seul ne le désigne pas : son état se vérifie lors d''une intervention sur le frein à tambour, et la recherche de la cause relève'
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0603-comment-changer-un-cylindre-de-roue-br-cyl
+  section: '## FAQ'
+  text_anchor: le remplacement se fait véhicule stabilisé, roues, tambour et mâchoires déposés ; le raccord du tuyau de frein est dévissé, le cylindre
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0604-comment-changer-un-cylindre-de-roue-arriere-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'le frein à tambour, dont le cylindre de roue fait partie, est surtout employé pour le freinage arrière : le remplacement d''un cylindre de'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0604-comment-changer-un-cylindre-de-roue-arriere-zf-tambp
+  section: '## FAQ'
+  text_anchor: 'le frein à tambour, dont le cylindre de roue fait partie, est surtout employé pour le freinage arrière : le remplacement d''un cylindre de'
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0605-faut-il-purger-le-circuit-apres-le-remplacement-br-cyl
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit de freinage est purgé après le remplacement d''un cylindre de roue'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0605-faut-il-purger-le-circuit-apres-le-remplacement-br-machkit
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit de freinage est purgé après le remplacement d''un cylindre de roue'
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0605-faut-il-purger-le-circuit-apres-le-remplacement-ate-flex
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit de freinage est purgé après le remplacement d''un cylindre de roue'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0606-faut-il-remplacer-les-deux-cylindres-de-roue-en-meme-temps-br-cyl
+  section: '## FAQ'
+  text_anchor: il est recommandé de remplacer les cylindres de roue des deux côtés en même temps
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0607-peut-on-changer-un-cylindre-de-roue-soi-meme-br-cyl
+  section: '## FAQ'
+  text_anchor: le cylindre de roue doit être installé par du personnel qualifié, formé ou expérimenté, qui dispose de l'outillage adéquat
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-0608-que-risque-t-on-avec-un-cylindre-de-roue-qui-fuit-ate-tamb
+  section: '## FAQ'
+  text_anchor: 'une fuite au cylindre de roue est une défaillance critique : le liquide de frein souille les garnitures et le freinage de cette roue est'
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: cylindre-0609-le-cylindre-de-roue-est-il-fourni-dans-les-kits-de-frein-arr-ate-tamb
+  section: '## FAQ'
+  text_anchor: oui, des kits de frein à tambour réunissent les mâchoires, les cylindres de roue et leurs accessoires
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: cylindre-0609-le-cylindre-de-roue-est-il-fourni-dans-les-kits-de-frein-arr-zf-tambp
+  section: '## FAQ'
+  text_anchor: oui, des kits de frein à tambour réunissent les mâchoires, les cylindres de roue et leurs accessoires
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured

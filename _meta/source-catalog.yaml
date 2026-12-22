@@ -1419,6 +1419,25 @@ sources:
       Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
       activation = geste owner après fusion RAW.
 
+  - slug: zf_frein_tambour_produits_20261222
+    title: "Frein à tambour (portefeuille de produits)"
+    publisher: ZF Aftermarket (TRW)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/aftermarket-zf-com-wl-kv-cylindre-zf-frein-a-tambour-produit-846347d3.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-846347d348b7e20720a18cf07145119cc029c1a46de03c042dd09d1f64d7d829
+      expected_sha256: sha256:07875e7a52cdd7a0f9c59bda2bb8a4f44321874bb20c84cc5fec8e1bb80daf72
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/notre-portefeuille/voitures-de-tourisme-et-vehicules-industriels-legers/produits/freins/frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
   - slug: brembo_notice_maitre_cylindre_20261222
     title: "Instructions pour remplacer les maîtres-cylindres de frein ou les cylindres des maîtres-cylindres de frein"
     publisher: Brembo

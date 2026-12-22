@@ -147,3 +147,4 @@
 - `_meta/source-catalog.yaml` : 24 entrées ajoutées en statut `to_capture` (pages ATE, Brembo et ZF Aftermarket capturées par le runner natif sur la branche RAW `claude/kv-freinage-captures-20261222`, PR RAW #98 en brouillon). Aucune activation : elle reste un geste de l'owner après la fusion RAW.
 - Les fiches du lot (plaquette en révision sous P54, les autres en fiches nouvelles sous P10) arrivent chacune par sa PR en brouillon, tirée de cette branche ; elles ne modifient ni ce journal ni le catalogue. Le disque de frein suit la PR #157.
 - Aucune valeur chiffrée à une seule source reprise ; aucune écriture dans `wiki/` ; aucun seuil, garde, export ni canon modifié.
+- Complément du même jour : une 25e entrée `to_capture` (page produits « frein à tambour » de ZF Aftermarket, section cylindres de roue), capturée par un second passage du runner (PR RAW #98). Les fiches tirées de cette branche avant ce complément ne la citent pas.

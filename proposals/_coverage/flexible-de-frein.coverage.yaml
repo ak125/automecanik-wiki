@@ -1,0 +1,692 @@
+fiche: flexible-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-22'
+coverage_entries:
+- claim_id: flexible-0000-le-flexible-de-frein-est-la-ate-flex
+  section: '## Définition'
+  text_anchor: Le flexible de frein est la conduite souple, en caoutchouc, qui transmet la pression du liquide de frein jusqu'au frein de la roue
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0000-le-flexible-de-frein-est-la-zf-flex
+  section: '## Définition'
+  text_anchor: Le flexible de frein est la conduite souple, en caoutchouc, qui transmet la pression du liquide de frein jusqu'au frein de la roue
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0000-le-flexible-de-frein-est-la-br-etr
+  section: '## Définition'
+  text_anchor: Le flexible de frein est la conduite souple, en caoutchouc, qui transmet la pression du liquide de frein jusqu'au frein de la roue
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0001-il-relie-la-partie-fixe-du-ate-flex
+  section: '## Définition'
+  text_anchor: Il relie la partie fixe du circuit, côté châssis, au frein porté par la suspension, dont il suit les mouvements
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0001-il-relie-la-partie-fixe-du-zf-flex
+  section: '## Définition'
+  text_anchor: Il relie la partie fixe du circuit, côté châssis, au frein porté par la suspension, dont il suit les mouvements
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0100-transmission-de-la-pression-ate-flex
+  section: '## Rôle technique'
+  text_anchor: le flexible transmet la pression hydraulique du circuit au frein de la roue
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0100-transmission-de-la-pression-zf-flex
+  section: '## Rôle technique'
+  text_anchor: le flexible transmet la pression hydraulique du circuit au frein de la roue
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0101-liaison-souple-ate-flex
+  section: '## Rôle technique'
+  text_anchor: sa souplesse accompagne les débattements de la suspension
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0101-liaison-souple-zf-flex
+  section: '## Rôle technique'
+  text_anchor: sa souplesse accompagne les débattements de la suspension
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0102-alimentation-de-l-etrier-ate-flex
+  section: '## Rôle technique'
+  text_anchor: le flexible alimente l'étrier en liquide de frein
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0102-alimentation-de-l-etrier-br-etr
+  section: '## Rôle technique'
+  text_anchor: le flexible alimente l'étrier en liquide de frein
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0102-alimentation-de-l-etrier-br-plq
+  section: '## Rôle technique'
+  text_anchor: le flexible alimente l'étrier en liquide de frein
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0103-piece-de-securite-ate-flex
+  section: '## Rôle technique'
+  text_anchor: une défaillance du flexible peut entraîner une défaillance du freinage
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0103-piece-de-securite-zf-flex
+  section: '## Rôle technique'
+  text_anchor: une défaillance du flexible peut entraîner une défaillance du freinage
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0104-vieillissement-zf-flex
+  section: '## Rôle technique'
+  text_anchor: avec le temps, le caoutchouc du flexible perd ses propriétés
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0104-vieillissement-ate-flex
+  section: '## Rôle technique'
+  text_anchor: avec le temps, le caoutchouc du flexible perd ses propriétés
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0201-craquelures-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: des craquelures sur le flexible sont un signe de dégradation
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0201-craquelures-zf-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: des craquelures sur le flexible sont un signe de dégradation
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0202-degradation-interne-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: le flexible se dégrade aussi de l'intérieur
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0202-degradation-interne-zf-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: le flexible se dégrade aussi de l'intérieur
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0203-controle-visuel-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'état du flexible se contrôle visuellement
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0203-controle-visuel-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'état du flexible se contrôle visuellement
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0203-controle-visuel-zf-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'état du flexible se contrôle visuellement
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0204-flexible-defectueux-he-dis
+  section: '## Symptômes & diagnostic'
+  text_anchor: un flexible défectueux se remplace
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0204-flexible-defectueux-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: un flexible défectueux se remplace
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0204-flexible-defectueux-zf-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: un flexible défectueux se remplace
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0205-rupture-sans-avertissement-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: un flexible usé peut lâcher brutalement, sans avertissement visuel préalable
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0206-flexible-fissure-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'un flexible fissuré peut céder sans prévenir sous la pression hydraulique et faire perdre tout freinage sur la roue concernée : il ne faut'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0207-flexible-obstrue-ate-flex
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'un flexible obstrué ne se débouche pas : il se remplace immédiatement'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0300-raccords-ate-flex
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les filetages du flexible correspondent à ceux des pièces qu'il raccorde
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0300-raccords-br-cyl
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les filetages du flexible correspondent à ceux des pièces qu'il raccorde
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0301-selon-le-vehicule-ate-flex
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le flexible se choisit d'après les exigences de construction du véhicule
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0301-selon-le-vehicule-br-etr
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le flexible se choisit d'après les exigences de construction du véhicule
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0302-longueur-ate-flex
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la longueur du flexible doit permettre le débattement complet de la suspension et de la direction, sans mise en tension ni vrillage
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0303-specifications-du-constructeur-ate-flex
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la longueur et les dimensions du flexible doivent correspondre exactement aux spécifications du constructeur, pour garantir l'étanchéité du
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0400-consignes-a-suivre-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule se suivent pendant l'intervention
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0400-consignes-a-suivre-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule se suivent pendant l'intervention
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0400-consignes-a-suivre-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les consignes du constructeur du véhicule se suivent pendant l'intervention
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0401-couples-de-serrage-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les raccords se serrent aux couples préconisés
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0401-couples-de-serrage-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: les raccords se serrent aux couples préconisés
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0402-ni-tension-ni-torsion-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: monté, le flexible ne subit ni tension, ni pliure, ni torsion
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0402-ni-tension-ni-torsion-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: monté, le flexible ne subit ni tension, ni pliure, ni torsion
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0402-ni-tension-ni-torsion-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: monté, le flexible ne subit ni tension, ni pliure, ni torsion
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0403-etrier-depose-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'un étrier déposé s''accroche au châssis ou à la jambe de suspension : il ne reste pas suspendu à son flexible, qui en serait endommagé'
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0403-etrier-depose-he-dis
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'un étrier déposé s''accroche au châssis ou à la jambe de suspension : il ne reste pas suspendu à son flexible, qui en serait endommagé'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0404-purge-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le remplacement d''un flexible ouvre le circuit hydraulique : le circuit se purge ensuite'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0404-purge-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le remplacement d''un flexible ouvre le circuit hydraulique : le circuit se purge ensuite'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0404-purge-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'le remplacement d''un flexible ouvre le circuit hydraulique : le circuit se purge ensuite'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0405-etancheite-et-essai-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'étanchéité se vérifie et le freinage se teste avant de reprendre la route
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0405-etancheite-et-essai-br-cyl
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: l'étanchéité se vérifie et le freinage se teste avant de reprendre la route
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0406-conduite-obturee-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la conduite rigide s'obture avant la déconnexion du flexible, pour limiter la vidange du circuit hydraulique
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0407-purge-complete-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: tout remplacement d'un composant hydraulique impose une purge complète du circuit ; une mauvaise purge rend le freinage imprévisible et
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0408-pas-de-reparation-ate-flex
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: un flexible usé ne se répare pas
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0409-pedale-de-frein-br-plq
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: la pédale de frein et le frein de stationnement ne s'actionnent pas pendant que l'on travaille sur le système de freinage, sous peine de
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: flexible-0410-liquide-prescrit-br-tamb
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: le circuit se remplit et se purge avec le liquide de frein prescrit
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: flexible-0500-controle-regulier-ate-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des flexibles se contrôle régulièrement
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0500-controle-regulier-zf-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: l'état des flexibles se contrôle régulièrement
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0501-remplacement-periodique-ate-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les flexibles se remplacent périodiquement
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0501-remplacement-periodique-zf-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: les flexibles se remplacent périodiquement
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0502-conditions-d-utilisation-zf-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le vieillissement du flexible dépend de son âge et des conditions d'utilisation, climat compris
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0502-conditions-d-utilisation-ate-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: le vieillissement du flexible dépend de son âge et des conditions d'utilisation, climat compris
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0503-avant-une-reparation-he-dis
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: avant une réparation du frein, l'absence de défaut du flexible se vérifie ; une pièce défectueuse se remplace obligatoirement
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: medium
+  source_policy: 1_high
+  source_status: captured
+- claim_id: flexible-0504-surveillance-ate-flex
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: un contrôle visuel et une surveillance régulière de l'état du flexible sont indispensables pour éviter une perte soudaine de freinage
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0505-humidite-zf-cmd
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: plus un flexible est vieux, plus il laisse passer l'humidité, qui contamine le liquide de frein et abaisse son point d'ébullition ; si le
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0600-a-quoi-sert-le-flexible-de-frein-ate-flex
+  section: '## FAQ'
+  text_anchor: il transmet la pression hydraulique du circuit au frein de la roue, par une liaison souple qui suit les mouvements de la suspension
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0600-a-quoi-sert-le-flexible-de-frein-zf-flex
+  section: '## FAQ'
+  text_anchor: il transmet la pression hydraulique du circuit au frein de la roue, par une liaison souple qui suit les mouvements de la suspension
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0601-quand-changer-un-flexible-de-frein-ate-flex
+  section: '## FAQ'
+  text_anchor: quand il est défectueux, craquelures comprises, et périodiquement
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0601-quand-changer-un-flexible-de-frein-zf-flex
+  section: '## FAQ'
+  text_anchor: quand il est défectueux, craquelures comprises, et périodiquement
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0601-quand-changer-un-flexible-de-frein-he-dis
+  section: '## FAQ'
+  text_anchor: quand il est défectueux, craquelures comprises, et périodiquement
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0602-tous-les-combien-changer-les-flexibles-de-frein-ate-flex
+  section: '## FAQ'
+  text_anchor: les équipementiers recommandent un contrôle régulier et un remplacement périodique
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0602-tous-les-combien-changer-les-flexibles-de-frein-zf-flex
+  section: '## FAQ'
+  text_anchor: les équipementiers recommandent un contrôle régulier et un remplacement périodique
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0603-comment-savoir-si-un-flexible-de-frein-est-hs-ate-flex
+  section: '## FAQ'
+  text_anchor: 'par un contrôle visuel : des craquelures sont un signe de dégradation ; le flexible se dégrade aussi de l''intérieur, et un symptôme seul ne'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0603-comment-savoir-si-un-flexible-de-frein-est-hs-zf-flex
+  section: '## FAQ'
+  text_anchor: 'par un contrôle visuel : des craquelures sont un signe de dégradation ; le flexible se dégrade aussi de l''intérieur, et un symptôme seul ne'
+  source_slug: zf_remplacer_flexible_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0604-que-faire-si-un-flexible-de-frein-est-bouche-ate-flex
+  section: '## FAQ'
+  text_anchor: 'il ne se débouche pas : il se remplace immédiatement'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0605-comment-changer-un-flexible-de-frein-ate-flex
+  section: '## FAQ'
+  text_anchor: 'le remplacement ouvre le circuit hydraulique : les raccords se serrent aux couples préconisés, le flexible se monte sans tension ni'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0605-comment-changer-un-flexible-de-frein-br-cyl
+  section: '## FAQ'
+  text_anchor: 'le remplacement ouvre le circuit hydraulique : les raccords se serrent aux couples préconisés, le flexible se monte sans tension ni'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0605-comment-changer-un-flexible-de-frein-br-plq
+  section: '## FAQ'
+  text_anchor: 'le remplacement ouvre le circuit hydraulique : les raccords se serrent aux couples préconisés, le flexible se monte sans tension ni'
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0605-comment-changer-un-flexible-de-frein-he-dis
+  section: '## FAQ'
+  text_anchor: 'le remplacement ouvre le circuit hydraulique : les raccords se serrent aux couples préconisés, le flexible se monte sans tension ni'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0606-faut-il-purger-le-circuit-apres-le-remplacement-d-un-flexibl-ate-flex
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit hydraulique a été ouvert'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0606-faut-il-purger-le-circuit-apres-le-remplacement-d-un-flexibl-br-tamb
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit hydraulique a été ouvert'
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0606-faut-il-purger-le-circuit-apres-le-remplacement-d-un-flexibl-br-cyl
+  section: '## FAQ'
+  text_anchor: 'oui : le circuit hydraulique a été ouvert'
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0607-peut-on-rouler-avec-un-flexible-de-frein-fissure-ate-flex
+  section: '## FAQ'
+  text_anchor: 'non : il peut céder sans prévenir et faire perdre tout freinage sur la roue concernée ; son remplacement est urgent'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0608-peut-on-reparer-un-flexible-de-frein-ate-flex
+  section: '## FAQ'
+  text_anchor: 'non : un flexible usé ne se répare pas, il se remplace'
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0609-peut-on-changer-un-flexible-de-frein-soi-meme-ate-flex
+  section: '## FAQ'
+  text_anchor: l'intervention est accessible à un mécanicien expérimenté ou à un passionné équipé ; elle impose une purge complète du circuit
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: manual_review
+  source_status: captured
+- claim_id: flexible-0610-pourquoi-ne-pas-laisser-l-etrier-pendre-au-flexible-br-plq
+  section: '## FAQ'
+  text_anchor: 'pour ne pas endommager le flexible : un étrier déposé s''accroche au châssis ou à la jambe de suspension'
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: flexible-0610-pourquoi-ne-pas-laisser-l-etrier-pendre-au-flexible-he-dis
+  section: '## FAQ'
+  text_anchor: 'pour ne pas endommager le flexible : un étrier déposé s''accroche au châssis ou à la jambe de suspension'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 2_medium_concordant
+  source_status: captured

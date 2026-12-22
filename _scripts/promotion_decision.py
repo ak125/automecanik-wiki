@@ -1200,20 +1200,25 @@ def _revision_history(wiki_root: Path, rel: str) -> dict:
             if not parents or parents[0] != sha:
                 return {"error": f"commit {sha[:12]} illisible : parents inconnus"}
             for parent in parents[1:]:
-                fields = _revision_git_raw(
-                    wiki_root, "diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
-                    "--name-status", "-z", parent, sha).split(b"\x00")
-                i = 0
-                while i < len(fields) and fields[i]:
-                    status = fields[i].decode("ascii", "replace")
-                    if status[:1] in "RC":
-                        src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
-                        if dst in paths and src not in paths:
-                            paths.add(src)
-                            grown = True
-                        i += 3
-                    else:
-                        i += 2
+                # Deux détections, réunies : sans --find-copies-harder, un fichier ajouté est
+                # apparié au fichier supprimé (renommage) ; avec, il peut l'être à un fichier
+                # inchangé plus semblable, qui masquerait le vrai prédécesseur. Leur union
+                # garde les deux sources possibles.
+                for extra in ((), ("--find-copies-harder",)):
+                    fields = _revision_git_raw(
+                        wiki_root, "diff-tree", "-r", "-M", "-C", *extra, "-l0",
+                        "--name-status", "-z", parent, sha).split(b"\x00")
+                    i = 0
+                    while i < len(fields) and fields[i]:
+                        status = fields[i].decode("ascii", "replace")
+                        if status[:1] in "RC":
+                            src, dst = os.fsdecode(fields[i + 1]), os.fsdecode(fields[i + 2])
+                            if dst in paths and src not in paths:
+                                paths.add(src)
+                                grown = True
+                            i += 3
+                        else:
+                            i += 2
         if not grown:
             return {"shas": listed}
     return {"error": "historique Git illisible : renommages sans fin"}

@@ -5574,3 +5574,31 @@ def test_p54_revision_git_authors_ignores_local_rename_limit(tmp_path, monkeypat
     found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"]
+
+
+def test_p54_revision_git_authors_keeps_rename_source_beside_closer_unmodified_copy(tmp_path, monkeypatch):
+    """Un renommage avec modification reste suivi même quand un fichier inchangé d'un autre
+    auteur est plus semblable à la proposition : la détection des copies ne remplace pas
+    celle des renommages, les deux sont réunies."""
+    dec = _load_decision()
+    git = _p54_git(tmp_path)
+    (tmp_path / "proposals").mkdir()
+    (tmp_path / "leurre").mkdir()
+    stable = "".join("ligne stable %d\n" % n for n in range(8))
+    (tmp_path / "leurre" / "copie.md").write_text(stable + "fin du leurre a\nfin du leurre b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "leurre\n\nCo-Authored-By: Claude Haiku 5.5 <noreply@example.invalid>")
+    (tmp_path / "proposals" / "ancienne.md").write_text(stable + "fin ancienne a\nfin ancienne b\n", encoding="utf-8")
+    _git_commit_all(tmp_path, "ancienne\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@example.invalid>")
+    _p54_run(git + ["mv", "proposals/ancienne.md", "proposals/fiche.md"])
+    (tmp_path / "proposals" / "fiche.md").write_text(
+        (tmp_path / "leurre" / "copie.md").read_text(encoding="utf-8"), encoding="utf-8")
+    _git_commit_all(tmp_path, "renommage\n\nCo-Authored-By: Claude Opus 5.5 <noreply@example.invalid>")
+    import subprocess
+    harder = subprocess.run(git + ["diff-tree", "-r", "-M", "-C", "--find-copies-harder", "-l0",
+                                   "--name-status", "HEAD~1", "HEAD"],
+                            check=True, capture_output=True, text=True).stdout
+    assert "leurre/copie.md" in harder, harder
+    proposal = tmp_path / "proposals" / "fiche.md"
+    found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
+    assert "error" not in found, found
+    assert "claude-sonnet-5-6" in found["authors"], found

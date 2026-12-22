@@ -5126,3 +5126,21 @@ def test_p54_numbers_strict_structure():
     for change in ({"label": "filtre"}, {"unit": "mi"}):
         moved = {**data, "entity_data": {"pg_id": 7, "x": {**data["entity_data"]["x"], **change}}}
         assert dec._revision_new_numbers(moved, "", data, ""), change
+
+
+def test_p54_numbers_in_headings_are_compared():
+    """Un chiffre ajouté ou changé seulement dans un titre ATX, un titre setext ou une ligne
+    suivie de « --- » est renvoyé, même si la section est vide ou sans chiffre."""
+    dec = _load_decision()
+    fm = {"id": "gamme:x", "slug": "x", "entity_type": "gamme", "entity_data": {"pg_id": 7}}
+    def new(body, canon):
+        return dec._revision_new_numbers(fm, body, fm, canon)
+    canon = "## Remplacement\nSuivre le constructeur.\n"
+    assert new(canon, canon) == []
+    assert new("## Remplacement tous les 15000 km\nSuivre le constructeur.\n", canon)
+    assert new("## Remplacement tous les 15000 km\n", canon)
+    assert new("Remplacement tous les 15000 km\n=====\n\nSuivre le constructeur.\n", canon)
+    assert new("Remplacement tous les 15000 km\n---\n\nSuivre le constructeur.\n", canon)
+    dated = "## Remplacement tous les 15000 km\nSuivre le constructeur.\n"
+    assert new(dated, dated) == []
+    assert new("## Remplacement tous les 20000 km\nSuivre le constructeur.\n", dated)

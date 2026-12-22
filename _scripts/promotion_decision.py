@@ -985,9 +985,12 @@ def _revision_number_contexts(fm: dict, body: str) -> list[str]:
     sections: list[tuple[str, list[str]]] = []
     headings: list[str] = []
     current: list[str] = []
+    heading = [""]
 
     def close():
-        if any(_REVISION_DIGIT.search(line) for line in current):
+        # Le titre de la section compte : un chiffre placé seulement dans un titre (ATX ou
+        # setext), même au-dessus d'une section vide, est comparé comme les autres.
+        if any(_REVISION_DIGIT.search(line) for line in [heading[0], *current]):
             sections.append((" > ".join(h for h in headings if h), [l for l in current if l]))
 
     index = 0
@@ -1004,6 +1007,7 @@ def _revision_number_contexts(fm: dict, body: str) -> list[str]:
                 level = 1 if nxt.startswith("=") else 2
                 index += 1
             headings = headings[:level - 1] + [""] * max(0, level - 1 - len(headings)) + [line]
+            heading[0] = line
         else:
             current.append(line)
         index += 1

@@ -1,1325 +1,1980 @@
 fiche: plaquette-de-frein
 schema_version: 1.0.0
-generated_at: '2026-12-22'
+generated_at: '2026-12-23'
 coverage_entries:
-  # --- bremboparts_technologie_etriers (page technique étriers de frein) — source to_capture ---
-  - claim_id: plaquette-definition-presse-contre-disque
-    section: "## Définition"
-    text_anchor: "La plaquette de frein est l'élément de friction du frein à disque : l'étrier la presse contre le disque pour ralentir ou arrêter le véhicule"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-pression-hydraulique-pistons
-    section: "## Rôle technique"
-    text_anchor: "la pression hydraulique venue du maître-cylindre agit sur les pistons, qui poussent les plaquettes contre le disque"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-etrier-energie-hydraulique-force-mecanique
-    section: "## Rôle technique"
-    text_anchor: "L'étrier transforme ainsi l'énergie hydraulique en force mécanique"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-pistons-isolants-chaleur
-    section: "## Rôle technique"
-    text_anchor: "Les pistons sont faits d'une matière isolante qui limite la chaleur transmise de la plaquette au liquide de frein"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-ressorts-position-repos
-    section: "## Rôle technique"
-    text_anchor: "des ressorts ramènent les plaquettes en position de repos et les maintiennent contre leurs pistons"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-etrier-flottant-fonctionnement
-    section: "## Rôle technique"
-    text_anchor: "l'autre est poussée par le corps de l'étrier, qui glisse sur des guides"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-etrier-flottant-usage
-    section: "## Rôle technique"
-    text_anchor: "C'est le type le plus répandu sur les véhicules d'entrée et de milieu de gamme et sur les utilitaires légers"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-etrier-fixe-pistons-opposes
-    section: "## Rôle technique"
-    text_anchor: "son corps porte des pistons opposés qui actionnent les plaquettes"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-etrier-fixe-usage
-    section: "## Rôle technique"
-    text_anchor: "On le trouve sur les véhicules sportifs de milieu à haut de gamme"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-qualite-garnitures-facteur-decisif
-    section: "## Marques & qualité"
-    text_anchor: "La qualité des garnitures fait partie des facteurs décisifs d'une réponse rapide et précise du freinage"
-    source_slug: bremboparts_technologie_etriers
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- zf_installation_plaquettes (page montage des plaquettes) — source to_capture ---
-  - claim_id: plaquette-accessoire-shim
-    section: "## Rôle technique"
-    text_anchor: "élément d'amortissement fixé sur la plaque arrière de la plaquette"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-accessoire-rainure
-    section: "## Rôle technique"
-    text_anchor: "elle permet d'évacuer rapidement l'eau, la saleté et la poussière"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-accessoire-tole-guidage
-    section: "## Rôle technique"
-    text_anchor: "elle maintient la plaquette en position, évite les cliquetis et la ramène en position initiale quand le frein est relâché"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-accessoire-ressort-piston
-    section: "## Rôle technique"
-    text_anchor: "il maintient la plaquette en position, côté piston"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-indicateur-mecanique-signal-sonore
-    section: "## Symptômes & diagnostic"
-    text_anchor: "L'indicateur d'usure mécanique émet lui aussi un signal sonore au contact du disque quand les plaquettes sont usées"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-incorrect-bruits-performance
-    section: "## Symptômes & diagnostic"
-    text_anchor: "une plaquette ou des accessoires mal montés causent dans la plupart des cas des bruits de freinage ou une performance réduite des freins"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-prescriptions-constructeur
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "Les prescriptions du constructeur du véhicule priment sur toute autre indication"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-indicateur-mecanique-ou-electrique
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "Type d'indicateur d'usure — mécanique ou électrique"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-fleche-sortie-disque
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "si une flèche figure sur le shim ou la plaque arrière, elle doit coïncider avec le sens de sortie du disque"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-cote-piston
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "la plaquette dotée d'une échancrure en quart-de-rond ou d'un ressort de piston riveté se place côté piston"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-indicateurs-cote-piston-usure
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "Les indicateurs d'usure équipent normalement deux des quatre plaquettes d'un jeu, côté piston des plaquettes symétriques"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-toles-guidage-documentation
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "la position de montage ne peut pas être déduite de leur forme : il faut se reporter à la documentation correspondante"
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- delphi_temoins_usure (page témoins d'usure) — source to_capture ---
-  - claim_id: plaquette-languettes-son-strident
-    section: "## Symptômes & diagnostic"
-    text_anchor: "les languettes métalliques des systèmes de freinage plus anciens émettent un son strident en frottant contre le disque"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-temoin-electronique-circuit-ouvert
-    section: "## Symptômes & diagnostic"
-    text_anchor: "au contact du disque, le circuit s'ouvre et le témoin s'allume au tableau de bord"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-temoin-deux-niveaux
-    section: "## Symptômes & diagnostic"
-    text_anchor: "Les témoins à deux niveaux estiment en plus la durée de vie restante de la plaquette"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-capteurs-selon-conception
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "Le nombre de capteurs et leur position varient selon la conception du système de freinage"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-capteurs-integres-ou-montes
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "les plus courants sont intégrés au matériau de la plaquette et ne sont pas amovibles, d'autres sont montés sur la plaquette"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-vitesse-usure-facteurs
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "il dépend des conditions de la route, du style de conduite, de la vitesse, de la charge du véhicule et du type de plaquettes et de disques"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-temoins-concus-pour-rompre
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "conçus pour rompre, ils se remplacent chaque fois que des plaquettes neuves sont posées"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-temoins-inspection-chaleur
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "la chaleur des freins peut endommager leur câblage et leurs clips"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-temoins-autres-interventions
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "ils peuvent être abîmés lors d'autres interventions, comme la pose de disques neufs"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-faq-temoin-a-remplacer
-    section: "## FAQ"
-    text_anchor: "Les témoins d'usure étant conçus pour rompre, ils se remplacent chaque fois que des plaquettes neuves sont posées"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-faq-son-strident-fin-usure
-    section: "## FAQ"
-    text_anchor: "une languette métallique ou un indicateur d'usure mécanique frotte contre le disque"
-    source_slug: delphi_temoins_usure
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- bremboparts_oe_vs_equivalent (page pièces d'origine et équivalentes) — source to_capture ---
-  - claim_id: plaquette-directionnelle-mauvais-cote
-    section: "## Symptômes & diagnostic"
-    text_anchor: "Une plaquette directionnelle montée du mauvais côté augmente le bruit au freinage et l'usure des plaquettes"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-materiaux-friction
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "il existe de nombreux matériaux de friction, adaptés à chaque véhicule et à chaque style de conduite"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-homologation-ece-r90
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "en Europe, l'homologation ECE R90 est obligatoire pour commercialiser disques et plaquettes"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-logo-oe-supplier
-    section: "## Marques & qualité"
-    text_anchor: "Les pièces d'origine (première monte) se reconnaissent au logo « OE supplier » qu'elles portent"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-qualite-scorching-fading
-    section: "## Marques & qualité"
-    text_anchor: "un traitement thermique de surface (scorching) qui élimine les gaz et limite la perte d'efficacité aux températures élevées (fading)"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-qualite-shim-multicouche
-    section: "## Marques & qualité"
-    text_anchor: "un shim antibruit multicouche en caoutchouc, acier et caoutchouc"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-qualite-materiau-confort
-    section: "## Marques & qualité"
-    text_anchor: "un matériau de friction qui assure le confort et l'absence de bruit gênant"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-qualite-essais-bancs-route
-    section: "## Marques & qualité"
-    text_anchor: "des essais sur bancs statiques et dynamiques, puis sur route"
-    source_slug: bremboparts_oe_vs_equivalent
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- bremboparts_remplacement_kit (page procédure de remplacement) — source to_capture ---
-  - claim_id: plaquette-definition-plaque-arriere-materiau
-    section: "## Définition"
-    text_anchor: "Elle associe une plaque arrière et un matériau de friction, monté tourné vers le disque"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-composants-securite
-    section: "## Définition"
-    text_anchor: "Les plaquettes sont des composants de sécurité du système de freinage"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-marque-modele
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "s'assurer que la plaquette est adaptée à la marque et au modèle du véhicule"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-choix-par-essieu
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "les plaquettes se remplacent par essieu, et à chaque remplacement des disques, les plaquettes sont remplacées aussi"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-personnel-competent
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "un travail mal exécuté risque de rendre le système de freinage totalement inefficace"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-asymetrique-sens-rotation
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "Sur les plaquettes asymétriques, la flèche est orientée dans le sens de rotation du disque en marche avant"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-etrier-flottant-coulissement
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "vérifier le coulissement du corps de l'étrier sur ses tiges de guidage"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-graisses-surfaces-freinage
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "éviter tout contact de graisse ou de lubrifiant avec les surfaces de freinage du disque et des plaquettes"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-couple-constructeur
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "respecter le couple de serrage conseillé par le constructeur du véhicule"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-montage-pedale-niveau-liquide
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "actionner la pédale de frein jusqu'à ce que sa course se stabilise, et contrôler le niveau du liquide de frein"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-rodage-sans-force-excessive
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "Ne pas freiner avec une force excessive ni de façon continue pour accélérer le rodage"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-rodage-instructions-constructeur
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "un mauvais rodage risque de compromettre l'efficacité du freinage"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-nettoyage-air-comprime
-    section: "## Montage & erreurs fréquentes"
-    text_anchor: "ne pas nettoyer les composants du frein à l'air comprimé ni à la brosse dure"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-controle-intervalles-reguliers
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "les plaquettes s'usent : elles doivent être contrôlées à intervalles réguliers"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-remplacement-limite-ou-temoin
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "quand le matériau de friction atteint sa limite d'usure ou quand le témoin de l'indicateur d'usure s'allume"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-remplacement-usure-differenciee
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "en cas d'usure différenciée, de fissures ou de profondes rayures"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-faq-par-essieu
-    section: "## FAQ"
-    text_anchor: "Les plaquettes se remplacent par essieu, et à chaque remplacement des disques"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: plaquette-faq-premiers-freinages
-    section: "## FAQ"
-    text_anchor: "Lors des premiers freinages, l'efficacité du frein peut être inférieure"
-    source_slug: bremboparts_remplacement_kit
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- wikipedia_fr_plaquette_de_frein (article encyclopédique) — source to_capture, corroboration seulement ---
-  # Ancre aussi couverte par plaquette-definition-presse-contre-disque (étriers).
-  - claim_id: plaquette-definition-element-friction-corroboration
-    section: "## Définition"
-    text_anchor: "La plaquette de frein est l'élément de friction du frein à disque"
-    source_slug: wikipedia_fr_plaquette_de_frein
-    evidence_type: wikipedia_factual
-    confidence: low
-    source_policy: 2_medium_concordant
-    source_status: captured
-
-  # --- Mandat KV (2026-12-22) : entrées ajoutées par la révision, pages capturées dans RAW ---
-  - claim_id: kv-plaquette-0000-a-chaque-appui-sur-la-pedale-ate-plq
-    section: '## Définition'
-    text_anchor: 'À chaque appui sur la pédale de frein, les pistons de l''étrier pressent les plaquettes contre le disque : le frottement ralentit la roue et'
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0000-a-chaque-appui-sur-la-pedale-br-use
-    section: '## Définition'
-    text_anchor: 'À chaque appui sur la pédale de frein, les pistons de l''étrier pressent les plaquettes contre le disque : le frottement ralentit la roue et'
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-ate-plq
-    section: '## Définition'
-    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-br-use
-    section: '## Définition'
-    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0001-la-plaquette-s-use-par-nature-a-he-dis
-    section: '## Définition'
-    text_anchor: 'La plaquette s''use par nature à chaque freinage : c''est une pièce d''usure, à contrôler puis à remplacer'
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0100-signes-d-une-plaquette-usee-ate-plq
-    section: '## Symptômes & diagnostic'
-    text_anchor: un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt qui s'allonge sont des signes
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0100-signes-d-une-plaquette-usee-br-use
-    section: '## Symptômes & diagnostic'
-    text_anchor: un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt qui s'allonge sont des signes
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0101-plaquettes-usees-et-disque-ate-plq
-    section: '## Symptômes & diagnostic'
-    text_anchor: des plaquettes trop usées allongent la distance d'arrêt et peuvent endommager le disque
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0101-plaquettes-usees-et-disque-br-use
-    section: '## Symptômes & diagnostic'
-    text_anchor: des plaquettes trop usées allongent la distance d'arrêt et peuvent endommager le disque
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0102-usure-inegale-br-use
-    section: '## Symptômes & diagnostic'
-    text_anchor: un étrier qui fonctionne mal peut user les plaquettes de façon inégale ou plus vite que la normale
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0102-usure-inegale-he-dis
-    section: '## Symptômes & diagnostic'
-    text_anchor: un étrier qui fonctionne mal peut user les plaquettes de façon inégale ou plus vite que la normale
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0103-il-faut-faire-verifier-les-plaquettes-br-use
-    section: '## Symptômes & diagnostic'
-    text_anchor: il faut faire vérifier les plaquettes sans attendre dès que la distance de freinage s'allonge
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0200-intervention-reservee-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0200-intervention-reservee-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0200-intervention-reservee-zf-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le remplacement des plaquettes revient à un professionnel qualifié, qui suit d'abord la documentation du constructeur du véhicule
-    source_slug: zf_installation_plaquettes
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0201-controle-prealable-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: avant l'intervention, les organes voisins du frein et de l'essieu se contrôlent, et toute pièce trouvée défectueuse ou endommagée se
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0201-controle-prealable-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: avant l'intervention, les organes voisins du frein et de l'essieu se contrôlent, et toute pièce trouvée défectueuse ou endommagée se
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0202-disque-controle-en-meme-temps-ate-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le disque se contrôle en même temps que les plaquettes
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0202-disque-controle-en-meme-temps-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le disque se contrôle en même temps que les plaquettes
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0203-etrier-depose-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: l'étrier déposé s'accroche au véhicule par un support adapté, sans jamais pendre à son flexible, et ce flexible n'est ni plié ni tordu
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0203-etrier-depose-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: l'étrier déposé s'accroche au véhicule par un support adapté, sans jamais pendre à son flexible, et ce flexible n'est ni plié ni tordu
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0204-ressorts-de-retenue-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: 'les ressorts de retenue du frein sont sous tension : ils se libèrent de façon contrôlée'
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0204-ressorts-de-retenue-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: 'les ressorts de retenue du frein sont sous tension : ils se libèrent de façon contrôlée'
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0205-recul-des-pistons-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les pistons se repoussent avec l'outil de rappel prévu pour cela
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0205-recul-des-pistons-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les pistons se repoussent avec l'outil de rappel prévu pour cela
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0206-niveau-du-liquide-pendant-le-recul-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: 'repousser les pistons fait monter le niveau du liquide de frein dans son réservoir : ce niveau se surveille pendant l''opération'
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0206-niveau-du-liquide-pendant-le-recul-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: 'repousser les pistons fait monter le niveau du liquide de frein dans son réservoir : ce niveau se surveille pendant l''opération'
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0207-protections-et-guidages-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les protections anti-poussière fissurées ou endommagées et les vis de guidage corrodées ou endommagées se remplacent
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0207-protections-et-guidages-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les protections anti-poussière fissurées ou endommagées et les vis de guidage corrodées ou endommagées se remplacent
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0208-indicateur-d-usure-electrique-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: l'indicateur d'usure électrique se raccorde de nouveau après la pose des plaquettes
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0208-indicateur-d-usure-electrique-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: l'indicateur d'usure électrique se raccorde de nouveau après la pose des plaquettes
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0209-liquide-de-frein-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: après l'intervention, le niveau du liquide de frein se contrôle et se complète si nécessaire, uniquement avec un liquide neuf et prévu pour
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0209-liquide-de-frein-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: après l'intervention, le niveau du liquide de frein se contrôle et se complète si nécessaire, uniquement avec un liquide neuf et prévu pour
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0210-controle-final-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: un contrôle du fonctionnement du freinage suit toujours l'intervention
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0210-controle-final-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: un contrôle du fonctionnement du freinage suit toujours l'intervention
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0211-des-plaquettes-neuves-ne-se-montent-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: des plaquettes neuves ne se montent que sur un disque dont l'épaisseur n'est pas passée sous sa valeur minimale
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0212-il-ne-faut-pas-enfoncer-la-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: il ne faut pas enfoncer la pédale jusqu'en butée en ramenant les plaquettes au contact du disque, au risque d'endommager le maître-cylindre
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0213-les-protections-en-caoutchouc-du-piston-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les protections en caoutchouc du piston et des guidages de l'étrier ne doivent toucher ni huile ni graisse à base minérale, qui les font
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0214-les-surfaces-de-glissement-des-vis-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les surfaces de glissement des vis de guidage de l'étrier ne reçoivent qu'une fine couche de graisse à base de silicone
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0215-les-surfaces-de-guidage-du-support-he-dis
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les surfaces de guidage du support d'étrier ne doivent subir aucun dommage mécanique pendant leur nettoyage
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0216-il-ne-faut-pas-utiliser-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: il ne faut pas utiliser de tournevis à percussion, et les vis, écrous et éléments de sécurité autobloquants se remplacent toujours
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0217-avant-la-pose-il-faut-s-assurer-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: avant la pose, il faut s'assurer que les plaquettes et toutes les autres pièces et matières utilisées conviennent à la marque et au modèle
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0218-une-piece-usagee-remplacee-ne-doit-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: une pièce usagée remplacée ne doit être ni réutilisée ni montée sur un autre véhicule, et s'élimine selon la réglementation en vigueur
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0219-le-niveau-du-liquide-de-frein-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le niveau du liquide de frein doit rester en permanence entre les repères minimum et maximum du réservoir, un niveau incorrect pouvant
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0220-le-liquide-de-frein-se-manipule-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le liquide de frein se manipule selon les instructions de son fabricant ; il irrite la peau et les yeux, et tout contact accidentel se
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0221-apres-la-pose-les-contacts-electriques-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: après la pose, les contacts électriques doivent être correctement raccordés et les feux de freinage doivent s'allumer au freinage ; s'ils
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0222-le-materiau-de-friction-les-disques-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le matériau de friction, les disques, les étriers et les conduites de frein ne doivent toucher ni graisse, ni huile, ni produit
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0223-les-fluides-et-les-materiaux-dangereux-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les fluides et les matériaux dangereux rencontrés pendant l'intervention se traitent, se recyclent ou s'éliminent selon la réglementation
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0224-les-pieces-se-manipulent-sans-choc-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les pièces se manipulent sans choc ni brutalité, et une pièce endommagée, qui peut entraîner un dysfonctionnement, se remplace
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0225-il-faut-porter-un-masque-filtrant-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: il faut porter un masque filtrant pour ne pas inhaler les poussières soulevées au nettoyage, porter des gants pour les pièces à arêtes
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0226-les-composants-electriques-demontes-se-protegent-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les composants électriques démontés se protègent des charges électrostatiques, des chocs et de l'humidité
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0227-avant-l-intervention-un-panneau-place-sur-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: avant l'intervention, un panneau placé sur le volant signale que le véhicule est en réparation, les roues non concernées sont calées et le
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0228-le-demontage-se-fait-sans-forcer-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le démontage se fait sans forcer mécaniquement
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0229-un-essieu-se-traite-un-frein-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: un essieu se traite un frein après l'autre, à l'identique des deux côtés, le frein encore monté servant de repère pour le remontage
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0230-le-tuyau-d-arrivee-du-liquide-a-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le tuyau d'arrivée du liquide à l'étrier ne se débranche pas pendant le remplacement des plaquettes
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0231-il-ne-faut-jamais-actionner-la-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: il ne faut jamais actionner la pédale de frein ni le frein de stationnement pendant l'intervention sur le système de freinage
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0232-la-position-de-chaque-composant-demonte-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: la position de chaque composant démonté se note pour assurer un remontage correct
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0233-les-composants-et-leurs-surfaces-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les composants et leurs surfaces de contact se nettoient avec un produit qui ne laisse pas de résidu, sans diluant nitro ni essence, qui
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0234-le-jeu-et-l-usure-de-la-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: le jeu et l'usure de la direction, de la suspension et des roulements de roue se vérifient à l'occasion du remplacement
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0235-une-fuite-ou-une-projection-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: une fuite ou une projection de liquide de frein s'absorbe aussitôt avec du papier et se nettoie à l'eau, le liquide pouvant endommager les
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0236-aucun-accessoire-fixe-au-piston-ne-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: aucun accessoire fixé au piston ne doit être démonté
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0237-les-ressorts-et-les-accessoires-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les ressorts et les accessoires de fixation des plaquettes se remplacent à chaque changement de plaquettes
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0238-les-cales-usees-ou-endommagees-se-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les cales usées ou endommagées se remplacent par des neuves
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0239-un-etrier-qui-presente-des-signes-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: un étrier qui présente des signes de contamination par le liquide de frein ou d'autres dommages se remplace par un étrier neuf
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0240-un-disque-dont-la-surface-presente-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: un disque dont la surface présente des craquelures ou des stries profondes se remplace
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0241-toute-trace-de-corrosion-s-elimine-des-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: toute trace de corrosion s'élimine des bords extérieur et intérieur de la surface de freinage du disque
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0242-sur-un-etrier-a-plusieurs-pistons-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: sur un étrier à plusieurs pistons, tous les pistons se rentrent en même temps avec l'outillage prévu, et sur un frein qui associe un frein
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0243-les-guides-de-l-etrier-flottant-se-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les guides de l'étrier flottant se lubrifient, si nécessaire, avec la graisse fournie, selon les instructions du constructeur du véhicule
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0244-les-plaquettes-mises-en-place-doivent-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: les plaquettes mises en place doivent pouvoir bouger librement sur leur siège, leurs ressorts être bien positionnés dans leurs logements,
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0245-une-plaquette-directionnelle-sans-marquage-se-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: une plaquette directionnelle sans marquage se remonte dans la même position que la plaquette d'origine
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0246-la-graisse-eventuellement-fournie-avec-les-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: la graisse éventuellement fournie avec les plaquettes ne s'applique que sur la partie métallique ou sur l'arrière des plaquettes, comme
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0247-sur-un-etrier-a-frein-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: sur un étrier à frein de stationnement ou à rattrapage automatique du jeu, le frein s'actionne plusieurs fois après le montage pour
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0248-sur-un-etrier-a-montage-radial-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: sur un étrier à montage radial, les vis de fixation se serrent d'abord à la main, le frein s'actionne plusieurs fois, puis les vis se
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0249-si-la-pression-a-la-pedale-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: si la pression à la pédale ne s'établit pas ou ne reste pas stable, tout le système de freinage doit être revérifié et le frein ne doit pas
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0250-l-etancheite-du-systeme-de-freinage-se-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: l'étanchéité du système de freinage se revérifie après le montage
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0251-apres-le-montage-des-essais-de-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: après le montage, des essais de freinage se font d'abord à faible vitesse
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0252-pendant-l-essai-et-le-rodage-il-br-plq
-    section: '## Montage & erreurs fréquentes'
-    text_anchor: pendant l'essai et le rodage, il faut modérer sa vitesse, éviter les freinages brusques ou prolongés et ne pas déclencher l'antiblocage,
-    source_slug: brembo_notice_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0300-controle-a-chaque-entretien-ate-plq
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: les plaquettes se contrôlent à chaque entretien du véhicule
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0300-controle-a-chaque-entretien-br-use
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: les plaquettes se contrôlent à chaque entretien du véhicule
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0301-trajets-qui-usent-davantage-ate-plq
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: la conduite en ville, avec ses arrêts répétés, et la conduite en montagne usent les plaquettes plus vite
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0301-trajets-qui-usent-davantage-br-use
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: la conduite en ville, avec ses arrêts répétés, et la conduite en montagne usent les plaquettes plus vite
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0302-pendant-une-longue-immobilisation-deplacer-regulierement-br-adh
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: pendant une longue immobilisation, déplacer régulièrement le véhicule sur une courte distance, en avant puis en arrière, en freinant
-    source_slug: brembo_blocage_adherence_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0303-a-la-premiere-utilisation-apres-une-br-adh
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: à la première utilisation après une longue immobilisation, il faut tester les freins en freinant doucement, la corrosion pouvant réduire
-    source_slug: brembo_blocage_adherence_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0304-si-ces-bruits-persistent-si-d-autres-br-adh
-    section: '## Entretien & bonnes pratiques'
-    text_anchor: si ces bruits persistent, si d'autres symptômes apparaissent ou si les roues restent bloquées, il faut s'adresser à un professionnel
-    source_slug: brembo_blocage_adherence_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-  - claim_id: kv-plaquette-0400-comment-reconnaitre-des-plaquettes-usees-ate-plq
-    section: '## FAQ'
-    text_anchor: Les signes les plus cités sont un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0400-comment-reconnaitre-des-plaquettes-usees-br-use
-    section: '## FAQ'
-    text_anchor: Les signes les plus cités sont un témoin d'usure allumé au tableau de bord, un grincement métallique au freinage et une distance d'arrêt
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0401-peut-on-rouler-avec-des-plaquettes-usees-ate-plq
-    section: '## FAQ'
-    text_anchor: 'Non : des plaquettes trop usées allongent la distance d''arrêt et peuvent endommager le disque'
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0401-peut-on-rouler-avec-des-plaquettes-usees-br-use
-    section: '## FAQ'
-    text_anchor: 'Non : des plaquettes trop usées allongent la distance d''arrêt et peuvent endommager le disque'
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0402-combien-de-kilometres-durent-des-plaquettes-ate-plq
-    section: '## FAQ'
-    text_anchor: 'Aucune durée ne vaut pour tous les véhicules : l''usure dépend surtout de la conduite et du type de trajet, la ville et la montagne usant'
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0402-combien-de-kilometres-durent-des-plaquettes-br-use
-    section: '## FAQ'
-    text_anchor: 'Aucune durée ne vaut pour tous les véhicules : l''usure dépend surtout de la conduite et du type de trajet, la ville et la montagne usant'
-    source_slug: brembo_plaquettes_usees_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0403-faut-il-controler-le-disque-en-changeant-les-plaquettes-ate-plq
-    section: '## FAQ'
-    text_anchor: 'Oui : le disque se contrôle en même temps que les plaquettes'
-    source_slug: ate_plaquettes_frein_20261222
-    evidence_type: oem_technical_page
-    confidence: medium
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0403-faut-il-controler-le-disque-en-changeant-les-plaquettes-he-dis
-    section: '## FAQ'
-    text_anchor: 'Oui : le disque se contrôle en même temps que les plaquettes'
-    source_slug: hella_disques_frein_20261021
-    evidence_type: oem_workshop_excerpt
-    confidence: high
-    source_policy: 2_medium_concordant
-    source_status: captured
-  - claim_id: kv-plaquette-0404-que-faire-apres-une-longue-immobilisation-du-vehicule-br-adh
-    section: '## FAQ'
-    text_anchor: à la première utilisation, il faut tester les freins en freinant doucement, et s'adresser à un professionnel si des bruits persistent ou si
-    source_slug: brembo_blocage_adherence_plaquettes_20261222
-    evidence_type: oem_workshop_excerpt
-    confidence: medium
-    source_policy: 1_high
-    source_status: captured
-
-notes: |
-  Coverage map plaquette-de-frein — réécrite 2026-10-11 avec la fiche.
-
-  60 claims, chacun rattaché à UNE page archivée dans RAW
-  (sources/auto-captures/plaquette-de-frein/, PR RAW #69) :
-  - montage des plaquettes (zf_installation_plaquettes) : 12 claims ;
-  - technologie des étriers (bremboparts_technologie_etriers) : 10 claims ;
-  - pièces d'origine et équivalentes (bremboparts_oe_vs_equivalent) : 8 claims ;
-  - procédure de remplacement (bremboparts_remplacement_kit) : 18 claims ;
-  - témoins d'usure (delphi_temoins_usure) : 11 claims ;
-  - article encyclopédique (wikipedia_fr_plaquette_de_frein) : 1 claim, en corroboration
-    seulement (plafond low), sur une ancre déjà couverte par une page
-    d'équipementier.
-  Toutes les entrées sont en pending_capture : les six sources sont to_capture.
-
-  Retirés avec leurs affirmations (aucune capture archivée ne les prouve, ou
-  seule la source encyclopédique les porte) : causes de bruit par contamination
-  de la garniture (oem_renault_clio_iii_workshop, bosch_fad_2020), relation avec
-  un disque voilé (tecdoc_15_02_01_brake_noise), conversion de l'énergie
-  cinétique en chaleur (wikipedia_fr_frein_a_disque, puis à tort
-  bremboparts_remplacement_kit : la page de remplacement ne le dit pas).
-  Les entrées de l'ancien registre pour ces sources sont supprimées ; leurs
-  entrées du source-catalog ne sont pas modifiées par cette PR.
-
-  Passage en captured = acte propriétaire, après activation des six sources
-  (expected_sha256 + status active) et relecture de chaque claim contre sa
-  capture. Question ouverte pour le vault : une page technique
-  d'équipementier doit-elle rester typée oem_manual (plafond high) ?
+- claim_id: plaquette-de-frein-kv1-00-000-hel
+  section: '## Définition'
+  text_anchor: Selon HELLA, « Les plaquettes et les disques de frein comptent parmi les principales pièces d'usure des véhicules. »
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-00-001-bet
+  section: '## Définition'
+  text_anchor: Selon Brembo, la pression hydraulique du maître-cylindre agit sur les pistons de l'étrier, « générant la force nécessaire pour pousser les
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-00-002-bk
+  section: '## Définition'
+  text_anchor: Selon Brembo, « Étant donné que les plaquettes font partie du système de freinage et qu’elles représentent des composants de sécurité,
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-00-003-del
+  section: '## Définition'
+  text_anchor: Selon Delphi, « Les plaquettes de frein s'usent au fil du temps. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-000-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, la principale fonction des étriers de frein « est de transformer l’énergie hydraulique en force mécanique ».
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-001-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Cette transformation se produit lorsque la pression hydraulique du maître-cylindre agit sur les pistons de l'étrier,
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-002-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, les pistons de l'étrier « transforment la pression hydraulique en force mécanique, qui est directement appliquée aux
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-003-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, ces pistons « sont fabriqués dans une matière caractérisée par ses propriétés d’isolation thermique afin de limiter la
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-004-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, les ressorts de plaquettes de frein « ramènent les plaquettes dans leur position de repos après le freinage ».
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-005-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Les ressorts maintiennent également les plaquettes collées à leurs pistons respectifs. »
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-006-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, le corps d'étrier « doit résister aux contraintes, assurer l'assise des plaquettes sur le disque et accueillir les sièges des
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-008-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, le shim est un « élément d'amortissement fixé sur la plaque arrière de la plaquette ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-009-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, le chanfrein est un « biseau pratiqué dans le matériau de la plaquette (sur une ou deux faces) ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-010-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, la rainure « garantit une évacuation rapide de l'eau, de la saleté et de la poussière ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-011-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, la tôle de guidage de la plaquette « maintient la plaquette en position, empêchant ainsi les cliquetis et garantit le retour en
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-012-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, le ressort de piston « maintient la plaquette en position, côté piston ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-013-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, l'échancrure en quart-de-rond « induit sur la plaquette une surface de frottement non parallèle à la surface de frottement du
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-014-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, la masse d'amortissement « sert de contrepoids en vue de réduire les vibrations et bruits ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-015-zf
+  section: '## Rôle technique'
+  text_anchor: Selon ZF, l'indicateur d'usure mécanique « émet un signal sonore en entrant en contact avec le disque de frein lorsque les plaquettes sont
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-017-del
+  section: '## Rôle technique'
+  text_anchor: Selon Delphi, « Les témoins de plaquettes de frein actuels représentent une évolution par rapport aux languettes métalliques
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-018-del
+  section: '## Rôle technique'
+  text_anchor: 'Selon Delphi, « Les témoins d’usure électroniques éliminent les languettes en utilisant un petit capteur : une boucle de fil électrique'
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-019-del
+  section: '## Rôle technique'
+  text_anchor: Selon Delphi, « Au fur et à mesure qu'une plaquette s'use, la boucle est exposée et établit des contacts avec le rotor ou le disque, créant
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-020-del
+  section: '## Rôle technique'
+  text_anchor: Selon Delphi, « Cela allume le voyant du tableau de bord, indiquant qu’il est temps de remplacer les plaquettes de frein. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-021-del
+  section: '## Rôle technique'
+  text_anchor: Selon Delphi, les témoins les plus récents, « En plus de signaler aux conducteurs que les plaquettes sont usées, ils peuvent également
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-023-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Les étriers flottants sont actionnés par des pistons (généralement un ou deux) situés d'un côté de l'étrier. »
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-024-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Les pistons poussent directement l’une des plaquettes contre le disque, tandis que l’autre plaquette est poussée par le
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-025-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Les étriers flottants sont les plus répandus sur les véhicules d’entrée et de milieu de gamme ainsi que sur les véhicules
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-026-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Les étriers fixes se caractérisent par la rigidité de leur corps monobloc, qui est solidaire du système de suspension du
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-01-027-bet
+  section: '## Rôle technique'
+  text_anchor: Selon Brembo, « Ils contiennent deux pistons opposés ou plus permettant l’actionnement des plaquettes de frein. »
+  source_slug: bremboparts_technologie_etriers
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-001-zf
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon ZF, « Si les plaquettes de frein ou accessoires sont mal montés, cela causera inévitablement des problèmes – dans la plupart des cas,
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-002-zf
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon ZF, l'indicateur d'usure mécanique « émet un signal sonore en entrant en contact avec le disque de frein lorsque les plaquettes sont
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-003-del
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Delphi, les languettes métalliques traditionnelles se retrouvent « dans de nombreux systèmes de freinage plus anciens ».
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-004-del
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Delphi, « En frottant contre les disques, celles-ci émettent un son strident fort, indiquant au conducteur que les plaquettes ont
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-005-bk
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Brembo, les plaquettes de frein se remplacent par essieu si « l’usure dépasse les limites, s’il y a une usure différenciée, si la
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-006-bk
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Brembo, lorsque le matériau de friction atteint une épaisseur que Brembo chiffre « ou lorsque le témoin de l’indicateur d’usure
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-02-007-bor
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Brembo, les plaquettes de frein directionnelles sont des plaquettes « dont le montage du mauvais côté augmente le niveau de bruit au
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-001-zf
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon ZF, « Important ! Les prescriptions et indications du fabricant du véhicule s'appliquent en principe avant toutes autres ! »
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-002-zf
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon ZF, « En raison de nombreux types de plaquettes et accessoires disponibles, la procédure de montage correcte ou encore la bonne
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-003-bk
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Brembo, avant de commencer la procédure de remplacement, il faut « s’assurer que la pièce de rechange est adaptée à la marque et au
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-004-bk
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Brembo, « Les disques Brembo Kit EV et les plaquettes Brembo Kit EV doivent toujours être montés ensemble. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-005-bk
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Brembo, « À chaque remplacement des disques, remplacer aussi leurs plaquettes. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-006-hel
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon HELLA, « Utiliser des plaquettes de frein neuves uniquement si l'épaisseur des disques de frein est supérieure à la valeur minimale
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-007-del
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Delphi, « Bien que de nombreux systèmes d’usure des plaquettes de frein comportent un capteur situé à l’intérieur du véhicule, ce
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-008-del
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Delphi, « La position du capteur peut également varier. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-009-del
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Delphi, « Les témoins d’usure électroniques les plus courants sont directement intégrés dans le matériau des plaquettes de frein et
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-03-010-del
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Selon Delphi, « D'autres sont montés sur la plaquette de frein elle-même. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-002-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, « Seul un personnel spécialisé et qualifié est autorisé à intervenir sur les systèmes de freinage. »
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-003-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, « Pour toutes les réparations sur le système de freinage, veuillez respecter les consignes de sécurité et de maintenance
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-004-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, ses informations sont « destinées à être exploitées uniquement par des professionnels dûment qualifiés ».
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-005-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, « Les représentations schématiques, images et descriptions ne sont données qu’à titre d’explication et d’illustration du texte
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-006-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, « De nombreux détails doivent être pris en compte lors de leur remplacement pour que la sécurité soit garantie à l'issue de la
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-007-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, sa consigne de réparation est représentée à titre d'exemple sur un modèle de véhicule, mais « peut également être appliquée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-010-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, « Les disques Brembo Kit EV et les plaquettes Brembo Kit EV doivent toujours être montés ensemble. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-011-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, « Leur association avec d’autres produits compromet le bon fonctionnement du KIT ».
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-012-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, « Les plaquettes ne doivent être remplacées que par un personnel compétent. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-013-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, « Un travail mal exécuté risque de rendre le système de freinage totalement inefficace. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-014-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, « Avant de commencer à opérer sur le système de freinage, placer sur le volant du véhicule un panneau d’avertissement
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-016-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon ZF, « Important ! Les prescriptions et indications du fabricant du véhicule s'appliquent en principe avant toutes autres ! »
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-017-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon ZF, « Cette astuce pratique ne permet pas de décrire toutes les mesures liées à la conception et modèles. »
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-018-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Si une flèche apparaît sur le Shim ou la plaque arrière de la plaquette, la plaquette de frein doit être monté de manière à ce que'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-019-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon ZF, la sortie du disque est la « direction dans laquelle le disque quitte l'étrier de frein en marche avant (flèche) ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-020-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « La plaquette de frein dotée d''une échancrure doit être placée sur le côté piston (étriers à griffe et flottants). »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-021-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Dans le cas des étriers fixes, les quatre plaquettes d''un jeu peuvent également être toutes dotées d''une échancrure en'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-022-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « La position du côté biseauté d''une plaquette de frein est déterminée par une analyse complète des bruits. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-023-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Dans la plupart des cas, la face biseautée se situe au niveau de l''entrée du disque. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-024-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Dans le cas des plaquettes présentant des chanfreins de tailles différentes, ceci vaut pour le plus grand chanfrein. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-025-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon ZF, l'entrée du disque est la « direction dans laquelle le disque pénètre dans l'étrier de frein en marche avant (flèche) ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-026-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « La plaquette de frein dotée d''un ressort de piston riveté doit être placée sur le côté piston (étriers à griffe et flottants). »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-027-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Remarque : Il existe une série de plaquettes à ressorts devant également être ancrée sur le côté de la griffe du boîtier de l''étrier'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-028-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Normalement, seules deux des quatre plaquettes composant un jeu de plaquettes sont dotées d''un indicateur d''usure mécanique ou'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-029-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Ceux-ci sont montés sur le côté piston des plaquettes symétriques car c''est là que l''usure la plus importante est à craindre. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-030-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Le design d''un grand nombre de tôles de guidage de plaquettes rend la détermination de la position de montage impossible. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-031-zf
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'ZF : « Il faut ici impérativement se reporter aux documents correspondants. »'
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-032-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Avec les plaquettes asymétriques, la flèche est orientée dans le sens de rotation du disque en marche avant. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-034-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Le ressort de retenue est précontraint. Un relâchement brutal latéral peut provoquer des lésions. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-035-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Enlever l''étrier de frein par l''arrière. Retirer ensuite la plaquette de frein extérieure hors de l''étrier de frein. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-036-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Comme la plaquette de frein côté piston possède un ressort de retenue de plaquette dans le piston, tirer celui vers l''avant lors'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-037-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Extraire le témoin d''usure hors de la plaquette. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-038-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Étant donné que le témoin d''usure perd sa capacité de rétention après avoir été déposé hors de la plaquette de frein, il doit'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-039-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Veiller à ne pas tordre ou plier le flexible de frein ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-040-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Afin d''éviter tout endommagement, ne pas laisser l''étrier de frein accroché au flexible ! »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-041-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Les pièces défectueuses doivent obligatoirement être remplacées ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-043-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Nettoyer le support à l''aide d''un nettoyant pour freins ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-044-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Le cas échéant, retirer avec précaution la corrosion sur les surfaces de guidage à l''aide d''une brosse métallique ou d''une lime ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-045-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Éviter impérativement tout endommagement mécanique des surfaces de guidage ! »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-046-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Nettoyer l''étrier de frein avec un nettoyant pour freins ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-047-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Le manchon anti-poussière du piston de frein, les bouchons de protection et les manchons d''amortissement du guidage d''étrier ne'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-048-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Ces pièces peuvent être endommagées par le gonflement des élastomères. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-049-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Contrôler l''état du manchon anti-poussière du piston ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-050-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Vérifier l’absence de défauts sur le ressort de retenue et le remplacer le cas échéant ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-051-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, à partir d'un âge du véhicule que HELLA chiffre, « il est recommandé de remplacer le ressort de retenue lors de la réparation
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-052-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « L''infiltration d''eau et d''impuretés entraîne la corrosion des goujons de guidage et donc un fonctionnement réduit de l''étrier de'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-053-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Ceci entraîne alors un comportement de freinage unilatéral et une usure prématurée. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-054-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Contrôler les filetages ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-055-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Remplacer impérativement les vis endommagées ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-057-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Utiliser des plaquettes de frein neuves uniquement si l''épaisseur des disques de frein est supérieure à la valeur minimale (MIN'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-058-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Repousser le piston de frein jusqu''en butée à l''aide de l''outil de rappel. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-059-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Faire attention au niveau du liquide de frein dans le vase d''expansion en repoussant le piston. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-060-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Le cas échéant, vider préalablement le vase. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-061-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Enduire les surfaces de contact nettoyées du support ( figure 2 ) d''étrier d''une fine couche de pâte non conductrice et exempte'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-062-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Enduire la surface de contact (A) du piston de frein d''une fine couche de pâte. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-063-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Enduire les plaquettes de frein uniquement sur la tête de marteau (E), au niveau des surfaces de contact (F) de l''étrier de'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-064-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Placer la plaquette de frein extérieure dans le support d''étrier ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-065-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Placer la plaquette côté piston dans l''étrier de frein ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-066-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Après l''opération de nettoyage, enduire les surfaces de glissement des vis de positionnement d''une fine couche de graisse. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-067-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Utiliser exclusivement des graisses à base de silicone dans cette zone. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-068-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Poser l''étrier de frein puis le fixer à l''aide des vis de positionnement. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-069-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Respecter le couple de serrage ! »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-070-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Raccrocher le flexible de frein et le câble du témoin d''usure dans le support ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-071-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Vérifier si le flexible de frein n''est pas tordu et s''il est bien fixé dans le support. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-072-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Mettre en place le ressort de retenue ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-073-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Poser et raccorder le témoin d''usure neuf ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-074-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Veiller à la bonne fixation du témoin d''usure dans la plaquette de frein ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-076-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon HELLA, la pédale de frein s'actionne à plusieurs reprises, sur une partie de sa course que HELLA chiffre, « afin que les plaquettes
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-077-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Une pression de la pédale jusqu''en butée peut entraîner des endommagements du maître-cylindre de frein ! »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-078-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Contrôler le niveau du liquide de frein sur le vase d''expansion et le cas échéant, faire l''appoint jusqu''au repère » MAX.'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-079-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Si nécessaire, remplacer le liquide de frein ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-080-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Utiliser uniquement un liquide de frein neuf et homologué pour le type de véhicule. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-081-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Effectuer impérativement un contrôle de fonctionnement du système de freinage après la réparation. »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-082-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Roder le système de freinage conformément à la directive du constructeur lors d''un parcours d''essai ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-083-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Effectuer un contrôle de fonctionnement du système de freinage sur le banc d''essai de freinage ».'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-084-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Dans ce contexte, veuillez respecter les instructions générales de rodage des disques et plaquettes de frein neufs ! »'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-085-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'HELLA : « Après avoir remplacé la plaquette de frein et le témoin d''usure, l''affichage de maintenance conditionnelle doit être remis à zéro'
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-087-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les ressorts qui retiennent les plaquettes sont sous contrainte. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-088-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les relâcher d’une façon contrôlée et les maintenir en place en utilisant le corps d’étrier. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-089-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas actionner le frein après la dépose des plaquettes. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-090-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Éviter toute fuite du liquide de frein contenu dans le réservoir et en retirer un peu si nécessaire. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-091-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « S’il est utilisé de façon impropre, le liquide de frein peut provoquer des dommages sérieux ou la corrosion des matériaux. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-092-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Respecter attentivement les prescriptions des fabricants du liquide de frein. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-093-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Utiliser un outil spécifique pour faire reculer les plaquettes, si nécessaire. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-094-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Avec les étriers flottants, commencer par le démontage des plaquettes de frein du côté du piston, puis faire coulisser l’étrier'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-095-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Déposer les tôles, si présentes, et les remplacer si elles sont endommagées. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-096-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne démonter aucun type d’accessoire fixé au piston. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-097-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ceux-ci doivent être réparés professionnellement par un atelier agréé, en suivant les instructions du constructeur du véhicule. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-098-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas débrancher le tuyau d''alimentation de fluide de l’étrier. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-099-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Accrocher l’étrier de façon que le tuyau d''alimentation ne soit pas soumis à une traction. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-100-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas débrancher les tuyaux de frein. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-101-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Placer le corps d’étrier de façon à ne pas créer de tension sur les tuyaux de frein. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-103-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Nettoyer le support, le corps d’étrier et les guides avec des détergents qui ne sont pas à base d’huiles minérales. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-104-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Remplacer les soufflets craquelés ou endommagés. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-105-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas nettoyer les composants du système de freinage avec de l''air comprimé, une brosse dure ou équivalents. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-106-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas soulever de poussières dont l’inhalation peut être nocive pour la santé. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-107-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Porter un masque lorsque l’on travaille dans une zone où l’aspiration est faible. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-108-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas dégraisser les guides et les ressorts qui requièrent des graisses spécifiques pour un bon fonctionnement. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-109-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Lorsque l’étrier coulisse difficilement, graisser légèrement les zones de coulissement avec de la graisse spéciale en suivant'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-110-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Le matériau de friction des plaquettes et les disques ne doivent pas entrer en contact avec les graisses utilisées parce que'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-111-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Si cela devait se produire, dégraisser les disques et utiliser d’autres plaquettes. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-112-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Remplacer les guides corrodées. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-113-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Vérifier l’épaisseur des plaquettes de frein et les remplacer par essieu si : l’usure dépasse les limites, s’il y a une usure'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-114-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Éliminer toute zone de corrosion sur le bord extérieur et intérieur de la surface de freinage du disque. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-116-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Pour insérer les plaquettes neuves, faire reculer le piston. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-117-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, avec certains étriers fixes ou à corps fermé, que Brembo désigne par leur nombre de pistons, il faut « insérer des épaisseurs
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-118-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Avec les étriers associés au système mécanique du frein de stationnement et au système correspondant de rattrapage du jeu, le'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-119-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les nouvelles plaquettes de frein doivent se déplacer librement ».'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-120-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les surfaces de contact du support métallique plaquette/guides de l’étirer, tout comme celles support métallique/piston, doivent'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-121-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Le cas échéant, appliquer de la graisse à l’arrière et sur les côtés des plaquettes. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-122-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les tôles qui ne sont pas corrodées, courbées ou renflées peuvent être remises en place. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-123-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Dans le cas contraire, elles doivent être remplacées par des neuves. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-124-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Si un indicateur d’usure est prévu, rebrancher le nouveau capteur ou celui existant, s’il n’est pas endommagé. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-125-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Insérer les goupilles de retenue, les ressorts et les colliers de retenue dans leur position avant le démontage. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-126-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Si les plaquettes sont dotées d’indicateurs d''usure, rebrancher les prises et les fiches. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-127-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Serrer les vis de fixation ou les axes de guidage. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-128-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les vis autobloquantes doivent être remplacées par des neuves, du même type. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-129-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Respecter le couple de serrage conseillé par le constructeur du véhicule. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-130-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Un couple de serrage erroné risque d’endommager le système de freinage. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-131-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les freins comprenant le mécanisme du frein à main et le système de rattrapage automatique du jeu doivent présenter le jeu exact'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-132-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Remplacer de la même façon les plaquettes de l’autre côté de l’essieu. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-134-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Contrôler le niveau du liquide de frein dans le réservoir, et faire éventuellement l''appoint jusqu’au repère max. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-135-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Utiliser exclusivement du liquide de frein neuf, de la classe requise pour ce type particulier de véhicule. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-136-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « S’il n’est pas manipulé correctement, le liquide de frein peut provoquer de graves dommages. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-137-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Pour obtenir la pleine efficacité des freins, après avoir abaissé le véhicule, actionner la pédale de frein pour permettre aux'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-138-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, cette opération se répète jusqu'à ce que la course de la pédale se stabilise à une part de la course totale que Brembo
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-139-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « La course de la pédale ne doit pas changer lorsque l’on applique une force constante, même après une période prolongée. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-140-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Si la pression et sa stabilité ne sont pas obtenues, contrôler à nouveau tout le système de freinage. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-141-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Dans de telles conditions, le frein n’est pas utilisable. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-142-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Recontrôler si le système de freinage présente des fuites. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-143-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Effectuer des essais de freinage à vitesse réduite, en tenant compte du fait que lors des premiers freinages, l’efficacité du'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-144-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas freiner avec une force excessive ou de façon continue pour essayer d''obtenir un rodage rapide de la plaquette au disque'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-145-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Toujours respecter les instructions de rodage du constructeur du véhicule. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-146-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Lors des essais de freinage, respecter les règles du code de la route. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-147-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, durant l'essai sur route, il faut éviter de freiner brusquement et pendant plus d'une durée que Brembo chiffre.
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-148-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « L’essai sert à vérifier l’absence de bruits et de vibrations provenant des freins. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-149-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Selon Brembo, le rodage à conseiller à l'utilisateur final consiste à parcourir une distance que Brembo chiffre, « en effectuant des
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-150-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Un mauvais rodage risque de compromettre l’efficacité du système de freinage. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-152-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Toujours porter des gants lors des opérations de démontage et de remontage des composants présentant des arêtes coupantes. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-153-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Éviter le contact direct de la peau avec le matériau de friction des plaquettes et mâchoires parce que cela risque de provoquer'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-154-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Éviter le contact de graisse et autres lubrifiants avec les surfaces de freinage du disque et des plaquettes parce que cela'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-155-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas mettre en contact le matériau de friction des plaquettes, les disques, les étriers ou les tuyaux de frein avec des'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-156-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Remplacer ces pièces en cas de contamination, si nécessaire. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-157-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Les plaquettes de frein doivent être remplacées par essieu. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-158-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Ne pas utiliser d''outils pointus parce qu’une utilisation impropre risque de provoquer des dommages. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-159-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: 'Brembo : « Si l’on remarque des dommages lors de l’intervention sur le système de freinage, il faut les réparer. »'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-162-del
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Témoin d'usure à la repose. Delphi écrit des témoins d'usure qu'« il convient de les remplacer chaque fois que de nouvelles plaquettes sont
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-162-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Témoin d'usure à la repose. Delphi écrit des témoins d'usure qu'« il convient de les remplacer chaque fois que de nouvelles plaquettes sont
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-162-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Témoin d'usure à la repose. Delphi écrit des témoins d'usure qu'« il convient de les remplacer chaque fois que de nouvelles plaquettes sont
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-163-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Graisse des guides et des vis. HELLA écrit, pour les vis de positionnement, « Utiliser exclusivement des graisses à base de silicone dans
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-163-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Graisse des guides et des vis. HELLA écrit, pour les vis de positionnement, « Utiliser exclusivement des graisses à base de silicone dans
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-164-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Produit appliqué sur la plaquette. HELLA écrit « Enduire les plaquettes de frein uniquement sur la tête de marteau (E), au niveau des
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-164-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Produit appliqué sur la plaquette. HELLA écrit « Enduire les plaquettes de frein uniquement sur la tête de marteau (E), au niveau des
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-165-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Brosse. HELLA écrit « Le cas échéant, retirer avec précaution la corrosion sur les surfaces de guidage à l'aide d'une brosse métallique ou
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-165-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Brosse. HELLA écrit « Le cas échéant, retirer avec précaution la corrosion sur les surfaces de guidage à l'aide d'une brosse métallique ou
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-166-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Ressorts et tôles. HELLA écrit « Vérifier l’absence de défauts sur le ressort de retenue et le remplacer le cas échéant » et recommande son
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-166-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Ressorts et tôles. HELLA écrit « Vérifier l’absence de défauts sur le ressort de retenue et le remplacer le cas échéant » et recommande son
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-167-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Recul du piston. HELLA écrit « Repousser le piston de frein jusqu'en butée à l'aide de l'outil de rappel. » ; Brembo demande, sur certains
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-167-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Recul du piston. HELLA écrit « Repousser le piston de frein jusqu'en butée à l'aide de l'outil de rappel. » ; Brembo demande, sur certains
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-168-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Disque souillé par une graisse. Brembo écrit « Si cela devait se produire, dégraisser les disques et utiliser d’autres plaquettes. » et,
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-169-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Course de la pédale après la repose. HELLA fait actionner la pédale sur une partie de sa course que HELLA chiffre et écrit « Une pression
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-169-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Course de la pédale après la repose. HELLA fait actionner la pédale sur une partie de sa course que HELLA chiffre et écrit « Une pression
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-170-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Rodage. HELLA écrit « Roder le système de freinage conformément à la directive du constructeur lors d'un parcours d'essai » ; Brembo écrit
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-170-bk
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Rodage. HELLA écrit « Roder le système de freinage conformément à la directive du constructeur lors d'un parcours d'essai » ; Brembo écrit
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-04-171-hel
+  section: '## Montage & erreurs fréquentes'
+  text_anchor: Épaisseur du disque à la pose de plaquettes neuves. HELLA écrit « Utiliser des plaquettes de frein neuves uniquement si l'épaisseur des
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-001-bk
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Brembo, « Les plaquettes de frein s’usent et elles doivent, donc, être contrôlées à intervalles réguliers. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-002-bk
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Brembo, lorsque le matériau de friction atteint une épaisseur que Brembo chiffre « ou lorsque le témoin de l’indicateur d’usure
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-003-bk
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Brembo, « Les plaquettes de frein doivent être remplacées par essieu. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-004-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Cependant, le temps nécessaire pour ce faire peut varier considérablement. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-005-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Les conditions de la route, le style de conduite, la vitesse, la charge (du véhicule ?) et le type de plaquettes et de
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-006-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Les témoins d’usure étant conçus pour rompre, il convient de les remplacer chaque fois que de nouvelles plaquettes sont
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-007-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Il est également conseillé d’inspecter régulièrement les capteurs, entre les changements de plaquettes, et de les remplacer
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-008-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Au fil du temps, la chaleur dégagée par les freins peut endommager le câblage et les clips. »
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-05-009-del
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon Delphi, « Ils peuvent également être endommagés lors d'autres interventions sur le véhicule, telles que l'installation de nouveaux
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-001-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, « Les boîtes de plaquettes, de disques et d’étriers de frein rénovés, de mâchoires et de tambours Brembo comportent toutes en
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-002-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, « Les plaquettes de frein Brembo sont soumises à un traitement thermique de surface (scorching), qui garantit une efficacité
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-003-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, « Généralement inexistant sur les plaquettes de qualité économique, le scorching permet l'élimination préventive des gaz
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-004-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, « On limite ainsi la perte d’efficacité au freinage (phénomène de fading ou patinage) et la performance au freinage reste
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-005-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, ses plaquettes de première monte assurent un haut niveau de confort au freinage « en partie grâce aux différentes couches en
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-006-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, le montage des plaquettes « est facilité par une vaste gamme d’accessoires et kits de montage, contenus dans la boîte et par
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-06-009-bor
+  section: '## Marques & qualité'
+  text_anchor: Selon Brembo, « Ainsi, en Europe, l’homologation ECE R90, obligatoire pour commercialiser disques et plaquettes, figure systématiquement
+  source_slug: bremboparts_oe_vs_equivalent
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-000-0-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, lorsque le matériau de friction atteint une épaisseur que Brembo chiffre « ou lorsque le témoin de l’indicateur d’usure
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-000-1-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, les plaquettes de frein se remplacent par essieu si « l’usure dépasse les limites, s’il y a une usure différenciée, si la
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-001-0-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Les plaquettes de frein doivent être remplacées par essieu. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-001-1-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Remplacer de la même façon les plaquettes de l’autre côté de l’essieu. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-002-0-del
+  section: '## FAQ'
+  text_anchor: Selon Delphi, les languettes métalliques traditionnelles se retrouvent « dans de nombreux systèmes de freinage plus anciens ».
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-002-1-del
+  section: '## FAQ'
+  text_anchor: Selon Delphi, « En frottant contre les disques, celles-ci émettent un son strident fort, indiquant au conducteur que les plaquettes ont
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-002-2-zf
+  section: '## FAQ'
+  text_anchor: Selon ZF, l'indicateur d'usure mécanique « émet un signal sonore en entrant en contact avec le disque de frein lorsque les plaquettes sont
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-003-0-del
+  section: '## FAQ'
+  text_anchor: Selon Delphi, « Les témoins d’usure étant conçus pour rompre, il convient de les remplacer chaque fois que de nouvelles plaquettes sont
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-003-1-hel
+  section: '## FAQ'
+  text_anchor: Selon HELLA, « Étant donné que le témoin d'usure perd sa capacité de rétention après avoir été déposé hors de la plaquette de frein, il
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-003-2-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Si un indicateur d’usure est prévu, rebrancher le nouveau capteur ou celui existant, s’il n’est pas endommagé. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-004-0-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Effectuer des essais de freinage à vitesse réduite, en tenant compte du fait que lors des premiers freinages, l’efficacité
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-004-1-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Pour obtenir la pleine efficacité des freins, après avoir abaissé le véhicule, actionner la pédale de frein pour permettre
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-004-2-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Toujours respecter les instructions de rodage du constructeur du véhicule. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-004-3-hel
+  section: '## FAQ'
+  text_anchor: Selon HELLA, « Roder le système de freinage conformément à la directive du constructeur lors d'un parcours d'essai ».
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-005-0-zf
+  section: '## FAQ'
+  text_anchor: Selon ZF, « Si une flèche apparaît sur le Shim ou la plaque arrière de la plaquette, la plaquette de frein doit être monté de manière à ce
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-005-1-zf
+  section: '## FAQ'
+  text_anchor: Selon ZF, la sortie du disque est la « direction dans laquelle le disque quitte l'étrier de frein en marche avant (flèche) ».
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-005-2-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Avec les plaquettes asymétriques, la flèche est orientée dans le sens de rotation du disque en marche avant. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-006-0-hel
+  section: '## FAQ'
+  text_anchor: Selon HELLA, « Seul un personnel spécialisé et qualifié est autorisé à intervenir sur les systèmes de freinage. »
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-006-1-bk
+  section: '## FAQ'
+  text_anchor: Selon Brembo, « Les plaquettes ne doivent être remplacées que par un personnel compétent. »
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-de-frein-kv1-07-006-2-zf
+  section: '## FAQ'
+  text_anchor: Selon ZF, « Les prescriptions et indications du fabricant du véhicule s'appliquent en principe avant toutes autres ! »
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_workshop_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

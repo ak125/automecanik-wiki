@@ -127,6 +127,11 @@ source_refs:
   cid: sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-plaquette-de-frein-brembo-remplacement-51e9790a.md
+  cid: sha256:ac179373a261661bc14b66b251c0e719803b5f045e4136da92d1260b8f51d738
+  captured_at: '2026-10-10'
+  confidence: high
 - kind: external_url
   url: https://fr.wikipedia.org/wiki/Frein_%C3%A0_disque
   captured_at: '2026-10-10'
@@ -196,13 +201,16 @@ source_refs:
 - kind: external_url
   url: https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-changer-une-plaquette-de-frein-arri%C3%A8re-sur-un-frein-de-stationnement-%C3%A9lectrique
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501
+  captured_at: '2026-10-10'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. no_disputed_claims passe à false : onze écarts entre sources sont écrits dans la section Provenance, sans être tranchés. Conséquence : exportable.seo reste à false et le niveau est plafonné à B. Décision attendue sur ces écarts. Une valeur chiffrée, 200 km de rodage à défaut de consigne du constructeur (Brembo, ATE), à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. no_disputed_claims passe à false : douze écarts entre sources sont écrits dans la section Provenance, sans être tranchés. Conséquence : exportable.seo reste à false et le niveau est plafonné à B. Décision attendue sur ces écarts. Une valeur chiffrée, 200 km de rodage à défaut de consigne du constructeur (Brembo, ATE), à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: false
 confidence_score: 0.9
 exportable:
@@ -431,7 +439,7 @@ entity_data:
         4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur (HELLA).
         5. Contrôler avec un comparateur que le disque tourne droit (Brembo, HELLA, ATE). Suivre la tolérance du constructeur (HELLA).
         6. Remonter le support d'étrier et vérifier que les guides coulissent (Brembo).
-        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein (HELLA). Si l'étrier a plusieurs pistons, les repousser tous ensemble avec l'outil adapté (Brembo). Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle (Brembo).
+        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein (HELLA). Sur un étrier à plusieurs pistons, quand un piston recule, un autre peut sortir : suivre la notice de l'étrier (Brembo). Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle (Brembo).
         8. Monter les plaquettes neuves et remettre l'étrier (Brembo, HELLA, ATE).
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support (HELLA).
         10. Rebrancher le témoin d'usure, s'il y en a un (Brembo, HELLA).
@@ -449,6 +457,7 @@ entity_data:
       - oem:ate_duree_vie_disque_20261222
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
+      - oem:bremboparts_remplacement_kit
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -494,9 +503,9 @@ entity_data:
 
         Quand leur épaisseur approche du minimum gravé sur le disque (ATE). Au minimum ou en dessous, le remplacement est nécessaire (HELLA, Brembo). Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais (ATE, HELLA).
 
-        ## Comment savoir si un disque est voilé ?
+        ## Comment savoir si un disque est voilé, et pourquoi ?
 
-        Le volant ou la pédale vibre au freinage (ATE, Brembo). Ce signe ne suffit pas : un moyeu sale ou un roulement usé peut donner la même chose (Delphi, HELLA). Un garage le mesure avec un comparateur (ATE, Delphi).
+        Le volant ou la pédale vibre au freinage (ATE, Brembo). Ce signe ne suffit pas : un moyeu sale ou un roulement usé peut donner la même chose (Delphi, HELLA). Un garage le mesure avec un comparateur (ATE, Delphi). Un disque se voile surtout après une surchauffe (ATE, Brembo) ou un montage sur un moyeu sale (ATE, Delphi).
 
         ## Faut-il changer les plaquettes avec les disques ?
 
@@ -524,7 +533,7 @@ entity_data:
       - oem:ate_changer_disque_20261224
       - oem:brembo_disques_ventiles_20261222
       truth_level: sourced
-content_hash: sha256:a18f3196b88f2e9f9da2dafe9de20b747eab982872a690db3c1d7159db3e14d5
+content_hash: sha256:d8ef136dca36ab2f7eb2fa7b26f52729d872896b7db2f52e858103e54be4ce09
 ---
 
 ## Définition
@@ -643,7 +652,7 @@ Confier le travail à un professionnel dans ces cas :
 4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur (HELLA).
 5. Contrôler avec un comparateur que le disque tourne droit (Brembo, HELLA, ATE). Suivre la tolérance du constructeur (HELLA).
 6. Remonter le support d'étrier et vérifier que les guides coulissent (Brembo).
-7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein (HELLA). Si l'étrier a plusieurs pistons, les repousser tous ensemble avec l'outil adapté (Brembo). Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle (Brembo).
+7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein (HELLA). Sur un étrier à plusieurs pistons, quand un piston recule, un autre peut sortir : suivre la notice de l'étrier (Brembo). Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle (Brembo).
 8. Monter les plaquettes neuves et remettre l'étrier (Brembo, HELLA, ATE).
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support (HELLA).
 10. Rebrancher le témoin d'usure, s'il y en a un (Brembo, HELLA).
@@ -683,9 +692,9 @@ Cette liste n'est pas un classement.
 
 Quand leur épaisseur approche du minimum gravé sur le disque (ATE). Au minimum ou en dessous, le remplacement est nécessaire (HELLA, Brembo). Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais (ATE, HELLA).
 
-### Comment savoir si un disque est voilé ?
+### Comment savoir si un disque est voilé, et pourquoi ?
 
-Le volant ou la pédale vibre au freinage (ATE, Brembo). Ce signe ne suffit pas : un moyeu sale ou un roulement usé peut donner la même chose (Delphi, HELLA). Un garage le mesure avec un comparateur (ATE, Delphi).
+Le volant ou la pédale vibre au freinage (ATE, Brembo). Ce signe ne suffit pas : un moyeu sale ou un roulement usé peut donner la même chose (Delphi, HELLA). Un garage le mesure avec un comparateur (ATE, Delphi). Un disque se voile surtout après une surchauffe (ATE, Brembo) ou un montage sur un moyeu sale (ATE, Delphi).
 
 ### Faut-il changer les plaquettes avec les disques ?
 
@@ -716,6 +725,7 @@ Règle de comptage : TRW est une marque de ZF et compte avec elle pour un édite
 - **Seuil de remplacement** : ATE remplace dès que l'épaisseur approche du minimum. HELLA et Brembo remplacent au minimum ou en dessous. La fiche donne les deux.
 - **Vibrations** : pour ATE, elles signalent un disque probablement voilé. Delphi et ZF distinguent le voile de l'épaisseur irrégulière. La fiche fait mesurer avant de conclure.
 - **Moyeu qui n'est plus plan** : ZF le remplace aussitôt. Brembo admet une remise en état. La fiche renvoie à un professionnel.
+- **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. La fiche renvoie à la notice de l'étrier.
 - **Mesures** : le nombre de points de mesure, le voile admis et la façon de le mesurer changent d'un éditeur à l'autre. Aucune valeur n'est reprise.
 - **Rodage** : 200 kilomètres pour ATE et une notice Brembo, 200 à 300 pour HELLA, environ 300 pour une autre page Brembo.
 - **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE et Brembo font pomper sans donner de limite. La fiche dit de ne pas aller au fond.

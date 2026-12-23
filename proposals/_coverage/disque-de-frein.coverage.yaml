@@ -1500,8 +1500,8 @@ coverage_entries:
   source_status: captured
 - claim_id: disque-installation-procedure-188
   section: '## Pose de la pièce'
-  text_anchor: les repousser tous ensemble
-  source_slug: brembo_notice_plaquettes_20261222
+  text_anchor: Monter les plaquettes neuves
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1509,7 +1509,7 @@ coverage_entries:
 - claim_id: disque-installation-procedure-189
   section: '## Pose de la pièce'
   text_anchor: Monter les plaquettes neuves
-  source_slug: brembo_notice_remplacement_disque_20261222
+  source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1517,20 +1517,12 @@ coverage_entries:
 - claim_id: disque-installation-procedure-190
   section: '## Pose de la pièce'
   text_anchor: Monter les plaquettes neuves
-  source_slug: hella_montage_disque_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-installation-procedure-191
-  section: '## Pose de la pièce'
-  text_anchor: Monter les plaquettes neuves
   source_slug: ate_changer_disque_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-192
+- claim_id: disque-installation-procedure-191
   section: '## Pose de la pièce'
   text_anchor: le flexible n'est pas tordu
   source_slug: hella_disques_frein_20261021
@@ -1538,7 +1530,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-193
+- claim_id: disque-installation-procedure-192
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1546,7 +1538,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-194
+- claim_id: disque-installation-procedure-193
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: hella_disques_frein_20261021
@@ -1554,7 +1546,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-195
+- claim_id: disque-installation-procedure-194
   section: '## Pose de la pièce'
   text_anchor: serrer au couple du constructeur (HELLA, Brembo)
   source_slug: hella_montage_disque_20261224
@@ -1562,7 +1554,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-196
+- claim_id: disque-installation-procedure-195
   section: '## Pose de la pièce'
   text_anchor: serrer au couple du constructeur (HELLA, Brembo)
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1570,7 +1562,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-197
+- claim_id: disque-installation-procedure-196
   section: '## Pose de la pièce'
   text_anchor: sans aller au fond
   source_slug: hella_disques_frein_20261021
@@ -1578,7 +1570,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-198
+- claim_id: disque-installation-procedure-197
   section: '## Pose de la pièce'
   text_anchor: jusqu'à ce qu'elle se déplace normalement
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1586,7 +1578,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-199
+- claim_id: disque-installation-procedure-198
   section: '## Pose de la pièce'
   text_anchor: se recule en le tournant ou par une vis de réglage
   source_slug: brembo_notice_plaquettes_20261222
@@ -1594,6 +1586,14 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: disque-installation-procedure-199
+  section: '## Pose de la pièce'
+  text_anchor: quand un piston recule, un autre peut sortir
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
 - claim_id: disque-common-mistakes-200
   section: '## Erreurs à éviter'
   text_anchor: le disque neuf tourne de travers et vibre
@@ -1859,7 +1859,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: disque-faq-233
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
   source_slug: ate_disque_voile_20261222
   evidence_type: brochure_marketing
@@ -1867,7 +1867,7 @@ coverage_entries:
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: disque-faq-234
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
   source_slug: brembo_surchauffe_disque_20261222
   evidence_type: oem_technical_page
@@ -1875,7 +1875,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: disque-faq-235
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un moyeu sale ou un roulement usé
   source_slug: delphi_disques_voiles_20261207
   evidence_type: oem_technical_page
@@ -1883,7 +1883,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: disque-faq-236
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un moyeu sale ou un roulement usé
   source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
@@ -1891,7 +1891,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: disque-faq-237
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
   source_slug: ate_disque_voile_20261222
   evidence_type: brochure_marketing
@@ -1899,7 +1899,7 @@ coverage_entries:
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: disque-faq-238
-  section: '### Comment savoir si un disque est voilé ?'
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
   source_slug: delphi_disques_voiles_20261207
   evidence_type: oem_technical_page
@@ -2049,4 +2049,36 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: disque-faq-257
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
+  text_anchor: se voile surtout après une surchauffe
+  source_slug: ate_disque_voile_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: disque-faq-258
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
+  text_anchor: se voile surtout après une surchauffe
+  source_slug: brembo_surchauffe_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-faq-259
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
+  text_anchor: un montage sur un moyeu sale
+  source_slug: ate_disque_voile_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: disque-faq-260
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
+  text_anchor: un montage sur un moyeu sale
+  source_slug: delphi_disques_voiles_20261207
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture

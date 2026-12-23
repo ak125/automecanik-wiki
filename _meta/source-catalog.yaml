@@ -1068,6 +1068,506 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  - slug: hella_controle_roue_libre_alternateur_20261223
+    title: "Contrôle et entretien de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-entretien-20261223-c5ccfefe.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c5ccfefe83a74a635a7baac9529281a08fd20c20b5fcc8249a15383a06e4b23a
+      expected_sha256: sha256:8d544736dddc013745eed26d88d32ffd31dc6431562dc909ffe0e3b1a3f09436
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/en/bi/maintenance-hints-and-tips-overrunning-alternator-pulley/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_remplacement_roue_libre_alternateur_20261223
+    title: "Remplacement de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-remplacement-20261223-ceda5078.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ceda507864b19a7e019f5c362a998d4a5c8b07edf2013022fb43a8a74c5549fb
+      expected_sha256: sha256:81c2986e724772d8c798f659a42895e380c4b47670a2201256dcc5354cc4e3f8
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/ti/changing-the-alternator-freewheel-clutch-the-procedure/), droits unknown, texte seul.
+      Gammes servies : poulie-d-alternateur.
+      Portée : références HELLA 9XU 358 038-xxx et 9XU 358 039-xxx.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_fonction_roue_libre_alternateur_20261223
+    title: "Fonction de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-fonction-20261223-83bd0b0d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-83bd0b0d386360fb92720c2cf7ffe928042314431027bea954d30c4141557c41
+      expected_sha256: sha256:158a5d4f3930a797741caaef440de57e140279cad84f20735b86c70cb196c3ed
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/ti/function-of-the-alternator-freewheel-clutch/), droits unknown, texte seul.
+      Gammes servies : poulie-d-alternateur.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_dommages_alternateur_20261223
+    title: "Évaluation des dommages d’un alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-dommages-20261223-adaa680c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-adaa680c0ce11979fecad90a14ce5aa2af24c31e767bad010c0dea126864c815
+      expected_sha256: sha256:d447f2f734b1aff0297344a769a1b021a2fb263d892b5c6c164e8daf5d834fc9
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/technical/car-electronics-and-electrics/starting-and-charging-system/alternator-damage-assessment/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : alternateur, générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_controle_alternateur_20261223
+    title: "Contrôle de l’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-alternateur-20261223-923e38ef.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-923e38ef500e83668fa99fcfe392f9e58402b3499ca22310952cc7bdd8a32e13
+      expected_sha256: sha256:03b8f0d2bca781ead975cc0e0051d868b343d64a915fabaf1290ff27d5169a5d
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/starting-and-charging-system/checking-the-alternator/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : alternateur, générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_kits_distribution_pompe_20261223
+    title: "Kits courroie dentée et pompe à eau"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-kits-pompe-20261223-7a7a22d4.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a7a22d47268f50da134b78b8d35edb9606290bdc372d2332dd8fba02df85f22
+      expected_sha256: sha256:364b188ce5e02670f786afdc7a098e8f9cdc61fcfd07fa09caa2f4b33de8a7bf
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/ti/toothed-belt-coolant-pump-kits/), droits unknown, texte seul.
+      Gammes servies : courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire, poulie-d-arbre-a-came.
+      Portée : kits courroie dentée / pompe HELLA, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_pompe_eau_defaillante_20261223
+    title: "Pompe à eau défaillante : causes, symptômes, remplacement"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-pompe-eau-20261223-e3d2dcc5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e3d2dcc565b1aed42e015a8ebbfec4d0b9acb6ef2a666902d2122e2b2fe69881
+      expected_sha256: sha256:2b03f4e0fe2c69b6bfe5192643ea236b4319d3dc093f95ec36a46f119897d115
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/technical/car-cooling-system/defective-water-pump/), droits unknown, texte seul.
+      Gammes servies : courroie-de-distribution, kit-de-distribution.
+      Portée : pompe à eau, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_yaris_p0011_dephaseur_20261223
+    title: "Toyota Yaris 1KR-FE : voyant moteur et code P0011"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-yaris-20261223-c13d6cc1.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c13d6cc18febebe97abcf38a13a05e0405164c2844484b5be6359339ab18212b
+      expected_sha256: sha256:65eae4bafb84cdfa18b7950c8f9ea970d4531164f60443cd89e93c7a15a33751
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/toyota-yaris-check-engine-light-camshaft-timer/), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : Toyota Yaris 1.0 (1KR-FE), jusqu’à 2015.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_electrovanne_calage_20261223
+    title: "Électrovanne de calage d’arbre à cames"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-electrovanne-20261223-6039464c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6039464cea0554805b75a19e76c0ae3ba63c20bc314821ce2c15dea3e50ef363
+      expected_sha256: sha256:39d4ba32c0c34d8ea94bd254dc5eae1f39f2753f0f3795743ed408badfd0b84f
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/partnerworld/ex/Support-materials/Brief-Product-Information/SHORT-INFO-Control-valve-camshaft-adjustment-48852/), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : électrovanne de calage ; valeurs : réf. 6NW 358 188-081.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_seicento_sifflement_tendeur_20261223
+    title: "Fiat Seicento : sifflement et roulement de tendeur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-sifflement-20261223-3cce1cdf.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3cce1cdf8951ba3ab799fe1de48651dbf8686cffc107cb4ba7f252c94ad78702
+      expected_sha256: sha256:06e7e2217f11451c549d3bcde6443b7bce916e587b0bff5e2ba1038dc44f9817
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/fiat-seicento-loud-whistling-noises-in-the-engine-compartment-when-the-air-conditioning-system-is-turned-on/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Fiat Seicento, moteur 1108 cm³ avec climatisation.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_clk_bruit_poulie_compresseur_20261223
+    title: "Mercedes CLK : bruit de poulie de compresseur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-compresseur-20261223-f82b2c1d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f82b2c1de5806149049e8fb5501196fedd401b54201a010fc870872a61b329d5
+      expected_sha256: sha256:b78f28da9b52476dff249f94e6b10d1f9d73a041bac6c074592b3400d2445135
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/bi/Mercedes-Benz-CLK-Faulty-air-conditioning-compressor-41178/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire.
+      Portée : Mercedes CLK W209, 2002 à 2006.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_gamme_courroies_accessoires_20261223
+    title: "Gamme d’entraînement par courroie d’accessoire"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/febi-com-wl-li-accessoire-febi-gamme-20261223-871b61cd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-871b61cd248487bc1ed50d244d46922ad3a022afa67b50b6e6062cc79d6b0019
+      expected_sha256: sha256:a1a95a89a4bd5ece6597ecd4cf46525dd16e14abf746f7c570a79325d4391f50
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/info/news/febi-auxiliary-belt-drives-powering-your-systems), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_distribution_courroies_chaines_20261223
+    title: "Courroies, chaînes et kits de distribution"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/febi-com-wl-li-distri-febi-gamme-20261223-12323d90.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12323d907e6ab7108f5d449c9f53370ab94b10a4d7e9407d7ae4dcc7b82c6096
+      expected_sha256: sha256:9abff0d0a75dcf9d8d670590a2320877fca75dcb3de209ac2d75db926f05e790
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/car/engine-timing), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : générique, voitures européennes.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_composants_moteur_20261223
+    title: "Composants moteur"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/chaine-de-distribution/febi-com-wl-li-chaine-febi-moteur-20261223-47079853.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47079853af31f4b32c0ce9cd41431427010c23d6b88623722817503c960c91d0
+      expected_sha256: sha256:2ddc735f595a2d7b5865f785e20d49c5055e371bf13b96e6659c927d6d9d6bb0
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/car/engine-components), droits unknown, texte seul.
+      Gammes servies : chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_prokit_20261223
+    title: "ProKit : composition des kits"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-li-kit-distri-febi-prokit-20261223-4ea173e2.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4ea173e2da5aeaf701ec4740b81a20735601b3d81d509e437cd0ad54a6a48409
+      expected_sha256: sha256:30007414a979feb239391e7c387f5a6c5a308c11947a04904035d9f85ead3eba
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/info/febi-prokit), droits unknown, texte seul.
+      Gammes servies : kit-de-distribution.
+      Portée : kits ProKit, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_entrainement_auxiliaire_20261223
+    title: "Entraînement auxiliaire par courroie"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/febi-com-wl-li-accessoire-febi-truck-20261223-d301ca4a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d301ca4ad0e61584ec6b1711103edba31cfca8475752be96b630fb0e792e6f8c
+      expected_sha256: sha256:e6a0b377b196af8a8de0dbd3fb4463c8706030fd4561ea53256d55a78cce5cd5
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/truck/auxiliary-belt-drive), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : page poids lourds ; phrase générale.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: renault_entretien_distribution_20261223
+    title: "Renault : quand et pourquoi remplacer la distribution"
+    publisher: Renault
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/renault-fr-wl-li-distri-renault-forfait-20261223-c294b94d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c294b94dc0e6fa114a57908c60047501f2354f2ef0dbfad3942a07468cefb4bf
+      expected_sha256: sha256:a1ae3827288117e1c515a7eab8aea75a260e27894eaceec8d3541387e798a65e
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.renault.fr/entretien/distribution.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution.
+      Portée : véhicules Renault, selon modèle et programme d’entretien.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: dacia_entretien_distribution_20261223
+    title: "Dacia : la distribution"
+    publisher: Dacia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/dacia-fr-wl-li-distri-dacia-20261223-7b3f3a30.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7b3f3a300d617dced476ee4a01afcda33857353ef8bb58e913ee2cdcc9662162
+      expected_sha256: sha256:c773e29eb6f7bc19065c53efeaf3ad4fb3c9040ea74aac564df4b22338af5e61
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.dacia.fr/entretien/distribution.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : véhicules Dacia, selon programme d’entretien.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_qashqai2024_courroie_20261223
+    title: "Nissan Qashqai 2024, notice : courroie d’entraînement"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-qashqai-20261223-35c08eb5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-35c08eb5d4afdcbc93bc40d9e6d300ef95e361ee3cbe27418464c5d95fa2ea7b
+      expected_sha256: sha256:164f58728a7b68d37a326888b05056d9493c02d7e4a04c6c9ac7280749fca12d
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqai/0j12/e0/2024/courroie-dentranement-1.shtml), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Nissan Qashqai 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_xtrail2024_courroie_20261223
+    title: "Nissan X-Trail 2024, notice : courroie d’entraînement"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-xtrail-20261223-4170b5a3.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4170b5a3baa204187d1bbf77a84b16455c353599d90d9c56c61eca1c04e38aeb
+      expected_sha256: sha256:64ca3d4416cabbe8a66b60d8fe8737e673c5f9f979b86ce5dc2089059029a1b3
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/courroie-dentranement-1.shtml), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Nissan X-Trail 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_dl3_2022_programme_entretien_20261223
+    title: "Kia, notice DL3 2022 : maintenance programmée"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-courroies-20261223-6012d8d6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6012d8d67f0fb4a9ade2906d70da5025c296a4ed7fa1d17e79e1148ab1272d8c
+      expected_sha256: sha256:688add7fbc26e8ddbde6004d3bfc2cac6a2d34196d6e6abe024edbf79cf86266
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/DL3/2022/fr_FR/topics/chapter8_4.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : Kia, notice DL3 2022 (nom commercial non lu dans la page), calendrier normal.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_ceed2022_programme_entretien_20261223
+    title: "Kia Ceed 2022, notice : maintenance programmée"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-ceed-20261223-47902b5a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47902b5a267212d98edb6afaffc7fe30cd0aae5f110f50354d98beaaacda8487
+      expected_sha256: sha256:c4cd390ae0e85eaefafda699ff3d8ca64a928fe3dfbe6389666dbc29021b3b61
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/BD/2022/fr_FR/topics/chapter8_4_1.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Kia Ceed 2022, Europe sauf Russie, calendrier normal.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+    title: "Kia, notice DL3KH 2024 : moteur en surchauffe, courroie de pompe à eau"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-elements-20261223-ee2d6b3d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ee2d6b3da12480e5226252474ac4422eb803b9565c1b5d975cf557f82f7f4347
+      expected_sha256: sha256:dd82d13bad424f7fc58e6595e7f52ed6d8f1325b9dce91695f89c60aa301df81
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/DL3KH/2024/fr_FR/topics/chapter8_5.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : Kia hybride (notice DL3KH 2024), moteur en surchauffe.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_xceed2022_courroie_alternodemarreur_20261223
+    title: "Kia XCeed 2022, notice : courroie d’alterno-démarreur"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/ownersmanual-kia-com-wl-li-galet-kia-xceed-20261223-aa4695bd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-aa4695bd8c33f86fae502f4b7336c38e993554209a5ceac03bec261f50a9d798
+      expected_sha256: sha256:3034f5cdfff72c5a86e9e0f652e359706ed8cea0b1b458a47590b940688b5299
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/CD_XCEED/2022/en_RG/topics/chapter8_5_3.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire.
+      Portée : Kia XCeed 2022, courroie d’alterno-démarreur (MHSG).
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_dephaseurs_arbre_a_cames_20261223
+    title: "Déphaseurs d’arbre à cames"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-li-poulie-aac-delphi-dephaseurs-20261-c3a48500.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c3a48500c41157bd208dd99d4b087d0055e1c432ce34372f1b84be10215f6f24
+      expected_sha256: sha256:970d997510e3415d64ff951e6bb820656faf3d9a748e32f1a9cae9c8c84c02b9
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/en-gb/products-and-technologies/vehicle-electronics-engine-management/delphi-cam-phasers), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : déphaseurs Delphi, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
   - slug: hella_disques_frein_20261021
     title: Remplacer les disques, plaquettes et étriers de frein
     publisher: HELLA TECH WORLD

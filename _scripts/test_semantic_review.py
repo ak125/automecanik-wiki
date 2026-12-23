@@ -737,6 +737,60 @@ def test_running_the_base_again_never_hides_a_side_review(f):
         sr.follow_up_context(f.root, f.fm["slug"], _key(f), _second_fix(f), f.body, f.raw)
 
 
+def test_base_removed_then_restored_never_hides_a_side_review(f):
+    path = _base(f)
+    _follow(f, f.fixed, f.body, _key(f), verdicts=("upheld",) * 3)
+    content = path.read_bytes()
+    path.unlink()
+    _commit(f.root, "retrait")
+    path.parent.mkdir(exist_ok=True)
+    path.write_bytes(content)
+    _commit(f.root, "retour")
+    with pytest.raises(sr.BaseRejected, match="hors de la chaîne"):
+        sr.follow_up_context(f.root, f.fm["slug"], _key(f), _second_fix(f), f.body, f.raw)
+
+
+def _requoted(f):
+    """Même phrase, mais le deux-points ajouté oblige YAML à la mettre entre guillemets et à doubler ses
+    apostrophes."""
+    fm = json.loads(json.dumps(f.fm))
+    fm["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur. À noter : voir la notice."
+    assert "l''épaisseur" in sr.published_text(fm, f.body)
+    return fm
+
+
+def test_yaml_quoting_never_makes_a_passage_new_or_gone(f):
+    _base(f)
+    fm = _requoted(f)
+    _follow(f, fm, f.body, _key(f), passage={"segment_id": "fm:entity_data", "quote": "Contrôler l''épaisseur."})
+    assert _status(f, fm=fm)["status"] == "FAIL"
+
+
+def test_yaml_quoting_never_lifts_a_wrong_statement(f):
+    _base(f, klass="valeur", kind="affirmation")
+    fm = _requoted(f)
+    _follow(f, fm, f.body, _key(f), passage=_capture_passage(f), replaced="Contrôler l'épaisseur.")
+    assert _status(f, fm=fm)["status"] == "FAIL"
+
+
+def test_wrong_statement_on_a_removed_passage_needs_a_complete_review(f):
+    _base(f)
+
+    def add(run):
+        unit = next(s for s in run["segments"] if s["id"] == "base:body:2")
+        del unit["no_claims"]
+        unit["claims"] = [{"id": "n1", "text": "x", "kind": "affirmation"}]
+        run["candidates"].append({**_candidate(f, "sens", ["upheld"] * 3), "segment_id": unit["id"],
+                                  "claim_ids": ["n1"]})
+
+    shorter = f.body.replace("La plaquette frotte sur le disque.\n\n", "")
+    _follow(f, f.fixed, shorter, _key(f), mutate=add)
+    # body:2 est désormais un autre bloc : le retirer ne lève pas la remarque.
+    again = shorter.replace("- Remplacer par essieu.\n", "")
+    _follow(f, f.fixed, again, _key(f, f.fixed, shorter), passage=_capture_passage(f), replaced="Remplacer par essieu.")
+    assert _status(f, fm=f.fixed, body=again)["status"] == "FAIL"
+
+
 def test_every_run_of_the_base_key_counts(f):
     _base(f)
     clean = _run(f)

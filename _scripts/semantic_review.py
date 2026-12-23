@@ -481,6 +481,15 @@ def _in_scope(segment_id: str, scope: list[str]) -> bool:
     return any(segment_id == s or (s.endswith(":") and segment_id.startswith(s)) for s in scope)
 
 
+_QUOTING = re.compile(r"\\[nrt]|[\"'\\\s]+")
+
+
+def _comparable(text: str) -> str:
+    """Texte sans blancs, guillemets, apostrophes ni échappements : la mise en forme YAML d'une valeur
+    dépend de tout son contenu et ferait passer un passage inchangé pour nouveau ou disparu."""
+    return _QUOTING.sub("", unicodedata.normalize("NFC", text))
+
+
 def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
              follow_up: dict | None) -> tuple[dict, dict, dict]:
     """Évaluation d'une exécution (voir `evaluate_run`), ses remarques bloquantes par id, et les
@@ -488,6 +497,7 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
     allowed = {(c["path"], c["cid"]) for c in run["key_inputs"]["captures"]}
     sources = {ref: _normalize(text) for ref, text in capture_texts.items() if ref in allowed}
     fiche = {s["id"]: _normalize(s["text"]) for s in fiche_segments}
+    written = [_comparable(s["text"]) for s in fiche_segments]
     kinds = {s["id"]: {c["id"]: c["kind"] for c in s.get("claims", [])} for s in run["segments"]}
     is_follow_up = "follow_up" in run
     context = follow_up if is_follow_up and follow_up and "rejected" not in follow_up else None
@@ -514,13 +524,13 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
         if refutation["verdict"] != "refuted" or not isinstance(passage, dict):
             return False
         if not remark["omission"]:
-            faulty = _normalize(refutation.get("replaced") or "")
-            gone = (bool(faulty) and not any(faulty in text for text in fiche.values())
+            faulty = _comparable(refutation.get("replaced") or "")
+            gone = (bool(faulty) and not any(faulty in text for text in written)
                     and any(faulty in context["base_fiche"].get(_segment_of(target), "")
                             for target in remark["targets"]))
             return gone and "segment_id" not in passage and anchored(refutation, [])
         return ("segment_id" in passage and anchored(refutation, remark["scope"])
-                and not any(quoted(passage, text) for sid, text in context["base_fiche"].items()
+                and not any(_comparable(passage["quote"]) in text for sid, text in context["base_fiche"].items()
                             if _in_scope(sid, remark["scope"])))
 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
@@ -536,7 +546,10 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
         scope = fiche_passage_scope(candidate, own_kinds)
         remark = {"class": candidate["class"], "statement": candidate["statement"],
                   "segment_id": candidate["segment_id"], "omission": targets_only_omissions(candidate, own_kinds),
-                  "scope": scope, "targets": [candidate["segment_id"]]}
+                  "scope": scope,
+                  # L'ancien texte d'un passage retiré n'a pas de place dans la fiche relue : aucun texte
+                  # fautif ne peut y être retrouvé, la remarque ne se lève que par une relecture complète.
+                  "targets": [s for s in [candidate["segment_id"]] if not s.startswith("base:")]}
         votes = [(r["verdict"], anchored(r, scope)) for r in candidate["refutations"]]
         if any(verdict != "refuted" or not ok for verdict, ok in votes):
             klass = candidate["class"]
@@ -689,19 +702,22 @@ def _history_gaps(wiki_root: Path, key_dir: Path) -> list[str]:
     return gaps
 
 
-def _version_ranks(wiki_root: Path, slug_dir: Path) -> dict:
-    """Rang du commit qui a ajouté chaque exécution de la fiche, 0 pour le plus récent."""
+def _version_ranks(wiki_root: Path, slug_dir: Path) -> tuple[dict, dict]:
+    """Rangs du dernier et du premier commit qui ont ajouté chaque exécution de la fiche, 0 pour le plus
+    récent : une exécution retirée puis remise en a deux."""
     top = Path(_git(wiki_root, "rev-parse", "--show-toplevel").strip()).resolve()
     rel = slug_dir.resolve().relative_to(top).as_posix()
-    ranks: dict[Path, int] = {}
+    latest: dict[Path, int] = {}
+    first: dict[Path, int] = {}
     rank = -1
     for line in _git(wiki_root, "log", "--topo-order", "--format=commit:%H", "--name-only", "--no-renames",
                      "--diff-filter=A", "HEAD", "--", rel).splitlines():
         if line.startswith("commit:"):
             rank += 1
         elif line:
-            ranks.setdefault(top / line, rank)
-    return ranks
+            latest.setdefault(top / line, rank)
+            first[top / line] = rank
+    return latest, first
 
 
 def _model_of(fm: dict) -> tuple:
@@ -771,11 +787,11 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
     # Une exécution hors de la chaîne, aussi récente que la base ou plus, peut porter une remarque que
     # la base ignore : partir d'une base plus ancienne ne l'efface pas, la relancer non plus. La base
     # date donc de sa première exécution complète.
-    ranks = _version_ranks(wiki_root, slug_dir)
-    limit = max(ranks[path.resolve()] for path in complete)
+    latest, first = _version_ranks(wiki_root, slug_dir)
+    limit = max(first[path.resolve()] for path in complete)
     ancestors = _ancestor_keys(slug_dir, base_key)
     for path in sorted(p for p in slug_dir.glob("*/*") if p.is_file()):
-        if path.parent.name in ancestors or path.parent.name in chain or ranks.get(path.resolve(), 0) > limit:
+        if path.parent.name in ancestors or path.parent.name in chain or latest.get(path.resolve(), 0) > limit:
             continue
         try:
             other = json.loads(path.read_text(encoding="utf-8"))["key_inputs"]["protocol_revision"]
@@ -797,7 +813,7 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
     return {"base_key": base_key, "changed": changes["changed"], "removed_units": changes["removed"],
             "remarks": remarks, "relied": kept, "follow": follow,
             "models": models,
-            "base_fiche": {s["id"]: _normalize(s["text"]) for s in segments(base_fm, base_body)}}
+            "base_fiche": {s["id"]: _comparable(s["text"]) for s in segments(base_fm, base_body)}}
 
 
 def _ancestor_keys(slug_dir: Path, base_key: str) -> set[str]:

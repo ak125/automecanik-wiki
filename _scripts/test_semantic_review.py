@@ -537,7 +537,8 @@ def _base(w, *, klass="securite", kind="omission", segment_id="fm:entity_data", 
     return _record(w, run, commit=commit)
 
 
-def _follow(w, fm, body, base_key, *, passage=None, verdicts=("refuted",) * 3, mutate=None, commit=True):
+def _follow(w, fm, body, base_key, *, passage=None, replaced=None, verdicts=("refuted",) * 3, mutate=None,
+            commit=True):
     """Dépose une relecture de suite conforme de `fm` + `body`, puis altérée par `mutate`."""
     context = sr.follow_up_context(w.root, w.fm["slug"], base_key, fm, body, w.raw)
     key, key_inputs = sr.review_key(fm, body)
@@ -550,7 +551,8 @@ def _follow(w, fm, body, base_key, *, passage=None, verdicts=("refuted",) * 3, m
            "follow_up": {"base_key": base_key},
            "rechecks": [{"run": ref[0], "candidate": ref[1], "refutations": [
                {"refuter_id": f"r{i}", "model": "model-a", "verdict": v,
-                "passage": passage or {"segment_id": "fm:entity_data", "quote": FIXED}}
+                "passage": passage or {"segment_id": "fm:entity_data", "quote": FIXED},
+                **({"replaced": replaced} if replaced else {})}
                for i, v in enumerate(verdicts)]} for ref in context["remarks"]]}
     if mutate:
         mutate(run)
@@ -623,24 +625,40 @@ def test_remark_is_lifted_only_unanimously_with_a_new_passage(f, verdicts, passa
     assert status["status"] == "FAIL" and status["runs"][0]["confirmed_by_class"]["securite"] == 1
 
 
-def test_wrong_statement_is_lifted_by_a_capture_once_its_passage_changed(f):
+@pytest.mark.parametrize("replaced, status", [
+    ("frotte sur le disque.", "PASS"),
+    (None, "FAIL"),  # texte fautif non cité
+    ("La plaquette frotte", "FAIL"),  # encore écrit
+    ("frotte sur le tambour", "FAIL"),  # jamais écrit
+    ("Attention au rodage.", "FAIL"),  # disparu aussi, mais d'un autre passage que celui de la remarque
+])
+def test_wrong_statement_is_lifted_only_when_its_faulty_text_is_gone(f, replaced, status):
     _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
-    fixed = f.body.replace("frotte sur le disque", "frotte sur le disque de frein")
-    _follow(f, f.fm, fixed, _key(f), passage=_capture_passage(f))
-    assert _status(f, body=fixed)["pass"] is True
+    fixed = f.body.replace("sur le disque.", "sur le disque de frein.").replace("au rodage.", "aux disques.")
+    _follow(f, f.fm, fixed, _key(f), passage=_capture_passage(f), replaced=replaced)
+    assert _status(f, body=fixed)["status"] == status
 
 
-def test_wrong_statement_stays_when_the_correction_is_elsewhere(f):
+def test_wrong_statement_of_entity_data_stays_when_another_key_changes(f):
+    _base(f, klass="valeur", kind="affirmation")
+    other = json.loads(json.dumps(f.fm))
+    other["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur minimale."
+    _follow(f, other, f.body, _key(f), passage=_capture_passage(f), replaced="Remplacer par essieu.")
+    assert _status(f, fm=other)["status"] == "FAIL"
+
+
+def test_heading_or_position_change_never_lifts_a_wrong_statement(f):
     _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
-    other = f.body.replace("rodage", "rodage des disques")
-    _follow(f, f.fm, other, _key(f), passage=_capture_passage(f))
-    assert _status(f, body=other)["status"] == "FAIL"
+    moved = f.body.replace("## Rôle technique", "## Rôle")
+    _follow(f, f.fm, moved, _key(f), passage=_capture_passage(f), replaced="La plaquette frotte sur le disque.")
+    assert _status(f, body=moved)["status"] == "FAIL"
 
 
 def test_fiche_never_lifts_a_wrong_statement(f):
     _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
     fixed = f.body.replace("frotte sur le disque", "frotte sur le disque de frein")
-    _follow(f, f.fm, fixed, _key(f), passage={"segment_id": "body:2", "quote": "le disque de frein"})
+    _follow(f, f.fm, fixed, _key(f), passage={"segment_id": "body:2", "quote": "le disque de frein"},
+            replaced="sur le disque.")
     assert _status(f, body=fixed)["status"] == "FAIL"
 
 
@@ -707,6 +725,14 @@ def test_unlifted_remark_follows_the_chain(f):
 def test_side_review_cannot_be_left_behind_by_restarting_from_an_older_base(f):
     _base(f)
     _follow(f, f.fixed, f.body, _key(f), verdicts=("upheld",) * 3)
+    with pytest.raises(sr.BaseRejected, match="hors de la chaîne"):
+        sr.follow_up_context(f.root, f.fm["slug"], _key(f), _second_fix(f), f.body, f.raw)
+
+
+def test_running_the_base_again_never_hides_a_side_review(f):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f), verdicts=("upheld",) * 3)
+    _base(f, verdicts=("upheld", "upheld", "refuted"))  # seconde exécution complète de la même clé
     with pytest.raises(sr.BaseRejected, match="hors de la chaîne"):
         sr.follow_up_context(f.root, f.fm["slug"], _key(f), _second_fix(f), f.body, f.raw)
 

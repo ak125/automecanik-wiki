@@ -207,13 +207,15 @@ tu ne rejuges pas l'ancien texte. Le passage à citer dépend de "omission" :
   non plus. Si "fiche_passage_segments" ne désigne que "fm:entity_data", un passage du corps ne lève rien ;
 - false : la remarque reproche au texte une affirmation. Cite le passage de capture qui porte ce que le
   texte actuel dit désormais ou, si l'affirmation a disparu, celui qui la contredisait. La fiche ne se
-  prouve jamais elle-même.
+  prouve jamais elle-même. Recopie en plus dans "replaced", à l'identique et d'un seul tenant, le texte
+  fautif de l'ancien passage ("removed"), assez long pour que la fiche actuelle ne l'écrive plus nulle
+  part. S'il y figure encore, la remarque demeure.
 
 Le passage est recopié à l'identique, d'un seul tenant : depuis une capture, avec son "path" et son
 "cid" ; depuis la fiche, avec le "segment_id" de son segment dans "fiche".
 
 Réponds uniquement par un objet JSON, sans autre texte :
-{"verdict": "refuted", "passage": {"path": "...", "cid": "sha256:...", "quote": "..."}}
+{"verdict": "refuted", "passage": {"path": "...", "cid": "sha256:...", "quote": "..."}, "replaced": "..."}
 ou, pour une omission levée :
 {"verdict": "refuted", "passage": {"segment_id": "...", "quote": "..."}}
 
@@ -384,6 +386,12 @@ def parse_stake(answer: dict) -> dict:
     return dict(stake)
 
 
+def parse_replaced(answer: dict) -> dict:
+    """Texte fautif cité par une vérification, s'il y en a un : son absence ne lève rien."""
+    replaced = answer.get("replaced")
+    return {"replaced": replaced} if isinstance(replaced, str) and replaced else {}
+
+
 def parse_refutation(answer: dict) -> tuple[str, dict | None]:
     """Verdict et passage d'un réfutateur. Un passage bien formé est consigné tel quel : le
     décideur le cherche dans les captures de la clé ou, pour une omission, dans la fiche."""
@@ -504,10 +512,14 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
 
             def recheck(job):
                 item, refuter_id, model = job
-                return _attempt(lambda: parse_refutation(
-                    ask(command, model, recheck_own(follow_up["remarks"][(item["run"], item["candidate"])]),
-                        timeout, context_file=recheck_context,
-                        on_usage=note(f"{item['candidate']}-{refuter_id}-recheck", model))))
+
+                def vote():
+                    answer = ask(command, model, recheck_own(follow_up["remarks"][(item["run"], item["candidate"])]),
+                                 timeout, context_file=recheck_context,
+                                 on_usage=note(f"{item['candidate']}-{refuter_id}-recheck", model))
+                    return (*parse_refutation(answer), parse_replaced(answer))
+
+                return _attempt(vote)
 
             jobs_list = [(item, f"r{j}", models[j % len(models)]) for item in rechecks for j in range(refuters)]
             votes = _first_per_model(pool, recheck, jobs_list, [job[2] for job in jobs_list])
@@ -515,9 +527,9 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
                 if error:
                     errors.append(f"remarque {item['candidate']} {refuter_id}: {error}")
                     continue
-                verdict, passage = result
-                item["refutations"].append(
-                    {"refuter_id": refuter_id, "model": model, "verdict": verdict, "passage": passage})
+                verdict, passage, replaced = result
+                item["refutations"].append({"refuter_id": refuter_id, "model": model, "verdict": verdict,
+                                            "passage": passage, **replaced})
 
     # Un segment qu'aucune passe n'a couvert reste absent : la relecture est incomplète.
     segments = [{"id": sid, "sha256": hashes[sid],

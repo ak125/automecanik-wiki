@@ -180,6 +180,10 @@
         "refuter_id": {"$ref": "#/$defs/text"},
         "model": {"$ref": "#/$defs/text"},
         "stake": {"$ref": "#/$defs/stake"},
+        "replaced": {
+          "description": "Vérification d'une remarque qui n'est pas une omission : texte fautif, recopié de la base, que la correction a fait disparaître.",
+          "$ref": "#/$defs/text"
+        },
         "verdict": {
           "description": "refuted : le candidat n'est pas un écart ; upheld : la capture confirme l'écart ; undecidable : aucune capture ne tranche.",
           "enum": ["refuted", "upheld", "undecidable"]

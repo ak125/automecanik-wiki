@@ -508,14 +508,17 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
 
     def lifted(refutation, remark: dict) -> bool:
         """Vote qui lève une remarque de la base, avec une preuve que la base n'avait pas : pour une
-        omission, un passage nouveau de la fiche ; sinon une capture, et le passage visé a changé."""
+        omission, un passage nouveau de la fiche ; sinon une capture et le texte fautif (`replaced`),
+        recopié du passage visé de la base et que la fiche n'écrit plus nulle part."""
         passage = refutation["passage"]
         if refutation["verdict"] != "refuted" or not isinstance(passage, dict):
             return False
         if not remark["omission"]:
-            touched = any(uid == f"base:{target}" or uid.startswith(f"base:{target}/")
-                          for target in remark["targets"] for uid in context["removed"])
-            return touched and "segment_id" not in passage and anchored(refutation, [])
+            faulty = _normalize(refutation.get("replaced") or "")
+            gone = (bool(faulty) and not any(faulty in text for text in fiche.values())
+                    and any(faulty in context["base_fiche"].get(_segment_of(target), "")
+                            for target in remark["targets"]))
+            return gone and "segment_id" not in passage and anchored(refutation, [])
         return ("segment_id" in passage and anchored(refutation, remark["scope"])
                 and not any(quoted(passage, text) for sid, text in context["base_fiche"].items()
                             if _in_scope(sid, remark["scope"])))
@@ -766,9 +769,10 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
         raise BaseRejected("aucune exécution complète de la base")
 
     # Une exécution hors de la chaîne, aussi récente que la base ou plus, peut porter une remarque que
-    # la base ignore : partir d'une base plus ancienne ne l'efface pas.
+    # la base ignore : partir d'une base plus ancienne ne l'efface pas, la relancer non plus. La base
+    # date donc de sa première exécution complète.
     ranks = _version_ranks(wiki_root, slug_dir)
-    limit = min(ranks[path.resolve()] for path in complete)
+    limit = max(ranks[path.resolve()] for path in complete)
     ancestors = _ancestor_keys(slug_dir, base_key)
     for path in sorted(p for p in slug_dir.glob("*/*") if p.is_file()):
         if path.parent.name in ancestors or path.parent.name in chain or ranks.get(path.resolve(), 0) > limit:
@@ -791,7 +795,7 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
         return [target] if any(uid.startswith(f"{target}/") for uid in successors) else []
 
     return {"base_key": base_key, "changed": changes["changed"], "removed_units": changes["removed"],
-            "removed": [u["id"] for u in changes["removed"]], "remarks": remarks, "relied": kept, "follow": follow,
+            "remarks": remarks, "relied": kept, "follow": follow,
             "models": models,
             "base_fiche": {s["id"]: _normalize(s["text"]) for s in segments(base_fm, base_body)}}
 

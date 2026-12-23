@@ -76,7 +76,7 @@ provenance:
   promoted_from: proposals/filtre-a-huile.md
   promoted_at: '2026-09-30T22:42:35+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq (huit questions structurées). Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22.'
+review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq (dix questions structurées). Ajoutés ensuite le même jour (complément LP-3) : « Erreurs à éviter » dans replacement_guidance, deux questions de FAQ (vidange, joint). Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22.'
 no_disputed_claims: true
 confidence_score: 0.96
 exportable:
@@ -313,6 +313,26 @@ entity_data:
 
         Vérifier le niveau périodiquement et avant chaque grand voyage : un manque d'huile risque de détériorer le moteur (Talisman). En cas de baisse anormale ou répétée, consulter aussitôt un concessionnaire agréé (Captur 2).
 
+        ### Erreurs à éviter
+
+        Ces points concernent le remplacement d'un filtre vissé. Pour une cartouche ou un autre véhicule, suivre la notice du véhicule.
+
+        - **Choisir le filtre à son aspect** : beaucoup de filtres vissés se ressemblent, mais leur intérieur change selon le moteur : clapet anti-retour, filetage, by-pass, média (MAHLE).
+        - **Garder l'ancien filtre lors d'une vidange** : un filtre vissé se remplace toujours en même temps que l'huile moteur (Filtron).
+        - **Intervenir sans couper le contact** : le couper impérativement avant toute intervention dans le compartiment moteur (notices Renault Captur 2 et Talisman).
+        - **Déposer le filtre trop vite** : l'huile restée dans le filtre doit avoir le temps de retourner au carter, sinon elle peut déborder (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI).
+        - **Laisser l'ancien joint en place** : vérifier la surface d'appui et retirer toute trace de l'ancien joint avant de visser le filtre neuf (Filtron, notice Nissan Juke 2024).
+        - **Oublier d'huiler le joint neuf, ou employer un lubrifiant solide** : l'enduire d'une fine couche d'huile moteur propre. Ne jamais utiliser de lubrifiant solide (Filtron).
+        - **Visser de travers ou en force** : bien engager le filetage et ne pas forcer (Filtron).
+        - **Trop serrer le filtre vissé** : suivre les indications portées sur le filtre ou son emballage, sans dépasser le nombre de tours recommandé (Filtron).
+        - **Serrer avec l'outil de dépose** : cet outil sert seulement à déposer le filtre. Un serrage excessif peut endommager la surface et faire fuir le filtre (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI).
+        - **Laisser tourner le moteur si le témoin de pression d'huile ne s'éteint pas** : s'il reste allumé au bout d'un moment après le démarrage, couper le moteur immédiatement et contrôler le niveau d'huile (Filtron).
+        - **Faire tourner le moteur dans un local fermé** : les gaz d'échappement sont toxiques, ne jamais le faire (notice Renault Captur 2).
+        - **Renverser de l'huile en remplissant** : utiliser un entonnoir ou protéger la zone de l'orifice. De l'huile sur une pièce chaude ou sensible, comme un composant électrique, crée un risque d'incendie (notices Renault Captur 2 et Talisman).
+        - **Dépasser le niveau maximum d'huile** : le moteur peut être endommagé, comme le système antipollution ou le catalyseur. Si le maximum est dépassé, ne pas démarrer et faire appel à un représentant de la marque (notices Renault Captur 2 et Talisman).
+        - **Refermer le capot sans chercher de fuite** : moteur redémarré, contrôler autour du joint du filtre et des bouchons de vidange (Filtron).
+        - **Jeter le filtre ou l'huile à la poubelle** : les deux vont dans des conteneurs spéciaux pour déchets dangereux, ni aux ordures ménagères ni en décharge (Filtron).
+
         ### Huile et filtre usagés
 
         Selon Filtron, le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont ni dans les ordures ménagères ni en décharge.
@@ -376,6 +396,26 @@ entity_data:
         - **MAHLE, pour ses filtres OC 593/3 et OC 593/4 (VW 1.2 et 1.4 TSI)** : laisser à l'huile restée dans le filtre le temps de retourner au carter, sinon elle peut déborder. Toujours retirer l'ancienne bague d'étanchéité : l'huile usagée est noire et la bague, collée, se voit mal. Enduire les bagues neuves d'huile moteur propre. Ne jamais serrer le filtre avec un outil de dépose : un serrage excessif peut endommager la surface et faire fuir le filtre.
 
         Filtron et la notice Nissan Juke donnent des valeurs de serrage différentes : suivre celle du constructeur du véhicule et du fabricant du filtre. Ces étapes valent pour un filtre vissé ; pour une cartouche, suivre la notice du véhicule.
+
+        ## Peut-on changer le filtre à huile sans faire la vidange ?
+
+        Pour un filtre vissé, aucune des sources de cette page ne décrit un changement de filtre seul.
+
+        - **Filtron** : le filtre se remplace toujours en même temps que l'huile moteur, et la vidange vient avant sa dépose.
+        - **Notice Nissan Juke 2024** : vidanger l'huile avant de desserrer le filtre.
+        - **Programme d'entretien du Kia ProCeed 2021** : l'huile et le filtre sont traités dans la même opération.
+
+        Pour un autre cas, demander la méthode à un atelier ou au représentant de la marque.
+
+        ## Faut-il changer le joint du filtre à huile ?
+
+        Oui, pour un filtre vissé : l'ancien joint se retire et le filtre neuf se monte avec un joint neuf.
+
+        - **Retirer l'ancien joint** : vérifier qu'il n'en reste aucune trace sur la surface d'appui (Filtron, notice Nissan Juke 2024). Une bague restée collée peut provoquer une fuite et allumer le témoin de pression d'huile moteur tournant (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI).
+        - **Préparer le joint neuf** : l'enduire d'une fine couche d'huile moteur propre, jamais de lubrifiant solide (Filtron).
+        - **Contrôler ensuite** : moteur redémarré, rechercher une fuite autour du joint (Filtron).
+
+        Pour une cartouche, suivre la notice du véhicule.
 
         ## Pourquoi le filtre à huile fuit-il après une vidange ?
 
@@ -496,6 +536,22 @@ Selon Filtron, on peut trouver trois types de clapets dans un filtre vissé ; le
   - Ne jamais dépasser le niveau maximum : risque d'endommagement du moteur et du système antipollution (Captur) ou du catalyseur (Talisman). Si le niveau dépasse le maximum, ne pas démarrer le véhicule et faire appel à un représentant de la marque ([notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0)).
   - Lors d'un appoint ou d'un contrôle, veiller à ce qu'aucune huile ne coule sur les organes du moteur. Ne pas oublier de bien refermer le bouchon et de remettre la jauge pour éviter les projections d'huile sur les pièces chaudes du moteur : risque d'incendie ([notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change)).
   - Consulter aussitôt un concessionnaire agréé en cas de baisse anormale ou répétée d'un niveau ; ne jamais faire tourner le moteur dans un local fermé : les gaz d'échappement sont toxiques ([notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change)).
+- **Erreurs à éviter** — *remplacement d'un filtre vissé ; chaque point est attribué à sa source ; ceux d'un seul éditeur ou d'un seul groupe sont à confirmer par le département 11* :
+  - Choisir le filtre à son aspect : beaucoup de filtres vissés se ressemblent, mais leur intérieur change selon le moteur : clapet anti-retour, filetage, by-pass, média (MAHLE : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)).
+  - Garder l'ancien filtre lors d'une vidange : un filtre vissé se remplace toujours en même temps que l'huile moteur (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
+  - Intervenir sans couper le contact : le couper impérativement avant toute intervention dans le compartiment moteur (notices Renault Captur 2 et Talisman : [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0)).
+  - Déposer le filtre trop vite : l'huile restée dans le filtre doit avoir le temps de retourner au carter, sinon elle peut déborder (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp)).
+  - Laisser l'ancien joint en place : vérifier la surface d'appui et retirer toute trace de l'ancien joint avant de visser le filtre neuf (Filtron, notice Nissan Juke 2024 : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml)).
+  - Oublier d'huiler le joint neuf, ou employer un lubrifiant solide : l'enduire d'une fine couche d'huile moteur propre. Ne jamais utiliser de lubrifiant solide (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
+  - Visser de travers ou en force : bien engager le filetage et ne pas forcer (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
+  - Trop serrer le filtre vissé : suivre les indications portées sur le filtre ou son emballage, sans dépasser le nombre de tours recommandé (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
+  - Serrer avec l'outil de dépose : cet outil sert seulement à déposer le filtre. Un serrage excessif peut endommager la surface et faire fuir le filtre (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp)).
+  - Laisser tourner le moteur si le témoin de pression d'huile ne s'éteint pas : s'il reste allumé au bout d'un moment après le démarrage, couper le moteur immédiatement et contrôler le niveau d'huile (Filtron : [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html)).
+  - Faire tourner le moteur dans un local fermé : les gaz d'échappement sont toxiques, ne jamais le faire (notice Renault Captur 2 : [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change)).
+  - Renverser de l'huile en remplissant : utiliser un entonnoir ou protéger la zone de l'orifice. De l'huile sur une pièce chaude ou sensible, comme un composant électrique, crée un risque d'incendie (notices Renault Captur 2 et Talisman : [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0)).
+  - Dépasser le niveau maximum d'huile : le moteur peut être endommagé, comme le système antipollution ou le catalyseur. Si le maximum est dépassé, ne pas démarrer et faire appel à un représentant de la marque (notices Renault Captur 2 et Talisman : [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0)).
+  - Refermer le capot sans chercher de fuite : moteur redémarré, contrôler autour du joint du filtre et des bouchons de vidange (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
+  - Jeter le filtre ou l'huile à la poubelle : les deux vont dans des conteneurs spéciaux pour déchets dangereux, ni aux ordures ménagères ni en décharge (Filtron : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)).
 - **Huile et filtre usagés** — selon Filtron, le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux et s'éliminent dans le respect de l'environnement ; ni le filtre ni l'huile usagés ne vont dans les conteneurs à ordures ménagères ni en décharge ([Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)). *À confirmer par le département 11 (une seule source).*
 - **Divergences déclarées** — les sources ne disent pas toutes la même chose ; la fiche les rapporte sans trancher. (1) Témoin de pression d'huile : la notice Renault Clio 5 traite un allumage en roulant, Filtron un témoin qui ne s'éteint pas après le remplacement du filtre ; ce sont deux situations et deux conduites distinctes (voir « Symptômes & diagnostic »). (2) Valeurs : Filtron (indications du filtre ou de l'emballage) et la notice Nissan Juke donnent des valeurs de serrage différentes ; les temps d'attente avant la lecture du niveau diffèrent aussi, mais pour deux situations distinctes : après un appoint (notice Renault Captur 2), après avoir fait tourner puis arrêté le moteur (notice Nissan Juke) ; aucune valeur n'est reprise ici, il faut suivre celles du constructeur du véhicule et du fabricant du filtre.
 
@@ -566,6 +622,30 @@ Filtron et la notice Nissan Juke donnent des valeurs de serrage différentes : s
 
 Sources : [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp). *Précautions à confirmer par le département 11.*
 
+### Peut-on changer le filtre à huile sans faire la vidange ?
+
+Pour un filtre vissé, aucune des sources de cette page ne décrit un changement de filtre seul.
+
+- **Filtron** : le filtre se remplace toujours en même temps que l'huile moteur, et la vidange vient avant sa dépose.
+- **Notice Nissan Juke 2024** : vidanger l'huile avant de desserrer le filtre.
+- **Programme d'entretien du Kia ProCeed 2021** : l'huile et le filtre sont traités dans la même opération.
+
+Pour un autre cas, demander la méthode à un atelier ou au représentant de la marque.
+
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html).
+
+### Faut-il changer le joint du filtre à huile ?
+
+Oui, pour un filtre vissé : l'ancien joint se retire et le filtre neuf se monte avec un joint neuf.
+
+- **Retirer l'ancien joint** : vérifier qu'il n'en reste aucune trace sur la surface d'appui (Filtron, notice Nissan Juke 2024). Une bague restée collée peut provoquer une fuite et allumer le témoin de pression d'huile moteur tournant (MAHLE, filtres OC 593/3 et OC 593/4 pour VW 1.2 et 1.4 TSI).
+- **Préparer le joint neuf** : l'enduire d'une fine couche d'huile moteur propre, jamais de lubrifiant solide (Filtron).
+- **Contrôler ensuite** : moteur redémarré, rechercher une fuite autour du joint (Filtron).
+
+Pour une cartouche, suivre la notice du véhicule.
+
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp). *Précautions à confirmer par le département 11.*
+
 ### Pourquoi le filtre à huile fuit-il après une vidange ?
 
 Selon MAHLE, une ancienne bague d'étanchéité peut rester collée sur la portée et provoquer une fuite, même si le filtre neuf est correctement vissé. Le fabricant décrit ce cas pour ses filtres OC 593/3 et OC 593/4 (VW 1.2 et 1.4 TSI). Un serrage excessif peut aussi endommager la surface et faire fuir le filtre. Filtron demande de rechercher les fuites autour du joint du filtre et des bouchons de vidange, moteur redémarré après le contrôle du niveau.
@@ -596,6 +676,8 @@ Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/ho
 ## Provenance & qualité
 
 Révision **proposée le 2026-12-23 (mandat LP)**, sans promotion, après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri de ses remarques (LF, essai B). Corrigés : les précautions propres à la notice Renault Captur 2, attribuées à tort aussi à la notice Talisman ; la consigne du témoin d'arrêt impératif, citée sans l'arrêt immédiat ni l'appel au représentant ; les précautions absentes de la partie affichée (entity_data) ; la portée des notices ; la garantie et l'incohérence de la notice Kia ; la fragilisation du média, que porte MAHLE et qui avait été retirée à tort. Le synonyme « cartouche de filtre à huile » est retiré : une cartouche est une des deux formes, pas un autre nom de la pièce. Les sections affichées par les pages sont complétées à partir des dix captures citées, et la FAQ est écrite en questions structurées.
+
+Ajouts du même jour (complément LP-3), à relire seuls : le bloc « Erreurs à éviter », rangé dans `replacement_guidance` faute de clé dédiée dans le modèle, et deux questions de FAQ, sur la vidange et sur le joint. « Pièce d'origine ou adaptable » n'est pas traité : aucune source active ne compare les deux.
 
 Restent retirés : les passages qui ne reposaient que sur l'index de sources (FRAM, ADEME, ministère de la Transition écologique, notice Kia sur la vidange), les forfaits Renault et Dacia, la règle de choix par le catalogue. Aucune valeur de pression, de couple, de rotation, de délai ni d'intervalle n'est donnée : chacune n'a qu'une source. Les précautions à une seule source ou à un seul groupe d'éditeurs restent dans la fiche, attribuées à leur source. Leur statut est « à confirmer par le département 11 », y compris dans entity_data, où la mention interne n'est pas répétée parce que ce texte est affiché aux clients.
 

@@ -104,11 +104,11 @@ ______________________________________________________________________
 
 ```bash
 # 1. Relire : chaque passe et chaque réfutateur tourne dans un processus neuf, dans un répertoire
-#    vide, avec pour seule entrée son invite et le paquet sur stdin. L'exécution est déposée,
-#    FAIL compris, et son évaluation affichée.
+#    vide, avec pour seule entrée son invite et le paquet. L'exécution est déposée, FAIL compris,
+#    et son évaluation affichée.
 python3 _scripts/semantic_review_executor.py wiki/gamme/<slug>.md \
-  --command "claude --bare -p --model {model} --tools '' --strict-mcp-config --no-session-persistence" \
-  --model <modèle> [--model <autre modèle>] [--jobs 4]
+  --command "claude --bare -p --model {model} --system-prompt-file {context_file} --output-format json --tools '' --strict-mcp-config --no-session-persistence" \
+  --model <modèle> [--model <autre modèle>] [--jobs 4] [--usage-file <hors du WIKI>.jsonl]
 
 # 2. Versionner l'exécution déposée par PR WIKI, quel que soit son verdict. Non versionnée, elle
 #    met la condition en HISTORY_GAP.
@@ -118,9 +118,12 @@ python3 _scripts/semantic_review.py verdict wiki/gamme/<slug>.md
 ```
 
 - `--command` est obligatoire et doit contenir `{model}` ; il n'existe ni commande ni modèle par défaut. Les modèles passés par `--model` sont répartis à tour de rôle entre les passes, puis entre les réfutateurs, et consignés dans l'exécution.
-- La commande doit donner au relecteur son entrée standard pour seule entrée : aucun outil, aucun serveur MCP, aucune instruction ni mémoire locale, aucune session conservée. Avec le CLI `claude`, `--bare` écarte les instructions et la mémoire locales mais exige une clé d'API. L'étalonnage (ADR-119 D4 e) vérifie la commande retenue et la consigne dans sa PR.
+- **Forme de l'invite** : une réfutation est faite d'une partie commune (consigne, puis captures), identique octet pour octet pour toutes les réfutations d'une exécution, suivie du candidat. Avec `{context_file}` dans `--command`, la partie commune passe par un fichier temporaire placé hors du répertoire du relecteur, et stdin ne porte que le candidat ; pour une passe de détection, le fichier porte la consigne et stdin le paquet. Sans ce marqueur, stdin porte tout, partie commune en premier : c'est la forme d'un fournisseur qui met en cache les débuts d'invite sans qu'on le lui demande, comme `codex exec`. Les deux formes remettent les mêmes octets, dans le même ordre.
+- **Cache** : le premier appel de chaque modèle se termine avant le lancement de ses autres appels de la même étape, puis `--jobs` s'applique. Si ce premier appel échoue, les suivants partent quand même : l'économie peut être perdue, le protocole ne change pas.
+- **Usage** : `--usage-file` écrit une ligne JSON par réponse (appel, modèle, tokens lus et écrits en cache, tokens d'entrée hors cache lu, tokens de sortie, coût si la commande le donne), hors du WIKI et hors de l'exécution. Il lit l'enveloppe de `claude --output-format json` et les événements de `codex exec --json` ; pour toute autre sortie, l'usage est `null`.
+- La commande doit donner au relecteur son invite pour seule entrée (stdin, et le fichier de `{context_file}` s'il est demandé) : aucun outil, aucun serveur MCP, aucune instruction ni mémoire locale, aucune session conservée. Avec le CLI `claude`, `--bare` écarte les instructions et la mémoire locales mais exige une clé d'API. L'étalonnage (ADR-119 D4 e) vérifie la commande retenue et la consigne dans sa PR.
 - `--passes` et `--refuters` valent par défaut le minimum du protocole ; une valeur plus basse est refusée. `--timeout` borne chaque appel ; `--jobs` règle le parallélisme.
-- Sorties de l'exécuteur : 0 si l'exécution est déposée (verdict affiché, FAIL compris) ; 2 si rien n'est déposé (commande sans `{model}`, protocole assoupli, fiche sans capture, entrée illisible).
+- Sorties de l'exécuteur : 0 si l'exécution est déposée (verdict affiché, FAIL compris) ; 2 si rien n'est déposé (commande sans `{model}`, protocole assoupli, `--usage-file` dans le WIKI, fiche sans capture, entrée illisible).
 - Sans exécuteur : `semantic_review.py packet FICHE` écrit le paquet remis aux relecteurs ; `semantic_review.py record FICHE RUN.json` dépose une exécution assemblée ailleurs, aux mêmes contrôles. Sorties de `semantic_review.py` : 0 succès, 1 état autre que PASS (`verdict`), 2 entrée invalide ou indisponible.
 
 ______________________________________________________________________

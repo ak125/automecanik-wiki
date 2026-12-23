@@ -16,6 +16,13 @@ confirme ni n'écarte jamais un candidat.
 
 La commande est une liste d'arguments où `{model}` est remplacé par l'identifiant du modèle ; elle
 lit l'invite sur stdin et écrit la réponse sur stdout. Aucune commande ni aucun modèle par défaut.
+
+L'invite d'une réfutation a deux parties : la partie commune (consigne, puis captures), identique
+octet pour octet pour toutes les réfutations d'une exécution, puis la partie propre au candidat. Si
+la commande contient `{context_file}`, il est remplacé par le chemin d'un fichier qui porte la partie
+commune et stdin ne reçoit que la suite ; sinon stdin reçoit tout, partie commune en premier. Le
+premier appel de chaque modèle se termine avant le lancement de ses autres appels : le fournisseur
+peut alors relire la partie commune en cache.
 Protocole et usage : `_meta/semantic-review.md`.
 """
 from __future__ import annotations
@@ -88,6 +95,7 @@ Réponds uniquement par un objet JSON, sans autre texte :
 Paquet :
 """
 
+CONTEXT_FILE = "{context_file}"
 VERDICTS = ("refuted", "upheld", "undecidable")
 _FENCE = re.compile(r"\A```(?:json)?\n(.*)\n```\Z", re.S)
 
@@ -102,10 +110,67 @@ def _require(condition, message: str) -> None:
         raise ReviewerFailed(f"réponse hors contrat: {message}")
 
 
-def ask(command: list[str], model: str, prompt: str, timeout) -> dict:
-    """Une invite dans un processus neuf, lancé dans un répertoire vide. Réponse : un objet JSON,
-    seul ou dans un unique bloc ```json."""
+def refutation_shared(captures: list) -> str:
+    """Partie commune des réfutations : la consigne et le début du paquet JSON, avec toutes les
+    captures. `refutation_own` ferme ce paquet."""
+    return REFUTATION_PROMPT + json.dumps({"captures": captures}, ensure_ascii=False,
+                                          indent=2).removesuffix("\n}") + ",\n"
+
+
+def refutation_own(candidate: dict, segment_text: str) -> str:
+    """Partie propre à un candidat : la fin du paquet JSON ouvert par `refutation_shared`."""
+    subject = {"class": candidate["class"], "statement": candidate["statement"],
+               "segment": {"id": candidate["segment_id"], "text": segment_text}}
+    return json.dumps({"candidate": subject}, ensure_ascii=False, indent=2).removeprefix("{\n")
+
+
+def _unwrap(stdout: str) -> tuple[str, dict | None]:
+    """Texte de la réponse et usage déclaré par la commande. Deux enveloppes sont lues : l'objet de
+    `claude --output-format json` et les événements de `codex exec --json`. Toute autre sortie est la
+    réponse elle-même, sans usage."""
+    try:
+        events = [json.loads(line) for line in stdout.splitlines() if line.strip()]
+    except json.JSONDecodeError:
+        return stdout, None
+    if not events or not all(isinstance(e, dict) and isinstance(e.get("type"), str) for e in events):
+        return stdout, None
+    last = events[-1]
+    if len(events) == 1 and last["type"] == "result":
+        if last.get("is_error") or not isinstance(last.get("result"), str):
+            raise ReviewerFailed(f"erreur du relecteur: {str(last.get('result') or last.get('subtype'))[-300:]}")
+        usage = last.get("usage") or {}
+        return last["result"], {
+            "input_tokens": usage.get("input_tokens"), "cache_read_tokens": usage.get("cache_read_input_tokens"),
+            "cache_write_tokens": usage.get("cache_creation_input_tokens"),
+            "output_tokens": usage.get("output_tokens"), "cost_usd": last.get("total_cost_usd")}
+    if last["type"] == "turn.completed":
+        items = [e.get("item") or {} for e in events if e["type"] == "item.completed"]
+        messages = [i.get("text") for i in items if i.get("type") == "agent_message"]
+        if not messages or not isinstance(messages[-1], str):
+            raise ReviewerFailed("aucun message final dans les événements du relecteur")
+        usage = last.get("usage") or {}
+        total, cached = usage.get("input_tokens"), usage.get("cached_input_tokens")
+        # Codex compte les tokens relus en cache dans `input_tokens` ; Claude les compte à part.
+        return messages[-1], {
+            "input_tokens": total - cached if None not in (total, cached) else total,
+            "cache_read_tokens": cached, "cache_write_tokens": usage.get("cache_write_input_tokens"),
+            "output_tokens": usage.get("output_tokens"), "cost_usd": None}
+    return stdout, None
+
+
+def ask(command: list[str], model: str, prompt: str, timeout, *, context_file: Path | None = None,
+        on_usage=None) -> dict:
+    """Une invite dans un processus neuf, lancé dans un répertoire vide. `context_file` porte la
+    partie commune, qui précède `prompt` : la commande la reçoit par ce fichier si elle contient
+    `{context_file}`, sinon en tête de stdin. Réponse : un objet JSON, seul ou dans un unique bloc
+    ```json, éventuellement dans l'enveloppe de la CLI (`_unwrap`). `on_usage` reçoit l'usage que la
+    commande déclare, ou None."""
     argv = [arg.replace("{model}", model) for arg in command]
+    if context_file is not None:
+        if any(CONTEXT_FILE in arg for arg in argv):
+            argv = [arg.replace(CONTEXT_FILE, str(context_file)) for arg in argv]
+        else:
+            prompt = context_file.read_bytes().decode("utf-8") + prompt
     with tempfile.TemporaryDirectory(prefix="semantic-review-") as cwd:
         try:
             done = subprocess.run(argv, input=prompt, capture_output=True, text=True, encoding="utf-8",
@@ -114,7 +179,10 @@ def ask(command: list[str], model: str, prompt: str, timeout) -> dict:
             raise ReviewerFailed(f"{type(exc).__name__}: {exc}") from exc
     if done.returncode != 0:
         raise ReviewerFailed(f"code {done.returncode}: {done.stderr.strip()[-300:]}")
-    text = done.stdout.strip()
+    text, usage = _unwrap(done.stdout.strip())
+    if on_usage:
+        on_usage(usage)
+    text = text.strip()
     fenced = _FENCE.match(text)
     try:
         answer = json.loads(fenced.group(1) if fenced else text)
@@ -177,23 +245,51 @@ def _attempt(call):
         return None, str(exc)
 
 
+def _first_per_model(pool, call, jobs: list, models: list[str]) -> list:
+    """Résultats de `call` dans l'ordre de `jobs`. Le premier appel de chaque modèle se termine avant
+    le lancement des autres : ceux-ci trouvent la partie commune déjà en cache."""
+    first = {models.index(model) for model in models}
+    results = {}
+    for batch in (sorted(first), [i for i in range(len(jobs)) if i not in first]):
+        results.update(zip(batch, pool.map(lambda i: call(jobs[i]), batch)))
+    return [results[i] for i in range(len(jobs))]
+
+
 def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str], *,
-            passes: int, refuters: int, timeout=None, jobs: int = 1) -> dict:
-    """Une exécution complète du protocole sur le texte publié `fm` + `body`, prête à déposer."""
+            passes: int, refuters: int, timeout=None, jobs: int = 1, usage_log: list | None = None) -> dict:
+    """Une exécution complète du protocole sur le texte publié `fm` + `body`, prête à déposer.
+    `usage_log` reçoit une entrée par réponse : appel, modèle et usage déclaré par la commande ou
+    None. L'usage n'entre jamais dans l'exécution."""
     packet = sr.build_packet(fm, body, raw_root)
     if not packet["key_inputs"]["captures"]:
         raise ValueError("no_capture: la fiche ne cite aucune capture RAW, la relecture est impossible")
     texts = {s["id"]: s["text"] for s in packet["segments"]}
     hashes = {s["id"]: s["sha256"] for s in packet["segments"]}
     captures = packet["captures"]
-    detection_input = DETECTION_PROMPT + json.dumps(
+    detection_input = json.dumps(
         {"segments": [{"id": sid, "text": text} for sid, text in texts.items()], "captures": captures},
         ensure_ascii=False, indent=2)
     pass_specs = [(f"p{i}", models[i % len(models)]) for i in range(passes)]
     errors = []
-    with ThreadPoolExecutor(max_workers=jobs) as pool:
-        detections = list(pool.map(lambda spec: _attempt(lambda: parse_detection(
-            ask(command, spec[1], detection_input, timeout), set(texts))), pass_specs))
+
+    def note(call_id, model):
+        return None if usage_log is None else lambda usage: usage_log.append(
+            {"call": call_id, "model": model, "usage": usage})
+
+    with (tempfile.TemporaryDirectory(prefix="semantic-review-context-") as context_dir,
+          ThreadPoolExecutor(max_workers=jobs) as pool):
+        detection_context = Path(context_dir) / "detection.txt"
+        detection_context.write_bytes(DETECTION_PROMPT.encode("utf-8"))
+        refutation_context = Path(context_dir) / "refutation.txt"
+        refutation_context.write_bytes(refutation_shared(captures).encode("utf-8"))
+
+        def detect(spec):
+            pass_id, model = spec
+            return _attempt(lambda: parse_detection(
+                ask(command, model, detection_input, timeout, context_file=detection_context,
+                    on_usage=note(pass_id, model)), set(texts)))
+
+        detections = _first_per_model(pool, detect, pass_specs, [spec[1] for spec in pass_specs])
 
         claims: dict[str, list] = {}
         run_passes, candidates = [], []
@@ -213,16 +309,15 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
                     "statement": c["statement"], "raised_by": [pass_id], "refutations": []})
 
         def refute(job):
-            candidate, _, model = job
-            subject = {"candidate": {"class": candidate["class"], "statement": candidate["statement"],
-                                     "segment": {"id": candidate["segment_id"],
-                                                 "text": texts[candidate["segment_id"]]}},
-                       "captures": captures}
-            prompt = REFUTATION_PROMPT + json.dumps(subject, ensure_ascii=False, indent=2)
-            return _attempt(lambda: parse_refutation(ask(command, model, prompt, timeout)))
+            candidate, refuter_id, model = job
+            prompt = refutation_own(candidate, texts[candidate["segment_id"]])
+            return _attempt(lambda: parse_refutation(
+                ask(command, model, prompt, timeout, context_file=refutation_context,
+                    on_usage=note(f"{candidate['id']}-{refuter_id}", model))))
 
         jobs_list = [(c, f"r{j}", models[j % len(models)]) for c in candidates for j in range(refuters)]
-        for (candidate, refuter_id, model), (result, error) in zip(jobs_list, pool.map(refute, jobs_list)):
+        votes = _first_per_model(pool, refute, jobs_list, [job[2] for job in jobs_list])
+        for (candidate, refuter_id, model), (result, error) in zip(jobs_list, votes):
             if error:
                 errors.append(f"candidat {candidate['id']} {refuter_id}: {error}")
                 continue
@@ -249,13 +344,17 @@ def main(argv=None) -> int:
                                                  "et dépose l'exécution sous _audit/semantic-review/.")
     parser.add_argument("fiche", type=Path)
     parser.add_argument("--command", required=True,
-                        help="commande du relecteur ; {model} y est remplacé ; invite sur stdin, réponse sur stdout")
+                        help="commande du relecteur ; {model} y est remplacé, {context_file} aussi s'il y figure "
+                             "(fichier de la partie commune) ; invite sur stdin, réponse sur stdout")
     parser.add_argument("--model", action="append", required=True, dest="models",
                         help="identifiant de modèle, répétable : passes et réfutateurs les prennent à tour de rôle")
     parser.add_argument("--passes", type=int, default=sr.PROTOCOL["detection_passes_min"])
     parser.add_argument("--refuters", type=int, default=sr.PROTOCOL["refuters_min"])
     parser.add_argument("--timeout", type=float, default=None, help="délai par appel, en secondes")
     parser.add_argument("--jobs", type=int, default=1, help="appels simultanés")
+    parser.add_argument("--usage-file", type=Path, default=None,
+                        help="fichier JSONL, hors du WIKI, où écrire les tokens de chaque appel quand la "
+                             "commande les déclare")
     parser.add_argument("--wiki-root", type=Path, default=SCRIPTS_DIR.parent)
     parser.add_argument("--raw-root", type=Path, default=None,
                         help="racine RAW (défaut : AUTOMECANIK_RAW_PATH, puis ../automecanik-raw)")
@@ -269,23 +368,32 @@ def main(argv=None) -> int:
         problems.append("passes ou réfutateurs sous le protocole : l'assouplir exige un ADR")
     if args.jobs < 1:
         problems.append("--jobs doit valoir au moins 1")
+    if args.usage_file and args.usage_file.resolve().is_relative_to(args.wiki_root.resolve()):
+        problems.append("--usage-file doit rester hors du WIKI : l'usage n'est pas versionné")
     if problems:
         print("; ".join(problems), file=sys.stderr)
         return 2
 
     decision = sr._decision_module()
+    usage_log: list = []
     try:
         raw_fm, body = decision._parse_markdown(args.fiche)
         fm = decision._published_frontmatter(raw_fm)
         raw_root = decision._effective_raw_root(args.raw_root, args.wiki_root)
         run = execute(fm, body, raw_root, command, args.models, passes=args.passes,
-                      refuters=args.refuters, timeout=args.timeout, jobs=args.jobs)
+                      refuters=args.refuters, timeout=args.timeout, jobs=args.jobs,
+                      usage_log=usage_log)
         target = sr.record_run(args.wiki_root, raw_fm.get("slug"), fm, body, run)
         evaluation = sr.evaluate_run(run, sr.segments(fm, body),
                                      sr.load_captures(run["key_inputs"]["captures"], raw_root))
     except (sr.ReviewInputUnavailable, sr.RunInvalid, decision.PromotionInputError, ValueError, OSError) as exc:
         print(f"{type(exc).__name__}: {exc}", file=sys.stderr)
         return 2
+    if args.usage_file:
+        try:
+            args.usage_file.write_text("".join(json.dumps(e) + "\n" for e in usage_log), encoding="utf-8")
+        except OSError as exc:  # l'exécution est déposée : seule la mesure manque
+            print(f"usage non écrit: {exc}", file=sys.stderr)
     print(json.dumps({"recorded": target.resolve().relative_to(args.wiki_root.resolve()).as_posix(),
                       **evaluation}, ensure_ascii=False, indent=2))
     return 0

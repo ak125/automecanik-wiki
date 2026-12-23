@@ -713,6 +713,100 @@ def test_executor_never_loosens_the_protocol(w, ex, capsys, extra, message):
     assert not (w.root / sr.REVIEW_DIR).exists()
 
 
+# Même relecteur, qui reçoit la partie commune par un fichier. Il journalise aussi son début et sa fin.
+FAKE_FILE_REVIEWER = """
+import json, os, pathlib, sys, time
+start = time.monotonic()
+model, context = sys.argv[1], pathlib.Path(sys.argv[2])
+shared, own = context.read_bytes().decode("utf-8"), sys.stdin.buffer.read().decode("utf-8")
+kind = "detection" if shared.startswith("Relecture de sens — passe de détection") else "refutation"
+scenario = json.loads(pathlib.Path(os.environ["FAKE_REVIEWER_SCENARIO"]).read_text(encoding="utf-8"))
+time.sleep(0.05)
+with open(os.environ["FAKE_REVIEWER_LOG"], "a", encoding="utf-8") as log:
+    log.write(json.dumps({"kind": kind, "model": model, "files": os.listdir("."), "context": str(context),
+                          "shared": shared, "own": own, "start": start, "end": time.monotonic()}) + "\\n")
+print(json.dumps({"type": "result", "is_error": False, "result": scenario[kind], "total_cost_usd": 0.5,
+                  "usage": {"input_tokens": 3, "cache_read_input_tokens": 70, "cache_creation_input_tokens": 7,
+                            "output_tokens": 11}}))
+"""
+
+
+@pytest.fixture
+def file_command(tmp_path):
+    reviewer = tmp_path / "fake_file_reviewer.py"
+    reviewer.write_text(FAKE_FILE_REVIEWER, encoding="utf-8")
+    return f"{shlex.quote(sys.executable)} {shlex.quote(str(reviewer))} {{model}} {{context_file}}"
+
+
+def test_refutation_prompt_puts_the_shared_part_first_on_stdin(w, ex, capsys):
+    other = {**SECURITY_GAP, "class": "sens", "statement": "Autre écart."}
+    _, calls = ex.run(_detection(w, [SECURITY_GAP, other]), _verdict(w, "refuted"), extra=["--jobs", "4"])
+    prompts = [c["prompt"] for c in calls if c["kind"] == "refutation"]
+    shared = sre.refutation_shared([{"path": CAPTURE_PATH, "cid": w.cid, "text": CAPTURE}])
+    assert len(prompts) == 12 and len(set(prompts)) == 2
+    assert shared.startswith(sre.REFUTATION_PROMPT) and all(p.startswith(shared) for p in prompts)
+    assert all(list(json.loads(p[len(sre.REFUTATION_PROMPT):])) == ["captures", "candidate"] for p in prompts)
+
+
+def test_context_file_carries_the_shared_part_and_stdin_the_rest(w, ex, capsys, file_command):
+    code, by_file = ex.run(_detection(w, [SECURITY_GAP]), _verdict(w, "refuted"), command=file_command)
+    assert code == 0 and _status(w)["status"] == "PASS"
+    assert all(c["files"] == [] and not Path(c["context"]).exists() for c in by_file)
+    refutations = [c for c in by_file if c["kind"] == "refutation"]
+    assert len({(c["context"], c["shared"]) for c in refutations}) == 1
+    assert all(CAPTURE_PATH not in c["own"] for c in refutations)
+    # Les deux formes remettent les mêmes octets au relecteur, détection comprise.
+    _, by_stdin = ex.run(_detection(w, [SECURITY_GAP]), _verdict(w, "refuted"))
+    assert sorted(c["shared"] + c["own"] for c in by_file) == sorted(c["prompt"] for c in by_stdin)
+
+
+def test_first_call_of_each_model_ends_before_its_other_calls(w, ex, capsys, file_command):
+    _, calls = ex.run(_detection(w, [SECURITY_GAP] * 3), _verdict(w, "refuted"), command=file_command,
+                      extra=["--jobs", "4", "--passes", "4"])
+    for kind in ("detection", "refutation"):
+        for model in ("model-a", "model-b"):
+            own = sorted((c for c in calls if (c["kind"], c["model"]) == (kind, model)), key=lambda c: c["start"])
+            assert len(own) > 1 and all(c["start"] >= own[0]["end"] for c in own[1:])
+    events = [(c["start"], 1) for c in calls] + [(c["end"], -1) for c in calls]
+    running = [sum(step for at, step in events if at <= moment) for moment, _ in events]
+    assert 1 < max(running) <= 4
+
+
+def test_usage_is_written_outside_the_recorded_run(w, ex, capsys, tmp_path, file_command):
+    usage_file = tmp_path / "usage.jsonl"
+    extra = ["--usage-file", str(usage_file)]
+    assert ex.run(_detection(w, [SECURITY_GAP]), _verdict(w, "refuted"), command=file_command, extra=extra)[0] == 0
+    recorded = json.loads(capsys.readouterr().out)["recorded"]
+    entries = [json.loads(line) for line in usage_file.read_text(encoding="utf-8").splitlines()]
+    assert sorted(e["call"] for e in entries) == sorted(
+        ["p0", "p1", *(f"c{c}-r{r}" for c in (1, 2) for r in range(3))])
+    assert all(e["usage"] == {"input_tokens": 3, "cache_read_tokens": 70, "cache_write_tokens": 7,
+                              "output_tokens": 11, "cost_usd": 0.5} for e in entries)
+    assert "usage" not in (w.root / recorded).read_text(encoding="utf-8")
+    # Une commande qui ne déclare rien laisse un usage nul, jamais inventé.
+    assert ex.run(_detection(w), extra=extra)[0] == 0
+    assert [json.loads(line)["usage"] for line in usage_file.read_text(encoding="utf-8").splitlines()] == [None, None]
+
+
+def test_usage_file_inside_the_wiki_is_refused(w, ex, capsys):
+    code, calls = ex.run(_detection(w), extra=["--usage-file", str(w.root / "_audit" / "usage.jsonl")])
+    assert code == 2 and calls == [] and "--usage-file" in capsys.readouterr().err
+
+
+def test_cli_envelopes_are_read_and_their_errors_are_failures():
+    codex = "\n".join(json.dumps(e) for e in [
+        {"type": "item.completed", "item": {"type": "agent_message", "text": "brouillon"}},
+        {"type": "item.completed", "item": {"type": "agent_message", "text": '{"verdict": "refuted"}'}},
+        {"type": "turn.completed", "usage": {"input_tokens": 100, "cached_input_tokens": 90,
+                                             "cache_write_input_tokens": 0, "output_tokens": 5}}])
+    assert sre._unwrap(codex) == ('{"verdict": "refuted"}', {
+        "input_tokens": 10, "cache_read_tokens": 90, "cache_write_tokens": 0, "output_tokens": 5, "cost_usd": None})
+    assert sre._unwrap('{"verdict": "refuted"}') == ('{"verdict": "refuted"}', None)
+    for broken in ({"type": "result", "is_error": True, "result": "limite"}, {"type": "turn.completed"}):
+        with pytest.raises(sre.ReviewerFailed):
+            sre._unwrap(json.dumps(broken))
+
+
 def test_executor_requires_the_model_in_its_command(w, ex, capsys):
     code, calls = ex.run(_detection(w), command=ex.base)
     assert code == 2 and calls == [] and "{model}" in capsys.readouterr().err

@@ -76,7 +76,7 @@ provenance:
   promoted_from: proposals/filtre-a-huile.md
   promoted_at: '2026-09-30T22:42:35+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22.'
+review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Complément LP-5 : pre_install_checks et professional_help remplis, failure_symptoms en un signe et une vérification par ligne, related_parts corrigée. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22.'
 no_disputed_claims: true
 confidence_score: 0.96
 exportable:
@@ -104,11 +104,10 @@ entity_data:
   family: filtration
   related_parts:
   - huile-moteur
-  - joint-de-vidange-carter
+  - bouchon-de-vidange
   - filtre-a-air
   - filtre-a-carburant
   - filtre-d-habitacle
-  - bouchon-de-vidange
   intents:
   - diagnostic
   - achat
@@ -188,30 +187,16 @@ entity_data:
       truth_level: sourced
     failure_symptoms:
       content_md: |-
-        Un symptôme seul ne désigne pas le filtre à huile : le témoin de pression d'huile a plusieurs causes possibles. La conduite à tenir dépend de la situation.
+        Un symptôme seul ne désigne pas le filtre à huile : le témoin de pression d'huile a plusieurs causes possibles.
 
-        ### Le témoin s'allume en roulant
+        - **Le témoin s'allume au démarrage, puis s'éteint après quelques secondes** : la notice Renault Clio 5 phase 1 décrit ce fonctionnement. Après un remplacement, c'est aussi normal : le filtre neuf est vide un bref instant (Filtron).
+        - **Le témoin s'allume en roulant, avec le témoin d'arrêt impératif et un signal sonore** : s'arrêter impérativement et immédiatement, de façon compatible avec les conditions de circulation. Couper le contact et ne pas redémarrer le moteur. Vérifier le niveau d'huile ; s'il est normal, l'alerte a une autre cause. Faire appel à un représentant de la marque (notice Renault Clio 5 phase 1).
+        - **Aucun retour visuel ou sonore** : le tableau de bord est défaillant. S'arrêter immédiatement, de façon compatible avec les conditions de circulation, bien immobiliser le véhicule et faire appel à un représentant de la marque (notice Renault Clio 5 phase 1).
+        - **Le témoin ne s'éteint pas après le remplacement du filtre** : suivre d'abord la consigne d'arrêt du moteur donnée dans les contrôles après la pose.
+        - **Le témoin reste allumé alors que le niveau est correct** : moteur coupé, vérifier les causes possibles que cite Filtron. Ce sont un capteur de pression d'huile défaillant, son câble endommagé, une pompe à huile qui contient de l'air, une conduite obstruée entre la pompe et le carter, une forte usure du moteur, ou l'état du filtre.
+        - **Une fuite apparaît près du filtre après la pose** : regarder les causes données dans les erreurs à éviter.
 
-        Selon la notice de la Renault Clio 5 phase 1, ce témoin s'allume à la mise sous contact ou au démarrage, puis s'éteint après quelques secondes. L'affichage dépend de l'équipement du véhicule et du pays.
-
-        Selon la même notice, si le témoin s'allume sur route avec le témoin d'arrêt impératif et un signal sonore, s'arrêter impérativement et immédiatement, de façon compatible avec les conditions de circulation. Couper le contact et ne pas redémarrer le moteur. Vérifier le niveau d'huile ; s'il est normal, l'alerte a une autre cause. Faire appel à un représentant de la marque.
-
-        L'absence de retour visuel ou sonore indique une défaillance du tableau de bord. Elle impose aussi un arrêt immédiat, compatible avec les conditions de circulation : bien immobiliser le véhicule et faire appel à un représentant de la marque.
-
-        Pour un autre véhicule, suivre sa propre notice.
-
-        ### Le témoin reste allumé après un remplacement du filtre
-
-        Selon Filtron, le témoin s'allume parce que le filtre neuf est vide un bref instant, puis s'éteint après quelques secondes. S'il ne s'éteint pas, suivre d'abord la consigne d'arrêt du moteur donnée dans les contrôles après la pose.
-
-        Une fois le moteur coupé et le niveau reconnu correct, Filtron cite ces causes possibles :
-
-        - un capteur de pression d'huile défaillant ;
-        - un câble endommagé entre le témoin et le capteur ;
-        - une pompe à huile non remplie d'huile, qui peut contenir de l'air ;
-        - une conduite obstruée entre la pompe et le carter ;
-        - une forte usure du moteur, avec une pression trop basse ;
-        - un filtre inadapté ou insuffisant, ou un filtre rempli après sa date de péremption.
+        L'affichage du témoin dépend de l'équipement du véhicule et du pays (notice Renault Clio 5 phase 1). Pour un autre véhicule, suivre sa propre notice.
       source_ids:
       - oem:renault_clio5p1_alerte_pression_huile
       - oem:filtron_oem_voyant_pression_huile
@@ -245,7 +230,7 @@ entity_data:
 
         ### Entre deux vidanges
 
-        Contrôler régulièrement le niveau d'huile : un moteur en consomme normalement. Selon le programme Kia, rouler avec une quantité insuffisante d'huile peut endommager un moteur diesel, et ces dégâts ne sont pas couverts par la garantie. Le vérifier aussi avant chaque grand voyage : un manque d'huile risque de détériorer le moteur (notice Renault Talisman). En cas de baisse anormale ou répétée, consulter aussitôt un concessionnaire agréé (notice Renault Captur 2). La méthode et ses précautions sont dans les contrôles après la pose.
+        Contrôler régulièrement le niveau d'huile : un moteur en consomme normalement. Selon le programme Kia, rouler avec une quantité insuffisante d'huile peut endommager un moteur diesel, et ces dégâts ne sont pas couverts par la garantie. Le vérifier aussi avant chaque grand voyage : un manque d'huile risque de détériorer le moteur (notice Renault Talisman). La méthode et ses précautions sont dans les contrôles après la pose.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_remplacement_filtre_huile
@@ -261,7 +246,7 @@ entity_data:
 
         - Le document d'entretien du véhicule : il donne l'intervalle, la quantité et le type d'huile (notice Renault Captur 2).
         - De l'huile moteur neuve, pour le joint et pour le remplissage (notice Nissan Juke 2024).
-        - Une clé à filtre à huile. Selon le moteur, une clé spéciale à douille peut être nécessaire : se renseigner auprès d'un concessionnaire ou d'un atelier qualifié (notice Nissan Juke 2024).
+        - Une clé à filtre à huile (notice Nissan Juke 2024).
         - Un chiffon propre pour la surface de fixation (notice Nissan Juke 2024), et un chiffon non pelucheux pour la jauge (notice Renault Talisman).
         - Un entonnoir, ou de quoi protéger la zone de l'orifice de remplissage (notices Renault Captur 2 et Talisman).
       source_ids:
@@ -277,6 +262,25 @@ entity_data:
       - oem:nissan_juke2024_remplacement_filtre_huile
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
+      truth_level: sourced
+    pre_install_checks:
+      content_md: |-
+        - **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur (MAHLE). Un filtre inadapté ou insuffisant peut trop résister au passage de l'huile (Filtron). Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
+        - **Date de péremption du filtre** : la contrôler avant la pose. Un filtre rempli après cette date est une cause possible d'un témoin de pression d'huile qui reste allumé (Filtron).
+      source_ids:
+      - oem:mahle_oem_conception_filtre_huile
+      - oem:filtron_oem_voyant_pression_huile
+      truth_level: sourced
+    professional_help:
+      content_md: |-
+        Selon Filtron, la plupart des garages proposent le remplacement d'un filtre vissé. Des notices renvoient à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
+
+        - **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié (notice Nissan Juke 2024).
+        - **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé (notice Renault Captur 2).
+      source_ids:
+      - oem:filtron_oem_remplacement_filtre_huile
+      - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -448,6 +452,7 @@ Selon Filtron, on peut trouver trois types de clapets dans un filtre vissé ; le
 - **Si l'échéance est dépassée** — un filtre gardé trop longtemps peut se colmater ; s'il comporte un clapet de dérivation, selon sa conception, le by-pass s'ouvre alors pour continuer d'alimenter le moteur, avec une huile qui n'est plus filtrée ([Filtron](https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html)). MAHLE confirme que ce clapet garantit l'alimentation en huile quand l'élément est très encrassé ou l'intervalle dépassé ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)). Le média vieillit aussi : la nitration de l'huile et l'accumulation de biodiesel le fragilisent ; à sa limite de fragilisation, il est fatigué et ne retient plus d'impuretés, même s'il n'est pas encore colmaté ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)).
 - **Ce que l'on remplace** — un filtre vissé se change en entier ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; avec une cartouche, seul l'élément filtrant est renouvelé ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)).
 - **Montage** — selon MAHLE, un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)). La préparation, la dépose, la pose, les erreurs et les contrôles sont dans les sections suivantes, une question par section. Elles valent pour un filtre vissé. La procédure de Filtron est donnée d'après le bulletin technique 93-3R1 du Filter Manufacturers Council.
+- **Pièces liées** — huile moteur : le filtre vissé se change toujours en même temps ([Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; bouchon de vidange : son étanchéité se contrôle pendant la même opération ([Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; filtres à air, à carburant et de climatisation : ils figurent dans le même programme d'entretien du Kia ProCeed 2021, avec leurs propres échéances ([programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html)). Aucune source active ne demande de les changer ensemble.
 - **Divergences déclarées** — les sources ne disent pas toutes la même chose ; la fiche les rapporte sans trancher. (1) Témoin de pression d'huile : la notice Renault Clio 5 traite un allumage en roulant, Filtron un témoin qui ne s'éteint pas après le remplacement du filtre ; ce sont deux situations et deux conduites distinctes (voir « Symptômes & diagnostic »). (2) Valeurs : Filtron (indications du filtre ou de l'emballage) et la notice Nissan Juke donnent des valeurs de serrage différentes ; les temps d'attente avant la lecture du niveau diffèrent aussi, mais pour deux situations distinctes : après un appoint (notice Renault Captur 2), après avoir fait tourner puis arrêté le moteur (notice Nissan Juke) ; aucune valeur n'est reprise ici, il faut suivre celles du constructeur du véhicule et du fabricant du filtre.
 
 ## Avant de remplacer la pièce
@@ -458,7 +463,7 @@ Deux montages existent. Un filtre vissé se change en entier ; avec une cartouch
 
 - Le document d'entretien du véhicule : il donne l'intervalle, la quantité et le type d'huile (notice Renault Captur 2).
 - De l'huile moteur neuve, pour le joint et pour le remplissage (notice Nissan Juke 2024).
-- Une clé à filtre à huile. Selon le moteur, une clé spéciale à douille peut être nécessaire : se renseigner auprès d'un concessionnaire ou d'un atelier qualifié (notice Nissan Juke 2024).
+- Une clé à filtre à huile (notice Nissan Juke 2024).
 - Un chiffon propre pour la surface de fixation (notice Nissan Juke 2024), et un chiffon non pelucheux pour la jauge (notice Renault Talisman).
 - Un entonnoir, ou de quoi protéger la zone de l'orifice de remplissage (notices Renault Captur 2 et Talisman).
 
@@ -469,6 +474,22 @@ Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/
 Garer le véhicule sur une surface plane, serrer le frein de stationnement et arrêter le moteur (notice Nissan Juke 2024). Couper impérativement le contact avant toute intervention dans le compartiment moteur (notices Renault Captur 2 et Talisman). Le moteur peut être chaud et son ventilateur peut démarrer à tout moment ; la manette d'essuie-vitre doit être en position arrêt : risque de blessure (notice Renault Captur 2). Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde (notice Renault Captur 2). De l'huile sur une pièce chaude ou sensible, comme un composant électrique, crée un risque d'incendie (notices Renault Captur 2 et Talisman). Ne jamais faire tourner le moteur dans un local fermé : les gaz d'échappement sont toxiques (notice Renault Captur 2). Si le niveau d'huile dépasse le maximum, ne pas démarrer et faire appel à un représentant de la marque (notices Renault Captur 2 et Talisman). Pour un véhicule autre que ceux cités, suivre sa propre notice.
 
 Sources : [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0). *Précautions à confirmer par le département 11.*
+
+## Vérifier la pièce avant la pose
+
+- **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur (MAHLE). Un filtre inadapté ou insuffisant peut trop résister au passage de l'huile (Filtron). Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
+- **Date de péremption du filtre** : la contrôler avant la pose. Un filtre rempli après cette date est une cause possible d'un témoin de pression d'huile qui reste allumé (Filtron).
+
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html). *Précautions à confirmer par le département 11.*
+
+## Quand confier l'intervention à un professionnel
+
+Selon Filtron, la plupart des garages proposent le remplacement d'un filtre vissé. Des notices renvoient à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
+
+- **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié (notice Nissan Juke 2024).
+- **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé (notice Renault Captur 2).
+
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change). *Précautions à confirmer par le département 11.*
 
 ## Dépose de la pièce
 
@@ -567,7 +588,7 @@ Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/ho
 
 Révision **proposée le 2026-12-23 (mandat LP)**, sans promotion, après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri de ses remarques (LF, essai B). Corrigés : les précautions propres à la notice Renault Captur 2, attribuées à tort aussi à la notice Talisman ; la consigne du témoin d'arrêt impératif, citée sans l'arrêt immédiat ni l'appel au représentant ; les précautions absentes de la partie affichée (entity_data) ; la portée des notices ; la garantie et l'incohérence de la notice Kia ; la fragilisation du média, que porte MAHLE et qui avait été retirée à tort. Le synonyme « cartouche de filtre à huile » est retiré : une cartouche est une des deux formes, pas un autre nom de la pièce. Les sections affichées par les pages sont complétées à partir des dix captures citées, et la FAQ est écrite en questions structurées.
 
-Répartition du même jour (complément LP-4), à relire : `replacement_guidance` est retirée et son contenu réparti dans `before_replacement`, `safety_warnings`, `removal_procedure`, `installation_procedure`, `common_mistakes` et `post_install_checks`, dans la forme de `_meta/source-policy.md` §9.4. La FAQ est réduite aux questions qui n'ont pas leur réponse dans une autre section ; `failure_symptoms`, `maintenance_interval` et `quality_tiers` ont perdu leurs doublons. « Pièce d'origine ou adaptable » n'est pas traité : aucune source active ne compare les deux.
+Répartition du même jour (complément LP-4), à relire : `replacement_guidance` est retirée et son contenu réparti dans `before_replacement`, `safety_warnings`, `removal_procedure`, `installation_procedure`, `common_mistakes` et `post_install_checks`, dans la forme de `_meta/source-policy.md` §9.4. Complément LP-5 : `pre_install_checks` et `professional_help` sont remplis, `failure_symptoms` donne un signe et une vérification par ligne, et `related_parts` perd `joint-de-vidange-carter`, absent du catalogue. La FAQ est réduite aux questions qui n'ont pas leur réponse dans une autre section ; `failure_symptoms`, `maintenance_interval` et `quality_tiers` ont perdu leurs doublons. « Pièce d'origine ou adaptable » n'est pas traité : aucune source active ne compare les deux.
 
 Restent retirés : les passages qui ne reposaient que sur l'index de sources (FRAM, ADEME, ministère de la Transition écologique, notice Kia sur la vidange), les forfaits Renault et Dacia, la règle de choix par le catalogue. Aucune valeur de pression, de couple, de rotation, de délai ni d'intervalle n'est donnée : chacune n'a qu'une source. Les précautions à une seule source ou à un seul groupe d'éditeurs restent dans la fiche, attribuées à leur source. Leur statut est « à confirmer par le département 11 », y compris dans entity_data, où la mention interne n'est pas répétée parce que ce texte est affiché aux clients.
 

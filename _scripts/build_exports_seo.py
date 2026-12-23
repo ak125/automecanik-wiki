@@ -256,8 +256,6 @@ _GAMME_EDITORIAL_ROLES: dict[str, str] = {
     "replacement_guidance": "R3_CONSEILS",
     "before_replacement": "R3_CONSEILS",
     "safety_warnings": "R3_CONSEILS",
-    "pre_install_checks": "R3_CONSEILS",
-    "professional_help": "R3_CONSEILS",
     "removal_procedure": "R3_CONSEILS",
     "installation_procedure": "R3_CONSEILS",
     "common_mistakes": "R3_CONSEILS",

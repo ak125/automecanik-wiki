@@ -220,16 +220,14 @@ Voir le [spécimen éditorial](../_audit/editorial-scope-filtre-a-huile-20260912
 
 Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` (`_meta/schema/entity-data/gamme.schema.json`) ; leurs titres et leur forme sont dans `_scripts/editorial_sections.py`.
 
-| Champ                    | Ce qu'il contient                                                                     | Forme                    |
-| ------------------------ | ------------------------------------------------------------------------------------- | ------------------------ |
-| `before_replacement`     | Types de montage, puis ce qu'on réunit avant de commencer                             | phrases, puis liste `- ` |
-| `safety_warnings`        | Les dangers de l'intervention et la conduite à tenir                                  | phrases, sans liste      |
-| `pre_install_checks`     | Ce qu'on vérifie sur la pièce reçue ; bref, avec un lien vers la page de la gamme     | liste `- `               |
-| `professional_help`      | Ce qui doit faire renoncer à intervenir soi-même, et quoi demander à l'atelier ; bref | phrases, puis liste `- ` |
-| `removal_procedure`      | Accès, puis dépose de l'ancienne pièce, dans l'ordre                                  | `1. `, `2. `, …          |
-| `installation_procedure` | Pose de la pièce neuve, dans l'ordre, jusqu'à la remise en service                    | `1. `, `2. `, …          |
-| `common_mistakes`        | Une erreur, sa conséquence, le bon geste                                              | liste `- `               |
-| `post_install_checks`    | Ce qu'on vérifie une fois la pièce posée, et ce qui impose d'arrêter                  | liste `- `               |
+| Champ                    | Ce qu'il contient                                                    | Forme                                     |
+| ------------------------ | -------------------------------------------------------------------- | ----------------------------------------- |
+| `before_replacement`     | Types de montage, puis ce qu'on réunit avant de commencer            | phrases, puis liste `- `                  |
+| `safety_warnings`        | Les dangers de l'intervention et la conduite à tenir                 | phrases, sans liste                       |
+| `removal_procedure`      | Accès, puis dépose de l'ancienne pièce, dans l'ordre                 | `1. `, `2. `, …                           |
+| `installation_procedure` | Pose de la pièce neuve, dans l'ordre, jusqu'à la remise en service   | `1. `, `2. `, …                           |
+| `common_mistakes`        | Une erreur, sa conséquence, le bon geste                             | liste `- **Erreur** : risque → bon geste` |
+| `post_install_checks`    | Ce qu'on vérifie une fois la pièce posée, et ce qui impose d'arrêter | liste `- `                                |
 
 - **Une étape ou une idée par ligne**, sans ligne vide dans une liste. Ni titre, ni tableau, ni sous-liste, ni HTML : la page ne les affiche pas. `truth_level` vaut `sourced`. `_scripts/quality-gates.py` refuse la fiche sinon (`schema_invalid`, avec le champ et la ligne), car un seul champ mal formé écarte la page entière.
 - **Une précaution de sécurité s'écrit deux fois** : dans `safety_warnings` et dans l'étape concernée. C'est la seule répétition admise ; tout autre fait n'est écrit que dans un champ.

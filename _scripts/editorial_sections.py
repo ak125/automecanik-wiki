@@ -17,8 +17,6 @@ SECTION_SPEC: dict[str, tuple[str, str]] = {
     "replacement_guidance": ("## Montage & erreurs fréquentes", "replacement_guidance"),
     "before_replacement": ("## Avant de remplacer la pièce", "before_replacement"),
     "safety_warnings": ("## Précautions de sécurité", "safety_warnings"),
-    "pre_install_checks": ("## Vérifier la pièce avant la pose", "pre_install_checks"),
-    "professional_help": ("## Quand confier l'intervention à un professionnel", "professional_help"),
     "removal_procedure": ("## Dépose de la pièce", "removal_procedure"),
     "installation_procedure": ("## Pose de la pièce", "installation_procedure"),
     "common_mistakes": ("## Erreurs à éviter", "common_mistakes"),
@@ -35,8 +33,6 @@ FORMER_SECTION: dict[str, str] = {"common_mistakes": "replacement_guidance"}
 SECTION_FORMAT: dict[str, str] = {
     "before_replacement": "text_and_points",
     "safety_warnings": "text",
-    "pre_install_checks": "points",
-    "professional_help": "text_and_points",
     "removal_procedure": "steps",
     "installation_procedure": "steps",
     "common_mistakes": "points",

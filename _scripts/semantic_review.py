@@ -482,7 +482,8 @@ def _in_scope(segment_id: str, scope: list[str]) -> bool:
 
 
 _QUOTING = re.compile(r"[\"'\\\s]+")
-_ESCAPE = re.compile(r"\\(?:[nrt]|x[0-9A-Fa-f]{2}|u[0-9A-Fa-f]{4})")
+# Échappements d'un scalaire YAML entre guillemets doubles ; les autres se lisent sans leur barre oblique.
+_ESCAPE = re.compile(r"\\(?:x([0-9A-Fa-f]{2})|u([0-9A-Fa-f]{4})|U([0-9A-Fa-f]{8})|([0abtnvfreNLP_]))")
 
 
 def _leaf_texts(value) -> list[str]:
@@ -498,19 +499,28 @@ def _comparable(text: str) -> str:
     return _QUOTING.sub("", unicodedata.normalize("NFC", text))
 
 
+def _unescaped(text: str) -> str:
+    """Texte dont les échappements YAML sont décodés ; un caractère de contrôle ou blanc devient une espace."""
+    def decode(match) -> str:
+        code = int(match[1] or match[2] or match[3] or "20", 16)
+        return chr(code) if 0x20 < code <= 0x10FFFF else " "
+    return _ESCAPE.sub(decode, text)
+
+
 def _writings(segment: dict) -> list[str]:
-    """Écritures d'un segment où chercher un passage : son texte et, pour le frontmatter, ses valeurs
-    décodées. La mise en forme YAML d'une valeur dépend de tout son contenu : comparer le seul texte ferait
-    passer un passage inchangé pour nouveau ou disparu."""
+    """Écritures d'un segment où chercher un passage : son texte et, pour le frontmatter, ce texte
+    sans échappements et ses valeurs décodées. La mise en forme YAML d'une valeur dépend de tout son
+    contenu : comparer le seul texte ferait passer un passage inchangé pour nouveau ou disparu."""
     texts = [segment["text"]]
     if segment["id"].startswith("fm:"):
+        texts.append(_unescaped(segment["text"]))
         texts.append("\n".join(_leaf_texts(yaml.safe_load(segment["text"]))))
     return [_comparable(text) for text in texts]
 
 
 def _written(quote: str, writings: list[str]) -> bool:
     """Vrai si une lecture de la citation, telle quelle ou sans ses échappements, y figure."""
-    readings = {_comparable(quote), _comparable(_ESCAPE.sub(" ", quote))} - {""}
+    readings = {_comparable(quote), _comparable(_unescaped(quote))} - {""}
     return any(reading in text for reading in readings for text in writings)
 
 
@@ -528,7 +538,8 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
 
     def quoted(passage, source) -> bool:
         quote = _normalize(passage["quote"])
-        return bool(quote) and source is not None and quote in source
+        # Une citation faite de seuls guillemets ou blancs figure partout et ne prouve rien.
+        return bool(_comparable(quote)) and source is not None and quote in source
 
     def anchored(refutation, scope: list[str]) -> bool:
         passage = refutation["passage"]
@@ -543,8 +554,8 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
     def lifted(refutation, remark: dict) -> bool:
         """Vote qui lève une remarque de la base, avec une preuve que la base n'avait pas : pour une
         omission, un passage nouveau de la fiche ; sinon une capture et le texte fautif (`replaced`),
-        recopié du passage visé de la base et que la fiche n'écrit plus nulle part. Une remarque que la
-        base avait écartée ou levée (`returned`) admet un passage ancien."""
+        recopié du passage visé de la base et que la fiche n'écrit plus nulle part. Nouveau : absent
+        de chaque version où la remarque bloquait (`known`), même si une correction l'avait levée depuis."""
         passage = refutation["passage"]
         if refutation["verdict"] != "refuted" or not isinstance(passage, dict):
             return False
@@ -555,8 +566,8 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
             return gone and "segment_id" not in passage and anchored(refutation, [])
         if "segment_id" not in passage or not anchored(refutation, remark["scope"]):
             return False
-        return remark["returned"] or not any(
-            _written(passage["quote"], texts) for sid, texts in context["base_fiche"].items()
+        return not any(
+            _written(passage["quote"], texts) for version in remark["known"] for sid, texts in version.items()
             if _in_scope(sid, remark["scope"]))
 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
@@ -572,7 +583,7 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
         scope = fiche_passage_scope(candidate, own_kinds)
         remark = {"class": candidate["class"], "statement": candidate["statement"],
                   "segment_id": candidate["segment_id"], "omission": targets_only_omissions(candidate, own_kinds),
-                  "scope": scope, "returned": False,
+                  "scope": scope, "returned": False, "known": [],
                   # L'ancien texte d'un passage retiré n'a pas de place dans la fiche relue : aucun texte
                   # fautif ne peut y être retrouvé, la remarque ne se lève que par une relecture complète.
                   "targets": [s for s in [candidate["segment_id"]] if not s.startswith("base:")]}
@@ -802,7 +813,9 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
         evaluation, blocking, relied = _verdict(run, segments(base_fm, base_body), capture_texts, context)
         if not evaluation["incomplete"] and not evaluation["error"]:
             complete.append(path)
-        remarks.update({(path.name, rid): remark for rid, remark in blocking.items()})
+        base_fiche = {s["id"]: _writings(s) for s in segments(base_fm, base_body)}
+        remarks.update({(path.name, rid): {**remark, "known": [*remark["known"], base_fiche]}
+                        for rid, remark in blocking.items()})
         # Remarque écartée ou levée par un passage que la fiche n'a plus : à vérifier de nouveau.
         for rid, remark in relied.items():
             if standing(remark):
@@ -841,8 +854,7 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
 
     return {"base_key": base_key, "changed": changes["changed"], "removed_units": changes["removed"],
             "remarks": remarks, "relied": kept, "follow": follow,
-            "models": models,
-            "base_fiche": {s["id"]: _writings(s) for s in segments(base_fm, base_body)}}
+            "models": models, "base_fiche": base_fiche}
 
 
 def _ancestor_keys(slug_dir: Path, base_key: str) -> set[str]:

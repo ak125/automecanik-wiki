@@ -790,6 +790,34 @@ def test_yaml_line_breaks_never_make_a_passage_new_or_gone(f, kind, passage, rep
     assert _status(f, fm=fm)["status"] == "FAIL"
 
 
+@pytest.mark.parametrize("quote", ["Contrôler l'épaisseur minimale.", "'"])
+def test_lifted_remark_that_returns_needs_a_passage_its_failure_did_not_have(f, quote):
+    f.fm["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur minimale."
+    _base(f)
+    fixed = json.loads(json.dumps(f.fm))
+    fixed["entity_data"]["editorial"]["guidance"]["content_md"] += " " + FIXED
+    _follow(f, fixed, f.body, _key(f))
+    assert _status(f, fm=fixed)["pass"] is True
+    # La correction est retirée : l'ancien passage n'avait pas empêché la remarque, il ne la lève pas.
+    gone = json.loads(json.dumps(f.fm))
+    gone["entity_data"]["editorial"]["guidance"]["content_md"] += " Autre texte."
+    _follow(f, gone, f.body, _key(f, fixed), passage={"segment_id": "fm:entity_data", "quote": quote})
+    assert _status(f, fm=gone)["status"] == "FAIL"
+
+
+def test_yaml_form_never_hides_that_a_passage_is_still_written():
+    def segment(value):
+        return next(s for s in sr.segments({"entity_data": {"content_md": value}}, "") if s["id"] == "fm:entity_data")
+
+    plain = segment("Serrer l'écrou \U0001f527 sans forcer.")
+    escaped = segment("Serrer l'écrou \U0001f527 sans forcer. \nPuis\x07.")
+    assert "\\n" in escaped["text"]
+    for quote in (plain["text"].strip(), "content_md: 'Serrer l''écrou \U0001f527 sans forcer.",
+                  'content_md: "Serrer l\'écrou \\U0001F527 sans forcer.'):
+        assert sr._written(quote, sr._writings(escaped)), quote
+    assert not sr._written("Serrer l'écrou à la main.", sr._writings(escaped))
+
+
 def test_markdown_escape_never_lifts_a_wrong_statement(f):
     f.body = f.body.replace("sur le disque.", "sur le_disque.")
     _base(f, klass="valeur", kind="affirmation", segment_id="body:2")

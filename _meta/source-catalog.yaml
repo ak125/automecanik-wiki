@@ -971,6 +971,112 @@ sources:
       d'amortissement, ni les références produit citées en exemple (non
       reprises).
 
+  # ─── Plaquette de frein, blocs R3 (mandat MN, 2026-12-24) ───
+  - slug: zf_epb_plaquettes_20261224
+    title: 'ZF Aftermarket (TRW) — Remplacement des plaquettes de frein, frein de stationnement électrique TRW'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ZF Aftermarket (TRW)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
+      expected_sha256: 'sha256:99570c297256b419842d9337aa5ba276a91d423c48a13a89dd9ef4d1c230118c'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/aftermarket-zf-com-wl-mn-zf-epb-plaquettes-20261224-7fea028d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'atelier d'un équipementier (capture RAW du 2026-12-23, sha256:99570c29…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/remplacement-des-plaquettes-de-frein-trw-epb/
+      Passages retenus : outil de diagnostic avant tout travail et avant de lever le véhicule ; mode de changement de plaquettes ; piston repoussé sans rembobinage ; tiges de guidage souples ; clips de ressort neufs ; opération de serrage des freins à la fin.
+      Portée : système de frein de stationnement électrique TRW ; les autres systèmes suivent la notice du constructeur.
+      Ne fonde PAS : les étriers à frein à main mécanique ; l'absence générale de graisse, contredite par ATE.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_epb_plaquettes_20261224
+    title: 'Delphi — Changer une plaquette de frein arrière sur un frein de stationnement électrique'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
+      expected_sha256: 'sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mn-delphi-epb-plaquettes-20261224-339fa1a2.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Texte d'un tutoriel d'équipementier ; la vidéo de la page n'est pas une source (capture RAW du 2026-12-23, sha256:ee16c0a8…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-changer-une-plaquette-de-frein-arri%C3%A8re-sur-un-frein-de-stationnement-%C3%A9lectrique
+      Passages retenus : procédure différente d'un frein de stationnement manuel ; appareil de diagnostic nécessaire pour terminer la procédure.
+      Portée : besoin d'un appareil de diagnostic seulement.
+      Ne fonde PAS : le détail des étapes, montré dans la vidéo et non repris.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_changer_plaquettes_20261224
+    title: 'ATE — Changer des plaquettes de frein : guide complet'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
+      expected_sha256: 'sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:9207ba5b…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/changer-des-plaquettes-de-frein/
+      Passages retenus : chandelles, jamais de travail sous un cric seul ; outil de diagnostic pour le frein de stationnement électrique ; repousse-piston à visser ou à pousser selon l'étrier ; soufflet et colonnettes ; étrier suspendu ; pédale pompée avant de démarrer ; essai à basse vitesse ; doute, professionnel ; assurance.
+      Portée : voiture particulière, tous étriers ; page destinée aussi au particulier.
+      Ne fonde PAS : une durée de vie, un seuil d'usure chiffré, un couple ; la graisse à haute température et la brosse métallique, en désaccord avec ZF et Brembo.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_montage_plaquettes_20261224
+    title: 'ATE — Montage des plaquettes de frein'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
+      expected_sha256: 'sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:fb7663ca…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/blog/montage-des-plaquettes-de-frein/
+      Passages retenus : capteur débranché d'abord ; étrier suspendu ; usure inégale observée ; plaquettes identiques sur un essieu ; niveau du liquide ; flèche ; étanchéité avant essai ; rodage de 200 km sans freinage brusque.
+      Portée : plaquettes ATE et voiture particulière ; 200 km concordant avec Brembo.
+      Ne fonde PAS : le voile chiffré du disque ; la durée de vie.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_plaquette_structure_20261224
+    title: 'HELLA TECH WORLD — The disc brake pad (structure de la plaquette)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
+      expected_sha256: 'sha256:27468ae6a284e11263e7f4bba421ecfe99691af811a840d2b11718fe32644fca'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/hella-com-wl-mn-hella-plaquette-structure-20261224-992e1e0d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page technique d'un équipementier, en anglais (capture RAW du 2026-12-23, sha256:27468ae6…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/the-disc-brake-pad/
+      Passages retenus : plaque de support en acier ; garniture ; homologation ECE R90 exigée dans l'Union européenne ; marquage au dos de la plaquette.
+      Portée : plaquettes de frein à disque de voiture.
+      Ne fonde PAS : les pourcentages de métal des garnitures (une seule source).
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: delphi_temoins_usure
     title: 'Delphi Technologies — Ce qu''il faut savoir sur les témoins d''usure des plaquettes'
     type: oem_manual                            # → max confidence: high

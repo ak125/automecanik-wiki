@@ -118,7 +118,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-remplacement-echeances-constructeur
     section: "## Entretien & bonnes pratiques"
-    text_anchor: "aux échéances d'entretien fixées par les constructeurs automobiles"
+    text_anchor: "dans les intervalles d'entretien fixés par les constructeurs automobiles"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high

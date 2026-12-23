@@ -456,6 +456,339 @@ def test_slug_must_be_a_single_safe_path_segment(w, slug):
         sr.review_status(w.root, slug, w.fm, w.body, w.raw)
 
 
+# --- Enjeu d'une omission de sens ------------------------------------------------------------
+
+STAKE = {"geste": False, "cas_vise": False, "risque": False, "attribution": False}
+
+
+def _stake_run(w, stakes, *, klass="sens", claims=(OMISSION,), verdicts=None, passages=None):
+    run = _fiche_run(w, passages or [_capture_passage(w)] * len(stakes), klass=klass, claims=claims,
+                     verdicts=verdicts or ["upheld"] * len(stakes))
+    for refutation, stake in zip(run["candidates"][0]["refutations"], stakes):
+        if stake is not None:
+            refutation["stake"] = stake
+    return run
+
+
+def test_sense_omission_without_stake_for_every_refuter_is_only_recorded(w):
+    _record(w, _stake_run(w, [STAKE] * 3, verdicts=["upheld", "refuted", "upheld"]))
+    run = _status(w)["runs"][0]
+    assert run["verdict"] == "PASS" and run["confirmed_without_stake"] == 1
+    assert (run["confirmed_by_class"]["sens"], run["confirmed_by_class"]["formulation"]) == (0, 1)
+
+
+@pytest.mark.parametrize("doubt", [None, *({**STAKE, point: True} for point in STAKE)])
+def test_one_doubt_on_the_stake_keeps_the_omission_blocking(w, doubt):
+    _record(w, _stake_run(w, [STAKE, doubt, STAKE]))
+    run = _status(w)["runs"][0]
+    assert run["verdict"] == "FAIL" and run["confirmed_without_stake"] == 0
+
+
+@pytest.mark.parametrize("passage, verdict", [
+    (None, "undecidable"), ({"segment_id": "body:3", "quote": "absent"}, "refuted"), (FICHE_PASSAGE, "upheld")])
+def test_stake_without_a_found_passage_is_a_doubt(w, passage, verdict):
+    _record(w, _stake_run(w, [STAKE] * 3, verdicts=["upheld", "upheld", verdict],
+                          passages=[_capture_passage(w), _capture_passage(w), passage]))
+    assert _status(w)["status"] == "FAIL"
+
+
+@pytest.mark.parametrize("klass, claims", [
+    ("valeur", (OMISSION,)), ("securite", (OMISSION,)), ("sens", (AFFIRMATION,)), ("sens", (OMISSION, AFFIRMATION))])
+def test_stake_never_lowers_anything_but_a_pure_sense_omission(w, klass, claims):
+    _record(w, _stake_run(w, [STAKE] * 3, klass=klass, claims=claims))
+    run = _status(w)["runs"][0]
+    assert run["verdict"] == "FAIL" and run["confirmed_by_class"][klass] == 1
+
+
+def test_stake_needs_every_refuter(w):
+    _record(w, _stake_run(w, [STAKE] * 2))
+    assert _status(w)["status"] == "INCOMPLETE"
+
+
+# --- Relecture de suite ----------------------------------------------------------------------
+
+FIXED = "Remplacer les plaquettes par essieu complet."
+
+
+@pytest.fixture
+def f(w):
+    """Fiche dont la relecture complète, versionnée, a confirmé une omission de sécurité relevée dans
+    `entity_data` ; `fix()` rend la fiche corrigée."""
+    w.fm = {**w.fm, "entity_data": {"editorial": {
+        "guidance": {"content_md": "Remplacer par essieu."}, "wear": {"content_md": "Contrôler l'épaisseur."}}}}
+    w.fixed = json.loads(json.dumps(w.fm))
+    w.fixed["entity_data"]["editorial"]["guidance"]["content_md"] = FIXED
+    return w
+
+
+def _base(w, *, klass="securite", kind="omission", segment_id="fm:entity_data", verdicts=("upheld",) * 3,
+          passages=None, mutate=None, commit=True):
+    """Dépose la relecture complète de la fiche courante, avec un candidat."""
+    candidate = {**_candidate(w, klass, list(verdicts)), "segment_id": segment_id, "claim_ids": ["e1"]}
+    for refutation, passage in zip(candidate["refutations"], passages or []):
+        refutation["passage"] = passage
+    run = _run(w, candidates=[candidate])
+    segment = next(s for s in run["segments"] if s["id"] == segment_id)
+    segment.pop("no_claims", None)
+    segment["claims"] = [{"id": "e1", "text": "x", "kind": kind}]
+    run["published_text"] = sr.published_text(w.fm, w.body)
+    if mutate:
+        mutate(run)
+    return _record(w, run, commit=commit)
+
+
+def _follow(w, fm, body, base_key, *, passage=None, verdicts=("refuted",) * 3, mutate=None, commit=True):
+    """Dépose une relecture de suite conforme de `fm` + `body`, puis altérée par `mutate`."""
+    context = sr.follow_up_context(w.root, w.fm["slug"], base_key, fm, body, w.raw)
+    key, key_inputs = sr.review_key(fm, body)
+    units = context["changed"] + context["removed_units"]
+    run = {"schema_version": sr.SCHEMA_VERSION, "key": key, "key_inputs": key_inputs,
+           "models": ["model-a", "model-b"], "candidates": [], "published_text": sr.published_text(fm, body),
+           "segments": [{"id": u["id"], "sha256": u["sha256"], "no_claims": True} for u in units],
+           "passes": [{"pass_id": f"p{i}", "model": "model-b", "covered_segments": [u["id"] for u in units]}
+                      for i in range(2)],
+           "follow_up": {"base_key": base_key},
+           "rechecks": [{"run": ref[0], "candidate": ref[1], "refutations": [
+               {"refuter_id": f"r{i}", "model": "model-a", "verdict": v,
+                "passage": passage or {"segment_id": "fm:entity_data", "quote": FIXED}}
+               for i, v in enumerate(verdicts)]} for ref in context["remarks"]]}
+    if mutate:
+        mutate(run)
+    path = sr.record_run(w.root, w.fm["slug"], fm, body, run)
+    if commit:
+        _commit(w.root, "suite")
+    return path
+
+
+def _key(w, fm=None, body=None):
+    return sr.review_key(fm or w.fm, body or w.body)[0]
+
+
+def test_follow_up_passes_on_changed_units_and_lifted_remarks_only(f):
+    _base(f)
+    assert _status(f)["status"] == "FAIL"
+    path = _follow(f, f.fixed, f.body, _key(f))
+    status = _status(f, fm=f.fixed)
+    assert status["pass"] is True, status
+    assert status["runs"][0]["follow_up"] == {"base_key": _key(f), "lifted": 1, "remarks": 1}
+    unit = "fm:entity_data/editorial/guidance/content_md"
+    assert [s["id"] for s in json.loads(path.read_text(encoding="utf-8"))["segments"]] == [unit, f"base:{unit}"]
+    # Le FAIL de la base demeure sur sa propre clé.
+    assert _status(f)["status"] == "FAIL"
+
+
+def _drop_unit(run):
+    unit = run["segments"].pop(0)["id"]
+    for p in run["passes"]:
+        p["covered_segments"].remove(unit)
+
+
+def _drop_removed(run):
+    unit = run["segments"].pop()["id"]
+    for p in run["passes"]:
+        p["covered_segments"].remove(unit)
+
+
+@pytest.mark.parametrize("mutate, reason", [
+    (_drop_unit, "segments absents"),  # passage modifié non déclaré
+    (_drop_removed, "segments absents"),  # passage retiré non déclaré
+    (lambda run: run["rechecks"].clear(), "non vérifiées"),  # remarque oubliée
+    (lambda run: run["segments"][0].update(sha256="0" * 64), "empreinte différente"),
+    (lambda run: run["rechecks"][0].update(candidate="c9"), "non vérifiées"),
+    (lambda run: run["rechecks"][0]["refutations"].pop(), "en attente"),
+    (lambda run: run["passes"].pop(), "passes"),
+    (lambda run: run["passes"][0]["covered_segments"].pop(), "non couverts"),
+    (lambda run: run["follow_up"].update(base_key="0" * 64), "base de la relecture de suite"),
+])
+def test_follow_up_that_leaves_something_out_is_incomplete(f, mutate, reason):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f), mutate=mutate)
+    status = _status(f, fm=f.fixed)
+    assert status["status"] == "INCOMPLETE" and reason in " ".join(status["runs"][0]["incomplete"]), status
+
+
+@pytest.mark.parametrize("verdicts, passage", [
+    (("refuted", "refuted", "upheld"), None),
+    (("refuted", "undecidable", "refuted"), None),
+    (("refuted",) * 3, {"segment_id": "fm:entity_data", "quote": "Contrôler l'épaisseur."}),  # déjà dans la base
+    (("refuted",) * 3, {"segment_id": "fm:entity_data", "quote": "introuvable"}),
+    (("refuted",) * 3, {"segment_id": "body:3", "quote": "Remplacer par essieu."}),  # sécurité : hors entity_data
+    (("refuted",) * 3, "capture"),  # l'omission se lève par la fiche corrigée
+])
+def test_remark_is_lifted_only_unanimously_with_a_new_passage(f, verdicts, passage):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f), verdicts=verdicts,
+            passage=_capture_passage(f) if passage == "capture" else passage)
+    status = _status(f, fm=f.fixed)
+    assert status["status"] == "FAIL" and status["runs"][0]["confirmed_by_class"]["securite"] == 1
+
+
+def test_wrong_statement_is_lifted_by_a_capture_once_its_passage_changed(f):
+    _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
+    fixed = f.body.replace("frotte sur le disque", "frotte sur le disque de frein")
+    _follow(f, f.fm, fixed, _key(f), passage=_capture_passage(f))
+    assert _status(f, body=fixed)["pass"] is True
+
+
+def test_wrong_statement_stays_when_the_correction_is_elsewhere(f):
+    _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
+    other = f.body.replace("rodage", "rodage des disques")
+    _follow(f, f.fm, other, _key(f), passage=_capture_passage(f))
+    assert _status(f, body=other)["status"] == "FAIL"
+
+
+def test_fiche_never_lifts_a_wrong_statement(f):
+    _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
+    fixed = f.body.replace("frotte sur le disque", "frotte sur le disque de frein")
+    _follow(f, f.fm, fixed, _key(f), passage={"segment_id": "body:2", "quote": "le disque de frein"})
+    assert _status(f, body=fixed)["status"] == "FAIL"
+
+
+def test_new_gap_in_a_changed_unit_fails_the_follow_up(f):
+    _base(f)
+
+    def add(run):
+        unit = run["segments"][0]
+        del unit["no_claims"]
+        unit["claims"] = [{"id": "n1", "text": "x", "kind": "omission"}]
+        candidate = {**_candidate(f, "securite", ["refuted"] * 3), "segment_id": unit["id"], "claim_ids": ["n1"]}
+        for refutation in candidate["refutations"]:  # l'unité appartient à entity_data : le corps ne prouve rien
+            refutation["passage"] = FICHE_PASSAGE
+        run["candidates"].append(candidate)
+
+    _follow(f, f.fixed, f.body, _key(f), mutate=add)
+    assert _status(f, fm=f.fixed)["status"] == "FAIL"
+
+
+def _second_fix(f):
+    second = json.loads(json.dumps(f.fixed))
+    second["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur minimale."
+    return second
+
+
+def test_chain_starts_from_a_versioned_complete_review(f):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f))
+    second = _second_fix(f)
+    _follow(f, second, f.body, _key(f, f.fixed))
+    assert _status(f, fm=second)["pass"] is True
+    # La base retirée de l'arbre, plus rien ne tient, même deux relectures plus loin.
+    shutil.rmtree(f.root / sr.REVIEW_DIR / f.fm["slug"] / _key(f))
+    _commit(f.root, "retrait")
+    status = _status(f, fm=second)
+    assert status["status"] == "INCOMPLETE" and "historique" in status["runs"][0]["incomplete"][0]
+
+
+def test_uncommitted_base_is_rejected(f):
+    _base(f, commit=False)
+    with pytest.raises(sr.BaseRejected, match="historique"):
+        sr.follow_up_context(f.root, f.fm["slug"], _key(f), f.fixed, f.body, f.raw)
+
+
+@pytest.mark.parametrize("mutate", [
+    lambda run: run["passes"].pop(),
+    lambda run: run.update(error="p1: échec"),
+    lambda run: run.pop("published_text"),
+])
+def test_incomplete_review_is_never_a_base(f, mutate):
+    _base(f, mutate=mutate)
+    with pytest.raises(sr.BaseRejected):
+        sr.follow_up_context(f.root, f.fm["slug"], _key(f), f.fixed, f.body, f.raw)
+
+
+def test_unlifted_remark_follows_the_chain(f):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f), verdicts=("refuted", "refuted", "upheld"))
+    second = _second_fix(f)
+    context = sr.follow_up_context(f.root, f.fm["slug"], _key(f, f.fixed), second, f.body, f.raw)
+    assert [remark["class"] for remark in context["remarks"].values()] == ["securite"]
+
+
+def test_side_review_cannot_be_left_behind_by_restarting_from_an_older_base(f):
+    _base(f)
+    _follow(f, f.fixed, f.body, _key(f), verdicts=("upheld",) * 3)
+    with pytest.raises(sr.BaseRejected, match="hors de la chaîne"):
+        sr.follow_up_context(f.root, f.fm["slug"], _key(f), _second_fix(f), f.body, f.raw)
+
+
+def test_every_run_of_the_base_key_counts(f):
+    _base(f)
+    clean = _run(f)
+    clean["published_text"] = sr.published_text(f.fm, f.body)
+    _record(f, clean)
+    context = sr.follow_up_context(f.root, f.fm["slug"], _key(f), f.fixed, f.body, f.raw)
+    assert len(context["remarks"]) == 1
+
+
+@pytest.mark.parametrize("change", ["capture", "entity_type", "champ", "aucun", "protocole"])
+def test_changed_capture_model_or_protocol_needs_a_complete_review(f, monkeypatch, change):
+    _base(f)
+    key, fm = _key(f), json.loads(json.dumps(f.fixed))
+    if change == "capture":
+        other = f.raw / "sources/autre.md"
+        other.write_text(CAPTURE, encoding="utf-8")
+        fm["source_refs"].append({"kind": "raw", "path": "sources/autre.md", "cid": f.cid})
+    elif change == "entity_type":
+        fm["entity_type"] = "support"
+    elif change == "champ":
+        fm["diagnostic_relations"] = []
+    elif change == "aucun":
+        fm = f.fm
+    else:
+        monkeypatch.setitem(sr.PROTOCOL, "segmenter", 2)
+    with pytest.raises(sr.BaseRejected):
+        sr.follow_up_context(f.root, f.fm["slug"], key, fm, f.body, f.raw)
+
+
+def test_dismissal_falls_with_the_fiche_passage_it_relies_on(f):
+    guidance = {"segment_id": "fm:entity_data", "quote": "Remplacer par essieu."}
+    _base(f, verdicts=("refuted",) * 3, passages=[guidance] * 3)
+    assert _status(f)["pass"] is True
+    kept = json.loads(json.dumps(f.fm))
+    kept["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur minimale."
+    _follow(f, kept, f.body, _key(f))
+    assert _status(f, fm=kept)["pass"] is True
+    # Deux relectures plus loin, le passage disparaît : la remarque revient.
+    gone = json.loads(json.dumps(kept))
+    gone["entity_data"]["editorial"]["guidance"]["content_md"] = "Remplacer les plaquettes."
+    context = sr.follow_up_context(f.root, f.fm["slug"], _key(f, kept), gone, f.body, f.raw)
+    assert len(context["remarks"]) == 1 and not context["relied"]
+
+
+def test_units_follow_keys_and_blocks_not_positions():
+    fm = {"slug": "s", "entity_data": {"a": {"x": "1", "y": ["2", "3"]}, "b/c": "4", "vide": {}}}
+    assert [u["id"] for u in sr.review_units(fm, "")] == [
+        "fm:entity_data/a/x", "fm:entity_data/a/y", "fm:entity_data/b~1c", "fm:entity_data/vide", "fm:slug"]
+    body = "# T\n\nUn.\n\nDeux.\n\nTrois.\n"
+
+    def changes(new):
+        diff = sr.follow_up_changes(fm, body, fm, new)
+        return [u["id"] for u in diff["changed"]], [u["id"] for u in diff["removed"]]
+
+    assert changes(body.replace("Un.", "Zéro.\n\nUn.")) == (["body:2"], [])
+    assert changes(body.replace("Deux.\n\n", "")) == ([], ["base:body:3"])
+    # Un bloc déplacé, ou placé sous un autre titre, se relit.
+    assert changes("# T\n\nDeux.\n\nUn.\n\nTrois.\n")[0]
+    assert changes(body.replace("# T", "# U"))[0] == ["body:1", "body:2", "body:3", "body:4"]
+    assert changes(body.replace("Trois.", "**Titre**\n\nTrois."))[0] == ["body:4", "body:5"]
+
+
+@pytest.mark.parametrize("before, after", [
+    ("Interdit :\n\n- Forcer.\n", "Conseillé :\n\n- Forcer.\n"),
+    ("| Oui |\n|---|\n| Forcer |\n", "| Non |\n|---|\n| Forcer |\n"),
+])
+def test_block_is_read_again_when_its_introduction_changes(before, after):
+    changed = sr.follow_up_changes({}, before, {}, after)["changed"]
+    assert "Forcer" in changed[-1]["text"]
+
+
+def test_published_text_round_trip_is_exact():
+    fm = {"slug": "s", "entity_data": {"a": "x\n---\ny", "b": [1, None, True, "2026-12-23"]}}
+    assert sr.parse_published_text(sr.published_text(fm, "corps\n---\nfin\n")) == (fm, "corps\n---\nfin\n")
+    with pytest.raises(ValueError):
+        sr.parse_published_text("b: 1\na: 2\n---\ncorps")
+
+
 # --- Protocole, schéma, découpage -----------------------------------------------------------
 
 def test_protocol_is_never_looser_than_adr_119():
@@ -467,6 +800,10 @@ def test_protocol_is_never_looser_than_adr_119():
     assert sr.PROTOCOL["fiche_passage_segments"] == ["body:", "fm:diagnostic_relations", "fm:entity_data"]
     assert sr.PROTOCOL["own_segment_omissions"] == {"securite": ["fm:entity_data"]}
     assert {"valeur", "securite", "sens"} <= set(sr.PROTOCOL["blocking_classes"])
+    # Décision de Marwane du 2026-12-23 : l'enjeu ne se juge que pour une omission de sens.
+    assert sr.PROTOCOL["no_stake_omissions"] == {"sens": "formulation"}
+    assert sr.PROTOCOL["stake_criteria"] == ["geste", "cas_vise", "risque", "attribution"]
+    assert sr.PROTOCOL["follow_up"] == "changed_units_and_every_blocking_remark"
     assert set(sr.PROTOCOL["blocking_classes"]) <= set(sr.PROTOCOL["classes"])
 
 
@@ -474,6 +811,7 @@ def test_run_schema_matches_the_module():
     schema = json.loads((SCRIPTS_DIR.parent / sr.RUN_SCHEMA_RELPATH).read_text(encoding="utf-8"))
     assert schema["properties"]["schema_version"]["const"] == sr.SCHEMA_VERSION
     assert schema["$defs"]["candidate"]["properties"]["class"]["enum"] == sr.PROTOCOL["classes"]
+    assert schema["$defs"]["stake"]["required"] == sr.PROTOCOL["stake_criteria"]
 
 
 def _body_lines(segments):
@@ -692,7 +1030,8 @@ FAKE_REVIEWER = """
 import json, os, pathlib, sys
 prompt = sys.stdin.buffer.read().decode("utf-8")
 model = sys.argv[1] if len(sys.argv) > 1 else None
-kind = "detection" if prompt.startswith("Relecture de sens — passe de détection") else "refutation"
+kind = ("detection" if prompt.startswith("Relecture de sens — passe de détection")
+        else "recheck" if prompt.startswith("Relecture de sens — vérification") else "refutation")
 with open(os.environ["FAKE_REVIEWER_LOG"], "a", encoding="utf-8") as log:
     log.write(json.dumps({"kind": kind, "model": model, "cwd": os.getcwd(),
                           "files": os.listdir("."), "prompt": prompt}) + "\\n")
@@ -730,9 +1069,9 @@ def ex(w, tmp_path, monkeypatch):
     base = f"{shlex.quote(sys.executable)} {shlex.quote(str(reviewer))}"
     default_fiche = _write_fiche(w, w.fm, w.fm["slug"])
 
-    def run(detection, refutation="{}", *, fail=None, extra=(), command=None, fiche=None):
-        scenario.write_text(json.dumps({"detection": detection, "refutation": refutation, "fail": fail or {}}),
-                            encoding="utf-8")
+    def run(detection, refutation="{}", *, recheck="{}", fail=None, extra=(), command=None, fiche=None):
+        scenario.write_text(json.dumps({"detection": detection, "refutation": refutation, "recheck": recheck,
+                                        "fail": fail or {}}), encoding="utf-8")
         code = sre.main([str(fiche or default_fiche), "--command", command or f"{base} {{model}}",
                          "--model", "model-a", "--model", "model-b",
                          "--wiki-root", str(w.root), "--raw-root", str(w.raw), *extra])
@@ -869,7 +1208,7 @@ def test_executor_judges_an_entity_data_security_omission_on_entity_data(
     entry = next(e for e in answer["segments"] if e["id"] == "fm:entity_data")
     entry.pop("no_claims")
     entry["claims"] = [{"text": "Remplacer par essieu.", "kind": "omission"}]
-    code, calls = ex.run(json.dumps(answer), json.dumps({"verdict": "refuted", "passage": passage}),
+    code, calls = ex.run(json.dumps(answer), json.dumps({"verdict": "refuted", "passage": passage, "stake": STAKE}),
                          fiche=_write_fiche(w, w.fm, w.fm["slug"]))
     assert code == 0 and json.loads(capsys.readouterr().out)["verdict"] == verdict
     payloads = [json.loads(c["prompt"][len(sre.REFUTATION_PROMPT):]) for c in calls if c["kind"] == "refutation"]
@@ -1015,3 +1354,50 @@ def test_executor_refuses_a_fiche_without_capture(w, ex, capsys):
                          "sans-capture")
     code, calls = ex.run(_detection(w), fiche=fiche)
     assert code == 2 and calls == [] and "no_capture" in capsys.readouterr().err
+
+
+def _follow_detection(unit_ids, candidates=()):
+    return json.dumps({"segments": [{"id": uid, "no_claims": True} for uid in unit_ids],
+                       "candidates": list(candidates)})
+
+
+def test_executor_runs_a_follow_up_on_changed_units_and_remarks(f, ex, capsys):
+    _base(f)
+    fiche = _write_fiche(f, f.fixed, "corrigee")
+    unit = "fm:entity_data/editorial/guidance/content_md"
+    code, calls = ex.run(_follow_detection([unit, f"base:{unit}"]), fiche=fiche, extra=("--follow-up", _key(f)),
+                         recheck=json.dumps({"verdict": "refuted", "passage": {
+                             "segment_id": "fm:entity_data", "quote": FIXED}}))
+    evaluation = json.loads(capsys.readouterr().out)
+    assert code == 0 and evaluation["verdict"] == "PASS", evaluation
+    assert [c["kind"] for c in calls] == ["detection"] * 2 + ["recheck"] * 3
+    packet = json.loads(calls[0]["prompt"].split("Paquet :\n", 1)[1])
+    assert [u["id"] for u in packet["changed"]] == [unit] and len(packet["fiche"]) > 1
+    remark = json.loads(calls[-1]["prompt"].split("Paquet :\n", 1)[1])["remark"]
+    assert remark["omission"] is True and remark["fiche_passage_segments"] == ["fm:entity_data"]
+    assert _status(f, fm=f.fixed)["pass"] is True
+
+
+def test_executor_refuses_a_follow_up_without_an_admissible_base(f, ex, capsys):
+    code, calls = ex.run(_follow_detection([]), fiche=_write_fiche(f, f.fixed, "corrigee"),
+                         extra=("--follow-up", _key(f)))
+    assert code == 2 and not calls and "relecture complète nécessaire" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("stake", [None, {"geste": False}, {**STAKE, "risque": "non"}])
+def test_missing_or_malformed_stake_is_an_error_never_a_vote(w, ex, capsys, stake):
+    detection = _omission_detection(w, {"class": "sens", "kind": "omission", "claims": [1]})
+    answer = {**json.loads(_verdict(w, "upheld")), **({"stake": stake} if stake else {})}
+    code, _ = ex.run(detection, json.dumps(answer))
+    assert code == 0 and json.loads(capsys.readouterr().out)["verdict"] == "ERROR"
+
+
+def test_executor_asks_the_stake_of_a_sense_omission_only(w, ex, capsys):
+    answer = json.dumps({**json.loads(_verdict(w, "upheld")), "stake": STAKE})
+    for klass, verdict in (("sens", "PASS"), ("securite", "FAIL")):
+        code, calls = ex.run(_omission_detection(w, {"class": klass, "kind": "omission", "claims": [1]}), answer)
+        assert code == 0 and json.loads(capsys.readouterr().out)["verdict"] == verdict
+        assert f'"stake_required": {str(klass == "sens").lower()}' in calls[-1]["prompt"]
+        shutil.rmtree(w.root / sr.REVIEW_DIR)
+        _git(w.root, "checkout", "-q", "--orphan", f"x-{klass}")
+        _commit(w.root, "neuf")

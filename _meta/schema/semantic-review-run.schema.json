@@ -6,6 +6,7 @@
   "type": "object",
   "required": ["schema_version", "key", "key_inputs", "models", "segments", "passes", "candidates"],
   "additionalProperties": false,
+  "dependentRequired": {"follow_up": ["rechecks", "published_text"], "rechecks": ["follow_up"]},
   "properties": {
     "schema_version": {"const": "semantic-review/v1"},
     "key": {
@@ -38,6 +39,22 @@
       "minItems": 1,
       "uniqueItems": true,
       "items": {"$ref": "#/$defs/text"}
+    },
+    "published_text": {
+      "description": "Texte publié relu, dont text_sha256 est l'empreinte. Une exécution sans lui ne peut pas servir de base à une relecture de suite.",
+      "$ref": "#/$defs/text"
+    },
+    "follow_up": {
+      "description": "Relecture de suite : la clé relue en entier dont elle part. Le décideur recalcule les passages changés et les remarques à lever ; segments porte alors des unités (fm:entity_data/<clé>/<clé>, fm:<champ>, body:<n>, base:<id> pour un passage retiré ou remplacé).",
+      "type": "object",
+      "required": ["base_key"],
+      "additionalProperties": false,
+      "properties": {"base_key": {"$ref": "#/$defs/sha256"}}
+    },
+    "rechecks": {
+      "description": "Votes sur chaque remarque bloquante de la base : refuted, le texte courant l'a levée ; upheld, elle demeure.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/recheck"}
     },
     "error": {
       "description": "Erreur d'exécution consignée par l'exécuteur : la relecture se relance.",
@@ -132,6 +149,29 @@
         "refutations": {"type": "array", "items": {"$ref": "#/$defs/refutation"}}
       }
     },
+    "recheck": {
+      "description": "run : fichier de l'exécution de la base ; candidate : identifiant de la remarque dans l'évaluation de cette exécution.",
+      "type": "object",
+      "required": ["run", "candidate", "refutations"],
+      "additionalProperties": false,
+      "properties": {
+        "run": {"type": "string", "pattern": "^[0-9a-f]{64}\\.json$"},
+        "candidate": {"$ref": "#/$defs/text"},
+        "refutations": {"type": "array", "items": {"$ref": "#/$defs/refutation"}}
+      }
+    },
+    "stake": {
+      "description": "Enjeu d'une pure omission de classe sens : vrai pour chaque point que l'omission change, ou en cas de doute. Quatre faux chez tous les réfutateurs la font consigner en formulation.",
+      "type": "object",
+      "required": ["geste", "cas_vise", "risque", "attribution"],
+      "additionalProperties": false,
+      "properties": {
+        "geste": {"type": "boolean"},
+        "cas_vise": {"type": "boolean"},
+        "risque": {"type": "boolean"},
+        "attribution": {"type": "boolean"}
+      }
+    },
     "refutation": {
       "type": "object",
       "required": ["refuter_id", "model", "verdict", "passage"],
@@ -139,6 +179,7 @@
       "properties": {
         "refuter_id": {"$ref": "#/$defs/text"},
         "model": {"$ref": "#/$defs/text"},
+        "stake": {"$ref": "#/$defs/stake"},
         "verdict": {
           "description": "refuted : le candidat n'est pas un écart ; upheld : la capture confirme l'écart ; undecidable : aucune capture ne tranche.",
           "enum": ["refuted", "upheld", "undecidable"]

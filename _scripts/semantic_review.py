@@ -12,7 +12,9 @@ tournent hors du dépôt, sur le paquet que ce module produit ; ce module :
   - valide et dépose une exécution sous `_audit/semantic-review/<slug>/<clé>/<sha256>.json`
     (`record_run`), sans verdict ;
   - recalcule le verdict de chaque exécution (`evaluate_run`) et l'état de la condition D3
-    (`review_status`) pour `promotion_decision.py`, seul décideur.
+    (`review_status`) pour `promotion_decision.py`, seul décideur ;
+  - pour une relecture de suite, recalcule depuis les exécutions versionnées de sa base ce qui a
+    changé et les remarques bloquantes à lever (`follow_up_context`).
 
 Fail-closed : une exécution absente, périmée, incomplète, en erreur ou illisible ne donne jamais
 `pass`. Un FAIL sur une clé n'est jamais remplacé par un PASS sur la même clé : les exécutions
@@ -24,6 +26,7 @@ CLI : `semantic_review.py packet|record|verdict FICHE ...` (voir `--help`).
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import importlib.util
 import json
@@ -60,6 +63,14 @@ PROTOCOL = {
     "own_segment_omissions": {"securite": ["fm:entity_data"]},
     "classes": ["valeur", "securite", "sens", "formulation"],
     "blocking_classes": ["valeur", "securite", "sens"],
+    # Classe -> classe retenue pour une omission confirmée dont tous les réfutateurs disent qu'elle ne
+    # change aucun des points de `stake_criteria`. Un seul doute, et la classe d'origine reste.
+    "no_stake_omissions": {"sens": "formulation"},
+    "stake_criteria": ["geste", "cas_vise", "risque", "attribution"],
+    # Relecture de suite : les unités changées depuis une base relue en entier, et chaque remarque
+    # bloquante de cette base, levée à l'unanimité avec un passage.
+    "follow_up": "changed_units_and_every_blocking_remark",
+    "follow_up_units": 1,
     "segmenter": 1,
 }
 
@@ -73,6 +84,7 @@ _RUN_NAME = re.compile(r"\A[0-9a-f]{64}\.json\Z")
 # Blocs feuilles du corps : chacun ouvre un segment. Une ligne de tableau est un bloc à part
 # entière ; une ligne non blanche qu'aucun bloc ne porte (séparateur de tableau, marqueur de
 # liste vide) prolonge le segment contigu.
+_BOLD_TITLE = re.compile(r"\A\*\*[^\n]+\*\*\s*\Z")
 _LEAF_BLOCKS = frozenset({"paragraph_open", "heading_open", "fence", "code_block",
                           "html_block", "hr", "tr_open"})
 _MARKDOWN = MarkdownIt("commonmark").enable("table")
@@ -85,6 +97,10 @@ class ReviewInputUnavailable(Exception):
 
 class RunInvalid(Exception):
     """Exécution illisible : schéma, références internes, nom ou clé incohérents."""
+
+
+class BaseRejected(Exception):
+    """Base inadmissible pour une relecture de suite : une relecture complète est nécessaire."""
 
 
 def _canonical_json(value) -> str:
@@ -111,7 +127,20 @@ def published_text(fm: dict, body: str) -> str:
     return f"{_yaml(fm)}---\n{body}"
 
 
-def _body_groups(body: str) -> list[str]:
+def parse_published_text(text: str) -> tuple[dict, str]:
+    """Inverse de `published_text` ; ValueError si l'aller-retour ne rend pas le même texte."""
+    head, separator, body = text.partition("\n---\n")
+    try:
+        fm = yaml.safe_load(head)
+    except yaml.YAMLError as exc:
+        raise ValueError(f"published_text_malformed: {exc}") from exc
+    if not separator or not isinstance(fm, dict) or published_text(fm, body) != text:
+        raise ValueError("published_text_malformed: aller-retour différent")
+    return fm, body
+
+
+def _body_blocks(body: str) -> list[tuple[int, str]]:
+    """Blocs du corps, avec le numéro de leur première ligne."""
     lines = body.split("\n")
     owner: dict[int, int] = {}
     for index, token in enumerate(_MARKDOWN.parse(body)):
@@ -119,6 +148,7 @@ def _body_groups(body: str) -> list[str]:
             for line in range(*token.map):
                 owner.setdefault(line, index)
     groups: list[list[str]] = []
+    starts: list[int] = []
     current, contiguous = None, False
     for number, line in enumerate(lines):
         block = owner.get(number)
@@ -127,17 +157,23 @@ def _body_groups(body: str) -> list[str]:
                 groups[-1].append(line)
             else:
                 groups.append([line])
+                starts.append(number)
             current, contiguous = block, True
         elif line.strip():
             if contiguous:
                 groups[-1].append(line)
             else:
                 groups.append([line])
+                starts.append(number)
                 current = None
             contiguous = True
         else:
             current, contiguous = None, False
-    return ["\n".join(group) for group in groups]
+    return [(start, "\n".join(group)) for start, group in zip(starts, groups)]
+
+
+def _body_groups(body: str) -> list[str]:
+    return [text for _, text in _body_blocks(body)]
 
 
 def segments(fm: dict, body: str) -> list[dict]:
@@ -147,6 +183,103 @@ def segments(fm: dict, body: str) -> list[dict]:
     parts = [(f"fm:{key}", _yaml({key: fm[key]})) for key in sorted(fm, key=str)]
     parts += [(f"body:{n}", text) for n, text in enumerate(_body_groups(body), start=1)]
     return [{"id": sid, "sha256": _sha256_text(text), "text": text} for sid, text in parts]
+
+
+# --- Unités d'une relecture de suite -------------------------------------------------------
+
+def _leaf_units(value, path: tuple):
+    if isinstance(value, dict) and value:
+        for key in sorted(value, key=str):
+            yield from _leaf_units(value[key], (*path, key))
+        return
+    nested = value
+    for key in reversed(path):
+        nested = {key: nested}
+    yield "fm:" + "/".join(str(k).replace("~", "~0").replace("/", "~1") for k in path), _yaml(nested)
+
+
+def _block_contexts(body: str, blocks: list[tuple[int, str]]) -> list[tuple]:
+    """Ce qui donne son sens à chaque bloc sans être dans son texte : titres qui le couvrent (un
+    paragraphe tout en gras compte comme un titre), en-tête de son tableau, bloc qui introduit sa
+    liste, phrase terminée par deux-points juste avant lui."""
+    contexts: list[list] = [[] for _ in blocks]
+    headings = {}
+    for token in _MARKDOWN.parse(body):
+        if token.type == "heading_open" and token.map:
+            headings[token.map[0]] = int(token.tag[1])
+        elif token.type in ("table_open", "bullet_list_open", "ordered_list_open") and token.map:
+            first, end = token.map
+            before = [i for i, (start, _) in enumerate(blocks) if start < first]
+            inside = [i for i, (start, _) in enumerate(blocks) if first <= start < end]
+            if token.type == "table_open":
+                lead, inside = inside[:1], inside[1:]
+            else:
+                lead = before[-1:]
+            for i in inside:
+                contexts[i] += [(token.type, blocks[n][1]) for n in lead]
+    chain: list[tuple[int, str]] = []
+    for i, (start, text) in enumerate(blocks):
+        level = headings.get(start) or (7 if _BOLD_TITLE.match(text) else None)
+        if level:
+            chain = [item for item in chain if item[0] < level]
+        contexts[i] += chain
+        if level:
+            chain.append((level, text))
+        if i and blocks[i - 1][1].rstrip(" *_").endswith(":"):
+            contexts[i].append(("intro", blocks[i - 1][1]))
+    return [tuple(context) for context in contexts]
+
+
+def review_units(fm: dict, body: str) -> list[dict]:
+    """Découpage fin d'une relecture de suite : une unité par clé terminale d'`entity_data`
+    (`fm:entity_data/<clé>/<clé>`, une liste entière formant une unité), par autre champ du frontmatter
+    publié et par bloc du corps. `context` : contexte d'un bloc, comparé avec son texte."""
+    parts = []
+    for key in sorted(fm, key=str):
+        leaves = _leaf_units(fm[key], (key,)) if key == "entity_data" else [(f"fm:{key}", _yaml({key: fm[key]}))]
+        parts += [(uid, text, ()) for uid, text in leaves]
+    blocks = _body_blocks(body)
+    parts += [(f"body:{n}", text, context)
+              for n, ((_, text), context) in enumerate(zip(blocks, _block_contexts(body, blocks)), start=1)]
+    if _duplicates(uid for uid, _, _ in parts):
+        raise ValueError(f"units_duplicated: {_duplicates(uid for uid, _, _ in parts)}")
+    return [{"id": uid, "sha256": _sha256_text(text), "text": text, "context": context}
+            for uid, text, context in parts]
+
+
+def follow_up_changes(base_fm: dict, base_body: str, fm: dict, body: str) -> dict:
+    """Différence entre deux textes publiés. `changed` : unités du texte courant nouvelles ou
+    modifiées ; `removed` : unités de la base modifiées ou retirées, sous l'id `base:<id>` ;
+    `successors` : id d'une unité de la base -> ids des unités courantes qui la prolongent. Un bloc du
+    corps déplacé est à la fois retiré et nouveau."""
+    before, after = review_units(base_fm, base_body), review_units(fm, body)
+    old = {u["id"]: u for u in before if not u["id"].startswith("body:")}
+    new = {u["id"]: u for u in after if not u["id"].startswith("body:")}
+    changed = [u for uid, u in new.items() if uid not in old or old[uid]["sha256"] != u["sha256"]]
+    removed = [u for uid, u in old.items() if uid not in new or new[uid]["sha256"] != u["sha256"]]
+    successors = {uid: [uid] if uid in new else [] for uid in old}
+    old_body = [u for u in before if u["id"].startswith("body:")]
+    new_body = [u for u in after if u["id"].startswith("body:")]
+    matcher = difflib.SequenceMatcher(None, [(u["context"], u["text"]) for u in old_body],
+                                      [(u["context"], u["text"]) for u in new_body], autojunk=False)
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        for offset, unit in enumerate(old_body[i1:i2]):
+            successors[unit["id"]] = ([new_body[j1 + offset]["id"]] if tag == "equal"
+                                      else [u["id"] for u in new_body[j1:j2]])
+        if tag != "equal":
+            removed += old_body[i1:i2]
+            changed += new_body[j1:j2]
+
+    def unit(item, prefix=""):
+        return {"id": prefix + item["id"], "sha256": item["sha256"], "text": item["text"]}
+
+    return {"changed": [unit(u) for u in changed], "removed": [unit(u, "base:") for u in removed],
+            "successors": successors}
+
+
+def _segment_of(unit_id: str) -> str:
+    """Segment du texte publié auquel appartient une unité."""
+    return unit_id.removeprefix("base:").split("/", 1)[0]
 
 
 def cited_captures(fm: dict) -> list[dict]:
@@ -277,6 +410,17 @@ def validate_run(run, schema: dict) -> None:
             problems.append(f"candidat {c['id']}: réfutateur dupliqué")
         if any(r["model"] not in models for r in c["refutations"]):
             problems.append(f"candidat {c['id']}: modèle de réfutateur non consigné")
+    if _duplicates((r["run"], r["candidate"]) for r in run.get("rechecks", [])):
+        problems.append("remarques vérifiées dupliquées")
+    for r in run.get("rechecks", []):
+        if _duplicates(v["refuter_id"] for v in r["refutations"]):
+            problems.append(f"remarque {r['candidate']}: réfutateur dupliqué")
+        if any(v["model"] not in models for v in r["refutations"]):
+            problems.append(f"remarque {r['candidate']}: modèle de réfutateur non consigné")
+    if "published_text" in run and _sha256_text(run["published_text"]) != run["key_inputs"]["text_sha256"]:
+        problems.append("published_text différent de text_sha256")
+    if run.get("follow_up", {}).get("base_key") == run["key"]:
+        problems.append("relecture de suite sur sa propre clé")
     if _sha256_text(_canonical_json(run["key_inputs"])) != run["key"]:
         problems.append("clé différente de l'empreinte de key_inputs")
     if problems:
@@ -315,28 +459,42 @@ def fiche_passage_scope(candidate: dict, kinds: dict) -> list[str]:
     `fiche_passage_segments`. Liste vide : seule une capture le peut."""
     if not targets_only_omissions(candidate, kinds):
         return []
-    if candidate["segment_id"] in PROTOCOL["own_segment_omissions"].get(candidate["class"], []):
-        return [candidate["segment_id"]]
+    segment_id = _segment_of(candidate["segment_id"])
+    if segment_id in PROTOCOL["own_segment_omissions"].get(candidate["class"], []):
+        return [segment_id]
     return list(PROTOCOL["fiche_passage_segments"])
+
+
+def stake_applies(candidate: dict, kinds: dict) -> bool:
+    """Vrai si les réfutateurs jugent aussi l'enjeu du candidat : une pure omission d'une classe de
+    `no_stake_omissions`, et rien d'autre."""
+    return candidate["class"] in PROTOCOL["no_stake_omissions"] and targets_only_omissions(candidate, kinds)
+
+
+def _without_stake(refutation: dict) -> bool:
+    stake = refutation.get("stake")
+    return (isinstance(stake, dict) and set(stake) == set(PROTOCOL["stake_criteria"])
+            and all(value is False for value in stake.values()))
 
 
 def _in_scope(segment_id: str, scope: list[str]) -> bool:
     return any(segment_id == s or (s.endswith(":") and segment_id.startswith(s)) for s in scope)
 
 
-def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) -> dict:
-    """Verdict recalculé d'une exécution valide (ADR-119 D2). Un candidat est écarté seulement
-    si au moins `refuters_min` réfutateurs distincts le réfutent tous avec un passage retrouvé
-    dans une capture citée ou, pour un candidat qui ne vise que des omissions, dans le segment de la
-    fiche qu'ils nomment, s'il est admis pour ce candidat (`fiche_passage_scope`) ; un seul
-    réfutateur qui ne réfute pas, ou un passage introuvable ou non admis, le confirme. Avec moins de
-    réfutateurs, tous réfutant, il reste en attente : relecture incomplète. FAIL dès qu'un
-    écart d'une classe bloquante est confirmé, même incomplète."""
+def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
+             follow_up: dict | None) -> tuple[dict, dict, dict]:
+    """Évaluation d'une exécution (voir `evaluate_run`), ses remarques bloquantes par id, et les
+    remarques qu'elle n'écarte ou ne lève que par des passages de la fiche (`quotes`)."""
     allowed = {(c["path"], c["cid"]) for c in run["key_inputs"]["captures"]}
     sources = {ref: _normalize(text) for ref, text in capture_texts.items() if ref in allowed}
-
-    fiche = {s["id"]: _normalize(s["text"]) for s in expected_segments}
+    fiche = {s["id"]: _normalize(s["text"]) for s in fiche_segments}
     kinds = {s["id"]: {c["id"]: c["kind"] for c in s.get("claims", [])} for s in run["segments"]}
+    is_follow_up = "follow_up" in run
+    context = follow_up if is_follow_up and follow_up and "rejected" not in follow_up else None
+
+    def quoted(passage, source) -> bool:
+        quote = _normalize(passage["quote"])
+        return bool(quote) and source is not None and quote in source
 
     def anchored(refutation, scope: list[str]) -> bool:
         passage = refutation["passage"]
@@ -345,30 +503,96 @@ def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) 
         if "segment_id" in passage:
             # La fiche ne prouve que la présence de ce qu'on lui reproche d'omettre, jamais un écart.
             admitted = refutation["verdict"] == "refuted" and _in_scope(passage["segment_id"], scope)
-            source = fiche.get(passage["segment_id"]) if admitted else None
-        else:
-            source = sources.get((passage["path"], passage["cid"]))
-        quote = _normalize(passage["quote"])
-        return bool(quote) and source is not None and quote in source
+            return quoted(passage, fiche.get(passage["segment_id"]) if admitted else None)
+        return quoted(passage, sources.get((passage["path"], passage["cid"])))
+
+    def lifted(refutation, remark: dict) -> bool:
+        """Vote qui lève une remarque de la base, avec une preuve que la base n'avait pas : pour une
+        omission, un passage nouveau de la fiche ; sinon une capture, et le passage visé a changé."""
+        passage = refutation["passage"]
+        if refutation["verdict"] != "refuted" or not isinstance(passage, dict):
+            return False
+        if not remark["omission"]:
+            touched = any(uid == f"base:{target}" or uid.startswith(f"base:{target}/")
+                          for target in remark["targets"] for uid in context["removed"])
+            return touched and "segment_id" not in passage and anchored(refutation, [])
+        return ("segment_id" in passage and anchored(refutation, remark["scope"])
+                and not any(quoted(passage, text) for sid, text in context["base_fiche"].items()
+                            if _in_scope(sid, remark["scope"])))
 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
-    dismissed = by_fiche = pending = unsettled = 0
+    blocking: dict[str, dict] = {}
+    relied: dict[str, dict] = {}
+
+    def fiche_quotes(refutations) -> list[str]:
+        return sorted({_normalize(r["passage"]["quote"]) for r in refutations if "segment_id" in r["passage"]})
+
+    dismissed = by_fiche = pending = unsettled = no_stake = lifted_count = 0
     for candidate in run["candidates"]:
-        scope = fiche_passage_scope(candidate, kinds.get(candidate["segment_id"], {}))
+        own_kinds = kinds.get(candidate["segment_id"], {})
+        scope = fiche_passage_scope(candidate, own_kinds)
+        remark = {"class": candidate["class"], "statement": candidate["statement"],
+                  "segment_id": candidate["segment_id"], "omission": targets_only_omissions(candidate, own_kinds),
+                  "scope": scope, "targets": [candidate["segment_id"]]}
         votes = [(r["verdict"], anchored(r, scope)) for r in candidate["refutations"]]
         if any(verdict != "refuted" or not ok for verdict, ok in votes):
-            confirmed[candidate["class"]] += 1
+            klass = candidate["class"]
+            if stake_applies(candidate, own_kinds) and all(
+                    ok and _without_stake(r) for (_, ok), r in zip(votes, candidate["refutations"])):
+                if len(votes) < PROTOCOL["refuters_min"]:
+                    pending += 1
+                    continue
+                klass = PROTOCOL["no_stake_omissions"][klass]
+                no_stake += 1
+            confirmed[klass] += 1
             if not any(verdict == "upheld" and ok for verdict, ok in votes):
                 unsettled += 1
+            if klass in PROTOCOL["blocking_classes"]:
+                blocking[candidate["id"]] = remark
         elif len(votes) >= PROTOCOL["refuters_min"]:
             dismissed += 1
-            by_fiche += any("segment_id" in r["passage"] for r in candidate["refutations"])
+            quotes = fiche_quotes(candidate["refutations"])
+            by_fiche += bool(quotes)
+            if quotes and candidate["class"] in PROTOCOL["blocking_classes"]:
+                relied[candidate["id"]] = {**remark, "quotes": quotes}
         else:
             pending += 1
 
-    expected = {s["id"]: s["sha256"] for s in expected_segments}
-    reviewed = {s["id"]: s["sha256"] for s in run["segments"]}
     incomplete = []
+    if is_follow_up and context is None:
+        reason = (follow_up or {}).get("rejected", "non vérifiée")
+        incomplete.append(f"base de la relecture de suite: {reason}")
+    if context:
+        rechecks = {(r["run"], r["candidate"]): r["refutations"] for r in run["rechecks"]}
+        unknown = sorted(ref for ref in rechecks if ref not in context["remarks"])
+        forgotten = sorted(ref for ref in context["remarks"] if ref not in rechecks)
+        if unknown:
+            incomplete.append(f"remarques absentes de la base: {unknown}")
+        if forgotten:
+            incomplete.append(f"remarques bloquantes de la base non vérifiées: {forgotten}")
+        relied.update({f"{ref[0]}#{ref[1]}": remark for ref, remark in context["relied"].items()})
+        waiting = 0
+        for ref, remark in context["remarks"].items():
+            votes = rechecks.get(ref, [])
+            if any(not lifted(r, remark) for r in votes):
+                confirmed[remark["class"]] += 1
+                blocking[f"{ref[0]}#{ref[1]}"] = {**remark, "targets": [
+                    after for target in remark["targets"] for after in context["follow"](target)]}
+            elif len(votes) >= PROTOCOL["refuters_min"]:
+                lifted_count += 1
+                if quotes := fiche_quotes(votes):
+                    relied[f"{ref[0]}#{ref[1]}"] = {**remark, "quotes": quotes}
+            elif ref in rechecks:
+                waiting += 1
+        if waiting:
+            incomplete.append(f"remarques en attente de réfutateurs: {waiting}")
+        missing_models = sorted(context["models"] - set(run["models"]))
+        if missing_models:
+            incomplete.append(f"modèles de la base non consignés: {missing_models}")
+
+    to_review = context["changed"] + context["removed_units"] if context else fiche_segments
+    expected = {s["id"]: s["sha256"] for s in to_review}
+    reviewed = {s["id"]: s["sha256"] for s in run["segments"]}
     missing = [sid for sid in expected if sid not in reviewed]
     extra = sorted(sid for sid in reviewed if sid not in expected)
     changed = [sid for sid in expected if sid in reviewed and reviewed[sid] != expected[sid]]
@@ -396,9 +620,10 @@ def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) 
         verdict = VERDICT_INCOMPLETE
     else:
         verdict = VERDICT_PASS
-    return {
+    evaluation = {
         "verdict": verdict,
         "confirmed_by_class": confirmed,
+        "confirmed_without_stake": no_stake,
         "dismissed": dismissed,
         "dismissed_by_fiche_passage": by_fiche,
         "pending": pending,
@@ -408,6 +633,28 @@ def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) 
         "error": run.get("error"),
         "models": run["models"],
     }
+    if is_follow_up:
+        evaluation["follow_up"] = {"base_key": run["follow_up"]["base_key"], "lifted": lifted_count,
+                                   "remarks": len(context["remarks"]) if context else None}
+    return evaluation, blocking, relied
+
+
+def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict,
+                 follow_up: dict | None = None) -> dict:
+    """Verdict recalculé d'une exécution valide (ADR-119 D2). Un candidat est écarté seulement
+    si au moins `refuters_min` réfutateurs distincts le réfutent tous avec un passage retrouvé
+    dans une capture citée ou, pour un candidat qui ne vise que des omissions, dans le segment de la
+    fiche qu'ils nomment, s'il est admis pour ce candidat (`fiche_passage_scope`) ; un seul
+    réfutateur qui ne réfute pas, ou un passage introuvable ou non admis, le confirme. Une pure
+    omission de sens confirmée n'est consignée en formulation que si tous ses réfutateurs, au moins
+    `refuters_min`, citent un passage retrouvé et la disent sans enjeu. Avec moins de réfutateurs,
+    tous réfutant ou tous sans enjeu, le candidat reste en attente : relecture incomplète. FAIL dès
+    qu'un écart d'une classe bloquante est confirmé, même incomplète.
+
+    Relecture de suite (`run["follow_up"]`) : `follow_up` est le résultat de `follow_up_context`,
+    recalculé depuis la base versionnée. Elle couvre les unités changées et vérifie chaque remarque
+    bloquante de la base ; sans base admise, elle est incomplète."""
+    return _verdict(run, expected_segments, capture_texts, follow_up)[0]
 
 
 def _check_slug(slug) -> str:
@@ -425,7 +672,7 @@ def _git(wiki_root: Path, *args: str) -> str:
 
 
 def _history_gaps(wiki_root: Path, key_dir: Path) -> list[str]:
-    """Exécutions de la clé versionnées un jour puis retirées de l'arbre, ou présentes sans être
+    """Exécutions de `key_dir` versionnées un jour puis retirées de l'arbre, ou présentes sans être
     versionnées telles quelles. Historique superficiel ou absent : ReviewInputUnavailable."""
     if _git(wiki_root, "rev-parse", "--is-shallow-repository").strip() != "false":
         raise ReviewInputUnavailable("historique git complet du WIKI (clone superficiel)")
@@ -437,6 +684,142 @@ def _history_gaps(wiki_root: Path, key_dir: Path) -> list[str]:
     status = _git(wiki_root, "status", "--porcelain", "--untracked-files=all", "--", rel)
     gaps += [f"non versionnée ou modifiée: {line[3:]}" for line in status.splitlines() if line]
     return gaps
+
+
+def _version_ranks(wiki_root: Path, slug_dir: Path) -> dict:
+    """Rang du commit qui a ajouté chaque exécution de la fiche, 0 pour le plus récent."""
+    top = Path(_git(wiki_root, "rev-parse", "--show-toplevel").strip()).resolve()
+    rel = slug_dir.resolve().relative_to(top).as_posix()
+    ranks: dict[Path, int] = {}
+    rank = -1
+    for line in _git(wiki_root, "log", "--topo-order", "--format=commit:%H", "--name-only", "--no-renames",
+                     "--diff-filter=A", "HEAD", "--", rel).splitlines():
+        if line.startswith("commit:"):
+            rank += 1
+        elif line:
+            ranks.setdefault(top / line, rank)
+    return ranks
+
+
+def _model_of(fm: dict) -> tuple:
+    """Modèle de fiche : une fiche qui en change se relit en entier."""
+    return fm.get("entity_type"), fm.get("schema_version"), fm.get("slug"), tuple(sorted(fm, key=str))
+
+
+def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_root,
+                      _chain: tuple = ()) -> dict:
+    """Ce qu'une relecture de suite de `fm` + `body` doit couvrir, recalculé depuis toutes les
+    exécutions versionnées de `base_key` : unités changées, remarques bloquantes à vérifier. La base
+    est une clé, pas une exécution : aucune de ses remarques ne peut être laissée de côté.
+    BaseRejected si une relecture complète est nécessaire : base absente, incomplète, illisible ou
+    non versionnée, captures, protocole ou modèle de fiche changés, texte inchangé, exécution de la
+    fiche plus récente que la base et hors de la chaîne, chaîne sans relecture complète."""
+    wiki_root = Path(wiki_root)
+    slug_dir = wiki_root / REVIEW_DIR / _check_slug(slug)
+    key, key_inputs = review_key(fm, body)
+    chain = (*_chain, key)
+    if base_key in chain:
+        raise BaseRejected("la base est la clé courante ou forme une boucle")
+    base_dir = slug_dir / base_key
+    if not _RUN_NAME.match(f"{base_key}.json") or not base_dir.is_dir():
+        raise BaseRejected("aucune exécution de la base")
+    gaps = [g for g in _history_gaps(wiki_root, slug_dir) if f"/{chain[0]}/" not in g]
+    if gaps:
+        raise BaseRejected(f"historique de la fiche: {gaps}")
+    schema = load_run_schema(wiki_root)
+    capture_texts = load_captures(key_inputs["captures"], raw_root)
+
+    current = {s["id"]: _normalize(s["text"]) for s in segments(fm, body)}
+
+    def standing(remark: dict) -> bool:
+        return all(any(quote in text for sid, text in current.items() if _in_scope(sid, remark["scope"]))
+                   for quote in remark["quotes"])
+
+    remarks, kept, models, complete = {}, {}, set(), []
+    for path in sorted(base_dir.iterdir()):
+        try:
+            if not _RUN_NAME.match(path.name):
+                raise RunInvalid("fichier hors convention <sha256>.json")
+            run = read_run(path, schema, base_key)
+            base_fm, base_body = parse_published_text(run.get("published_text", ""))
+            if review_key(base_fm, base_body)[1] != run["key_inputs"]:
+                raise RunInvalid("texte, captures ou protocole différents de la clé")
+        except (OSError, RunInvalid, ValueError) as exc:
+            raise BaseRejected(f"exécution {path.name}: {exc}") from exc
+        if run["key_inputs"]["captures"] != key_inputs["captures"]:
+            raise BaseRejected("captures citées changées")
+        if _model_of(base_fm) != _model_of(fm):
+            raise BaseRejected("modèle de fiche changé")
+        context = None
+        if "follow_up" in run:
+            context = follow_up_context(wiki_root, slug, run["follow_up"]["base_key"], base_fm, base_body,
+                                        raw_root, chain)
+        evaluation, blocking, relied = _verdict(run, segments(base_fm, base_body), capture_texts, context)
+        if not evaluation["incomplete"] and not evaluation["error"]:
+            complete.append(path)
+        remarks.update({(path.name, rid): remark for rid, remark in blocking.items()})
+        # Remarque écartée ou levée par un passage que la fiche n'a plus : à vérifier de nouveau.
+        for rid, remark in relied.items():
+            (kept if standing(remark) else remarks)[(path.name, rid)] = remark
+        models |= set(run["models"])
+    if not complete:
+        raise BaseRejected("aucune exécution complète de la base")
+
+    # Une exécution hors de la chaîne, aussi récente que la base ou plus, peut porter une remarque que
+    # la base ignore : partir d'une base plus ancienne ne l'efface pas.
+    ranks = _version_ranks(wiki_root, slug_dir)
+    limit = min(ranks[path.resolve()] for path in complete)
+    ancestors = _ancestor_keys(slug_dir, base_key)
+    for path in sorted(p for p in slug_dir.glob("*/*") if p.is_file()):
+        if path.parent.name in ancestors or path.parent.name in chain or ranks.get(path.resolve(), 0) > limit:
+            continue
+        try:
+            other = json.loads(path.read_text(encoding="utf-8"))["key_inputs"]["protocol_revision"]
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise BaseRejected(f"exécution plus récente illisible: {path.name}") from exc
+        if other == key_inputs["protocol_revision"]:
+            raise BaseRejected(f"exécution hors de la chaîne aussi récente que la base: {path.parent.name}")
+
+    changes = follow_up_changes(base_fm, base_body, fm, body)
+    if not changes["changed"] and not changes["removed"]:
+        raise BaseRejected("aucun passage modifié")
+    successors = changes["successors"]
+
+    def follow(target: str) -> list[str]:
+        if target in successors:
+            return successors[target]
+        return [target] if any(uid.startswith(f"{target}/") for uid in successors) else []
+
+    return {"base_key": base_key, "changed": changes["changed"], "removed_units": changes["removed"],
+            "removed": [u["id"] for u in changes["removed"]], "remarks": remarks, "relied": kept, "follow": follow,
+            "models": models,
+            "base_fiche": {s["id"]: _normalize(s["text"]) for s in segments(base_fm, base_body)}}
+
+
+def _ancestor_keys(slug_dir: Path, base_key: str) -> set[str]:
+    """La base et toutes celles dont elle descend."""
+    keys, todo = set(), [base_key]
+    while todo:
+        key = todo.pop()
+        if key in keys:
+            continue
+        keys.add(key)
+        for path in (slug_dir / key).glob("*.json"):
+            run = json.loads(path.read_text(encoding="utf-8"))
+            if "follow_up" in run:
+                todo.append(run["follow_up"]["base_key"])
+    return keys
+
+
+def evaluate_recorded(wiki_root, slug, fm: dict, body: str, run: dict, raw_root) -> dict:
+    """Évaluation d'une exécution de la fiche courante, base d'une relecture de suite comprise."""
+    context = None
+    if "follow_up" in run:
+        try:
+            context = follow_up_context(wiki_root, slug, run["follow_up"]["base_key"], fm, body, raw_root)
+        except BaseRejected as exc:
+            context = {"rejected": str(exc)}
+    return evaluate_run(run, segments(fm, body), load_captures(run["key_inputs"]["captures"], raw_root), context)
 
 
 def review_status(wiki_root, slug, fm: dict, body: str, raw_root) -> dict:
@@ -453,12 +836,11 @@ def review_status(wiki_root, slug, fm: dict, body: str, raw_root) -> dict:
     if not key_inputs["captures"]:
         result["status"] = "NO_CAPTURE"
         return result
-    capture_texts = load_captures(key_inputs["captures"], raw_root)
+    load_captures(key_inputs["captures"], raw_root)
     schema = load_run_schema(wiki_root)
     slug_dir = wiki_root / REVIEW_DIR / slug
     key_dir = slug_dir / key
     result["history_gaps"] = _history_gaps(wiki_root, key_dir)
-    expected = segments(fm, body)
     if key_dir.is_dir():
         for path in sorted(key_dir.iterdir()):
             try:
@@ -468,7 +850,8 @@ def review_status(wiki_root, slug, fm: dict, body: str, raw_root) -> dict:
             except (OSError, RunInvalid) as exc:
                 result["unreadable"].append({"file": path.name, "error": str(exc)})
                 continue
-            result["runs"].append({"file": path.name, **evaluate_run(run, expected, capture_texts)})
+            result["runs"].append({"file": path.name,
+                                   **evaluate_recorded(wiki_root, slug, fm, body, run, raw_root)})
     verdicts = [r["verdict"] for r in result["runs"]]
     if VERDICT_FAIL in verdicts:
         status = "FAIL"

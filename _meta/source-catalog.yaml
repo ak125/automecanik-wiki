@@ -514,6 +514,282 @@ sources:
       web_vroomly_filtre_gasoil_20260612 (symptômes, particularités diesel).
       Cf. automecanik-raw PR #22. STATUS to_capture jusqu'au merge.
 
+  - slug: delphi_filtre_carburant_common_rail_20261115
+    title: 'Delphi — Filtres à carburant obstrués sur les systèmes Common Rail'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-827c5aacc1e786378f302b0c16de4cf0b0944d32844e004e5c8ec3ec958c9153
+      expected_sha256: 'sha256:494fee488ec64938f642a3af6f894bc6cde1af6891d114882e047dd2ffd1470b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-common-rail-827c5aac.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Note technique d'équipementier, rubrique Toolbox (capture RAW 2026-11-15, sha256:494fee48…, déjà sur RAW main).
+      URL canonique : https://www.delphiautoparts.com/fra/fr/toolbox/filtres-carburant-obstrues-sur-les-systemes-common-rail
+      Type oem_manual : comme les autres pages techniques Delphi du catalogue.
+      Passages retenus : « Les systèmes d'injection Common Rail requièrent un niveau supérieur de filtration pour garantir la longévité de leurs composants. » ; « Lorsque le filtre commence à s'obstruer, le débit de carburant est étranglé si la demande en carburant est importante. » ; « un manque de puissance à forte charge » ; « Il est conseillé d'installer un filtre d'origine sur tous les systèmes d'injection Common Rail afin de garantir la sécurité du circuit hydraulique. »
+      Portée : moteurs diesel à rampe commune ; le mécanisme (débit étranglé, chute de pression, mode dégradé, calage) et le contrôle au manomètre ne sont portés que par cette page.
+      Ne fonde PAS : les valeurs de pression et de dépression de la page (un seul éditeur, hors de la fiche) ; l'outil de mesure qu'elle nomme ; un intervalle de remplacement.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: delphi_remplacer_filtre_carburant_20261115
+    title: 'Delphi — Comment remplacer votre filtre à carburant'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-10616d4fc0437d316abde5c72271548c6d41561a47a14552d0abfc5c55710cad
+      expected_sha256: 'sha256:7378bd98b762c7e4a2ce2d3a49e9ad726670dd441892dc488ae0e16479cbc8f2'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-remplacemen-10616d4f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Tutoriel d'équipementier, rubrique Masters of Motion (texte d'accompagnement d'une vidéo) (capture RAW 2026-11-15, sha256:7378bd98…, déjà sur RAW main).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-remplacer-votre-filtre-%C3%A0-carburant
+      Type oem_manual : comme les autres pages techniques Delphi du catalogue.
+      Passages retenus : « Le filtre à carburant maintient le flux de carburant dans le moteur du véhicule exempt de contaminants. » ; « Si le filtre obstrue le flux de carburant, le moteur peut même ne pas démarrer. » ; « il vaut mieux laisser la tâche aux professionnels »
+      Portée : texte de la page seulement ; la vidéo n'est pas archivée, ses consignes ne sont pas reprises.
+      Ne fonde PAS : l'échéance citée en exemple (un seul éditeur, hors de la fiche) ; une procédure de dépose.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: filtron_filtre_carburant_hiver_20261115
+    title: 'Filtron — Quand remplacer le filtre à carburant (hiver)'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-607df51b42be9db0b5a67820e33a5f3ef8cbd5553424d7b401aac2af1e96d5fe
+      expected_sha256: 'sha256:8a61c710d5d7d6177db2c69db591d56c644591b423228a9902dd277a7c3058ce'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-hiver-20261115-607df51b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide technique du fabricant de filtres (capture RAW 2026-11-15, sha256:8a61c710…, déjà sur RAW main).
+      URL canonique : https://filtron.eu/fr/insights/filter-guide/when-to-replace-fuel-filter.html
+      Type oem_manual : comme les autres guides Filtron du catalogue.
+      Passages retenus : « Dans le cas des filtres à carburant de moteur diesel, la séparation de l'eau est également importante. » ; « Avant l'hiver, le décanteur doit être vidé, car l'eau qu'il contient peut geler et provoquer l'endommagement du filtre. » ; « De plus en plus de véhicules modernes sont équipés d'un capteur pour détecter l'excès d'eau dans le filtre »
+      Portée : la vidange manuelle du décanteur, le gel, la paraffine, la condensation et le remplacement avant l'hiver ne sont portés que par cette page ; les notices Kia et Renault renvoient à un atelier pour l'eau du filtre. La fiche expose chaque consigne par source.
+      Ne fonde PAS : une température ; les chiffres commerciaux de la page.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_carburant_gamme_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: filtron_separation_eau_filtre_carburant_20261222
+    title: 'Filtron — Séparation de l''eau dans le filtre à carburant'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-acbf761876be59cd6cfa24564f8aeebabfda47b8e4f148c0f53dacca18c81ec9
+      expected_sha256: 'sha256:c249382d901a552ac37c4164550be9730d2344521bb724bacb2fb3bead6a1c61'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-separation-eau-2026-acbf7618.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page du fabricant de filtres sur sa technique de séparation de l'eau (capture RAW 2026-12-22, sha256:c249382d…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://filtron.eu/en/insights/filter-guide/water-separating-in-fuel-filter.html
+      Type marketing : la page présente surtout une technique de la marque.
+      Passages retenus : « efficient separation of water particles from diesel fuel »
+      Portée : une seule phrase reprise, attribuée (les systèmes d'injection récents exigent une séparation efficace de l'eau).
+      Ne fonde PAS : la séparation en plusieurs étages que la marque dit avoir développée avec un constructeur (argument de marque, non repris) ; la taille des gouttes d'eau ; les chiffres de la page.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_carburant_gamme_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: filtron_filtre_carburant_biocomposants_20261222
+    title: 'Filtron — Filtre à carburant et biocomposants'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-634f10f3f3846bec2f4119fd6c8e5426dc300d6d3c88f5f69e55bc1684853cdc
+      expected_sha256: 'sha256:99909d7b5b7d6dc214afa2d4d5fe4a04d388b4bb43375331b306400175d94c94'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-biocomposants-20261-634f10f3.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil aux mécaniciens du fabricant de filtres (capture RAW 2026-12-22, sha256:99909d7b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://filtron.eu/en/about-us/tips-for-mechanics/filtr-paliwa-a-biokomponenty
+      Type oem_manual : comme les autres guides Filtron du catalogue.
+      Passages retenus : « Fuel of this type has a much-more-aggressive effect on certain materials and can react with them. » ; « it is very important that automotive parts which come into contact with fuel are biocomponent resistant »
+      Portée : un seul éditeur, sur ses propres produits ; la fiche l'attribue et le marque à confirmer.
+      Ne fonde PAS : la teneur en bioéthanol, les plages de température des joints, les chiffres commerciaux de la page.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_carburant_gamme_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: hella_techworld_filtres_carburant_gamme_20261222
+    title: 'HELLA TECH WORLD — page de gamme des filtres à carburant'
+    type: marketing                     # → max confidence: medium
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-40e802be050277ea665d511325c07a8681cbf5feb96730eeb2f21e112a79af66
+      expected_sha256: 'sha256:27c6ef7c88540310d3ff75301aca2eee6d5fa0d598d8ff5ee73d974adaec48b1'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-filtre-a-carburant-hella-gamme-20261222-40e802be.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme d'un équipementier (capture RAW 2026-12-22, sha256:27c6ef7c…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/car-parts/filters/fuel-filters/
+      Type marketing : page de présentation de gamme, comme la page de gamme des filtres à air du catalogue.
+      Passages retenus : « HELLA offers high-quality fuel filters for both diesel and petrol engines » ; « A clogged filter can restrict fuel flow, leading to reduced power, engine hesitation, or difficulty starting the vehicle. » ; « Over time, the filter becomes saturated with dirt and moisture, reducing its effectiveness and increasing the risk of unfiltered fuel reaching the engine. » ; « HELLA recommends following manufacturer guidelines for filter replacement intervals »
+      Portée : la tenue aux hautes pressions et le soulagement de la pompe sont des arguments du fabricant, à un seul éditeur.
+      Ne fonde PAS : un intervalle de remplacement ; un classement de marques ; le texte d'interface de la page (recherche de pièces, adresse d'un distributeur).
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: mann_filter_filtre_carburant_gamme_20261222
+    title: 'MANN-FILTER — page de gamme des filtres à carburant'
+    type: marketing                     # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6bda87d59b2b5f88ca6029fb1aead42caee5b3766c10663dbe8945fa1adc4ad9
+      expected_sha256: 'sha256:7b7e25875bd4ce59a954741ecaf4653d7ed0c05bb607fa51a3b22c4de38a0296'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mann-filter-com-wl-filtre-a-carburant-mann-gamme-20261222-6bda87d5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme d'un fabricant de filtres (capture RAW 2026-12-22, sha256:7b7e2587…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.mann-filter.com/en/parts/fuel-filter.html
+      Type marketing : page de présentation de gamme, comme la page de gamme HELLA TECH WORLD du catalogue.
+      Passages retenus : « Consult your machine or engine's instruction manual to find out when to change your filter, and to make sure you get the right replacement. » ; « This filter combines the housing and filter element in one complete unit » ; « Poor acceleration or a decrease in power » ; « Complete failure to start »
+      Portée : la consommation en hausse et le témoin d'alerte ne sont cités que par cette page.
+      Ne fonde PAS : le préfiltre pour poids lourds et moteurs industriels de la page (hors du véhicule particulier) ; ses chiffres ; un classement de marques.
+      Même groupe que Filtron : un seul éditeur de preuve avec filtron_filtre_carburant_hiver_20261115.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
+    title: 'Kia Ceed 2021 — notice : vidange de l''eau du filtre à carburant (diesel)'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-97afe79bb6c0f618d180f0e1277b541f63cb72a567863be4ebbad90f5cc0599c
+      expected_sha256: 'sha256:003119dc1fa9105945974b21d144be9149ac18f1e864e4a13a2d06b4655be73d'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-2-97afe79b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:003119dc…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_13_1.html
+      Passages retenus : « Le filtre à carburant du moteur diesel joue un rôle important de séparation d'eau du carburant. Il accumule l'eau au fond du filtre. » ; « Si ce témoin d'avertissement s'allume, conduire votre voiture dans un atelier professionnel pour faire vidanger l'eau et faire vérifier le système. » ; « Si l'eau accumulée dans le filtre à carburant n'est pas vidangée, des dégâts aux organes importants tels que le circuit d'alimentation en carburant peuvent être causés par l'eau du filtre. »
+      Portée : un véhicule (Ceed 2021, moteur diesel). La mise en garde est reprise en entier, attribuée.
+      Ne fonde PAS : une procédure de vidange ; un intervalle.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: kia_ceed2021_remplacement_filtre_carburant_20261222
+    title: 'Kia Ceed 2021 — notice : remplacement de la cartouche de filtre à carburant'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-712d9555c0c60102b5990fca7ffbe797ab3b12453ddec63a28b13f13812d66e9
+      expected_sha256: 'sha256:1b35639ecad1d1d8cd7f414c89a43272baa2d0bf417b29e56fe5f963f4751049'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-r-712d9555.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:1b35639e…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_13_2.html
+      Passages retenus : « Lors du remplacement de la cartouche de filtre à carburant, utiliser des pièces de rechange provenant d'un atelier professionnel. »
+      Portée : un véhicule (Ceed 2021, moteur diesel).
+      Ne fonde PAS : une procédure de remplacement ; un intervalle ; une marque de filtre.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_kangoo2p2_reservoir_carburant_20261115
+    title: 'Renault Kangoo 2 phase 2 — notice : réservoir de carburant'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-48436346151898a33856efb2d398894410c58ab2c2b205f377d7f0993e22ab2c
+      expected_sha256: 'sha256:b4add7a8b3e2307882d1cb6a7995559c4275e8143eaa94a9b13915c2655c670f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-48436346.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, section « Fuel tank » (version anglaise) (capture RAW 2026-11-15, sha256:b4add7a8…, déjà sur RAW main).
+      URL canonique : https://www.user-manual.renault.com/en/content/x61/section-1-getting-know-your-vehicle/fuel-tank-13
+      Passages retenus : « After a breakdown caused by completely running out of fuel, the system must be reprimed before the engine is restarted » ; « The peripheral components (alternator, starter, engine mountings, etc.) should be protected against splashes of fuel. » ; « No modifications whatsoever are permitted on any part of the fuel supply system » ; « Do not mix even small amounts of petrol (unleaded or E85) with diesel. »
+      Portée : un véhicule (Kangoo 2 phase 2). Les précautions liées au circuit de carburant sont reprises en entier, attribuées, « à confirmer » (une seule notice).
+      Ne fonde PAS : les capacités de réservoir et les autres valeurs de la page ; les consignes de remplissage du réservoir (moteur arrêté, risque d'incendie, réactif, carburants à l'éthanol), hors du sujet de la fiche et listées comme non reprises ; les positions de la clé.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_kangoo2024_messages_anomalie_20261115
+    title: 'Renault Kangoo (2024) — notice : messages d''anomalie de fonctionnement'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7ed46e83bdce6375818ca5aee205fb5d3f3760bb700b4e242febeae61f27021d
+      expected_sha256: 'sha256:5a62d2be5b756d233c83ee8c0ba6cabd0b9df97f8710f457e599a99336b61681'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-7ed46e83.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, section « Operating fault messages » (version anglaise) (capture RAW 2026-11-15, sha256:5a62d2be…, déjà sur RAW main).
+      URL canonique : https://www.user-manual.renault.com/en/content/xfk/getting-know-your-vehicle/trip-computer/operating-fault-messages
+      Passages retenus : « Indicates the presence of water in the diesel filter; contact an approved Dealer as soon as possible. »
+      Portée : un véhicule (Kangoo, notice en ligne datée de 2024 à 2025).
+      Ne fonde PAS : les autres messages du tableau ; une procédure de vidange.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: mahle_changer_filtre_carburant_proprete_20261115
+    title: 'MAHLE Aftermarket — Changer le filtre à carburant : la propreté avant tout'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-9ed17df4d64cb1219f32ca28fa5eab216f0a7992ca67e57ac1ffc894440c7400
+      expected_sha256: 'sha256:46847b8c74f12773861befe4af9de85a17a40cf38717cef007484ec3ebc66bb9'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-filtre-a-huile-atelier-mahle-20-9ed17df4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article atelier d'équipementier, portail Workshop Heroes (capture RAW 2026-11-15, sha256:46847b8c…, déjà sur RAW main).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/stay-clean-at-all-times
+      Type oem_manual : celui des autres pages MAHLE du catalogue. La capture est rangée sous sources/auto-captures/filtre-a-huile/, où elle a été faite ; son sujet est le filtre à carburant.
+      Passages retenus : « Safety first: protective glasses and gloves are mandatory. » ; « often there is residual pressure in the system, which should be eliminated » ; « Regardless of whether it is a diesel or gasoline engine » ; « A final performance and leakage test must always be carried out. »
+      Portée : règles d'atelier pour le remplacement, moteur diesel ou essence. Lunettes, gants et pression résiduelle sont repris en entier, attribués, « à confirmer » (une seule source).
+      Ne fonde PAS : l'ordre de grandeur des tolérances cité par la page ; les désignations de modèles du fabricant.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
   - slug: web_carglass_filtre_habitacle_20260612
     title: "Carglass — Quand changer le filtre d'habitacle ?"
     type: blog_pro                              # → max confidence: medium
@@ -545,6 +821,172 @@ sources:
       décrivait l'extrait reformulé ; la capture RAW porte license: null,
       license_status: unknown. Valeur alignée sur les autres captures (revue
       interne).
+
+  # Filtre d'habitacle (pg_id 424) — révision du 2026-12-22 (mandat KT) : sept
+  # pages archivées dans RAW, en to_capture jusqu'à l'activation par l'owner.
+
+  - slug: mann_filter_filtre_habitacle_gamme_20261115
+    title: 'MANN-FILTER — Filtres d''habitacle (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-fcfcfed6dd0c19f47714c1a2a38af2eea310feb17850b2df7bd04cdab3559f43
+      expected_sha256: 'sha256:8453ef2d408f8945b629347b6b05389d6b25ffaaf8fd28100c9e43d756ec514a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/mann-filter-com-wl-filtre-d-habitacle-mann-produit-20261115-fcfcfed6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme du fabricant de filtres (français) (capture RAW 2026-11-15, sha256:8453ef2d…, déjà sur RAW main).
+      URL canonique : https://www.mann-filter.com/fr-fr/produits/filtre-habitacle.html
+      Type marketing : page de présentation de gamme.
+      Passages retenus : « Les filtres d'habitacle, ou filtres à pollen comme on les appelle également, rafraîchissent et purifient l'air de votre véhicule. » ; « Les filtres d'habitacle doivent être remplacés une fois par an ou tous les 15 000 km. » ; « Une mauvaise circulation de l'air est le signe d'un filtre d'habitacle obstrué. » ; « Soyez attentif aux bruits étranges. Ils peuvent être causés par des dépôts à l'intérieur du filtre » ; « Tous nos filtres d'habitacle utilisent des non-tissés plissés pour filtrer les particules »
+      Portée : autre nom (filtre à pollen), rôle, trois niveaux de filtres (CU, CUK, FP), non-tissés plissés, signes d'encrassement (bruits, odeurs, mauvaise circulation de l'air, vitres embuées), remplacement une fois par an ou tous les 15 000 km, vérification annuelle, notice de montage.
+      Ne fonde PAS : les pourcentages d'efficacité, la taille des particules, le volume d'air par heure, la comparaison chiffrée entre air intérieur et air extérieur, la gamme pour engins hors route.
+      Même groupe que Filtron : un seul éditeur de preuve avec filtron_pourquoi_remplacer_filtre_habitacle_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: valeo_filtres_habitacle_20261115
+    title: 'Valeo — Cabin filters (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Valeo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f4cdf2fee767bfe0a86a42551d3d9a51f83118bde122d0a7622611acf6b6d553
+      expected_sha256: 'sha256:6dbf79cd6700c60b742c5635ab95f0de0653861f34d0eae6721175f51e6a5fb1'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/valeo-com-wl-filtre-d-habitacle-valeo-20261115-f4cdf2fe.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme de l'équipementier (anglais) (capture RAW 2026-11-15, sha256:6dbf79cd…, déjà sur RAW main).
+      URL canonique : https://www.valeo.com/en/cabin-filters/
+      Type marketing : page de présentation de gamme.
+      Passages retenus : « To reduce the concentration of pollutants inside the car, most HVAC units comprise a filter that cleans the air drawn in from outside to the vehicle cabin. » ; « so it is necessary to change the filter (on average once a year, or every 15,000 kilometers, depending on the driving environment) » ; « The choice of filtering materials is always made in line with specifications from the automaker as well as installation conditions. »
+      Portée : rôle, présence dans la plupart des blocs de chauffage et de climatisation, trois types (particules, combinés à charbon actif, combinés à traitement au polyphénol), couches du filtre, colmatage, remplacement en moyenne une fois par an ou tous les 15 000 km selon l'environnement de conduite, choix des matériaux selon le cahier des charges du constructeur.
+      Ne fonde PAS : la taille des particules, le nombre de couches, la comparaison chiffrée entre air intérieur et air extérieur. La capture contient un jeton parasite (#v4l30_c0m#), sans rapport avec le contenu.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: mahle_filtre_habitacle_remplacement_20261222
+    title: 'MAHLE — Fresh filter, fresh air (filtre d''habitacle)'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7970a0bc6f48937938ef750414b20d570818a059887411cc24394024e58c0ae4
+      expected_sha256: 'sha256:13973487b128d807f38b93d76b73015d0772b1bbb8f32fc21444dcd21953ddf3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/workshop-heroes-mahle-com-wl-filtre-d-habitacle-remplacement-7970a0bc.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article technique de l'équipementier pour les ateliers (Workshop Heroes, anglais) (capture RAW 2026-12-22, sha256:13973487…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/fresh-filter-fresh-air
+      Type oem_manual : comme les autres articles MAHLE du catalogue.
+      Passages retenus : « Since they are installed upstream of the heating or HVAC system, they also protect these components against impurities in the air. » ; « As the contamination increases, so does the flow resistance of the filter. This leads to foggy windows and an increased load on the fan motor. » ; « However, replacement is generally recommended at least once a year and after 15,000 km. » ; « That's why the proper installation direction is crucial to ensure that as much dirt as possible will be absorbed. » ; « The impurities filtered from the air form an ideal breeding ground for mold and bacteria. »
+      Portée : ce que contient l'air aspiré, protection du chauffage et de la climatisation, moisissures et bactéries, résistance au passage de l'air (buée, charge du moteur du ventilateur), signes en hiver, remplacement au moins une fois par an et après 15 000 km, intervalles des constructeurs jusqu'à 24 mois, filtres LA et LAK, sens de montage (seule source : à confirmer).
+      Ne fonde PAS : les volumes d'air par heure, la comparaison chiffrée avec l'air du bord de route, les maladies citées, le nombre de couches.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_climatisation_entretien_20261115
+    title: 'Renault — Entretien de la climatisation (page de service)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3618c53cb4bd29d8bcd6f9ac6b187b4a3c78494767d1646531048a10c3167dc4
+      expected_sha256: 'sha256:97661f476e78769b9452b83dcab26307231dfecc6601661128dac1a3c6de52de'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-climatisation-20261-3618c53c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de service après-vente du constructeur (forfaits climatisation) (capture RAW 2026-11-15, sha256:97661f47…, déjà sur RAW main).
+      URL canonique : https://www.renault.fr/entretien/climatisation.html
+      Type marketing, par prudence : page commerciale de forfaits. La page voisine renault_entretien_revision_filtre_huile est typée oem_manual ; l'owner peut reclasser celle-ci à l'activation.
+      Passages retenus : « Il est conseillé de vérifier et remplacer le filtre d'habitacle tous les 15 000 à 20 000 km ou une fois par an, surtout si vous roulez souvent en ville ou en zone poussiéreuse. » ; « Renault peut installer un filtre anti-allergènes qui, en plus de filtrer les particules, neutralise ou bloque les allergènes » ; « Un nettoyage régulier élimine les bactéries, moisissures et allergènes »
+      Portée : remplacement du filtre d'habitacle dans l'entretien de la climatisation, vérification et remplacement tous les 15 000 à 20 000 km ou une fois par an (concordant avec web_carglass_filtre_habitacle_20260612), conduite en ville ou en zone poussiéreuse, nettoyage antibactérien, filtre anti-allergènes.
+      Ne fonde PAS : les pourcentages d'allergènes et de particules fines, les prix des forfaits, le caractère breveté du filtre.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_mag_climatisation_entretien_20261115
+    title: 'Renault — Climatisation auto : comment bien l''entretenir (magazine)'
+    type: blog_pro                      # → max confidence: medium
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2059fa6293b843e3e58b4b2f59a9f5f0228ae10f3ed9f1fac7badee6f82c6730
+      expected_sha256: 'sha256:7b962ebb7e33dab68e250720a1f1e9df246ad473fddbb43324d4d7ede081876c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-mag-clim-20261115-2059fa62.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article de conseil du magazine du constructeur, daté du 28/04/2021 (capture RAW 2026-11-15, sha256:7b962ebb…, déjà sur RAW main).
+      URL canonique : https://www.renault.fr/renault-mag/thematique-conseils/climatisation-auto-comment-bien-l-entretenir.html
+      Type blog_pro : article de magazine, ni notice ni page d'entretien.
+      Passages retenus : « il est donc conseillé de le changer au minimum une fois tous les deux ans et si possible tous les ans en fonction des préconisations d'entretien de votre véhicule » ; « Un filtre trop ancien risque de provoquer la formation de champignons, de bactéries et de mauvaises odeurs. » ; « Dans tous les cas, n'essayez pas d'intervenir sur le circuit de climatisation : ce dernier est sous pression et une mauvaise manipulation peut libérer un gaz nocif à la santé et à l'environnement s'il n'est pas récupéré dans les règles ! »
+      Portée : rôle du filtre (impuretés, pollens, allergènes), remplacement au minimum tous les deux ans et si possible tous les ans selon les préconisations du véhicule, champignons, bactéries et odeurs d'un filtre trop ancien, désembuage et sécurité, mise en garde sur le circuit de climatisation sous pression (seule source de cette précaution : à confirmer par le département 11), produits désinfectants en aérosol.
+      Ne fonde PAS : la fréquence d'emploi des produits désinfectants, les durées, pressions et températures de la page (hors du sujet de la pièce).
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: hella_techworld_filtres_habitacle_gamme_20261222
+    title: 'HELLA — Cabin air filters (page de gamme)'
+    type: marketing                     # → max confidence: medium
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d395b42699bd4849396bf874380b1c73d3a347377d3bdc1122c7dbfadecd2571
+      expected_sha256: 'sha256:3e0016b194aa04a79af417d923f04003f384a454301ef65f7114f47796506c98'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/hella-com-wl-filtre-d-habitacle-gamme-hella-20261222-d395b426.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme de l'équipementier (HELLA Tech World, anglais) (capture RAW 2026-12-22, sha256:3e0016b1…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/car-parts/filters/cabin-air-filters/
+      Type marketing : page de gamme, comme hella_techworld_filtres_air_gamme_20261022.
+      Passages retenus : « Air Intake: Outside air is drawn into the HVAC system by the blower motor. » ; « Musty smells, especially when switching on the air conditioning, often indicate that the cabin filter needs replacement. » ; « A blocked filter reduces airflow, forcing the HVAC system to work harder, which can lead to premature wear of components such as blower motors and resistors. » ; « HELLA recommends following the vehicle manufacturer's maintenance schedule or replacing the filter annually for optimal performance. » ; « Positioned behind the glovebox or under the dashboard, the cabin filter is easily accessible for periodic replacement. »
+      Portée : trajet de l'air (soufflerie, filtre, habitacle), place dans le système de chauffage, de ventilation et de climatisation, trois technologies (standard, charbon actif, biofonctionnelle), odeur de moisi à la mise en marche de la climatisation, débit réduit et usure du moteur de soufflerie, plan d'entretien du constructeur ou remplacement annuel, emplacement derrière la boîte à gants ou sous la planche de bord (seule source : à confirmer).
+      Ne fonde PAS : le pourcentage d'efficacité ; l'adresse d'un distributeur présente dans la capture.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+    title: 'Filtron — Why replace the cabin air filter'
+    type: marketing                     # → max confidence: medium
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b49670e0d363c96f9ac09eae2289dbf017a5a71a58369a07e320fc4a90ccad6f
+      expected_sha256: 'sha256:b1f200431152b1ddd0713045a2fecbccdf7047b4ca90c6c8d56fa171fd2f0988'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/filtron-eu-wl-filtre-d-habitacle-pourquoi-remplacer-filtron--b49670e0.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide du fabricant de filtres (anglais) (capture RAW 2026-12-22, sha256:b1f20043…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://filtron.eu/en/insights/filter-guide/why-replace-cabin-air-filter.html
+      Type marketing, par prudence : la page mêle conseils et promotion d'une gamme de marque.
+      Passages retenus : « The filter should be replaced at least once a year, or every 15,000km. » ; « With a clogged filter and poor airflow, driving safety is reduced, and the risk of accidents increases. » ; « When you fail to replace the cabin filter on regular basis, the volume of air fed into the passenger compartment is significantly reduced. » ; « Tiredness significantly decreases the concentration of the driver and increases the risk of accidents. »
+      Portée : rôle, remplacement au moins une fois par an ou tous les 15 000 km, colmatage et baisse du volume d'air, buée et sécurité de conduite, fatigue et concentration du conducteur, irritation des yeux et éternuements (seule source : à confirmer).
+      Ne fonde PAS : les maladies citées, les chiffres commerciaux, la technologie de marque et ses pourcentages.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_habitacle_gamme_20261115.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
 
   # ════════════════════════════════════════════════════════════════════
   # Filtre à huile (pg_id 7) — web-research RUN_TARGETED_RAW_TO_WIKI 2026-06-20
@@ -1068,6 +1510,886 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  - slug: hella_controle_roue_libre_alternateur_20261223
+    title: "Contrôle et entretien de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-entretien-20261223-c5ccfefe.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c5ccfefe83a74a635a7baac9529281a08fd20c20b5fcc8249a15383a06e4b23a
+      expected_sha256: sha256:8d544736dddc013745eed26d88d32ffd31dc6431562dc909ffe0e3b1a3f09436
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/en/bi/maintenance-hints-and-tips-overrunning-alternator-pulley/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_remplacement_roue_libre_alternateur_20261223
+    title: "Remplacement de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-remplacement-20261223-ceda5078.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ceda507864b19a7e019f5c362a998d4a5c8b07edf2013022fb43a8a74c5549fb
+      expected_sha256: sha256:81c2986e724772d8c798f659a42895e380c4b47670a2201256dcc5354cc4e3f8
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/ti/changing-the-alternator-freewheel-clutch-the-procedure/), droits unknown, texte seul.
+      Gammes servies : poulie-d-alternateur.
+      Portée : références HELLA 9XU 358 038-xxx et 9XU 358 039-xxx.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_fonction_roue_libre_alternateur_20261223
+    title: "Fonction de la poulie roue libre d’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-fonction-20261223-83bd0b0d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-83bd0b0d386360fb92720c2cf7ffe928042314431027bea954d30c4141557c41
+      expected_sha256: sha256:158a5d4f3930a797741caaef440de57e140279cad84f20735b86c70cb196c3ed
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/ti/function-of-the-alternator-freewheel-clutch/), droits unknown, texte seul.
+      Gammes servies : poulie-d-alternateur.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_dommages_alternateur_20261223
+    title: "Évaluation des dommages d’un alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-dommages-20261223-adaa680c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-adaa680c0ce11979fecad90a14ce5aa2af24c31e767bad010c0dea126864c815
+      expected_sha256: sha256:d447f2f734b1aff0297344a769a1b021a2fb263d892b5c6c164e8daf5d834fc9
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/technical/car-electronics-and-electrics/starting-and-charging-system/alternator-damage-assessment/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : alternateur, générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_controle_alternateur_20261223
+    title: "Contrôle de l’alternateur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-alternateur-20261223-923e38ef.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-923e38ef500e83668fa99fcfe392f9e58402b3499ca22310952cc7bdd8a32e13
+      expected_sha256: sha256:03b8f0d2bca781ead975cc0e0051d868b343d64a915fabaf1290ff27d5169a5d
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/starting-and-charging-system/checking-the-alternator/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : alternateur, générique, atelier.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_kits_distribution_pompe_20261223
+    title: "Kits courroie dentée et pompe à eau"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-kits-pompe-20261223-7a7a22d4.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a7a22d47268f50da134b78b8d35edb9606290bdc372d2332dd8fba02df85f22
+      expected_sha256: sha256:364b188ce5e02670f786afdc7a098e8f9cdc61fcfd07fa09caa2f4b33de8a7bf
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/ti/toothed-belt-coolant-pump-kits/), droits unknown, texte seul.
+      Gammes servies : courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire, poulie-d-arbre-a-came.
+      Portée : kits courroie dentée / pompe HELLA, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_pompe_eau_defaillante_20261223
+    title: "Pompe à eau défaillante : causes, symptômes, remplacement"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-pompe-eau-20261223-e3d2dcc5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e3d2dcc565b1aed42e015a8ebbfec4d0b9acb6ef2a666902d2122e2b2fe69881
+      expected_sha256: sha256:2b03f4e0fe2c69b6bfe5192643ea236b4319d3dc093f95ec36a46f119897d115
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/technical/car-cooling-system/defective-water-pump/), droits unknown, texte seul.
+      Gammes servies : courroie-de-distribution, kit-de-distribution.
+      Portée : pompe à eau, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_yaris_p0011_dephaseur_20261223
+    title: "Toyota Yaris 1KR-FE : voyant moteur et code P0011"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-yaris-20261223-c13d6cc1.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c13d6cc18febebe97abcf38a13a05e0405164c2844484b5be6359339ab18212b
+      expected_sha256: sha256:65eae4bafb84cdfa18b7950c8f9ea970d4531164f60443cd89e93c7a15a33751
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/toyota-yaris-check-engine-light-camshaft-timer/), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : Toyota Yaris 1.0 (1KR-FE), jusqu’à 2015.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_electrovanne_calage_20261223
+    title: "Électrovanne de calage d’arbre à cames"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-electrovanne-20261223-6039464c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6039464cea0554805b75a19e76c0ae3ba63c20bc314821ce2c15dea3e50ef363
+      expected_sha256: sha256:39d4ba32c0c34d8ea94bd254dc5eae1f39f2753f0f3795743ed408badfd0b84f
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/partnerworld/ex/Support-materials/Brief-Product-Information/SHORT-INFO-Control-valve-camshaft-adjustment-48852/), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : électrovanne de calage ; valeurs : réf. 6NW 358 188-081.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_seicento_sifflement_tendeur_20261223
+    title: "Fiat Seicento : sifflement et roulement de tendeur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-sifflement-20261223-3cce1cdf.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3cce1cdf8951ba3ab799fe1de48651dbf8686cffc107cb4ba7f252c94ad78702
+      expected_sha256: sha256:06e7e2217f11451c549d3bcde6443b7bce916e587b0bff5e2ba1038dc44f9817
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/fiat-seicento-loud-whistling-noises-in-the-engine-compartment-when-the-air-conditioning-system-is-turned-on/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Fiat Seicento, moteur 1108 cm³ avec climatisation.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_clk_bruit_poulie_compresseur_20261223
+    title: "Mercedes CLK : bruit de poulie de compresseur"
+    publisher: HELLA TECH WORLD
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-compresseur-20261223-f82b2c1d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f82b2c1de5806149049e8fb5501196fedd401b54201a010fc870872a61b329d5
+      expected_sha256: sha256:b78f28da9b52476dff249f94e6b10d1f9d73a041bac6c074592b3400d2445135
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/sg/bi/Mercedes-Benz-CLK-Faulty-air-conditioning-compressor-41178/), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire.
+      Portée : Mercedes CLK W209, 2002 à 2006.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_gamme_courroies_accessoires_20261223
+    title: "Gamme d’entraînement par courroie d’accessoire"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/febi-com-wl-li-accessoire-febi-gamme-20261223-871b61cd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-871b61cd248487bc1ed50d244d46922ad3a022afa67b50b6e6062cc79d6b0019
+      expected_sha256: sha256:a1a95a89a4bd5ece6597ecd4cf46525dd16e14abf746f7c570a79325d4391f50
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/info/news/febi-auxiliary-belt-drives-powering-your-systems), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_distribution_courroies_chaines_20261223
+    title: "Courroies, chaînes et kits de distribution"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/febi-com-wl-li-distri-febi-gamme-20261223-12323d90.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12323d907e6ab7108f5d449c9f53370ab94b10a4d7e9407d7ae4dcc7b82c6096
+      expected_sha256: sha256:9abff0d0a75dcf9d8d670590a2320877fca75dcb3de209ac2d75db926f05e790
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/car/engine-timing), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : générique, voitures européennes.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_composants_moteur_20261223
+    title: "Composants moteur"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/chaine-de-distribution/febi-com-wl-li-chaine-febi-moteur-20261223-47079853.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47079853af31f4b32c0ce9cd41431427010c23d6b88623722817503c960c91d0
+      expected_sha256: sha256:2ddc735f595a2d7b5865f785e20d49c5055e371bf13b96e6659c927d6d9d6bb0
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/car/engine-components), droits unknown, texte seul.
+      Gammes servies : chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_prokit_20261223
+    title: "ProKit : composition des kits"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-li-kit-distri-febi-prokit-20261223-4ea173e2.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4ea173e2da5aeaf701ec4740b81a20735601b3d81d509e437cd0ad54a6a48409
+      expected_sha256: sha256:30007414a979feb239391e7c387f5a6c5a308c11947a04904035d9f85ead3eba
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/info/febi-prokit), droits unknown, texte seul.
+      Gammes servies : kit-de-distribution.
+      Portée : kits ProKit, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: febi_entrainement_auxiliaire_20261223
+    title: "Entraînement auxiliaire par courroie"
+    publisher: febi (bilstein group)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/febi-com-wl-li-accessoire-febi-truck-20261223-d301ca4a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d301ca4ad0e61584ec6b1711103edba31cfca8475752be96b630fb0e792e6f8c
+      expected_sha256: sha256:e6a0b377b196af8a8de0dbd3fb4463c8706030fd4561ea53256d55a78cce5cd5
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.febi.com/truck/auxiliary-belt-drive), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : page poids lourds ; phrase générale.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: renault_entretien_distribution_20261223
+    title: "Renault : quand et pourquoi remplacer la distribution"
+    publisher: Renault
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/renault-fr-wl-li-distri-renault-forfait-20261223-c294b94d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c294b94dc0e6fa114a57908c60047501f2354f2ef0dbfad3942a07468cefb4bf
+      expected_sha256: sha256:a1ae3827288117e1c515a7eab8aea75a260e27894eaceec8d3541387e798a65e
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.renault.fr/entretien/distribution.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution.
+      Portée : véhicules Renault, selon modèle et programme d’entretien.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: dacia_entretien_distribution_20261223
+    title: "Dacia : la distribution"
+    publisher: Dacia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/dacia-fr-wl-li-distri-dacia-20261223-7b3f3a30.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7b3f3a300d617dced476ee4a01afcda33857353ef8bb58e913ee2cdcc9662162
+      expected_sha256: sha256:c773e29eb6f7bc19065c53efeaf3ad4fb3c9040ea74aac564df4b22338af5e61
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.dacia.fr/entretien/distribution.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, chaine-de-distribution, poulie-d-arbre-a-came.
+      Portée : véhicules Dacia, selon programme d’entretien.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_qashqai2024_courroie_20261223
+    title: "Nissan Qashqai 2024, notice : courroie d’entraînement"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-qashqai-20261223-35c08eb5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-35c08eb5d4afdcbc93bc40d9e6d300ef95e361ee3cbe27418464c5d95fa2ea7b
+      expected_sha256: sha256:164f58728a7b68d37a326888b05056d9493c02d7e4a04c6c9ac7280749fca12d
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqai/0j12/e0/2024/courroie-dentranement-1.shtml), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Nissan Qashqai 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_xtrail2024_courroie_20261223
+    title: "Nissan X-Trail 2024, notice : courroie d’entraînement"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-xtrail-20261223-4170b5a3.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4170b5a3baa204187d1bbf77a84b16455c353599d90d9c56c61eca1c04e38aeb
+      expected_sha256: sha256:64ca3d4416cabbe8a66b60d8fe8737e673c5f9f979b86ce5dc2089059029a1b3
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/courroie-dentranement-1.shtml), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Nissan X-Trail 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_dl3_2022_programme_entretien_20261223
+    title: "Kia, notice DL3 2022 : maintenance programmée"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-courroies-20261223-6012d8d6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6012d8d67f0fb4a9ade2906d70da5025c296a4ed7fa1d17e79e1148ab1272d8c
+      expected_sha256: sha256:688add7fbc26e8ddbde6004d3bfc2cac6a2d34196d6e6abe024edbf79cf86266
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/DL3/2022/fr_FR/topics/chapter8_4.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : Kia, notice DL3 2022 (nom commercial non lu dans la page), calendrier normal.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_ceed2022_programme_entretien_20261223
+    title: "Kia Ceed 2022, notice : maintenance programmée"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-ceed-20261223-47902b5a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47902b5a267212d98edb6afaffc7fe30cd0aae5f110f50354d98beaaacda8487
+      expected_sha256: sha256:c4cd390ae0e85eaefafda699ff3d8ca64a928fe3dfbe6389666dbc29021b3b61
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/BD/2022/fr_FR/topics/chapter8_4_1.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire.
+      Portée : Kia Ceed 2022, Europe sauf Russie, calendrier normal.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+    title: "Kia, notice DL3KH 2024 : moteur en surchauffe, courroie de pompe à eau"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-elements-20261223-ee2d6b3d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ee2d6b3da12480e5226252474ac4422eb803b9565c1b5d975cf557f82f7f4347
+      expected_sha256: sha256:dd82d13bad424f7fc58e6595e7f52ed6d8f1325b9dce91695f89c60aa301df81
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/DL3KH/2024/fr_FR/topics/chapter8_5.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire, courroie-de-distribution, kit-de-distribution, galet-tendeur-de-courroie-d-accessoire, poulie-d-alternateur.
+      Portée : Kia hybride (notice DL3KH 2024), moteur en surchauffe.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_xceed2022_courroie_alternodemarreur_20261223
+    title: "Kia XCeed 2022, notice : courroie d’alterno-démarreur"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/ownersmanual-kia-com-wl-li-galet-kia-xceed-20261223-aa4695bd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-aa4695bd8c33f86fae502f4b7336c38e993554209a5ceac03bec261f50a9d798
+      expected_sha256: sha256:3034f5cdfff72c5a86e9e0f652e359706ed8cea0b1b458a47590b940688b5299
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/CD_XCEED/2022/en_RG/topics/chapter8_5_3.html), droits unknown, texte seul.
+      Gammes servies : courroie-d-accessoire.
+      Portée : Kia XCeed 2022, courroie d’alterno-démarreur (MHSG).
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_dephaseurs_arbre_a_cames_20261223
+    title: "Déphaseurs d’arbre à cames"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-li-poulie-aac-delphi-dephaseurs-20261-c3a48500.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c3a48500c41157bd208dd99d4b087d0055e1c432ce34372f1b84be10215f6f24
+      expected_sha256: sha256:970d997510e3415d64ff951e6bb820656faf3d9a748e32f1a9cae9c8c84c02b9
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/en-gb/products-and-technologies/vehicle-electronics-engine-management/delphi-cam-phasers), droits unknown, texte seul.
+      Gammes servies : poulie-d-arbre-a-came.
+      Portée : déphaseurs Delphi, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_controle_bobine_allumage_20261223
+    title: "Contrôler une bobine d’allumage"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-controle-20261223-39d3ecce.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-39d3ecce6238313ecf37df739f4406592a442120b1f6206d3685f4c5ac39bc24
+      expected_sha256: sha256:87284945afa682cb3f3dec8c2c3b563a6fbe42690a109ff6c42d2b887961aa42
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/check-ignition-coil/), droits unknown, texte seul.
+      Gammes servies : faisceau-d-allumage, bougie-d-allumage, bobine-d-allumage.
+      Portée : générique ; exemple Alfa Romeo 147 1.6 TS.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_audi_bobine_defectueuse_20261223
+    title: "Audi 1.8 : bobine d’allumage défectueuse"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-audi-20261223-b5f4bdf5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b5f4bdf5e794de387df0c31d29ed6e0f5d212296e0d37e0bd5d0d01571d4c8c8
+      expected_sha256: sha256:15198c9449a391ee9c1f23d2a363db70e2b0f228df1857b9c25e2e2deb833027
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/audi-faulty-ignition-coil/), droits unknown, texte seul.
+      Gammes servies : bobine-d-allumage.
+      Portée : Audi 1.8, années-modèles 2001–2007.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_entretien_bobines_allumage_20261223
+    title: "Entretenir les bobines d’allumage"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-entretien-20261223-9c209061.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-9c20906130412da037c89f414579f69342a7c2eff6329b3bcaf215f0732f956c
+      expected_sha256: sha256:7d505e5c0288c58f07fb2958516b7d5db158d1759824fdedda1d27894ada1ecd
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/fr-ca/resource-center/article/comment-entretenir-les-bobines-d-allumage), droits unknown, texte seul.
+      Gammes servies : faisceau-d-allumage, bougie-d-allumage, bobine-d-allumage.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_fonction_bobines_allumage_20261223
+    title: "Bobines d’allumage, conception et fonctionnement"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-fonction-20261223-4e715036.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4e715036febcd2d09ebf02e3db55604d82d44499c7c27dade502809e880a04b6
+      expected_sha256: sha256:5c9bbabf99395d528271bb8b63795ccf8e4732a470508412379c8570113e2288
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/fr-ca/resource-center/article/bobines-d-allumage-conception-et-mode-de-fonctionnement), droits unknown, texte seul.
+      Gammes servies : bobine-d-allumage.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_remplacement_bobine_allumage_20261223
+    title: "Remplacer une bobine d’allumage"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-remplacement-2026122-73d834db.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-73d834db78dd9031461a663723523fb75f51abf261cea60aaf6d7a7be95aa0b6
+      expected_sha256: sha256:d13be68d5595c6d68819d8406857cc261fa2ac9f69b627d9e6fc86c1fceb871a
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/en-gb/mom/how-to/article/how-to-replace-an-ignition-coil), droits unknown, texte seul.
+      Gammes servies : bobine-d-allumage.
+      Portée : générique, bobine sur bougie.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_diagnostic_allumage_20261223
+    title: "Allumage défectueux, diagnostic et causes"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-diagnostic-20261223-201037eb.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-201037ebc0397df24862425e73b8632c68f3ed5accc3e6b9b2f6d6f61bb8898d
+      expected_sha256: sha256:d527d751164f3c60311484c635412e6882c48453d61f606fbba98db75bbe5157
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/resource-center/article/defective-ignition.-diagnosis.-cause.-knowledge), droits unknown, texte seul.
+      Gammes servies : faisceau-d-allumage, bobine-d-allumage.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_conseils_reparation_bobines_20261223
+    title: "Conseils pour réparer une bobine d’allumage"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-conseils-20261223-0f7d2b93.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0f7d2b93b9457b930f5f4ae63f1412a29330e04def659c12647858482c536e77
+      expected_sha256: sha256:7192be062f62d336b29f1dd942d6b75f96a99e9b119527e85a20b01ffdc8e50d
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/en-us/resource-center/article/quick-tips-for-better-ignition-coil-repairs), droits unknown, texte seul.
+      Gammes servies : faisceau-d-allumage, bobine-d-allumage.
+      Portée : générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_bougies_allumage_20261223
+    title: "Bougies d’allumage"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/delphiautoparts-com-wl-li-bougie-allumage-delphi-20261223-82889695.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-82889695cc3920e878f29a8c922d51e311adfb599fa220a5e8ace3f710ea5810
+      expected_sha256: sha256:16255510d91ff3fabe4a4c7cf05ed73e104d1094064ba95b842d7d9a17f39956
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/apac/products-and-technologies/ignition/spark-plug), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : bougies Delphi, générique.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_bougies_allumage_20261223
+    title: "Bougies d’allumage"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/hella-com-wl-li-bougie-allumage-hella-20261223-13341d9f.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-13341d9f6338d9b151bee7624ce9d1d0c519006baa03702223bd3bfa9ac48558
+      expected_sha256: sha256:a7f6ec58f9915880abf47afdcb83b62cdf0777ccda3b5b19e11c4a208fa36fd1
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/partnerworld/ex/Product-range/Service-Parts/Spark-plugs-35042/), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : bougies HELLA.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_corsa_bougies_demarrage_20261223
+    title: "Opel Corsa : démarrage difficile, bougies d’allumage"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/faisceau-d-allumage/hella-com-wl-li-faisceau-hella-corsa-20261223-49c50cfd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-49c50cfdba5b04b3f7582e50b8a3ae3df7e7ee0a9bcade81d16b903f41908ee5
+      expected_sha256: sha256:bab84fa74be4f5d9249862b45442e5b9f95ff774ca1f6dda54cb1ce7f22e91c9
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/opel-corsa-poor-engine-starting/), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Opel Corsa B 1998–2000 et Corsa C 2001.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_juke2024_bougies_allumage_20261223
+    title: "Nissan Juke 2024, notice : bougies d’allumage"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-juke-20261223-f1caf0b1.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f1caf0b10742b67cefab096af64cf54aa9507f258f151a5d4c42d4f62fd6d5b4
+      expected_sha256: sha256:b58c4ec46dacac4ea3895148a0f2544139f3e3d732882d6d49c5657a9927c38b
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/bougies-dallumage-1.shtml), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Nissan Juke 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_qashqai_epower2024_remplacement_bougies_20261223
+    title: "Nissan Qashqai e-POWER 2024, notice : remplacement des bougies"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-remplacement-20261223-e51f11e2.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e51f11e25d82eafe01224009c06328c616ccb5ecf5a596325fe1492a61df1b98
+      expected_sha256: sha256:076143da8b5159ee7850a452dfda6861b1a3015ae00db4d23f6c773ede2c68c2
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/remplacement-des-bougies-dallumage-1.shtml), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Nissan Qashqai e-POWER 2024.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_qashqai_epower2024_bougies_iridium_20261223
+    title: "Nissan Qashqai e-POWER 2024, notice : bougies iridium platine"
+    publisher: Nissan
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-iridium-20261223-09131a51.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-09131a519b23df86fd07bb064e897388f6acde4318f536620a0280776eeda554
+      expected_sha256: sha256:7f7b61455f45d30971b5363f62c62508da9b78f65fa43d1e81748ef3a5aa0f0e
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/bougies-dallumage-lectrodes-iridium-platine-1.shtml), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Nissan Qashqai e-POWER 2024, bougies iridium platine.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_cd2022_bougies_allumage_20261223
+    title: "Kia, notice CD 2022 : bougies d’allumage"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-li-bougie-allumage-kia-20261223-8d02f20a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-8d02f20a6ddb7de2f025333debb310d05602b71194837f494fb644f749c3dece
+      expected_sha256: sha256:17e470c0c7e4d354321e5a519593f6b44d075b32569a47a18c1a61cf95313e19
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/CD/2022/en_US/topics/chapter8_5_10.html), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Kia, notice CD 2022, moteur essence.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_sg2_2023_programme_entretien_20261223
+    title: "Kia hybride, notice SG2 2023 : programme d’entretien"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-li-bougie-allumage-kia-entretien-fr--9d7a3e40.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-9d7a3e4030e37de70fb4e1c5260d7ec085f3799102e5a33af13e5dfc749e8a40
+      expected_sha256: sha256:9f0c2bdcd21746c4ed8ee40e25de15a43251ef1a32f49f39743e9973b96bb65a
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/SG2/2023/fr_FR/topics/chapter8_4.html), droits unknown, texte seul.
+      Gammes servies : bougie-d-allumage.
+      Portée : Kia hybride (notice SG2 2023), Europe, calendrier normal.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_getz_rates_allumage_20261223
+    title: "Hyundai Getz : ratés et perte de puissance"
+    publisher: HELLA TECH WORLD
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/faisceau-d-allumage/hella-com-wl-li-faisceau-hella-getz-20261223-c6add140.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c6add140440ccddd579774f2740de0ed43035249b5a1e45856c651ff03f430bc
+      expected_sha256: sha256:a76814314ab08025bdb95d2ea77dd343d159491db85915b68eac794df132c9e7
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.hella.com/techworld/us/bi/hyundai-getz-the-engine-misfires-and-loses-power/), droits unknown, texte seul.
+      Gammes servies : faisceau-d-allumage.
+      Portée : Hyundai Getz 1.1 essence 2003–2005.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: delphi_conseils_bougies_prechauffage_20261223
+    title: "Conseils techniques pour les bougies de préchauffage"
+    publisher: Delphi Technologies
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/delphiautoparts-com-wl-li-prechauffage-delphi-conseils-20261-8fe5ddfd.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-8fe5ddfd15fecd09bf775d56b5543b0056e7ed6666687f113e5838f6c3ec8999
+      expected_sha256: sha256:cc36416e48db568636d93e89adb89e17cbcec9b1ca95d39c6c9a5d7f17a42437
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/nos-conseils-techniques-pour-les-bougies-de-pr%C3%A9chauffage), droits unknown, texte seul.
+      Gammes servies : bougie-de-prechauffage.
+      Portée : générique ; exemple à deux relais.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_sp2i_2020_demarrage_diesel_20261223
+    title: "Kia, notice SP2I 2020 : démarrage du moteur"
+    publisher: Kia
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-li-prechauffage-kia-demarrage-202612-795a29f6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-795a29f6946eaaf79b5c1cba6ce08c2365c3ee1b1da68a20bd20aa3e9f1a779f
+      expected_sha256: sha256:6356c7be24e2561adf4214f8fb935d9241063bc6fa489876da0a204f14e19e93
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://ownersmanual.kia.com/full_webhelp/SP2I/2020/en_GB/topics/chapter6_3_2.html), droits unknown, texte seul.
+      Gammes servies : bougie-de-prechauffage.
+      Portée : Kia, notice SP2I 2020, diesel avec clé.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: renault_megane4_demarrage_cle_20261223
+    title: "Renault Mégane 4 phase 2, notice : démarrage avec clé"
+    publisher: Renault
+    type: oem_manual
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-li-prechauffage-renault-20261223-3c1ef313.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3c1ef3138a75e759fefc712a629a1e8fe7c340fb796e91a5ebab7faf0727f1cc
+      expected_sha256: sha256:4f8e88964bc1d5c115fa71311a7afc7095ae3ef89676b8e9db0f4b34d8f85cc5
+    notes: >-
+      Mandat LI (2026-12-23). Capture level 2 du runner natif
+      (https://www.user-manual.renault.com/fr/chapitre-2-la-conduite/demarrage-arret-du-moteur-vehicule-avec-cle-0), droits unknown, texte seul.
+      Gammes servies : bougie-de-prechauffage.
+      Portée : Renault Mégane 4 phase 2, diesel avec clé.
+      Capture sur la branche RAW claude/li-courroies-allumage-captures-20261223
+      (PR RAW 100, en brouillon) : activation = geste owner après fusion RAW.
+
   - slug: hella_disques_frein_20261021
     title: Remplacer les disques, plaquettes et étriers de frein
     publisher: HELLA TECH WORLD
@@ -1133,6 +2455,139 @@ sources:
       d'épaisseur (DTV), le diagnostic erroné de disque voilé et le contrôle du faux-rond
       au comparateur. Activation = geste owner après fusion RAW.
 
+  - slug: ate_duree_vie_disque_20261222
+    title: "Durée de vie d’un disque de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-duree-vie-20261222-64ff635a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-64ff635ae14fc70c2b0c6953a8f7069b918ae2a4ea4a8887965f3d6702ccfa3c
+      expected_sha256: sha256:1003c9f90edccbd8dba564e455e544bd4c097d923fdd045c6eafd3d0990d62c7
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/duree-vie-disque-frein/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : remplacement par paire sur le même essieu, deux jeux de plaquettes « pas une règle absolue », rayures profondes ou cote MIN TH, frein moteur en descente. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_montage_disque_20261222
+    title: "Montage d’un disque de frein : guide et erreurs à éviter"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-montage-20261222-61137c52.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-61137c52043ef09fc24ad410aec6c4fd82eb5f0931f6ac197ed9cda2360195d6
+      expected_sha256: sha256:472bb13caba34980498f070e56fb5375c42fffca8197f5cce2645f1290bd4f80
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/montage-disque-frein/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : moyeu nettoyé, jamais de graisse entre le moyeu et le disque, plaquettes neuves obligatoires avec un disque neuf, sens de montage des disques directionnels, pédale pompée et niveau de liquide contrôlé avant de rouler, purge si la pédale reste spongieuse. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_disque_voile_20261222
+    title: "Disque de frein voilé : symptômes, causes et solutions"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-voile-20261222-e6e75dc5.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e6e75dc54bdd286994f1bac0614e332bf0a3fe8af910b373788b99043485cc64
+      expected_sha256: sha256:df8d78e548389ab69097eea6f1cdac6f0964640a015659c94bff3c0a56a37d04
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://ate-freinage.fr/blog/disque-voile/), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : signes du disque voilé, surchauffe et choc thermique, fading, moyeu et serrage des vis de roue, MIN TH, disque trop fin qui risque de se fissurer, contrôle régulier des freins. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_remplacement_disque_20261222
+    title: "Instructions de remplacement du disque de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cd6ba18a8048c3c8e61c0b8588fa90d57bfc5dd68dc66e3b7b6b7a9c44b36600
+      expected_sha256: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : notice complète de remplacement : professionnel qualifié, remplacement des deux disques de l'essieu et des plaquettes, plans d'appui propres et sans huile ni graisse, étrier accroché au châssis, couples du constructeur, contrôles avant usage, essai et rodage. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_surchauffe_disque_20261222
+    title: "Pourquoi les disques de frein surchauffent-ils et comment l’éviter"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-surchauffe-20261222-c8915968.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c89159685a098104f990e8913b9d388974513b56a2ae54e765d79bbdace350e9
+      expected_sha256: sha256:451b44efb5297a6aa0cd0bceb62def29049c0fc517d2269c1cd20e0530821958
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/pourquoi-les-disques-de-frein-surchauffent-ils-et-comment-l-%C3%A9viter-335470), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : signes, causes et conséquences de la surchauffe (déformation, fissures thermiques, vapour lock), frein moteur en descente, contrôles réguliers. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_disques_ventiles_20261222
+    title: "Disques de frein avec ventilation à ailettes et à plots : les différences"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-ventilation-20261222-2560a022.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2560a02262efe8fd8cd631c7d3ddacfd6c071d7e25e76eae0c45bf67b7c481c3
+      expected_sha256: sha256:aa5685d8251067c19d23945152dd567b9d17d41f11c6f9af03dd76dc713efc75
+    notes: >-
+      Mandat KV, lot Freinage, gamme 82 (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/comment-choisir-le-bon-produit/disques-de-frein-avec-ventilation-%C3%A0-ailettes-et-%C3%A0-plots-les-diff%C3%A9rences-204921), droits unknown, texte seul. Passages utilisés par la fiche
+      disque-de-frein : disques pleins et disques ventilés, répartition par essieu selon Brembo, disque droit et disque gauche pour les ailettes incurvées. Aucune valeur chiffrée de la page n'est reprise.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_frein_tambour_produits_20261222
+    title: "Frein à tambour (portefeuille de produits)"
+    publisher: ZF Aftermarket (TRW)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/aftermarket-zf-com-wl-kv-cylindre-zf-frein-a-tambour-produit-846347d3.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-846347d348b7e20720a18cf07145119cc029c1a46de03c042dd09d1f64d7d829
+      expected_sha256: sha256:07875e7a52cdd7a0f9c59bda2bb8a4f44321874bb20c84cc5fec8e1bb80daf72
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/notre-portefeuille/voitures-de-tourisme-et-vehicules-industriels-legers/produits/freins/frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
   - slug: brembo_indications_rodage_20261207
     title: Indications et rodage
     publisher: Brembo
@@ -1152,6 +2607,462 @@ sources:
       THickness) ». Deuxième fabricant, distinct d'HELLA, sur l'égalité à MIN TH ; même
       éditeur que brembo_epaisseur_disque_20261021, qui dit « inférieures ». Activation =
       geste owner après fusion RAW.
+
+  - slug: ate_frein_parking_electrique_20261222
+    title: "Freins de stationnement électriques"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-frein-parking-electrique-202-14a0fa26.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-14a0fa2672424358a12a7e3ffdd3ee31323aef62ba70fce0b5aa05001142c486
+      expected_sha256: sha256:69cc3be5830306a46f4ed1d9abf1f6904f1d66bdd0345003f36eb650f367a812
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/frein-de-parking-electrique/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_cables_frein_main_20261222
+    title: "Câbles de frein à main"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-produits-20261222-ebb44ff6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ebb44ff654668362dcd97a4e96208a8c26f5dff879528eb8ed33d7cf806855e4
+      expected_sha256: sha256:a84f9b822d1e72714ba3dc4d9ddbf0ae93ddbe52c4eee3900e229f48716b8dc3
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-dembrayage/cables-de-frein-a-main/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_cylindres_roue_20261222
+    title: "Cylindres de roue"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-kv-cylindre-roue-ate-produits-20261222-7a0309ef.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a0309efb73b914555ad183c139bbd6c48e06f2bbfcbf0fb83cda20d20d20b3b
+      expected_sha256: sha256:e9697daaa65b1472c13da2ed9308156dcc7cdf70a44a3a9039db9f8e206b693a
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/cylindres-de-roue/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_cylindres_roue_20261222
+    title: "Instructions pour remplacer les cylindres des roues"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/bremboparts-com-wl-kv-cylindre-roue-brembo-remplacement-2026-cce6a758.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cce6a758fb03262103e0f20ddfef3415c1598a89568ded41c76cf71765374290
+      expected_sha256: sha256:e4d097a90294e5096157e0ea16b05893b2031f274c20a3fb95933759ad73659e
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_pannes_etrier_20261222
+    title: "Bon à savoir - panne d'étriers"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/aftermarket-zf-com-wl-kv-etrier-zf-pannes-20261222-948d97fc.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-948d97fc0c8b54f49ee36da2f1710f9df2159943932280eb1df84d2588142d82
+      expected_sha256: sha256:f3919746216545c55026d2e330eaa5285bcd7c6179251459d77261cb6ce62137
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/bon-a-savoir-deceler-pannes-etrier/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_etriers_frein_20261222
+    title: "Étriers de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bb93b157122cd8e4fea678093e5cb6672f5b5290bbbccc3f1342fc66e0c9730c
+      expected_sha256: sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_kit_reparation_etriers_20261222
+    title: "Kit de réparation pour étriers de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-kv-etrier-brembo-kit-reparation-20261222-4701280c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4701280cb7bd08de776d10d0e30c8a4ec113c84c216d7ac2292e398434e3d900
+      expected_sha256: sha256:182f0dfacc734a50fbfa22184adbf32f9547e227485cfc54f199c31800fbd0f1
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/approfondissements/kit-de-r%C3%A9paration-pour-%C3%A9triers-de-frein-207813), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_remplacer_flexible_20261222
+    title: "Pourquoi remplacer les flexibles de frein ?"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/aftermarket-zf-com-wl-kv-flexible-zf-remplacer-20261222-a7ab669f.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a7ab669f590feba23ef99ef0d31454f862184de76ab4851ebc9a5bca9bcc442f
+      expected_sha256: sha256:7a902b62ad0a78120c2c017d714a342500d3f93ff9d6580c6009657925f78f6b
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/remplacer-un-flexible/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_flexibles_frein_20261222
+    title: "Flexibles de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/ate-freinage-fr-wl-kv-flexible-ate-produits-20261222-befa6252.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-befa62528a7956a2dbff8ed44288ad32a045a7f40c202ded2b34a443702d8c09
+      expected_sha256: sha256:59470c633bb2d6397112d4ccd831fa6f0c9ef66f31eb1bf7df0fc60b5a9f7044
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/flexibles-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_topkits_20261222
+    title: "TopKit et kits"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/ate-freinage-fr-wl-kv-kit-arriere-ate-topkits-20261222-3240821b.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3240821bdd79999fd286394e5081bc4cfbc125ead27506b5bdf542012b1e9aa0
+      expected_sha256: sha256:b8cf99b6507c6b7c4174ad02a3ac220dea95e75f273cd3fa4691416029b32a74
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/topkits/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_machoires_kit_20261222
+    title: "Instructions pour remplacer les mâchoires de frein en kit"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/bremboparts-com-wl-kv-kit-arriere-brembo-machoires-kit-20261-2b2f78ec.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2b2f78eccaf4e19bcb2e6ccc1ac7253569f6dfcafe62ae766f79f3f42402a5e8
+      expected_sha256: sha256:31c6c8e103d9163614e2b7e5bb3e97ada04125c71eaeadda216391bea94b7d0b
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_machoires_frein_20261222
+    title: "Mâchoires de frein à tambour"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/ate-freinage-fr-wl-kv-machoires-ate-produits-20261222-a2924f97.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a2924f9786caedafabd43cde0fafc06b187b11f75a0aab7d47122461ebc0396b
+      expected_sha256: sha256:f7a9110e2e65fdb98a6484c87b0953e3d5da7f14ce516a9b33863e3b3ce15e97
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/machoires-de-frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_machoires_20261222
+    title: "Instructions pour remplacer les mâchoires de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/bremboparts-com-wl-kv-machoires-brembo-remplacement-20261222-d11a5850.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d11a585060669c7638c3f3ccfdc5b0f8510032e2df7fb012dad50504f8d6b2ce
+      expected_sha256: sha256:77f253366818ab92f15119bb056302948151a3e7069dacd196ad01f1acbb270f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_systemes_commande_freinage_20261222
+    title: "Dispositifs de commande de freinage"
+    publisher: ZF Aftermarket (TRW)
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/aftermarket-zf-com-wl-kv-maitre-cylindre-zf-commande-2026122-b8fcecc2.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b8fcecc28f2ee4acbb243ce2163710664df2c90d8cd35b4daa5e5f2e0138cdd8
+      expected_sha256: sha256:a73a316afacc40abe10d8532dd89bb4ddd54b279e37b14d0516bd8730b680385
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/notre-portefeuille/voitures-de-tourisme-et-vehicules-industriels-legers/produits/freins/systemes-de-commande/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_maitre_cylindre_20261222
+    title: "Instructions pour remplacer les maîtres-cylindres de frein ou les cylindres des maîtres-cylindres de frein"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12243aac16b78e34e300853a00be01ea7bb764bb6b2199535dce9ea874eaeb2d
+      expected_sha256: sha256:2fa3ed4f707c1b6016c0e6cf051f6f4009b5efcf147e597bf9087b95a3583121
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_plaquettes_frein_20261222
+    title: "Plaquette de frein"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-kv-plaquette-ate-produits-20261222-daf4fa8a.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-daf4fa8a9ce61bcfc2d14ee6631fc4fcbfcfbaa5e4fa97addaf0673764eefa5a
+      expected_sha256: sha256:377baaee0d4e0fc8879b07e0f4f3ddad93ac0c0b902448ab5fbaa487b14ab94a
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/plaquettes-de-frein/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_blocage_adherence_plaquettes_20261222
+    title: "Comment éviter le blocage par adhérence des plaquettes de frein : les conseils de Brembo"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-blocage-adherence-202-12414bab.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-12414bab796925d79699609e83ad5d3b31564e51356b0164263a97c3614324de
+      expected_sha256: sha256:5352ec3e3149ea7db40740c087eb466937938b2b829a4aa5b83789a3a4480f95
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/comment-%C3%A9viter-le-blocage-par-adh%C3%A9rence-des-plaquettes-de-frein-les-conseils-de-brembo-252680), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_plaquettes_20261222
+    title: "Instructions pour le démontage et l'installation des plaquettes de frein pour voitures et utilitaires"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-instructions-20261222-6d5a1a3d.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6d5a1a3d0f2a073f34b61bd5fc45065ef54c662d4f49b24ad2c198ac61d384d9
+      expected_sha256: sha256:a67b4ffbce927f16f65261270a4d7e9a2a0365b89f27ac5423728fa7855c158f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_correcteur_freinage_20261222
+    title: "Correcteur de freinage"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/repartiteur-de-frein/ate-freinage-fr-wl-kv-repartiteur-ate-correcteur-20261222-7327d231.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7327d23189d1ed3682bb179cd5457bd7e4289eaef8f610caca6b378918a40a10
+      expected_sha256: sha256:a48dae1210404563c18d8d3550aba7e4b1a3df4b58495fc1c62236d0eb957e5f
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/pieces-hydrauliques/correcteur-de-freinage/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_tambour_bloque_20261222
+    title: "Frein à tambour bloqué – démontage du tambour de frein"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-demonter-bloque-20261222-bb2b6996.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bb2b6996a4e7aa5b0e77c020faa17016a21ff2c407351539fc6bd7383bd3badb
+      expected_sha256: sha256:2cc32b89258b269dd8cf0714c2dba6b60ed3a7060bc8bf4e01bec1991f707eeb
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/centre-de-connaissances/demonter-un-frein-a-tambour-bloque/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: zf_remplacer_frein_tambour_20261222
+    title: "Comment remplacer un frein à tambour"
+    publisher: ZF Aftermarket (TRW)
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-frein-a-tambour-20261222-cfdbfd9c.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cfdbfd9cca3cd74f7b141cc2d234420f93d903102074b45495675db68e04de2e
+      expected_sha256: sha256:f5afe62bfa1df7e130a476de6903a1eacd06accd3a0b53f566ac63dac00872e8
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/frein-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: ate_freins_tambour_20261222
+    title: "Freins à tambour : l'exigence au service du freinage"
+    publisher: ATE
+    type: brochure
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/ate-freinage-fr-wl-kv-tambour-ate-produits-20261222-5a3608d6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5a3608d6d3d88628d356f552243d66fac80dfef17cd5df1dc707982d1e2170f7
+      expected_sha256: sha256:d9f35bdf09d83324d2b2b1599e302b2e58d1ecba02c91d27ca0e2748d1d92a66
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.ate-freinage.fr/produits/freins-a-tambour/freins-a-tambour/), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_notice_freins_tambour_20261222
+    title: "Instructions pour remplacer les freins à tambour"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3617b5f6d0f10fff5c656f17763af147f5682667d4464ac5156a7f7ce03ce1ff
+      expected_sha256: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
+
+  - slug: brembo_plaquettes_usees_20261222
+    title: "Comment puis-je savoir si mes plaquettes de frein sont usées ?"
+    publisher: Brembo
+    type: oem_workshop
+    year: null
+    license: captured_for_internal_review
+    archived_at: automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-kv-temoin-brembo-plaquettes-usees-2026122-c900b0b9.md
+    status: to_capture
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c900b0b91400f4a6b5479ae51e59fd907a66fa6dde5e2a84ef23d6b59ba24b47
+      expected_sha256: sha256:6939f5418d56debf5116846de3df466f9666bfbecbf029918339749868adcb80
+    notes: >-
+      Mandat KV, lot Freinage (2026-12-22). Capture level 2 du runner natif
+      (https://www.bremboparts.com/europe/fr/support/car/entretien/comment-puis-je-savoir-si-mes-plaquettes-de-frein-sont-us%C3%A9es-335458), droits unknown, texte seul.
+      Aucune valeur chiffrée de la page n'est reprise par les fiches du lot.
+      Capture sur la branche RAW claude/kv-freinage-captures-20261222 (PR RAW 98, en brouillon) :
+      activation = geste owner après fusion RAW.
 
   - slug: dacia_histoire_officielle_20261021
     title: Histoire de la marque Dacia
@@ -1311,6 +3222,293 @@ sources:
       Licence : la capture RAW porte license: null, license_status: unknown ;
       valeur alignée sur les autres captures (revue interne).
 
+  # ─── Filtre à air, mandat LZ du 2026-12-23 : sept captures RAW, à activer par l'owner ───
+  - slug: filtron_remplacement_filtre_air_20261223
+    title: 'Filtron — conseils pour le remplacement du filtre à air'
+    type: oem_manual
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c529e814800344564ee89791f70287c86b6c17d682d7dd7cdf2167316da76dec
+      expected_sha256: 'sha256:dc4814eeab27e40cb25bb9982fa357bec4c5d518830044852147cbd1f4713a1c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-remplacement-20261223-c529e814.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/fr/insights/filter-guide/how-to-change-air-filter-in-car.html
+      Portée : générique : boîtier, saletés, joint. Aucun véhicule cité.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_joint_filtre_air_20261223
+    title: 'Filtron — exigences des joints de filtres à air'
+    type: oem_manual
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-839bfb443e44b9cf9a84094a12c3125f6f79a3d422c31d5cb745e9c78a1bb814
+      expected_sha256: 'sha256:5afaefc918a8be0e585096a5096560784c943fdc921636322cd5569b3987fec0'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-joint-20261223-839bfb44.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/fr/insights/filter-guide/air-filter-gasket.html
+      Portée : générique : rôle du joint, effets d’un défaut d’étanchéité. Valeurs d’essai en laboratoire : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_filtres_air_gamme_20261223
+    title: 'Filtron — gamme de filtres à air pour voitures'
+    type: oem_manual
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-03a65ef0cb575aa6dd5e42f3f137a43de8f106ca3e59d7ae05d0722787b3087e
+      expected_sha256: 'sha256:5007af6483203fa64c01f99139cd7dc34a76dc8776a3fffddcd2623706e3b3ed'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-gamme-20261223-03a65ef0.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/en/automotive-filters/car-air-filters.html
+      Portée : générique : formes et matières. Page commerciale : ses comparaisons chiffrées ne sont pas à reprendre.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_juke2024_filtre_air_20261223
+    title: 'Nissan Juke 2024 — filtre à air, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e9c390c5fd7405218cf44d9f2aae0f773213f2377ec1c6f58b920bef02499c1b
+      expected_sha256: 'sha256:d8da0b829fb78b0d45c395d801b3d75b44feb2d34cd40105478dd086d4eadb74'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-lz-nissan-juke-filtre-air-20261223-e9c390c5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/filtre-air-1.shtml
+      Portée : Nissan Juke 2024 seulement : types de papier, précautions.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_bd2023_remplacement_filtre_air_20261223
+    title: 'Kia 2023 (code BD) — remplacement du filtre à air, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-acf71d4346abeba379a6e46959a3537325fa21e9206745fb0e25d8b3c4400390
+      expected_sha256: 'sha256:5a0532c67500e6b4e13ad90e34175e8a613080d45b4b86125d8b3463dc5cc722'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-lz-kia-filtre-air-20261223-acf71d43.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/BD/2023/en_RG/topics/chapter9_11_1.html
+      Portée : notice Kia 2023, code BD, en anglais ; la page ne nomme pas le modèle.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_filtre_air_bons_gestes_20261223
+    title: 'Ryco — entretien du filtre à air, à faire et à éviter'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-93196ff4e1042a02355b543bd361ef98d89903b2fd0d1f3567f62b3b783c8a46
+      expected_sha256: 'sha256:fe39ac9a21273963174d4e1d712f72e036c1d86529d508fb962c10185a930c22'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-lz-ryco-air-bons-gestes-20261223-93196ff4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/articles/air-filter-servicing-dos-and-donts
+      Portée : générique : air comprimé, tapotement, joint, boîtier propre. Éditeur australien.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_ford_ranger_raptor_filtre_air_20261223
+    title: 'Ryco — entretien du Ford Ranger Raptor, filtre à air'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-678fcd505f04bc7c82421d9fd3eab9398ea2a37c483dca457ad8a64bc105db45
+      expected_sha256: 'sha256:0b47c48fc12c6b11f8d612d2f6c11350656b0056ae722df535e2ae5d7e476785'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-lz-ryco-ranger-filtre-air-20261223-678fcd50.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-ford-ranger-raptor-service
+      Portée : Ford Ranger Raptor, version australienne : connecteur du débitmètre, joint, essai sur route.
+      Fichier sur la branche de la PR RAW #102 (brouillon) : activation = geste owner après fusion RAW.
+
+  # ─── Filtre à air, mandat KT du 2026-12-22 : sept captures RAW, à activer par l'owner ───
+  - slug: filtron_nettoyer_remplacer_filtre_air_20261115
+    title: 'Filtron — Nettoyer ou remplacer le filtre à air'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6cd1da291af47d8b4330830eeb63210c2a9da86aa20459f21441afc5f6fdeff3
+      expected_sha256: 'sha256:5ec930b41df4abe79a451ee3eff19707b305c63d05fba542ade1f5b90ba95a8c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-filtre-a-air-filtron-nettoyer-20261115-6cd1da29.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide technique du fabricant de filtres (capture RAW 2026-11-15, sha256:5ec930b4…, déjà sur RAW main).
+      URL canonique : https://filtron.eu/fr/insights/filter-guide/clean-or-replace-car-air-filter.html
+      Type oem_manual : comme les autres guides Filtron du catalogue.
+      Passages retenus : « Le nettoyage du filtre avec de l'air n'améliore pas, mais au contraire diminue sa capacité de filtration. Seul le remplacement périodique du filtre par un filtre neuf permet d'assurer une filtration efficace » ; « de fines particules de saleté pénètrent dans le média filtrant, ce qui provoque : L'endommagement permanent de la structure multicouche du média filtrant » ; « Les effets ci-dessus peuvent entraîner la pénétration d'impuretés dans la chambre de combustion et endommager les segments des pistons, les coussinets et les cylindres » ; « Le nettoyage du filtre à air améliore uniquement son apparence. Le filtre à air doit être remplacé après la période spécifiée par le constructeur du véhicule. »
+      Portée : position d'un fabricant de filtres sur le nettoyage ; les notices Nissan du catalogue donnent une consigne différente pour leurs véhicules. La fiche expose les deux sans trancher.
+      Ne fonde PAS : un kilométrage (le « 15 000 kilomètres ou une fois par an » de la page n'a pas de seconde source et reste hors de la fiche) ; les chiffres commerciaux de la page.
+      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_air_gamme_20261222.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_master3_conseils_entretien_antipollution_20261115
+    title: 'Renault Master 3 phase 1 — notice : conseils entretien et antipollution'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a520481069dc57ce0a766526dde3fe4f496f30adbec4d16566039864a2076d3e
+      expected_sha256: 'sha256:7f9782281b8800504ee577f5885ca3432eca2d8ffbc2be0f01313609ff3d378f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/user-manual-renault-com-wl-filtre-a-air-renault-notice-antip-a5204810.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur (capture RAW 2026-11-15, sha256:7f978228…, déjà sur RAW main).
+      URL canonique : https://www.user-manual.renault.com/fr/chapitre-2-la-conduite/conseils-entretien-et-antipollution
+      Passage retenu : « Filtre à air, filtre à gazole : une cartouche encrassée diminue le rendement. Il faut la remplacer. »
+      Portée : un véhicule (Master 3 phase 1) ; la phrase vaut pour le filtre à air et le filtre à gazole.
+      Ne fonde PAS : un intervalle ; la phrase de la notice sur les pièces autres que celles d'origine et la conformité antipollution (un seul constructeur, non reprise) ; la conduite à tenir devant un témoin d'alerte, que la notice ne relie pas au filtre à air.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: renault_clio5p1_niveaux_filtres_20261115
+    title: 'Renault Clio 5 phase 1 — notice : niveaux, filtres'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-02aebf07d6b9314413d35e9b8d9dafec612230960e5f7c970eecfea76ec1a2d7
+      expected_sha256: 'sha256:e8d1142018e75e730b775d2f908d2faf7aa7aa0ba77fcd84e21219a98a6f25cc'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/user-manual-renault-com-wl-filtre-a-air-renault-notice-filtr-02aebf07.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur (capture RAW 2026-11-15, sha256:e8d11420…, déjà sur RAW main).
+      URL canonique : https://www.user-manual.renault.com/fr/chapitre4-entretien/niveaux-filtres
+      Passages retenus : « Le remplacement des éléments filtrants (filtre à air, filtre habitacle, filtre à gazole…) est prévu dans les opérations d'entretien de votre véhicule. Périodicité de remplacement des éléments filtrants : reportez-vous au document d'entretien de votre véhicule. » ; les trois avertissements de la page : « Avant toute intervention dans le compartiment moteur, coupez impérativement le contact » ; « assurez-vous que la manette d'essuie-vitres est en position arrêt. Risque de blessures. » ; « celui-ci peut être chaud. De plus, le motoventilateur peut se mettre en route à tout instant. Le témoin présent dans le compartiment moteur vous le rappelle. Risque de blessures. »
+      Portée : un véhicule (Clio 5 phase 1). Les avertissements sont repris en entier dans la fiche, attribués, « à confirmer » (une seule notice).
+      Ne fonde PAS : un intervalle chiffré ; une procédure de dépose du filtre à air.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: mann_filter_filtre_air_gamme_20261222
+    title: 'MANN-FILTER — page de gamme des filtres à air moteur'
+    type: marketing                         # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c781782304fb53e2c28a53df2459511da2a1c5fe91be6dc42b9824b253a8d9e8
+      expected_sha256: 'sha256:9ee1e10d0a4161cc1191dc9e01aaa0642fe2c515b4852b4fe24a4e16d895701f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/mann-filter-com-wl-filtre-a-air-gamme-mann-20261222-c7817823.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme d'un fabricant de filtres (capture RAW 2026-12-22, sha256:9ee1e10d…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.mann-filter.com/en/parts/air-filter.html
+      Type marketing : page de présentation de gamme, comme la page de gamme HELLA TECH WORLD du catalogue.
+      Passages retenus : « Contaminated engine air upsets the internal balance, leaving dirt and deposits on engine parts. This can impair the function of electronic components, cause ignition problems, waste fuel and shorten the engine's life » ; « captures dust, pollen, soot and water droplets in the engine air » ; « High dust holding capacity and very low flow resistance » ; « Optimal protection for engine, mass flow meter and other sensitive engine components ».
+      Portée : le premier passage parle d'un air d'admission chargé d'impuretés, pas d'un filtre colmaté.
+      Ne fonde PAS : à elle seule, un symptôme d'un filtre colmaté ; l'élément filtrant secondaire pour conditions extrêmes (un seul éditeur, non repris) ; un classement de marques.
+      Même groupe que Filtron : un seul éditeur de preuve avec filtron_nettoyer_remplacer_filtre_air_20261115.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: nissan_xtrail2024_filtre_air_20261222
+    title: 'Nissan X-Trail 2024 — notice : filtre à air'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-198e61cc093046193555513b508c3e583d2ccdcaffa14516e93fbe8506bdd33e
+      expected_sha256: 'sha256:aa4381f33d4d1f35d244928f177de8f303649e6c8f8d253f6baaaa5ca7760101'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-filtre-a-air-notice-nissan-xtrail-20261222-198e61cc.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, section « 10.11. Filtre à air » (capture RAW 2026-12-22, sha256:aa4381f3…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/filtre-air-1.shtml
+      Passages retenus : « L'élément du filtre de type à papier sec peut être nettoyé et réutilisé. Remplacez le filtre à air en fonction du programme d'entretien indiqué dans le carnet d'entretien fourni séparément. Lors du remplacement du filtre, nettoyez l'intérieur du boîtier de filtre et du couvercle avec un chiffon humide. » ; les avertissements de la section, en entier : « Faire tourner le moteur sans filtre à air peut provoquer des brûlures. Le filtre à air permet non seulement de purifier l'air d'admission, mais joue également le rôle de pare-étincelles en cas de retour de flamme du moteur. Si le filtre à air n'est pas installé et que le moteur connaît des retours de flamme, vous risquez d'être brûlé. Ne roulez jamais lorsque le filtre à air a été retiré du véhicule. Soyez prudent en cas d'intervention sur le moteur lorsque le filtre à air a été retiré. » ; « Ne versez jamais de carburant sur le corps de papillon et n'essayez pas de démarrer le moteur lorsque le filtre à air est déposé. Vous risqueriez de vous blesser gravement. »
+      Portée : un véhicule (X-Trail 2024). La consigne de nettoyage diffère de celle de Filtron ; la fiche expose les deux sans trancher. Les avertissements sont repris en entier, attribués, « à confirmer » (une seule notice).
+      Ne fonde PAS : une consigne de nettoyage pour un autre véhicule ; un intervalle chiffré.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: nissan_qashqai_epower2024_filtre_air_20261222
+    title: 'Nissan Qashqai e-POWER 2024 — notice : élément de filtre en papier sec'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1c79d6fb9432a747d2ea2acfa678d5324ab3691d92f664264a61ad871f7cadfc
+      expected_sha256: 'sha256:d923769b38e60665cc66dcbf2aa54a7c84271c5d91c6949e7c68ebb081f13dcb'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-filtre-a-air-notice-nissan-qashqai-20261222-1c79d6fb.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur, section « 11.15.1. Elément de filtre en papier sec » (capture RAW 2026-12-22, sha256:d923769b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/elment-de-filtre-en-papier-sec-1.shtml
+      Passages retenus : « Avant d'ouvrir le couvercle du filtre à air, débranchez le conduit d'admission d'air de l'ensemble de filtre à air. » ; « Vérifiez si la cartouche de filtre (A) est sale. Si tel est le cas, secouez la cartouche pour en retirer la poussière. Nettoyez ou remplacez-la conformément au programme d'entretien indiqué dans le Carnet d'entretien et de garantie, fourni séparément. Lors du nettoyage ou du remplacement du filtre, essuyez l'intérieur du boîtier de filtre et du couvercle avec un chiffon humide. Remontez le filtre, le couvercle et le conduit dans l'ordre inverse du démontage. »
+      Portée : un véhicule (Qashqai e-POWER 2024). Même constructeur que nissan_xtrail2024_filtre_air_20261222 : un seul éditeur de preuve.
+      Ne fonde PAS : une procédure pour un autre véhicule ; un intervalle chiffré.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
+  - slug: kia_sorento2022_remplacement_filtre_air_20261222
+    title: 'Kia Sorento 2022 — notice : remplacement du filtre à air'
+    type: oem_manual                        # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0bf8912a66ba1012e3b2298e9322ee0e95d2cc6a4f7ab22a42bfa31e3a42528c
+      expected_sha256: 'sha256:344d75c30749a4524242e58e0d050a8c4e60e75950d3e440bb49f390e3451d6f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-filtre-a-air-notice-kia-sorento-remp-0bf8912a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation en ligne du constructeur (MQ4KH 2022, fr_FR), section « Entretien > Filtre à air > Remplacement du filtre à air » (capture RAW 2026-12-22, sha256:344d75c3…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/fr_FR/topics/chapter8_11_1.html
+      Passages retenus : « Remplacer le filtre selon le calendrier d'entretien. » ; « Si le véhicule fonctionne dans des conditions extrêmement poussiéreuses et sablonneuses, remplacez l'élément plus souvent que les intervalles recommandés habituels. » ; les quatre étapes du remplacement ; la mise en garde « Maintenance du filtre à air », en entier : « Ne pas conduire sans filtre à air. Cela pourrait entraîner une usure excessive du moteur. Lors du retrait du filtre à air, veillez à ce qu'aucune poussière ou impureté ne pénètre dans l'admission d'air afin d'éviter tout dommage. Utilisez des pièces d'origine Kia. L'utilisation d'une pièce non d'origine peut endommager le capteur de débit d'air. Nous vous conseillons d'utiliser des pièces de rechange fournies par un concessionnaire Kia agréé. »
+      Portée : un véhicule (Sorento 2022). Second constructeur, avec la notice Nissan X-Trail, pour l'interdiction de rouler sans filtre à air. La page écrit « Il ne faut pas le nettoyer » puis « Nettoyer le filtre à l'air comprimé » : les deux phrases sont citées telles quelles dans la fiche, sans interprétation.
+      Ne fonde PAS : une consigne de nettoyage ; un intervalle chiffré ; une comparaison de qualité entre pièces d'origine et pièces adaptables.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+
   # ─── Lot RDW / EUR-Lex (mandat 09 du 2026-12-03) : texte officiel reçu, archivé par la voie official-originals ───
   - slug: eu_dir_2014_45_controle_technique
     title: 'Directive 2014/45/UE — contrôle technique périodique, annexe I (texte original, français)'
@@ -1350,3 +3548,667 @@ sources:
       Licence : acte officiel de l'Union réutilisable sauf mention spéciale
       (décision 2011/833/UE) ; attribution « © Union européenne » et indication
       des coupes ou paraphrases. Activation owner requise.
+  # ─── Mandat LV (2026-12-23) : filtre à huile, blocs R3 sans source — 27 captures, PR RAW #101 ───
+  - slug: ryco_joints_toriques_couvercle_filtre
+    title: 'Ryco — remplacer les joints toriques d’un boîtier de filtre'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-93315224e30e77394b2ade93f72175470e9edb8cdba86aabf563ec43c54cff20
+      expected_sha256: 'sha256:81dc7457eb375c941a6f6269fb1041dd7232f748ff0411b5d823b951780b5883'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-joints-toriques-20261223-93315224.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips
+      Gammes servies : filtre-a-huile ; aussi filtre-a-carburant.
+      Portée : filtre à cartouche, générique : gorge, huilage, serrage au couple du manuel, contrôle de fuite. Cotes de joint à une seule source.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_bmw_x5_sdrive25d_entretien
+    title: 'Ryco — entretien d’un BMW X5 sDrive25d 2017 : cartouche d’huile, filtres à air et d’habitacle'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2b00440903915dce361ab2548ff786098e08b9ba817dc3759a66251bafcc6338
+      expected_sha256: 'sha256:6f7252c1221b0d407c6c5e0c544c1e0c648788a807418b7892805d2ab8fc6cae'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-bmw-x5-20261223-2b004409.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-bmw-x5-service
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-d-habitacle.
+      Portée : BMW X5 sDrive25d 2017, marché australien. Références et quantité d’huile : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_mercedes_a200_entretien
+    title: 'Ryco — entretien d’une Mercedes-Benz A200 2018-2019 : cartouche d’huile, filtres à air et d’habitacle'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-585fdf5ecba0ef2d1478f85bdd191f74eed7b0b70311f16f894dcad9c3428d10
+      expected_sha256: 'sha256:7633323ba80af663078fdc1f682ecc5fd788ead8ce5592cfb8ad596eb1b1d52b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-mercedes-a200-20261223-585fdf5e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-d-habitacle.
+      Portée : Mercedes-Benz A200 2018-2019, marché australien. Références et quantité d’huile : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_faq_filtres
+    title: 'Ryco — questions fréquentes sur les filtres'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1ee8f825aa1cbcdc186661def9cca2023ad90658923492ae58897db426bdc9f1
+      expected_sha256: 'sha256:e74a3ee90bb5e8c71d1b4c52d118fde0e1823b5ddde97464f6ab7b7760c1024d'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-faq-20261223-1ee8f825.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/faqs
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : générique : fuite après la pose, filtre bloqué, serrage. Intervalles australiens : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_entretien_voiture_quatre_filtres
+    title: 'Ryco — entretenir sa voiture : huile et quatre filtres'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d9d90aff50ede30b7d131891686387b2e7ea9e40cc9aa7ace548b62eb97b96b0
+      expected_sha256: 'sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-service-your-car
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : générique, filtre vissé : préparation, chandelles, double joint, ordre des filtres.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mahle_module_couvercle_filtre_huile
+    title: 'MAHLE — modules et couvercles de filtre à huile'
+    type: oem_workshop
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ab9985c75fda14ef927d0895f5c9a045a8ccb84fd6d4e2377438c56105adf70c
+      expected_sha256: 'sha256:d21b429a13ad1775664030861086693167418a8074f936b8778c03183070afea'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-lv-mahle-couvercles-20261223-ab9985c7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers
+      Gammes servies : filtre-a-huile.
+      Portée : boîtier de cartouche : joint mal posé, outil inadapté. Aucun couple donné.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mann_filter_filtres_huile_gamme
+    title: 'MANN-FILTER — filtres à huile : vissés et cartouches'
+    type: brochure
+    publisher: 'MANN-FILTER (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bda789123bea8cb7bcbadf9be9a4fd1ddae56098828eff043508511a47e58cc5
+      expected_sha256: 'sha256:5a8360dab4b0c283f17857359bcf102c3f7793e8728c20f214a6f06aa6758101'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-lv-mann-filtre-huile-20261223-bda78912.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.mann-filter.com/en/parts/oil-filter.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme commerciale. Même groupe que Filtron et WIX : un seul éditeur.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_choisir_bon_filtre
+    title: 'Filtron — ne pas choisir un filtre sur ses seules dimensions'
+    type: oem_workshop
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b390fd211e0f12d0a7d8c14420cd6ef4414e0fe7e4bb4e1a83b3dd26af94ec44
+      expected_sha256: 'sha256:ae410bb8119702c012ce9b0bd8912465061141c882382dd748a50b73616f514b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-bon-filtre-20261223-b390fd21.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html
+      Gammes servies : filtre-a-huile.
+      Portée : filtre vissé, générique. Même groupe que MANN-FILTER et WIX : un seul éditeur.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_filtres_huile_gamme
+    title: 'Filtron — filtres à huile moteur : vissés et cartouches'
+    type: brochure
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ce1020b1a2fe8bebdcdd0a97994d2241557e3236a114c0664f6bba70bd0cf52f
+      expected_sha256: 'sha256:0fedf6ede5858803c3eb930b9d856e6508a8f616aa42e36a1a8d62425b075716'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-huile-moteur-20261223-ce1020b1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/en/automotive-filters/engine-oil-filters.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme commerciale ; comparaisons avec les concurrents non retenues. Même groupe que MANN-FILTER et WIX.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: delphi_quand_changer_huile_moteur
+    title: 'Delphi — quand changer l’huile moteur'
+    type: brochure
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6be417c9cda2882a8775b943210b56673d8449842e830870ce5804e305da5896
+      expected_sha256: 'sha256:5565fff7db9b812ab27e2f60b016b864fc3fd85eb00f89e058079ec1ce8e8fb2'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-lv-delphi-huile-20261223-6be417c9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.delphiautoparts.com/en-gb/mom/how-to/article/when-to-change-your-engine-oil
+      Gammes servies : filtre-a-huile.
+      Portée : conseil général d’équipementier. Ses intervalles chiffrés contredisent les programmes des constructeurs : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_kangoo_changement_roue_cric
+    title: 'Renault Kangoo — notice : changement de roue et usage du cric'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-99e44263366618b19e4081d474c067d4eab4079864c26b0956bc43d323397acf
+      expected_sha256: 'sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-kangoo-roue-20261223-99e44263.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/fr/content/renault-kangoo-3/conseils-pratiques-0/pneumatiques/changement-de-roue
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : Renault Kangoo, notice en ligne lue le 2026-12-23. Cric de bord seulement ; aucune consigne de chandelles.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_5_electrique_points_levage
+    title: 'Renault 5 électrique — notice : points de levage'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e98055978707a25c0014d7b69152831b7b4f62d01e52049748324a28fbe9aba0
+      expected_sha256: 'sha256:6c5267359522c8a8d6f6a656461b5fe930a377bbbc815d44ffe1e5985c987421'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-levage-20261223-e9805597.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/en/information-about-the-vehicle/information-lifting-0
+      Gammes servies : précaution de levage seulement, véhicule sans filtre à huile.
+      Portée : Renault 5 électrique 2025-2026 : ne pas étendre ses cotes de cric à un autre véhicule.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_espace5_pieces_rechange_origine
+    title: 'Renault Espace 5 — notice : pièces de rechange et réparations'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-48933781a9cb759fde538576ad8cd1820e495159b153721751275a4ed00000bf
+      expected_sha256: 'sha256:7e4ef3764f20148f73f495a7d595c02a7c1d5c133de668982dae8513dee14baf'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-pieces-rechange-202612-48933781.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/en/chapitre6-caract%C3%A9ristiques-techniques/pieces-de-rechange-et-reparations
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : position du constructeur sur ses propres pièces, toutes pièces. Ne dit rien d’une pièce adaptable.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_pieces_origine_page
+    title: 'Renault — pièces d’origine et échange standard'
+    type: marketing
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-98d24ad630641c4d528bb4c3a9dcc21c9df1a990f507313780e65b2760e00468
+      expected_sha256: 'sha256:97ed32db6f57d294a60639f6b3e43a4050e8b59ad99f217686a46fa12c263728'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-piece-origine-20261223-98d24ad6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.renault.fr/entretien/piece-origine.html
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : page commerciale : attribuer à Renault, ne pas reprendre comme un fait.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_express_autonomie_revision_vidange
+    title: 'Renault Express — notice : autonomie de révision et de vidange, remise à zéro'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5340fcb99fcc841890f47b558d8dd657d4f28526f4e9ea8c95f61285d0fd9517
+      expected_sha256: 'sha256:36c3c1fe353aaf705b925ba95866c501721649071fb9d25709c82d8f35c15105'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-rappel-vidange-2026122-5340fcb9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/fr/ordinateur-de-bord/parametres-de-voyage-20
+      Gammes servies : filtre-a-huile.
+      Portée : Renault Express 2026, ordinateur de bord avec autonomie de révision.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_historique_entretien_occasion
+    title: 'Renault — historique des entretiens d’un véhicule d’occasion'
+    type: brochure
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-db830815a4229645ddff26a08ccd6a720c3293b9ae6cdfd1606e524dc3d0dd1f
+      expected_sha256: 'sha256:60759e214c9c11b6ae71e06d17772082111ee2aaa84234ed2115ca87ae6bd6d8'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-historique-occasion-20261223-db830815.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.renault.fr/faq/commander-un-vehicule/consulter-historique-voiture-occasion.html
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : historique en ligne My Renault seulement.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_juke2024_cric_levage
+    title: 'Nissan Juke 2024 — notice : cric et points de levage'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ca56eadcf898a186441fb9523612b081d2e1e75ac891d42b2e08d798f8985062
+      expected_sha256: 'sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : Nissan Juke 2024, cric de bord. Aucune consigne de chandelles.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_juke2024_vidange_huile
+    title: 'Nissan Juke 2024 — notice : remplacement de l’huile moteur'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-fabc0d0b02d9fc4eaa2b89ea6feb8eb798b133e94b63667da5448e035fdfa7b1
+      expected_sha256: 'sha256:5b47c08e8727e692bc92e6352cbf2b6a7492bd881c438f851fb34d6a7f7b3fe0'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-huile-20261223-fabc0d0b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml
+      Gammes servies : filtre-a-huile.
+      Portée : Nissan Juke 2024, essence.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_jukehybrid2023_huile_filtre_precautions
+    title: 'Nissan Juke Hybrid 2023 — notice : huile et filtre, précautions'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1e0e9df1271d19012c6496f8073a574b4586df63fa78ccc215bc9e9c50e3a9a8
+      expected_sha256: 'sha256:276e5fba76074e4a82e97bec1d56f8c70b076608884b50ba5f971d6271f338fb'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-jukehybrid-filtre-20261223-1e0e9df1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/jukehybrid/hf16/e1/2023/remplacement-de-lhuile-moteur-et-du-filtre-huile-1.shtml
+      Gammes servies : filtre-a-huile.
+      Portée : Nissan Juke Hybrid 2023 : précautions, pas la procédure.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_qashqai_epower2024_rappel_entretien
+    title: 'Nissan Qashqai e-POWER 2024 — notice : rappels d’entretien et remise à zéro'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-dab0dfde9e7bfc7fac058edae6524572f948ace2f1129cb24106393fa1d86ba3
+      expected_sha256: 'sha256:94efc9fd456cc61b557855f108d8fc27948304e27511d249cf65ea86ac03a95a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-qashqai-rappel-20261223-dab0dfde.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/entretien-3.shtml
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air.
+      Portée : Nissan Qashqai e-POWER 2024.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_sorento2024_cric_outils
+    title: 'Kia, notice MQ4KH 2024 — cric et outils'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-81b290a82d1768c33029dd176c350af57eb778dac97d612c6463bbce32d3f8a0
+      expected_sha256: 'sha256:207240faf0a100aa93152ff748b2718ae71258939551cdb30d66a386ad6c1179'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-levage-20261223-81b290a8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : notice MQ4KH 2024 (nom commercial non lu dans la page), cric de bord.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_ceed2021_huile_filtre_remplacement
+    title: 'Kia, notice CD 2021 — changement de l’huile moteur et du filtre (diesel)'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-28e6646389f1610fdb6aff380b32ec32a34912e017620f6272e3059272ff3e6b
+      expected_sha256: 'sha256:4eb7ca1814ff99c9f50cbd17532cce5b953a600b3a365a363974cfa9fe11a611'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-huile-filtre-20261223-28e66463.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice CD 2021 (nom commercial non lu dans la page), diesel.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_ordinateur_bord_rappel_entretien
+    title: 'Kia — notice : ordinateur de bord, rappel d’entretien et remise à zéro'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-db032fdf8473eb4e68703cd5e5340430bf5a0d33d6a157e6661950c71aa8ba6a
+      expected_sha256: 'sha256:5dd3f9bd417fae8773d78522c64f00d1c2759a9df84ceec3a0acfa0d1220f869'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-rappel-20261223-db032fdf.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/6fe13256-ec40-4bc0-8178-42969b39c0fb/topics/chapter4_14_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice Kia, modèle non indiqué dans la page, combiné de type A.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ademe_dechet_huile_vidange
+    title: 'ADEME — Que faire de mon huile de vidange ?'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-616407341d3c204c665d2a8c13e64eed5f9616acf7a04518292f7c992d846b9f
+      expected_sha256: 'sha256:09c93009b44a88d36c7030b2ca504f48c9de6b2ce736e8b0b3f69e867e2c5f87'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-huile-vidange-2026-61640734.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/huile-de-vidange/
+      Gammes servies : filtre-a-huile.
+      Portée : France. Page d’information publique, pas une norme. Même éditeur que le ministère : État français.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ademe_dechet_filtre_huile
+    title: 'ADEME — Que faire de mes filtres à huile ? (consigne « produit chimique »)'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d1c8de21255397de66d1d8616908b1c4aacf0c35d4a18485adf81ba212968049
+      expected_sha256: 'sha256:4b6a3697d6410025bd761e9f86746cfadfaff7c9ad0f18fae56203e04f1dfea6'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-filtre-huile-20261-d1c8de21.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/filtres-a-huile/
+      Gammes servies : filtre-a-huile ; aussi filtre-a-carburant, à vérifier.
+      Portée : France. L’adresse « filtres-a-huile » affiche la consigne générale « produit chimique » : le mot filtre n’est pas dans le texte capturé.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ecologie_gouv_huiles_usagees_rep
+    title: 'Ministère de la Transition écologique — huiles minérales ou synthétiques, collecte et traitement'
+    type: brochure
+    publisher: 'Ministère de la Transition écologique'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1e36c39154e3be6258d8be6cab08ac8c0856b1ce06f647b18c952735f5aba5a9
+      expected_sha256: 'sha256:94e9f79577eced18e2dc2a0d0ba55cc23d01c7a2b237bdb1b89a36f186c0f7d0'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ecologie-gouv-fr-wl-lv-ecologie-huiles-20261223-1e36c391.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques
+      Gammes servies : filtre-a-huile.
+      Portée : France. Résume le code de l’environnement, n’est pas le texte lui-même. Même éditeur que l’ADEME : État français.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: cyclevia_particuliers_huile_vidange
+    title: 'Cyclevia — particuliers : où déposer son huile de vidange'
+    type: brochure
+    publisher: 'Cyclevia'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-32efe40cc0f1093ffb09e27a981168888dedfe2289c078435fa9562a23492436
+      expected_sha256: 'sha256:2a46704374a012596a5e8dd918d02f082961ae41b08283dfac6073d67de8c1a3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/cyclevia-com-wl-lv-cyclevia-particuliers-20261223-32efe40c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.cyclevia.com/particuliers
+      Gammes servies : filtre-a-huile.
+      Portée : France. Éco-organisme agréé par l’État ; ne parle pas du filtre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mann_filter_filtres_huile_boite_gamme_20261222
+    title: 'MANN-FILTER — Transmission oil filters (filtres à huile de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'MANN+HUMMEL (MANN-FILTER)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-21b8dca89c354e96ff7a873cd4a7abb585fbe64219aee9a55bcfd2411c401729
+      expected_sha256: 'sha256:28437853f54dfc98d9131fdec6e183081dfa98169421aff45a928c7d44ebdb5f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/mann-filter-com-wl-filtre-de-boite-auto-gamme-mann-20261222-21b8dca8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme MANN-FILTER (en anglais) sur les filtres à huile de boîte (capture RAW 2026-12-22, sha256:28437853…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html
+      Type marketing : page de gamme d'un fabricant, comme les autres pages MANN-FILTER du catalogue.
+      Passages retenus : « MANN-FILTER transmission oil filters keep contaminants out and clean oil flowing, protecting your most sensitive transmission components from premature wear. » ; « Left unchecked, dirty transmission oil means rough shifts, premature wear, and potentially a very costly transmission failure. » ; « Typical components – depending on the application – are: filter, gaskets and O-rings, drain plugs, magnets, mounting bolts, and oil pan. »
+      Portée : fonction du filtre, effet d'une huile sale, formes de filtre, contenu des kits, statut de pièce « à vie » et contrôle recommandé (sans le chiffre).
+      Ne fonde PAS : intervalle chiffré (le kilométrage de contrôle est porté par cette seule page : non repris), compatibilité véhicule, filtres pour essieux électriques (hors gamme), prix.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: zf_kits_vidange_boite_automatique_20261222
+    title: 'ZF Aftermarket — Oil & oil change kits (kits de vidange de boîte automatique)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c28d8fb7197d49a3bb9f38e9f0c2a9af374b2e7926aa9e3b5f106861fe3c0a34
+      expected_sha256: 'sha256:7d9cf36621378c20edebbc4029d123ec5205ececb22830298f6d1e59cb7fbe82'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-filtre-de-boite-auto-kit-vidange-zf-20-c28d8fb7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme ZF Aftermarket (en anglais) sur l'huile et les kits de vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:7d9cf366…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/
+      Type marketing : page de gamme d'un fabricant, comme les autres pages de gamme du catalogue.
+      Passages retenus : « The ZF oil change kits for automatic transmissions for cars and vans contain everything you need for a professional oil change - optimally matched to your transmission type. » ; « Kits include the following, depending on transmission type: Seal and separate oil filter plus the required screws or a complete plastic oil pan with integrated oil filter plus suitable seal and screw plug. » ; « An oil change on these hybrid transmissions must only be performed by a trained high voltage expert. »
+      Portée : contenu des kits, filtre séparé ou intégré au carter, huile accordée à la boîte, cas d'emploi des kits, précaution sur les boîtes hybrides (source unique, à confirmer).
+      Ne fonde PAS : compatibilité véhicule (les listes de boîtes et de véhicules ne sont pas reprises), spécification d'huile, intervalle, procédure, couple, volume.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: mahle_vidange_boite_automatique_atelier_20261222
+    title: 'MAHLE Workshop Heroes — Transmission oil service for workshops'
+    type: marketing                  # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1fa70a897aee25c5a5c53c08328636c6a03415b9f1419ad8c9b35fdf519d9ec8
+      expected_sha256: 'sha256:bf8b97f676586b5d5ef210c6886a48f5c865b05d22be5c2fb6bd1ac33b38082b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/workshop-heroes-mahle-com-wl-filtre-de-boite-auto-vidange-ma-1fa70a89.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article technique MAHLE pour les ateliers (en anglais) sur la vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:bf8b97f6…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/transmission-oil-service-for-workshops
+      Type marketing : la page présente la station de vidange MAHLE ATX 280 (source-policy §9.1).
+      Passages retenus : « Abrasion and suspended particles in the oil prevent a clean frictional connection of the laminae clutch. » ; « If the oil film between the plates breaks off too late and only under increased oil pressure, this now closes abruptly instead of gently » ; « Unfortunately, most automatic transmissions are not exactly maintenance-friendly. »
+      Portée : à-coups liés à l'état de l'huile et du filtre, mécanisme (source unique, à confirmer), opération d'atelier, description de la station de vidange MAHLE.
+      Ne fonde PAS : intervalle (le kilométrage du filtre montré est un exemple : non repris), valeur de couple, volume, méthode pour un particulier, compatibilité véhicule.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: febi_kits_entretien_boite_automatique_20261222
+    title: 'febi — A service often overlooked, now made simple with febi (kits huile et filtre de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f913f2d47d2643f99399c95498c5e7c63ec1ac3cbe2625eae7cd418348044b55
+      expected_sha256: 'sha256:ff921d464aeced149177211c84e59c18eccba9897503ccdf1b1919a37b29d432'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-kit-service-febi-20261222-f913f2d4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Actualité febi (en anglais) présentant ses kits d'entretien « huile et filtre » de boîte (capture RAW 2026-12-22, sha256:ff921d46…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/info/news/a-service-often-overlooked-now-made-simple-with-febi
+      Type marketing : page de présentation de gamme d'un fabricant.
+      Passages retenus : « Transmission Oil and Filter Services are still overlooked in many workshops – often considered too complex, time-consuming, or difficult to organise. » ; « each kit contains all the necessary components for a complete service – from OE-matching filters and seals to the exact amount of high-quality transmission oil »
+      Portée : entretien « huile et filtre » présenté ensemble, contenu des kits (filtre, joints, huile), opération jugée complexe par les ateliers.
+      Ne fonde PAS : intervalle, spécification ou volume d'huile, compatibilité véhicule, procédure.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: febi_filtration_gamme_20261222
+    title: 'febi — Filtration (filtres de boîte)'
+    type: marketing                   # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5aa1e57dc7e75b03cd5f922126e15d668386afc7561652612d5fdbf9860e7bec
+      expected_sha256: 'sha256:468b78b74aaa68216b7636bfb51fd72b455d0ecb7dccff26ab089ca8b2c64f37'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-filtration-febi-20261222-5aa1e57d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de gamme febi (en anglais) sur la filtration, section filtres de boîte (capture RAW 2026-12-22, sha256:468b78b7…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/car/filtration
+      Type marketing : page de gamme d'un fabricant.
+      Passages retenus : « In automatic transmissions, particles are generated by friction clutches. These particles must be effectively filtered out of the oil as unclean gear oil may lead to problems when shifting gears. » ; « Each febi transmission filter meets the specific requirements of its application and intended service life. » ; « engineered to maintain fluid flow rates even as wear debris accumulates »
+      Portée : origine des particules, effet d'une huile sale sur le passage des rapports, filtre accordé à son application, tenue du média filtrant.
+      Ne fonde PAS : le filtre hydraulique de coupleur décrit sur la même page (autre pièce), les passages sur les filtres du moteur, intervalle, compatibilité véhicule.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: renault_arkana_notice_boite_automatique_20261222
+    title: 'Renault — Notice Arkana : boîte de vitesses automatique'
+    type: oem_manual                  # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c278bdca6fd2886700617f598cabd1bb210a731a243c36f6d1642203c614509e
+      expected_sha256: 'sha256:535d1b0b083b4221898dacaac785a6e12fa0dbf119e018a5a3b36f00347ad6f3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-c278bdca.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation Renault Arkana (en français), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:535d1b0b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/fr/content/xjlph2/chapitre-2-la-conduite/boite-de-vitesses-automatique-levier-mecanique-14
+      Type oem_manual : notice d'utilisation d'un constructeur, comme les autres notices Renault du catalogue.
+      Passages retenus : « Reportez-vous au document d'entretien de votre véhicule ou consultez un représentant de la marque pour vérifier si la boîte de vitesses automatique nécessite un entretien périodique. Si elle ne nécessite pas d'entretien, vous ne devez pas faire d'ajout d'huile. » ; « si le message « Boîte vitesses à contrôler » s'affiche au tableau de bord, cela indique une défaillance. » ; « si le message « Boîte vitesses surchauffe » apparaît au tableau de bord, arrêtez-vous dès que possible pour laisser refroidir la boîte de vitesses »
+      Portée : renvoi au document d'entretien pour l'entretien périodique de la boîte, deux messages d'alerte et leur conduite à tenir, ajout d'huile (un seul éditeur avec l'autre notice Renault : à confirmer).
+      Ne fonde PAS : tout énoncé sur le filtre (la page ne le cite pas), intervalle, application à un autre modèle ou à une autre marque.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+  - slug: renault_megane_sedan_notice_boite_automatique_20261222
+    title: 'Renault — Megane Sedan owner''s manual: automatic gearbox'
+    type: oem_manual                  # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-eda6e3d80524a15f4c62b561cdadd1df82a2c9e1eb4b9fc7ab9c911a608f2a96
+      expected_sha256: 'sha256:f32bc4600e74ec1ea9eae0c6d4c1078dbe650fc7c74ce62b4e3a201e349bf1a7'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-eda6e3d8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice d'utilisation Renault Megane Sedan (en anglais), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:f32bc460…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/gear-control/automatic-gearbox-1
+      Type oem_manual : notice d'utilisation d'un constructeur, comme les autres notices Renault du catalogue.
+      Passages retenus : « Refer to the maintenance document for your vehicle or consult an approved Dealer to check whether the automatic gearbox requires scheduled maintenance. If it does not need to be serviced, there is no need to top up the oil. » ; « if the message "Check gearbox" appears on the instrument panel, it indicates that there is a fault. Contact your approved dealer as soon as possible » ; « if the message "Gearbox overheating" appears on the instrument panel, stop as soon as possible to let the gearbox cool down and wait for the message to disappear »
+      Portée : mêmes trois énoncés que la notice Arkana, en anglais ; même éditeur, donc pas une seconde source indépendante.
+      Ne fonde PAS : tout énoncé sur le filtre (la page ne le cite pas), intervalle, application à un autre modèle ou à une autre marque.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).

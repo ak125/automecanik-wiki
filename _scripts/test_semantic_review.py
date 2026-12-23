@@ -790,6 +790,14 @@ def test_yaml_line_breaks_never_make_a_passage_new_or_gone(f, kind, passage, rep
     assert _status(f, fm=fm)["status"] == "FAIL"
 
 
+def test_markdown_escape_never_lifts_a_wrong_statement(f):
+    f.body = f.body.replace("sur le disque.", "sur le_disque.")
+    _base(f, klass="valeur", kind="affirmation", segment_id="body:2")
+    escaped = f.body.replace("le_disque", "le\\_disque")
+    _follow(f, f.fm, escaped, _key(f), passage=_capture_passage(f), replaced="sur le_disque.")
+    assert _status(f, body=escaped)["status"] == "FAIL"
+
+
 def test_wrong_statement_on_a_removed_passage_needs_a_complete_review(f):
     _base(f)
 
@@ -837,7 +845,8 @@ def test_changed_capture_model_or_protocol_needs_a_complete_review(f, monkeypatc
         sr.follow_up_context(f.root, f.fm["slug"], key, fm, f.body, f.raw)
 
 
-def test_dismissal_falls_with_the_fiche_passage_it_relies_on(f):
+@pytest.mark.parametrize("quote, lifted", [("Contrôler l'épaisseur minimale.", True), ("absent", False)])
+def test_dismissal_falls_with_the_fiche_passage_it_relies_on(f, quote, lifted):
     guidance = {"segment_id": "fm:entity_data", "quote": "Remplacer par essieu."}
     _base(f, verdicts=("refuted",) * 3, passages=[guidance] * 3)
     assert _status(f)["pass"] is True
@@ -850,6 +859,10 @@ def test_dismissal_falls_with_the_fiche_passage_it_relies_on(f):
     gone["entity_data"]["editorial"]["guidance"]["content_md"] = "Remplacer les plaquettes."
     context = sr.follow_up_context(f.root, f.fm["slug"], _key(f, kept), gone, f.body, f.raw)
     assert len(context["remarks"]) == 1 and not context["relied"]
+    # Elle se lève par ce que la fiche écrit encore, même si ce n'est pas nouveau ; sinon elle bloque.
+    _follow(f, gone, f.body, _key(f, kept), passage={
+        "segment_id": "fm:entity_data", "quote": quote})
+    assert _status(f, fm=gone)["pass"] is lifted
 
 
 def test_units_follow_keys_and_blocks_not_positions():

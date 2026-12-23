@@ -204,7 +204,9 @@ tu ne rejuges pas l'ancien texte. Le passage à citer dépend de "omission" :
   l'écrit maintenant, avec la même condition, sur le même sujet et avec la même portée, pris dans un
   segment que "fiche_passage_segments" désigne ("body:" : tous les blocs du corps). Une mention voisine,
   plus faible, plus vague ou limitée à un autre cas ne lève rien, et un passage que la fiche portait déjà
-  non plus. Si "fiche_passage_segments" ne désigne que "fm:entity_data", un passage du corps ne lève rien ;
+  non plus. Exception, "returned" vaut true : la remarque était levée, et la correction a changé le passage
+  qui la levait. Dis si la fiche actuelle écrit toujours ce que la remarque demande ; le passage cité peut
+  alors être ancien. Si "fiche_passage_segments" ne désigne que "fm:entity_data", un passage du corps ne lève rien ;
 - false : la remarque reproche au texte une affirmation. Cite le passage de capture qui porte ce que le
   texte actuel dit désormais ou, si l'affirmation a disparu, celui qui la contredisait. La fiche ne se
   prouve jamais elle-même. Recopie en plus dans "replaced", à l'identique et d'un seul tenant, le texte
@@ -253,7 +255,8 @@ def recheck_shared(context: dict, fiche: list, captures: list) -> str:
 
 def recheck_own(remark: dict) -> str:
     subject = {"class": remark["class"], "statement": remark["statement"], "segment_id": remark["segment_id"],
-               "omission": remark["omission"], "fiche_passage_segments": remark["scope"]}
+               "omission": remark["omission"], "returned": remark["returned"],
+               "fiche_passage_segments": remark["scope"]}
     return json.dumps({"remark": subject}, ensure_ascii=False, indent=2).removeprefix("{\n")
 
 

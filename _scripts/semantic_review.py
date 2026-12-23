@@ -481,13 +481,37 @@ def _in_scope(segment_id: str, scope: list[str]) -> bool:
     return any(segment_id == s or (s.endswith(":") and segment_id.startswith(s)) for s in scope)
 
 
-_QUOTING = re.compile(r"(?:\\(?:x[0-9A-Fa-f]{2}|u[0-9A-Fa-f]{4}|[A-Za-z0-9_])|[\"'\\\s])+")
+_QUOTING = re.compile(r"[\"'\\\s]+")
+_ESCAPE = re.compile(r"\\(?:[nrt]|x[0-9A-Fa-f]{2}|u[0-9A-Fa-f]{4})")
+
+
+def _leaf_texts(value) -> list[str]:
+    if isinstance(value, dict):
+        return [text for item in value.values() for text in _leaf_texts(item)]
+    if isinstance(value, list):
+        return [text for item in value for text in _leaf_texts(item)]
+    return [str(value)]
 
 
 def _comparable(text: str) -> str:
-    """Texte sans blancs, guillemets, apostrophes ni échappements : la mise en forme YAML d'une valeur
-    dépend de tout son contenu et ferait passer un passage inchangé pour nouveau ou disparu."""
+    """Texte sans blancs, guillemets, apostrophes ni barres obliques inverses."""
     return _QUOTING.sub("", unicodedata.normalize("NFC", text))
+
+
+def _writings(segment: dict) -> list[str]:
+    """Écritures d'un segment où chercher un passage : son texte et, pour le frontmatter, ses valeurs
+    décodées. La mise en forme YAML d'une valeur dépend de tout son contenu : comparer le seul texte ferait
+    passer un passage inchangé pour nouveau ou disparu."""
+    texts = [segment["text"]]
+    if segment["id"].startswith("fm:"):
+        texts.append("\n".join(_leaf_texts(yaml.safe_load(segment["text"]))))
+    return [_comparable(text) for text in texts]
+
+
+def _written(quote: str, writings: list[str]) -> bool:
+    """Vrai si une lecture de la citation, telle quelle ou sans ses échappements, y figure."""
+    readings = {_comparable(quote), _comparable(_ESCAPE.sub(" ", quote))} - {""}
+    return any(reading in text for reading in readings for text in writings)
 
 
 def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
@@ -497,7 +521,7 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
     allowed = {(c["path"], c["cid"]) for c in run["key_inputs"]["captures"]}
     sources = {ref: _normalize(text) for ref, text in capture_texts.items() if ref in allowed}
     fiche = {s["id"]: _normalize(s["text"]) for s in fiche_segments}
-    written = [_comparable(s["text"]) for s in fiche_segments]
+    written = [text for s in fiche_segments for text in _writings(s)]
     kinds = {s["id"]: {c["id"]: c["kind"] for c in s.get("claims", [])} for s in run["segments"]}
     is_follow_up = "follow_up" in run
     context = follow_up if is_follow_up and follow_up and "rejected" not in follow_up else None
@@ -519,19 +543,21 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
     def lifted(refutation, remark: dict) -> bool:
         """Vote qui lève une remarque de la base, avec une preuve que la base n'avait pas : pour une
         omission, un passage nouveau de la fiche ; sinon une capture et le texte fautif (`replaced`),
-        recopié du passage visé de la base et que la fiche n'écrit plus nulle part."""
+        recopié du passage visé de la base et que la fiche n'écrit plus nulle part. Une remarque que la
+        base avait écartée ou levée (`returned`) admet un passage ancien."""
         passage = refutation["passage"]
         if refutation["verdict"] != "refuted" or not isinstance(passage, dict):
             return False
         if not remark["omission"]:
-            faulty = _comparable(refutation.get("replaced") or "")
-            gone = (bool(faulty) and not any(faulty in text for text in written)
-                    and any(faulty in context["base_fiche"].get(_segment_of(target), "")
-                            for target in remark["targets"]))
+            faulty = refutation.get("replaced") or ""
+            gone = not _written(faulty, written) and any(
+                _written(faulty, context["base_fiche"].get(_segment_of(target), [])) for target in remark["targets"])
             return gone and "segment_id" not in passage and anchored(refutation, [])
-        return ("segment_id" in passage and anchored(refutation, remark["scope"])
-                and not any(_comparable(passage["quote"]) in text for sid, text in context["base_fiche"].items()
-                            if _in_scope(sid, remark["scope"])))
+        if "segment_id" not in passage or not anchored(refutation, remark["scope"]):
+            return False
+        return remark["returned"] or not any(
+            _written(passage["quote"], texts) for sid, texts in context["base_fiche"].items()
+            if _in_scope(sid, remark["scope"]))
 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
     blocking: dict[str, dict] = {}
@@ -546,7 +572,7 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
         scope = fiche_passage_scope(candidate, own_kinds)
         remark = {"class": candidate["class"], "statement": candidate["statement"],
                   "segment_id": candidate["segment_id"], "omission": targets_only_omissions(candidate, own_kinds),
-                  "scope": scope,
+                  "scope": scope, "returned": False,
                   # L'ancien texte d'un passage retiré n'a pas de place dans la fiche relue : aucun texte
                   # fautif ne peut y être retrouvé, la remarque ne se lève que par une relecture complète.
                   "targets": [s for s in [candidate["segment_id"]] if not s.startswith("base:")]}
@@ -592,7 +618,7 @@ def _verdict(run: dict, fiche_segments: list[dict], capture_texts: dict,
             votes = rechecks.get(ref, [])
             if any(not lifted(r, remark) for r in votes):
                 confirmed[remark["class"]] += 1
-                blocking[f"{ref[0]}#{ref[1]}"] = {**remark, "targets": [
+                blocking[f"{ref[0]}#{ref[1]}"] = {**remark, "returned": False, "targets": [
                     after for target in remark["targets"] for after in context["follow"](target)]}
             elif len(votes) >= PROTOCOL["refuters_min"]:
                 lifted_count += 1
@@ -779,7 +805,10 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
         remarks.update({(path.name, rid): remark for rid, remark in blocking.items()})
         # Remarque écartée ou levée par un passage que la fiche n'a plus : à vérifier de nouveau.
         for rid, remark in relied.items():
-            (kept if standing(remark) else remarks)[(path.name, rid)] = remark
+            if standing(remark):
+                kept[(path.name, rid)] = remark
+            else:
+                remarks[(path.name, rid)] = {**remark, "returned": True}
         models |= set(run["models"])
     if not complete:
         raise BaseRejected("aucune exécution complète de la base")
@@ -813,7 +842,7 @@ def follow_up_context(wiki_root, slug, base_key: str, fm: dict, body: str, raw_r
     return {"base_key": base_key, "changed": changes["changed"], "removed_units": changes["removed"],
             "remarks": remarks, "relied": kept, "follow": follow,
             "models": models,
-            "base_fiche": {s["id"]: _comparable(s["text"]) for s in segments(base_fm, base_body)}}
+            "base_fiche": {s["id"]: _writings(s) for s in segments(base_fm, base_body)}}
 
 
 def _ancestor_keys(slug_dir: Path, base_key: str) -> set[str]:

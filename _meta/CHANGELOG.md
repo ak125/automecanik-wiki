@@ -3,6 +3,15 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## \[1.5.0\] — 2026-12-23
+
+Étapes séparées par montage (mandat ML). Ajout rétrocompatible : sans ces champs, une fiche donne exactement le même export.
+
+- `entity-data/gamme.schema.json` v2.6.0 : `removal_procedure`, `installation_procedure` et `post_install_checks` acceptent `mountings`, `warning_md` et `checklist_md`. `content_md`, `source_ids` et `truth_level` restent obligatoires.
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : ces champs sont recopiés mot pour mot dans le bloc, et `content_md` est fabriqué à partir d'eux. Les versions écrites dans les exports ne changent pas.
+- `_scripts/editorial_sections.py` : contrôle des montages et texte fabriqué. `_scripts/quality-gates.py` (`schema_invalid`) et l'export refusent une forme fautive avec le même message, qui nomme le montage.
+- Règle de rédaction : `_meta/source-policy.md` §9.4, « Étapes par montage ».
+
 ## \[1.4.0\] — 2026-12-23
 
 Sections de la page conseil R3 (mandat LU). Ajout rétrocompatible : tous les champs sont optionnels, aucune fiche existante ne change, aucun export existant ne change.

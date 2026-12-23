@@ -80,6 +80,110 @@ def format_issues(section: str, content: str) -> list[str]:
     return issues
 
 
+
+# Sections dont les étapes peuvent être séparées par montage (« Filtre vissé », « Cartouche »).
+MOUNTING_SECTIONS = ("removal_procedure", "installation_procedure", "post_install_checks")
+MOUNTING_FIELDS = ("mountings", "warning_md", "checklist_md")
+_SHORT_TITLE = re.compile(r"(?:\d+\.|-) \*\*[^*]+\*\* : \S")
+
+
+def _filled(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _titled_list_issues(section: str, content: str) -> list[str]:
+    """Une seule liste, dans la forme de la section, chaque ligne « **Geste court** : explication »."""
+    lines = content.rstrip("\n").split("\n")
+    return format_issues(section, content) or [
+        f"ligne {number} : « **Geste court** : explication » attendu ({line.strip()[:60]!r})"
+        for number, line in enumerate(lines, 1) if not _SHORT_TITLE.match(line)]
+
+
+def render_mountings_content_md(block: dict) -> str:
+    """Texte complet d'un bloc à montages : consigne, étapes de chaque montage, puis liste finale.
+
+    Seul rendu admis du `content_md` de ce bloc : les lecteurs sans montages gardent tout le texte."""
+    parts = [block["warning_md"].strip()] if "warning_md" in block else []
+    for mounting in block["mountings"]:
+        title = f"**{mounting['name']}**" + (f" : {mounting['hint']}" if "hint" in mounting else "")
+        parts += [title, mounting["content_md"].strip()]
+    if "checklist_md" in block:
+        parts += ["**Avant la remise en service**", block["checklist_md"].strip()]
+    return "\n\n".join(parts)
+
+
+def _block_mounting_issues(section: str, block: dict) -> list[str]:
+    if section not in MOUNTING_SECTIONS:
+        found = ", ".join(f for f in MOUNTING_FIELDS if f in block)
+        return [f"{found} interdit ici, admis seulement dans {', '.join(MOUNTING_SECTIONS)}"]
+    issues = []
+    for field, form in (("warning_md", "safety_warnings"), ("checklist_md", "post_install_checks")):
+        if field not in block:
+            continue
+        if "mountings" not in block:
+            issues.append(f"{field} présent sans mountings")
+        if not _filled(block[field]):
+            issues.append(f"{field} vide")
+        else:
+            check = format_issues if field == "warning_md" else _titled_list_issues
+            issues += [f"{field}, {defect}" for defect in check(form, block[field])]
+    if "mountings" not in block:
+        return issues
+    mountings = block["mountings"]
+    if not isinstance(mountings, list) or not mountings:
+        return [*issues, "mountings : au moins un montage attendu"]
+    block_sources = block["source_ids"] if isinstance(block.get("source_ids"), list) else []
+    seen: set[str] = set()
+    for number, mounting in enumerate(mountings, 1):
+        mounting = mounting if isinstance(mounting, dict) else {}
+        name, label = mounting.get("name"), f"montage {number}"
+        if _filled(name):
+            label += f" (« {name} »)"
+            key = name.strip().casefold()
+            if key in seen:
+                issues.append(f"{label} : nom déjà utilisé dans ce bloc")
+            seen.add(key)
+        else:
+            issues.append(f"{label} : nom absent")
+        if "hint" in mounting and not _filled(mounting["hint"]):
+            issues.append(f"{label} : hint vide")
+        if _filled(mounting.get("content_md")):
+            issues += [f"{label} : {d}" for d in _titled_list_issues(section, mounting["content_md"])]
+        else:
+            issues.append(f"{label} : étapes absentes")
+        sources = mounting.get("source_ids")
+        if not isinstance(sources, list) or not sources:
+            issues.append(f"{label} : aucune source")
+        else:
+            issues += [f"{label} : source {s} absente du bloc" for s in sources if s not in block_sources]
+    if not issues and block.get("content_md") != render_mountings_content_md(block):
+        issues.append("content_md différent du texte fabriqué à partir des montages (render_mountings_content_md)")
+    return issues
+
+
+def mounting_issues(editorial: dict) -> list[str]:
+    """Défauts des champs de montage de `entity_data.editorial`, montage fautif nommé.
+
+    Un montage peut manquer dans un bloc (étape sans source), mais un nom écrit autrement couperait
+    le lien entre les blocs : l'un d'eux doit donc porter tous les noms employés dans les autres."""
+    issues: list[str] = []
+    names: dict[str, list[str]] = {}
+    for section, block in editorial.items():
+        if not isinstance(block, dict) or not any(f in block for f in MOUNTING_FIELDS):
+            continue
+        found = _block_mounting_issues(section, block)
+        issues += [f"entity_data.editorial.{section} : {issue}" for issue in found]
+        if not found:
+            names[section] = [m["name"] for m in block["mountings"]]
+    if names:
+        reference = max(names, key=lambda section: len(names[section]))
+        issues += [f"entity_data.editorial.{section} : montage « {name} » absent de {reference} "
+                   f"({', '.join(names[reference])}) ; un montage s'écrit pareil dans tous les blocs"
+                   for section, block_names in names.items() for name in block_names
+                   if name not in names[reference]]
+    return issues
+
+
 def format_facts(section: str, sentences: list[str]) -> str:
     """Phrases sourcées → texte de la section, dans la forme contrôlée par `format_issues`."""
     form = SECTION_FORMAT.get(section)

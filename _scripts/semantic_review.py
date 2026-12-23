@@ -51,9 +51,13 @@ PROTOCOL = {
     "refuters_min": 3,
     "refutation": "unanimous_with_capture_passage",
     # Seule exception au passage de capture : un candidat qui ne vise que des omissions peut aussi être
-    # réfuté par un passage de la fiche, pris dans un segment que ces préfixes désignent.
+    # réfuté par un passage de la fiche, pris dans un segment que cette liste désigne (`body:` : tout le
+    # corps).
     "omission_refutation": "unanimous_with_capture_or_fiche_passage",
     "fiche_passage_segments": ["body:", "fm:diagnostic_relations", "fm:entity_data"],
+    # Classe -> segments jugés seuls : les pages ne reçoivent que `entity_data`, donc une omission de
+    # sécurité relevée dans ce segment ne se réfute que par un passage de ce segment (ou une capture).
+    "own_segment_omissions": {"securite": ["fm:entity_data"]},
     "classes": ["valeur", "securite", "sens", "formulation"],
     "blocking_classes": ["valeur", "securite", "sens"],
     "segmenter": 1,
@@ -306,27 +310,42 @@ def targets_only_omissions(candidate: dict, kinds: dict) -> bool:
     return bool(claim_ids) and all(kinds.get(cid) == "omission" for cid in claim_ids)
 
 
+def fiche_passage_scope(candidate: dict, kinds: dict) -> list[str]:
+    """Segments de la fiche dont un passage peut réfuter le candidat, au format de
+    `fiche_passage_segments`. Liste vide : seule une capture le peut."""
+    if not targets_only_omissions(candidate, kinds):
+        return []
+    if candidate["segment_id"] in PROTOCOL["own_segment_omissions"].get(candidate["class"], []):
+        return [candidate["segment_id"]]
+    return list(PROTOCOL["fiche_passage_segments"])
+
+
+def _in_scope(segment_id: str, scope: list[str]) -> bool:
+    return any(segment_id == s or (s.endswith(":") and segment_id.startswith(s)) for s in scope)
+
+
 def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) -> dict:
     """Verdict recalculé d'une exécution valide (ADR-119 D2). Un candidat est écarté seulement
     si au moins `refuters_min` réfutateurs distincts le réfutent tous avec un passage retrouvé
     dans une capture citée ou, pour un candidat qui ne vise que des omissions, dans le segment de la
-    fiche qu'ils nomment ; un seul réfutateur qui ne réfute pas, ou un passage introuvable, le
-    confirme. Avec moins de réfutateurs, tous réfutant, il reste en attente : relecture
-    incomplète. FAIL dès qu'un écart d'une classe bloquante est confirmé, même incomplète."""
+    fiche qu'ils nomment, s'il est admis pour ce candidat (`fiche_passage_scope`) ; un seul
+    réfutateur qui ne réfute pas, ou un passage introuvable ou non admis, le confirme. Avec moins de
+    réfutateurs, tous réfutant, il reste en attente : relecture incomplète. FAIL dès qu'un
+    écart d'une classe bloquante est confirmé, même incomplète."""
     allowed = {(c["path"], c["cid"]) for c in run["key_inputs"]["captures"]}
     sources = {ref: _normalize(text) for ref, text in capture_texts.items() if ref in allowed}
 
-    fiche = {s["id"]: _normalize(s["text"]) for s in expected_segments
-             if s["id"].startswith(tuple(PROTOCOL["fiche_passage_segments"]))}
+    fiche = {s["id"]: _normalize(s["text"]) for s in expected_segments}
     kinds = {s["id"]: {c["id"]: c["kind"] for c in s.get("claims", [])} for s in run["segments"]}
 
-    def anchored(refutation, omission: bool) -> bool:
+    def anchored(refutation, scope: list[str]) -> bool:
         passage = refutation["passage"]
         if not isinstance(passage, dict):
             return False
         if "segment_id" in passage:
             # La fiche ne prouve que la présence de ce qu'on lui reproche d'omettre, jamais un écart.
-            source = fiche.get(passage["segment_id"]) if omission and refutation["verdict"] == "refuted" else None
+            admitted = refutation["verdict"] == "refuted" and _in_scope(passage["segment_id"], scope)
+            source = fiche.get(passage["segment_id"]) if admitted else None
         else:
             source = sources.get((passage["path"], passage["cid"]))
         quote = _normalize(passage["quote"])
@@ -335,8 +354,8 @@ def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
     dismissed = by_fiche = pending = unsettled = 0
     for candidate in run["candidates"]:
-        omission = targets_only_omissions(candidate, kinds.get(candidate["segment_id"], {}))
-        votes = [(r["verdict"], anchored(r, omission)) for r in candidate["refutations"]]
+        scope = fiche_passage_scope(candidate, kinds.get(candidate["segment_id"], {}))
+        votes = [(r["verdict"], anchored(r, scope)) for r in candidate["refutations"]]
         if any(verdict != "refuted" or not ok for verdict, ok in votes):
             confirmed[candidate["class"]] += 1
             if not any(verdict == "upheld" and ok for verdict, ok in votes):

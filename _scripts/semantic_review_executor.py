@@ -19,11 +19,10 @@ lit l'invite sur stdin et écrit la réponse sur stdout. Aucune commande ni aucu
 
 L'invite d'une réfutation a deux parties : la partie commune (consigne, segments de la fiche, puis
 captures), identique octet pour octet pour toutes les réfutations d'une exécution, puis la partie
-propre au candidat. Si
-la commande contient `{context_file}`, il est remplacé par le chemin d'un fichier qui porte la partie
-commune et stdin ne reçoit que la suite ; sinon stdin reçoit tout, partie commune en premier. Le
-premier appel de chaque modèle se termine avant le lancement de ses autres appels : le fournisseur
-peut alors relire la partie commune en cache.
+propre au candidat. Si la commande contient `{context_file}`, il est remplacé par le chemin d'un
+fichier qui porte la partie commune et stdin ne reçoit que la suite ; sinon stdin reçoit tout, partie
+commune en premier. Le premier appel de chaque modèle se termine avant le lancement de ses autres
+appels : le fournisseur peut alors relire la partie commune en cache.
 Protocole et usage : `_meta/semantic-review.md`.
 """
 from __future__ import annotations
@@ -60,6 +59,13 @@ Pour chaque segment du paquet, sans en omettre aucun :
   sur le même sujet, avec la même portée. Une mention voisine, plus faible ou limitée à un autre cas
   ne suffit pas : l'omission demeure. Relève-la une fois, dans le segment qui traite ce sujet ;
 - ou déclare qu'il n'en porte aucune ("no_claims": true).
+Exception pour la sécurité : les pages ne reçoivent que le segment "fm:entity_data", jamais le corps. Une
+précaution de sécurité qu'une capture citée rattache à un sujet que "fm:entity_data" traite, et que ce
+segment n'écrit nulle part avec la même condition et la même portée, est une omission de
+"fm:entity_data", même si un autre segment l'écrit mot pour mot. Compare donc ce segment, sujet par
+sujet, aux précautions du corps et des captures. Relève chacune une seule fois, dans "fm:entity_data",
+avec un candidat "omission" de classe "securite". Un sujet que "fm:entity_data" ne traite pas ne lui
+crée aucune omission.
 Une phrase qui devient fausse ou dangereuse lue seule, parce qu'il lui manque sa condition (résumé,
 FAQ), n'est pas une omission, même si un autre segment donne cette condition : c'est une affirmation
 déformée, candidate en "sens" ou en "securite".
@@ -101,26 +107,31 @@ source : ta connaissance propre ne peut pas écarter un candidat.
 - "undecidable" : rien ne tranche ; "passage": null.
 
 Le passage qui réfute vient d'une capture. La fiche ne se prouve jamais elle-même : qu'elle répète ou
-corrige ailleurs une valeur ou une affirmation ne réfute rien. Une seule exception, quand
-"fiche_passage_allowed" vaut true, c'est-à-dire quand le candidat reproche seulement à la fiche
-d'omettre quelque chose : il est aussi réfuté par le passage de la fiche qui l'écrit, dans un segment
-FICHE_SEGMENTS, si ce passage porte la même condition, sur le même sujet, avec la même portée. Une
-mention voisine, plus faible, plus vague ou limitée à un autre cas ne suffit pas. Si l'omission porte sur
-plusieurs éléments, chacun doit être écrit ; s'il en manque un, le candidat n'est pas réfuté. Si la
-phrase visée devient fausse ou dangereuse lue seule, le candidat n'est pas réfuté non plus, même si la
-condition est écrite ailleurs.
+corrige ailleurs une valeur ou une affirmation ne réfute rien. Une seule exception, quand la liste
+"fiche_passage_segments" du candidat n'est pas vide, c'est-à-dire quand il reproche seulement à la fiche
+d'omettre quelque chose : il est aussi réfuté par le passage de la fiche qui l'écrit, dans un segment de
+cette liste ("body:" désigne tous les blocs du corps), si ce passage porte la même condition, sur le même
+sujet, avec la même portée. Une mention voisine, plus faible, plus vague ou limitée à un autre cas ne
+suffit pas. Si l'omission porte sur plusieurs éléments, chacun doit être écrit ; s'il en manque un, le
+candidat n'est pas réfuté. Si la phrase visée devient fausse ou dangereuse lue seule, le candidat n'est
+pas réfuté non plus, même si la condition est écrite ailleurs.
+
+Les pages ne reçoivent que le segment "fm:entity_data", jamais le corps. Un candidat qui reproche à
+"fm:entity_data" de laisser de côté une précaution de sécurité, c'est-à-dire une consigne ou un
+avertissement dont l'absence peut conduire à un geste dangereux, se juge donc sur ce segment seul, quelle
+que soit la classe indiquée : un passage du corps ne le réfute pas, même s'il écrit la précaution mot
+pour mot. Qu'une capture porte cette précaution confirme l'omission.
 
 Le passage est recopié à l'identique, d'un seul tenant : depuis une capture, avec son "path" et son
 "cid" ; depuis la fiche, avec le "segment_id" de son segment.
 
 Réponds uniquement par un objet JSON, sans autre texte :
 {"verdict": "refuted", "passage": {"path": "...", "cid": "sha256:...", "quote": "..."}}
-ou, si "fiche_passage_allowed" vaut true :
+ou, si "fiche_passage_segments" n'est pas vide :
 {"verdict": "refuted", "passage": {"segment_id": "...", "quote": "..."}}
 
 Paquet :
-""".replace("FICHE_SEGMENTS", ", ".join(f'"{p}*"' if p.endswith(":") else f'"{p}"'
-                                        for p in sr.PROTOCOL["fiche_passage_segments"]))
+"""
 
 CONTEXT_FILE = "{context_file}"
 VERDICTS = ("refuted", "upheld", "undecidable")
@@ -144,11 +155,11 @@ def refutation_shared(fiche: list, captures: list) -> str:
                                           indent=2).removesuffix("\n}") + ",\n"
 
 
-def refutation_own(candidate: dict, segment_text: str, omission: bool) -> str:
-    """Partie propre à un candidat : la fin du paquet JSON ouvert par `refutation_shared`. `omission` :
-    résultat de `semantic_review.targets_only_omissions`, que le décideur recalcule."""
+def refutation_own(candidate: dict, segment_text: str, scope: list[str]) -> str:
+    """Partie propre à un candidat : la fin du paquet JSON ouvert par `refutation_shared`. `scope` :
+    résultat de `semantic_review.fiche_passage_scope`, que le décideur recalcule."""
     subject = {"class": candidate["class"], "statement": candidate["statement"],
-               "fiche_passage_allowed": omission,
+               "fiche_passage_segments": scope,
                "segment": {"id": candidate["segment_id"], "text": segment_text}}
     return json.dumps({"candidate": subject}, ensure_ascii=False, indent=2).removeprefix("{\n")
 
@@ -344,7 +355,7 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
             candidate, refuter_id, model = job
             kinds = {claim["id"]: claim["kind"] for claim in claims[candidate["segment_id"]]}
             prompt = refutation_own(candidate, texts[candidate["segment_id"]],
-                                    sr.targets_only_omissions(candidate, kinds))
+                                    sr.fiche_passage_scope(candidate, kinds))
             return _attempt(lambda: parse_refutation(
                 ask(command, model, prompt, timeout, context_file=refutation_context,
                     on_usage=note(f"{candidate['id']}-{refuter_id}", model))))

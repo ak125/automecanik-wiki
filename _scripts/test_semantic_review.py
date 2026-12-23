@@ -228,6 +228,57 @@ def test_one_unfound_fiche_passage_confirms_the_omission(w, passage):
     assert status["status"] == "FAIL" and status["runs"][0]["dismissed_by_fiche_passage"] == 0
 
 
+# Les pages ne reçoivent que `entity_data` : une omission de sécurité relevée là se juge là.
+ENTITY_DATA = {"editorial": {"replacement": "Remplacer par essieu complet, selon la capture."}}
+ENTITY_PASSAGE = {"segment_id": "fm:entity_data", "quote": "Remplacer par essieu complet"}
+
+
+def _entity_data_run(w, passages, *, klass="securite", segment_id="fm:entity_data", kind="omission"):
+    """Exécution dont l'unique candidat reproche une omission à `segment_id`, sur une fiche qui a un
+    `entity_data` et un champ au nom voisin."""
+    fm = {**w.fm, "entity_data": ENTITY_DATA, "entity_data_notes": "Remplacer par essieu complet",
+          "diagnostic_relations": ["Remplacer par essieu complet"]}
+    candidate = {**_candidate(w, klass, ["refuted"] * len(passages)), "segment_id": segment_id, "claim_ids": ["e1"]}
+    for refutation, passage in zip(candidate["refutations"], passages):
+        refutation["passage"] = passage
+    run = _run(w, fm=fm, candidates=[candidate])
+    segment = next(s for s in run["segments"] if s["id"] == segment_id)
+    segment.pop("no_claims", None)
+    segment["claims"] = [{"id": "e1", "text": "x", "kind": kind}]
+    schema = json.loads((SCRIPTS_DIR.parent / sr.RUN_SCHEMA_RELPATH).read_text(encoding="utf-8"))
+    sr.validate_run(run, schema)
+    return sr.evaluate_run(run, sr.segments(fm, w.body), {(CAPTURE_PATH, w.cid): CAPTURE})
+
+
+@pytest.mark.parametrize("passage", [
+    FICHE_PASSAGE,  # le corps porte la précaution : la page ne l'affiche pas
+    {"segment_id": "fm:diagnostic_relations", "quote": "Remplacer par essieu complet"},
+    {"segment_id": "fm:entity_data_notes", "quote": "Remplacer par essieu complet"},
+])
+def test_entity_data_security_omission_is_never_dismissed_from_another_segment(w, passage):
+    assert _entity_data_run(w, [passage] * 3)["confirmed_by_class"]["securite"] == 1
+    # Un seul vote ancré hors de `entity_data` suffit à confirmer.
+    evaluation = _entity_data_run(w, [ENTITY_PASSAGE, ENTITY_PASSAGE, passage])
+    assert evaluation["verdict"] == "FAIL" and evaluation["dismissed_by_fiche_passage"] == 0
+
+
+def test_entity_data_security_omission_is_dismissed_from_entity_data_or_a_capture(w):
+    evaluation = _entity_data_run(w, [ENTITY_PASSAGE] * 3)
+    assert (evaluation["verdict"], evaluation["dismissed_by_fiche_passage"]) == ("PASS", 1)
+    assert _entity_data_run(w, [_capture_passage(w)] * 3)["dismissed"] == 1
+    # `entity_data` ne prouve pas davantage une affirmation que le reste de la fiche.
+    assert _entity_data_run(w, [ENTITY_PASSAGE] * 3, kind="affirmation")["confirmed_by_class"]["securite"] == 1
+
+
+@pytest.mark.parametrize("klass, segment_id", [
+    ("valeur", "fm:entity_data"), ("sens", "fm:entity_data"), ("formulation", "fm:entity_data"),
+    ("securite", "body:2"), ("securite", "fm:diagnostic_relations"),
+])
+def test_other_omissions_are_still_judged_on_the_whole_fiche(w, klass, segment_id):
+    for passage in (FICHE_PASSAGE, ENTITY_PASSAGE):
+        assert _entity_data_run(w, [passage] * 3, klass=klass, segment_id=segment_id)["dismissed"] == 1
+
+
 @pytest.mark.parametrize("verdict", ["upheld", "undecidable"])
 def test_fiche_passage_never_settles_a_vote_that_does_not_refute(w, verdict):
     _record(w, _fiche_run(w, [FICHE_PASSAGE] * 3, verdicts=["refuted", "refuted", verdict]))
@@ -414,6 +465,7 @@ def test_protocol_is_never_looser_than_adr_119():
     # Décision de Marwane du 2026-12-23 : l'exception des omissions, et rien d'autre.
     assert sr.PROTOCOL["omission_refutation"] == "unanimous_with_capture_or_fiche_passage"
     assert sr.PROTOCOL["fiche_passage_segments"] == ["body:", "fm:diagnostic_relations", "fm:entity_data"]
+    assert sr.PROTOCOL["own_segment_omissions"] == {"securite": ["fm:entity_data"]}
     assert {"valeur", "securite", "sens"} <= set(sr.PROTOCOL["blocking_classes"])
     assert set(sr.PROTOCOL["blocking_classes"]) <= set(sr.PROTOCOL["classes"])
 
@@ -721,7 +773,7 @@ def test_executor_records_an_upheld_gap_as_a_fail(w, ex, capsys, jobs):
     payload = json.loads(refutations[0]["prompt"][len(sre.REFUTATION_PROMPT):])
     assert set(payload) == {"candidate", "fiche", "captures"}
     assert payload["fiche"] == [{"id": s["id"], "text": s["text"]} for s in sr.segments(w.fm, w.body)]
-    assert payload["candidate"]["fiche_passage_allowed"] is False
+    assert payload["candidate"]["fiche_passage_segments"] == []
     assert payload["candidate"]["segment"] == {"id": "body:2", "text": "La plaquette frotte sur le disque."}
 
 
@@ -801,7 +853,27 @@ def test_executor_dismisses_an_omission_written_elsewhere_in_the_fiche(w, ex, ca
     code, calls = ex.run(_omission_detection(w, {"kind": "omission", "claims": [1]}), FICHE_VERDICT)
     assert code == 0 and _status(w)["runs"][0]["dismissed_by_fiche_passage"] == 2
     payloads = [json.loads(c["prompt"][len(sre.REFUTATION_PROMPT):]) for c in calls if c["kind"] == "refutation"]
-    assert all(p["candidate"]["fiche_passage_allowed"] is True for p in payloads)
+    assert all(p["candidate"]["fiche_passage_segments"] == sr.PROTOCOL["fiche_passage_segments"] for p in payloads)
+
+
+@pytest.mark.parametrize("klass, scope, passage, verdict", [
+    ("securite", ["fm:entity_data"], FICHE_PASSAGE, "FAIL"),
+    ("securite", ["fm:entity_data"], ENTITY_PASSAGE, "PASS"),
+    ("sens", sr.PROTOCOL["fiche_passage_segments"], FICHE_PASSAGE, "PASS"),
+])
+def test_executor_judges_an_entity_data_security_omission_on_entity_data(
+        w, ex, capsys, klass, scope, passage, verdict):
+    w.fm = {**w.fm, "entity_data": ENTITY_DATA}
+    answer = json.loads(_detection(w, [{"class": klass, "segment_id": "fm:entity_data", "kind": "omission",
+                                        "claims": [0], "statement": "entity_data omet l'essieu."}]))
+    entry = next(e for e in answer["segments"] if e["id"] == "fm:entity_data")
+    entry.pop("no_claims")
+    entry["claims"] = [{"text": "Remplacer par essieu.", "kind": "omission"}]
+    code, calls = ex.run(json.dumps(answer), json.dumps({"verdict": "refuted", "passage": passage}),
+                         fiche=_write_fiche(w, w.fm, w.fm["slug"]))
+    assert code == 0 and json.loads(capsys.readouterr().out)["verdict"] == verdict
+    payloads = [json.loads(c["prompt"][len(sre.REFUTATION_PROMPT):]) for c in calls if c["kind"] == "refutation"]
+    assert [p["candidate"]["fiche_passage_segments"] for p in payloads] == [scope] * 6
 
 
 @pytest.mark.parametrize("candidate", [

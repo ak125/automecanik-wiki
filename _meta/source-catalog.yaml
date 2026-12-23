@@ -1350,3 +1350,514 @@ sources:
       Licence : acte officiel de l'Union réutilisable sauf mention spéciale
       (décision 2011/833/UE) ; attribution « © Union européenne » et indication
       des coupes ou paraphrases. Activation owner requise.
+
+  # ─── Mandat LV (2026-12-23) : filtre à huile, blocs R3 sans source — 27 captures, PR RAW #101 ───
+  - slug: ryco_joints_toriques_couvercle_filtre
+    title: 'Ryco — remplacer les joints toriques d’un boîtier de filtre'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-93315224e30e77394b2ade93f72175470e9edb8cdba86aabf563ec43c54cff20
+      expected_sha256: 'sha256:81dc7457eb375c941a6f6269fb1041dd7232f748ff0411b5d823b951780b5883'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-joints-toriques-20261223-93315224.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips
+      Gammes servies : filtre-a-huile ; aussi filtre-a-carburant.
+      Portée : filtre à cartouche, générique : gorge, huilage, serrage au couple du manuel, contrôle de fuite. Cotes de joint à une seule source.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_bmw_x5_sdrive25d_entretien
+    title: 'Ryco — entretien d’un BMW X5 sDrive25d 2017 : cartouche d’huile, filtres à air et d’habitacle'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2b00440903915dce361ab2548ff786098e08b9ba817dc3759a66251bafcc6338
+      expected_sha256: 'sha256:6f7252c1221b0d407c6c5e0c544c1e0c648788a807418b7892805d2ab8fc6cae'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-bmw-x5-20261223-2b004409.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-bmw-x5-service
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-d-habitacle.
+      Portée : BMW X5 sDrive25d 2017, marché australien. Références et quantité d’huile : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_mercedes_a200_entretien
+    title: 'Ryco — entretien d’une Mercedes-Benz A200 2018-2019 : cartouche d’huile, filtres à air et d’habitacle'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-585fdf5ecba0ef2d1478f85bdd191f74eed7b0b70311f16f894dcad9c3428d10
+      expected_sha256: 'sha256:7633323ba80af663078fdc1f682ecc5fd788ead8ce5592cfb8ad596eb1b1d52b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-mercedes-a200-20261223-585fdf5e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-d-habitacle.
+      Portée : Mercedes-Benz A200 2018-2019, marché australien. Références et quantité d’huile : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_faq_filtres
+    title: 'Ryco — questions fréquentes sur les filtres'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1ee8f825aa1cbcdc186661def9cca2023ad90658923492ae58897db426bdc9f1
+      expected_sha256: 'sha256:e74a3ee90bb5e8c71d1b4c52d118fde0e1823b5ddde97464f6ab7b7760c1024d'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-faq-20261223-1ee8f825.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/faqs
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : générique : fuite après la pose, filtre bloqué, serrage. Intervalles australiens : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_entretien_voiture_quatre_filtres
+    title: 'Ryco — entretenir sa voiture : huile et quatre filtres'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d9d90aff50ede30b7d131891686387b2e7ea9e40cc9aa7ace548b62eb97b96b0
+      expected_sha256: 'sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-service-your-car
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : générique, filtre vissé : préparation, chandelles, double joint, ordre des filtres.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mahle_module_couvercle_filtre_huile
+    title: 'MAHLE — modules et couvercles de filtre à huile'
+    type: oem_workshop
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ab9985c75fda14ef927d0895f5c9a045a8ccb84fd6d4e2377438c56105adf70c
+      expected_sha256: 'sha256:d21b429a13ad1775664030861086693167418a8074f936b8778c03183070afea'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-lv-mahle-couvercles-20261223-ab9985c7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers
+      Gammes servies : filtre-a-huile.
+      Portée : boîtier de cartouche : joint mal posé, outil inadapté. Aucun couple donné.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mann_filter_filtres_huile_gamme
+    title: 'MANN-FILTER — filtres à huile : vissés et cartouches'
+    type: brochure
+    publisher: 'MANN-FILTER (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bda789123bea8cb7bcbadf9be9a4fd1ddae56098828eff043508511a47e58cc5
+      expected_sha256: 'sha256:5a8360dab4b0c283f17857359bcf102c3f7793e8728c20f214a6f06aa6758101'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-lv-mann-filtre-huile-20261223-bda78912.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.mann-filter.com/en/parts/oil-filter.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme commerciale. Même groupe que Filtron et WIX : un seul éditeur.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_choisir_bon_filtre
+    title: 'Filtron — ne pas choisir un filtre sur ses seules dimensions'
+    type: oem_workshop
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b390fd211e0f12d0a7d8c14420cd6ef4414e0fe7e4bb4e1a83b3dd26af94ec44
+      expected_sha256: 'sha256:ae410bb8119702c012ce9b0bd8912465061141c882382dd748a50b73616f514b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-bon-filtre-20261223-b390fd21.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html
+      Gammes servies : filtre-a-huile.
+      Portée : filtre vissé, générique. Même groupe que MANN-FILTER et WIX : un seul éditeur.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: filtron_filtres_huile_gamme
+    title: 'Filtron — filtres à huile moteur : vissés et cartouches'
+    type: brochure
+    publisher: 'Filtron (MANN+HUMMEL)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ce1020b1a2fe8bebdcdd0a97994d2241557e3236a114c0664f6bba70bd0cf52f
+      expected_sha256: 'sha256:0fedf6ede5858803c3eb930b9d856e6508a8f616aa42e36a1a8d62425b075716'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-huile-moteur-20261223-ce1020b1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://filtron.eu/en/automotive-filters/engine-oil-filters.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme commerciale ; comparaisons avec les concurrents non retenues. Même groupe que MANN-FILTER et WIX.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: delphi_quand_changer_huile_moteur
+    title: 'Delphi — quand changer l’huile moteur'
+    type: brochure
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6be417c9cda2882a8775b943210b56673d8449842e830870ce5804e305da5896
+      expected_sha256: 'sha256:5565fff7db9b812ab27e2f60b016b864fc3fd85eb00f89e058079ec1ce8e8fb2'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-lv-delphi-huile-20261223-6be417c9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.delphiautoparts.com/en-gb/mom/how-to/article/when-to-change-your-engine-oil
+      Gammes servies : filtre-a-huile.
+      Portée : conseil général d’équipementier. Ses intervalles chiffrés contredisent les programmes des constructeurs : ne pas reprendre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_kangoo_changement_roue_cric
+    title: 'Renault Kangoo — notice : changement de roue et usage du cric'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-99e44263366618b19e4081d474c067d4eab4079864c26b0956bc43d323397acf
+      expected_sha256: 'sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-kangoo-roue-20261223-99e44263.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/fr/content/renault-kangoo-3/conseils-pratiques-0/pneumatiques/changement-de-roue
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : Renault Kangoo, notice en ligne lue le 2026-12-23. Cric de bord seulement ; aucune consigne de chandelles.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_5_electrique_points_levage
+    title: 'Renault 5 électrique — notice : points de levage'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e98055978707a25c0014d7b69152831b7b4f62d01e52049748324a28fbe9aba0
+      expected_sha256: 'sha256:6c5267359522c8a8d6f6a656461b5fe930a377bbbc815d44ffe1e5985c987421'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-levage-20261223-e9805597.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/en/information-about-the-vehicle/information-lifting-0
+      Gammes servies : précaution de levage seulement, véhicule sans filtre à huile.
+      Portée : Renault 5 électrique 2025-2026 : ne pas étendre ses cotes de cric à un autre véhicule.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_espace5_pieces_rechange_origine
+    title: 'Renault Espace 5 — notice : pièces de rechange et réparations'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-48933781a9cb759fde538576ad8cd1820e495159b153721751275a4ed00000bf
+      expected_sha256: 'sha256:7e4ef3764f20148f73f495a7d595c02a7c1d5c133de668982dae8513dee14baf'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-pieces-rechange-202612-48933781.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/en/chapitre6-caract%C3%A9ristiques-techniques/pieces-de-rechange-et-reparations
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : position du constructeur sur ses propres pièces, toutes pièces. Ne dit rien d’une pièce adaptable.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_pieces_origine_page
+    title: 'Renault — pièces d’origine et échange standard'
+    type: marketing
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-98d24ad630641c4d528bb4c3a9dcc21c9df1a990f507313780e65b2760e00468
+      expected_sha256: 'sha256:97ed32db6f57d294a60639f6b3e43a4050e8b59ad99f217686a46fa12c263728'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-piece-origine-20261223-98d24ad6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.renault.fr/entretien/piece-origine.html
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : page commerciale : attribuer à Renault, ne pas reprendre comme un fait.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_express_autonomie_revision_vidange
+    title: 'Renault Express — notice : autonomie de révision et de vidange, remise à zéro'
+    type: oem_manual
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5340fcb99fcc841890f47b558d8dd657d4f28526f4e9ea8c95f61285d0fd9517
+      expected_sha256: 'sha256:36c3c1fe353aaf705b925ba95866c501721649071fb9d25709c82d8f35c15105'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-rappel-vidange-2026122-5340fcb9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.user-manual.renault.com/fr/ordinateur-de-bord/parametres-de-voyage-20
+      Gammes servies : filtre-a-huile.
+      Portée : Renault Express 2026, ordinateur de bord avec autonomie de révision.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: renault_historique_entretien_occasion
+    title: 'Renault — historique des entretiens d’un véhicule d’occasion'
+    type: brochure
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-db830815a4229645ddff26a08ccd6a720c3293b9ae6cdfd1606e524dc3d0dd1f
+      expected_sha256: 'sha256:60759e214c9c11b6ae71e06d17772082111ee2aaa84234ed2115ca87ae6bd6d8'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-historique-occasion-20261223-db830815.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.renault.fr/faq/commander-un-vehicule/consulter-historique-voiture-occasion.html
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
+      Portée : historique en ligne My Renault seulement.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_juke2024_cric_levage
+    title: 'Nissan Juke 2024 — notice : cric et points de levage'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ca56eadcf898a186441fb9523612b081d2e1e75ac891d42b2e08d798f8985062
+      expected_sha256: 'sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : Nissan Juke 2024, cric de bord. Aucune consigne de chandelles.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_juke2024_vidange_huile
+    title: 'Nissan Juke 2024 — notice : remplacement de l’huile moteur'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-fabc0d0b02d9fc4eaa2b89ea6feb8eb798b133e94b63667da5448e035fdfa7b1
+      expected_sha256: 'sha256:5b47c08e8727e692bc92e6352cbf2b6a7492bd881c438f851fb34d6a7f7b3fe0'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-huile-20261223-fabc0d0b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml
+      Gammes servies : filtre-a-huile.
+      Portée : Nissan Juke 2024, essence.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_jukehybrid2023_huile_filtre_precautions
+    title: 'Nissan Juke Hybrid 2023 — notice : huile et filtre, précautions'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1e0e9df1271d19012c6496f8073a574b4586df63fa78ccc215bc9e9c50e3a9a8
+      expected_sha256: 'sha256:276e5fba76074e4a82e97bec1d56f8c70b076608884b50ba5f971d6271f338fb'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-jukehybrid-filtre-20261223-1e0e9df1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/jukehybrid/hf16/e1/2023/remplacement-de-lhuile-moteur-et-du-filtre-huile-1.shtml
+      Gammes servies : filtre-a-huile.
+      Portée : Nissan Juke Hybrid 2023 : précautions, pas la procédure.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_qashqai_epower2024_rappel_entretien
+    title: 'Nissan Qashqai e-POWER 2024 — notice : rappels d’entretien et remise à zéro'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-dab0dfde9e7bfc7fac058edae6524572f948ace2f1129cb24106393fa1d86ba3
+      expected_sha256: 'sha256:94efc9fd456cc61b557855f108d8fc27948304e27511d249cf65ea86ac03a95a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-qashqai-rappel-20261223-dab0dfde.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/entretien-3.shtml
+      Gammes servies : filtre-a-huile ; aussi filtre-a-air.
+      Portée : Nissan Qashqai e-POWER 2024.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_sorento2024_cric_outils
+    title: 'Kia, notice MQ4KH 2024 — cric et outils'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-81b290a82d1768c33029dd176c350af57eb778dac97d612c6463bbce32d3f8a0
+      expected_sha256: 'sha256:207240faf0a100aa93152ff748b2718ae71258939551cdb30d66a386ad6c1179'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-levage-20261223-81b290a8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile ; aussi toute gamme travaillée sous le véhicule.
+      Portée : notice MQ4KH 2024 (nom commercial non lu dans la page), cric de bord.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_ceed2021_huile_filtre_remplacement
+    title: 'Kia, notice CD 2021 — changement de l’huile moteur et du filtre (diesel)'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-28e6646389f1610fdb6aff380b32ec32a34912e017620f6272e3059272ff3e6b
+      expected_sha256: 'sha256:4eb7ca1814ff99c9f50cbd17532cce5b953a600b3a365a363974cfa9fe11a611'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-huile-filtre-20261223-28e66463.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice CD 2021 (nom commercial non lu dans la page), diesel.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_ordinateur_bord_rappel_entretien
+    title: 'Kia — notice : ordinateur de bord, rappel d’entretien et remise à zéro'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-db032fdf8473eb4e68703cd5e5340430bf5a0d33d6a157e6661950c71aa8ba6a
+      expected_sha256: 'sha256:5dd3f9bd417fae8773d78522c64f00d1c2759a9df84ceec3a0acfa0d1220f869'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-rappel-20261223-db032fdf.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/6fe13256-ec40-4bc0-8178-42969b39c0fb/topics/chapter4_14_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice Kia, modèle non indiqué dans la page, combiné de type A.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ademe_dechet_huile_vidange
+    title: 'ADEME — Que faire de mon huile de vidange ?'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-616407341d3c204c665d2a8c13e64eed5f9616acf7a04518292f7c992d846b9f
+      expected_sha256: 'sha256:09c93009b44a88d36c7030b2ca504f48c9de6b2ce736e8b0b3f69e867e2c5f87'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-huile-vidange-2026-61640734.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/huile-de-vidange/
+      Gammes servies : filtre-a-huile.
+      Portée : France. Page d’information publique, pas une norme. Même éditeur que le ministère : État français.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ademe_dechet_filtre_huile
+    title: 'ADEME — Que faire de mes filtres à huile ? (consigne « produit chimique »)'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d1c8de21255397de66d1d8616908b1c4aacf0c35d4a18485adf81ba212968049
+      expected_sha256: 'sha256:4b6a3697d6410025bd761e9f86746cfadfaff7c9ad0f18fae56203e04f1dfea6'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-filtre-huile-20261-d1c8de21.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/filtres-a-huile/
+      Gammes servies : filtre-a-huile ; aussi filtre-a-carburant, à vérifier.
+      Portée : France. L’adresse « filtres-a-huile » affiche la consigne générale « produit chimique » : le mot filtre n’est pas dans le texte capturé.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ecologie_gouv_huiles_usagees_rep
+    title: 'Ministère de la Transition écologique — huiles minérales ou synthétiques, collecte et traitement'
+    type: brochure
+    publisher: 'Ministère de la Transition écologique'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1e36c39154e3be6258d8be6cab08ac8c0856b1ce06f647b18c952735f5aba5a9
+      expected_sha256: 'sha256:94e9f79577eced18e2dc2a0d0ba55cc23d01c7a2b237bdb1b89a36f186c0f7d0'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ecologie-gouv-fr-wl-lv-ecologie-huiles-20261223-1e36c391.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques
+      Gammes servies : filtre-a-huile.
+      Portée : France. Résume le code de l’environnement, n’est pas le texte lui-même. Même éditeur que l’ADEME : État français.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: cyclevia_particuliers_huile_vidange
+    title: 'Cyclevia — particuliers : où déposer son huile de vidange'
+    type: brochure
+    publisher: 'Cyclevia'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-32efe40cc0f1093ffb09e27a981168888dedfe2289c078435fa9562a23492436
+      expected_sha256: 'sha256:2a46704374a012596a5e8dd918d02f082961ae41b08283dfac6073d67de8c1a3'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/cyclevia-com-wl-lv-cyclevia-particuliers-20261223-32efe40c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.cyclevia.com/particuliers
+      Gammes servies : filtre-a-huile.
+      Portée : France. Éco-organisme agréé par l’État ; ne parle pas du filtre.
+      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.

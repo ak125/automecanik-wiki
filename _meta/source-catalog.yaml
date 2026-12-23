@@ -895,6 +895,112 @@ sources:
       valeurs de pression et de température de la page, une comparaison
       d'usure entre types d'étriers, ni une hiérarchie de marques.
 
+  # ─── Disque de frein, blocs R3 (mandat MN, 2026-12-24) ───
+  - slug: ate_changer_disque_20261224
+    title: 'ATE — Changer ses disques de frein : signes d''usure, préparation et étapes'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE (Continental)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-417b669f23374e9b102ddb6f89b2135de27659bd81dfc344ca9581e14d68818f
+      expected_sha256: 'sha256:d03b2b93d657f79de358caa0bdf9dad82bfb584183e26bfb589c1635bb2384ae'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-mn-ate-changer-disque-20261224-417b669f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Changer disque de frein » (capture RAW du 2026-12-23, sha256:d03b2b93…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/changer-disque-frein/
+      Passages retenus : chandelles en plus du cric ; étrier suspendu au châssis ; disque collé par la rouille ; moyeu nettoyé ; film d'huile de stockage ; disque revêtu posé tel quel ; plaquettes neuves ; rodage.
+      Portée : consignes générales de l'équipementier.
+      Ne fonde PAS : les températures, les tolérances, la course de pédale en centimètres, un choix de graisse, un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_montage_disque_20261224
+    title: 'HELLA — Instructions de montage des disques de frein'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-e371e3c4fac19787d585bf8a2b91e4e4ab3ffeaaac9e2013563ac8a228483719
+      expected_sha256: 'sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Instructions de montage des disques de frein » (capture RAW du 2026-12-23, sha256:ac58c052…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+      Passages retenus : remplacement par essieu avec des plaquettes neuves ; pièce prévue pour le véhicule ; flexible protégé ; moyeu propre ; sens de rotation ; disque avec roulement ou capteur ABS ; air comprimé et masque ; contrôle final.
+      Portée : consignes générales de l'équipementier, adressées à du personnel qualifié.
+      Ne fonde PAS : le graissage du moyeu, contredit par une autre page HELLA, ATE, Brembo et ZF ; un couple de serrage ; un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_disque_revetu_20261224
+    title: 'HELLA — Disque de frein revêtu'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-2f950880d9860bcc08b3b7f30772279afc0d3f6e4441c370d2d0d9be807aabf5
+      expected_sha256: 'sha256:5fc881288e929b1238ef6b72079255ccd88d2caf406da1df5a7a547d67d2f915'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-revetu-20261224-2f950880.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Disque de frein revêtu » (capture RAW du 2026-12-23, sha256:5fc88128…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/disque-de-frein-revetu/
+      Passages retenus : protection contre la rouille ; montage direct ; ne pas enlever la protection de surface.
+      Portée : disques revêtus HELLA.
+      Ne fonde PAS : les disques sans revêtement, les disques d'une autre marque.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_disque_deux_parties_20261224
+    title: 'HELLA — Two-piece brake discs'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-9246372a050ed849e6c418d9d58c72003b76167ca2d999f7be74af9d3930e5bb
+      expected_sha256: 'sha256:01aee7ac0f4742867f3f3c4e644783f090e8b75fde6998e93be00ae6ddbcb537'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-deux-parties-20261224-9246372a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Two-piece brake discs » (en anglais) (capture RAW du 2026-12-23, sha256:01aee7ac…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/brakes/two-piece-brake-discs/
+      Passages retenus : construction en deux parties ; canaux d'air ; fentes, rainures et perçages ; contrôle de l'usure ; moyeu propre et plan.
+      Portée : disques en deux parties et rappels généraux de montage.
+      Ne fonde PAS : les gains de poids chiffrés, les températures, une compatibilité avec un modèle.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: brembo_disque_deux_parties_20261224
+    title: 'Brembo — Two-piece discs'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-e28610dd6d1ad67950001e7595e8d4fea7111c876d8685892430b2f4ffdbdaa6
+      expected_sha256: 'sha256:7ae2d050521af7c73cbc078476ba59416834bc9de53526b0771439165829bec4'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-mn-brembo-disque-deux-parties-20261224-e28610dd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Bremboparts « Two-piece discs » (en anglais) (capture RAW du 2026-12-23, sha256:7ae2d050…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://bremboparts.com/europe/en/products/prime/two-pieces-discs
+      Passages retenus : piste en fonte et bol en aluminium ou en acier ; disque plus léger.
+      Portée : gamme de disques Brembo en deux parties.
+      Ne fonde PAS : les pourcentages de poids, les modèles de voitures, un classement de performance.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: bremboparts_remplacement_kit
     title: 'Brembo — Instructions pour remplacer disques et plaquettes (Kit EV)'
     type: oem_manual                            # → max confidence: high
@@ -970,6 +1076,112 @@ sources:
       à vérifier dans la documentation. Ne fonde PAS : le passage sur la masse
       d'amortissement, ni les références produit citées en exemple (non
       reprises).
+
+  # ─── Plaquette de frein, blocs R3 (mandat MN, 2026-12-24) ───
+  - slug: zf_epb_plaquettes_20261224
+    title: 'ZF Aftermarket (TRW) — Remplacement des plaquettes de frein, frein de stationnement électrique TRW'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ZF Aftermarket (TRW)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
+      expected_sha256: 'sha256:99570c297256b419842d9337aa5ba276a91d423c48a13a89dd9ef4d1c230118c'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/aftermarket-zf-com-wl-mn-zf-epb-plaquettes-20261224-7fea028d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'atelier d'un équipementier (capture RAW du 2026-12-23, sha256:99570c29…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/remplacement-des-plaquettes-de-frein-trw-epb/
+      Passages retenus : outil de diagnostic avant tout travail et avant de lever le véhicule ; mode de changement de plaquettes ; piston repoussé sans rembobinage ; tiges de guidage souples ; clips de ressort neufs ; opération de serrage des freins à la fin.
+      Portée : système de frein de stationnement électrique TRW ; les autres systèmes suivent la notice du constructeur.
+      Ne fonde PAS : les étriers à frein à main mécanique ; l'absence générale de graisse, contredite par ATE.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_epb_plaquettes_20261224
+    title: 'Delphi — Changer une plaquette de frein arrière sur un frein de stationnement électrique'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
+      expected_sha256: 'sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mn-delphi-epb-plaquettes-20261224-339fa1a2.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Texte d'un tutoriel d'équipementier ; la vidéo de la page n'est pas une source (capture RAW du 2026-12-23, sha256:ee16c0a8…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-changer-une-plaquette-de-frein-arri%C3%A8re-sur-un-frein-de-stationnement-%C3%A9lectrique
+      Passages retenus : procédure différente d'un frein de stationnement manuel ; appareil de diagnostic nécessaire pour terminer la procédure.
+      Portée : besoin d'un appareil de diagnostic seulement.
+      Ne fonde PAS : le détail des étapes, montré dans la vidéo et non repris.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_changer_plaquettes_20261224
+    title: 'ATE — Changer des plaquettes de frein : guide complet'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
+      expected_sha256: 'sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:9207ba5b…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/changer-des-plaquettes-de-frein/
+      Passages retenus : chandelles, jamais de travail sous un cric seul ; outil de diagnostic pour le frein de stationnement électrique ; repousse-piston à visser ou à pousser selon l'étrier ; soufflet et colonnettes ; étrier suspendu ; pédale pompée avant de démarrer ; essai à basse vitesse ; doute, professionnel ; assurance.
+      Portée : voiture particulière, tous étriers ; page destinée aussi au particulier.
+      Ne fonde PAS : une durée de vie, un seuil d'usure chiffré, un couple ; la graisse à haute température et la brosse métallique, en désaccord avec ZF et Brembo.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_montage_plaquettes_20261224
+    title: 'ATE — Montage des plaquettes de frein'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
+      expected_sha256: 'sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:fb7663ca…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/blog/montage-des-plaquettes-de-frein/
+      Passages retenus : capteur débranché d'abord ; étrier suspendu ; usure inégale observée ; plaquettes identiques sur un essieu ; niveau du liquide ; flèche ; étanchéité avant essai ; rodage de 200 km sans freinage brusque.
+      Portée : plaquettes ATE et voiture particulière ; 200 km concordant avec Brembo.
+      Ne fonde PAS : le voile chiffré du disque ; la durée de vie.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_plaquette_structure_20261224
+    title: 'HELLA TECH WORLD — The disc brake pad (structure de la plaquette)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
+      expected_sha256: 'sha256:27468ae6a284e11263e7f4bba421ecfe99691af811a840d2b11718fe32644fca'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/hella-com-wl-mn-hella-plaquette-structure-20261224-992e1e0d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page technique d'un équipementier, en anglais (capture RAW du 2026-12-23, sha256:27468ae6…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/the-disc-brake-pad/
+      Passages retenus : plaque de support en acier ; garniture ; homologation ECE R90 exigée dans l'Union européenne ; marquage au dos de la plaquette.
+      Portée : plaquettes de frein à disque de voiture.
+      Ne fonde PAS : les pourcentages de métal des garnitures (une seule source).
+      Licence unknown ; examen interne WIKI uniquement.
 
   - slug: delphi_temoins_usure
     title: 'Delphi Technologies — Ce qu''il faut savoir sur les témoins d''usure des plaquettes'

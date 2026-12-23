@@ -1,0 +1,74 @@
+{
+  "candidates": [],
+  "error": "passe p0: réponse hors contrat: affirmation inconnue; passe p1: réponse hors contrat: affirmation inconnue",
+  "key": "befa2beb11c406c6ea4aead84d55d1e368ec035c681c24bad33a29e1f928d0ac",
+  "key_inputs": {
+    "captures": [
+      {
+        "cid": "sha256:e4d097a90294e5096157e0ea16b05893b2031f274c20a3fb95933759ad73659e",
+        "path": "sources/auto-captures/cylindre-de-roue/bremboparts-com-wl-kv-cylindre-roue-brembo-remplacement-2026-cce6a758.md"
+      },
+      {
+        "cid": "sha256:665683c3441e6f45ae07ef85e393f48277fb5a7981ec94a5495539c55a51f7ca",
+        "path": "sources/auto-captures/disque-de-frein/hella-com-wl-hella-disques-20261021-eb410e50.md"
+      },
+      {
+        "cid": "sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53",
+        "path": "sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md"
+      },
+      {
+        "cid": "sha256:59470c633bb2d6397112d4ccd831fa6f0c9ef66f31eb1bf7df0fc60b5a9f7044",
+        "path": "sources/auto-captures/flexible-de-frein/ate-freinage-fr-wl-kv-flexible-ate-produits-20261222-befa6252.md"
+      },
+      {
+        "cid": "sha256:b8cf99b6507c6b7c4174ad02a3ac220dea95e75f273cd3fa4691416029b32a74",
+        "path": "sources/auto-captures/kit-de-freins-arriere/ate-freinage-fr-wl-kv-kit-arriere-ate-topkits-20261222-3240821b.md"
+      },
+      {
+        "cid": "sha256:31c6c8e103d9163614e2b7e5bb3e97ada04125c71eaeadda216391bea94b7d0b",
+        "path": "sources/auto-captures/kit-de-freins-arriere/bremboparts-com-wl-kv-kit-arriere-brembo-machoires-kit-20261-2b2f78ec.md"
+      },
+      {
+        "cid": "sha256:f7a9110e2e65fdb98a6484c87b0953e3d5da7f14ce516a9b33863e3b3ce15e97",
+        "path": "sources/auto-captures/machoires-de-frein/ate-freinage-fr-wl-kv-machoires-ate-produits-20261222-a2924f97.md"
+      },
+      {
+        "cid": "sha256:77f253366818ab92f15119bb056302948151a3e7069dacd196ad01f1acbb270f",
+        "path": "sources/auto-captures/machoires-de-frein/bremboparts-com-wl-kv-machoires-brembo-remplacement-20261222-d11a5850.md"
+      },
+      {
+        "cid": "sha256:a73a316afacc40abe10d8532dd89bb4ddd54b279e37b14d0516bd8730b680385",
+        "path": "sources/auto-captures/maitre-cylindre-de-frein/aftermarket-zf-com-wl-kv-maitre-cylindre-zf-commande-2026122-b8fcecc2.md"
+      },
+      {
+        "cid": "sha256:5352ec3e3149ea7db40740c087eb466937938b2b829a4aa5b83789a3a4480f95",
+        "path": "sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-blocage-adherence-202-12414bab.md"
+      },
+      {
+        "cid": "sha256:2cc32b89258b269dd8cf0714c2dba6b60ed3a7060bc8bf4e01bec1991f707eeb",
+        "path": "sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-demonter-bloque-20261222-bb2b6996.md"
+      },
+      {
+        "cid": "sha256:f5afe62bfa1df7e130a476de6903a1eacd06accd3a0b53f566ac63dac00872e8",
+        "path": "sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-frein-a-tambour-20261222-cfdbfd9c.md"
+      },
+      {
+        "cid": "sha256:d9f35bdf09d83324d2b2b1599e302b2e58d1ecba02c91d27ca0e2748d1d92a66",
+        "path": "sources/auto-captures/tambour-de-frein/ate-freinage-fr-wl-kv-tambour-ate-produits-20261222-5a3608d6.md"
+      },
+      {
+        "cid": "sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98",
+        "path": "sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md"
+      }
+    ],
+    "protocol_revision": "883b8514653277bf5c7b4188e4a6c3fb887af6b717f3897f88cdf9e0090d75f5",
+    "text_sha256": "d73606406caee03d69dc1db305bfecba7661165677a9d3adc9aa1b2007ea021e"
+  },
+  "models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+  ],
+  "passes": [],
+  "schema_version": "semantic-review/v1",
+  "segments": []
+}

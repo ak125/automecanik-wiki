@@ -481,7 +481,7 @@ def _in_scope(segment_id: str, scope: list[str]) -> bool:
     return any(segment_id == s or (s.endswith(":") and segment_id.startswith(s)) for s in scope)
 
 
-_QUOTING = re.compile(r"\\[nrt]|[\"'\\\s]+")
+_QUOTING = re.compile(r"(?:\\(?:x[0-9A-Fa-f]{2}|u[0-9A-Fa-f]{4}|[A-Za-z0-9_])|[\"'\\\s])+")
 
 
 def _comparable(text: str) -> str:

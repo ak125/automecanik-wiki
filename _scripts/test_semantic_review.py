@@ -773,6 +773,23 @@ def test_yaml_quoting_never_lifts_a_wrong_statement(f):
     assert _status(f, fm=fm)["status"] == "FAIL"
 
 
+@pytest.mark.parametrize("kind, passage, replaced", [
+    ("omission", "entity", None), ("affirmation", "capture", "Contrôler l'épaisseur.\nAvant la pose.")])
+def test_yaml_line_breaks_never_make_a_passage_new_or_gone(f, kind, passage, replaced):
+    wear = f.fm["entity_data"]["editorial"]["wear"]
+    wear["content_md"] = "Contrôler l'épaisseur.\nAvant la pose."
+    _base(f, kind=kind)
+    fm = json.loads(json.dumps(f.fm))
+    # L'espace en fin de ligne impose à YAML la forme échappée : « \\n » au lieu d'un retour à la ligne.
+    fm["entity_data"]["editorial"]["wear"]["content_md"] = "Contrôler l'épaisseur. \nAvant la pose."
+    text = next(s["text"] for s in sr.segments(fm, f.body) if s["id"] == "fm:entity_data")
+    quote = text[text.index("Contrôler"):text.index("la pose.") + len("la pose.")]
+    assert "\\n" in quote
+    _follow(f, fm, f.body, _key(f), replaced=replaced,
+            passage={"segment_id": "fm:entity_data", "quote": quote} if passage == "entity" else _capture_passage(f))
+    assert _status(f, fm=fm)["status"] == "FAIL"
+
+
 def test_wrong_statement_on_a_removed_passage_needs_a_complete_review(f):
     _base(f)
 

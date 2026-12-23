@@ -47,6 +47,8 @@ from typing import Any
 import click
 import yaml
 
+from editorial_sections import MOUNTING_FIELDS, mounting_issues, render_mountings_content_md
+
 
 SCHEMA_VERSION = "1.1.0"
 PROJECTION_CONTRACT_VERSION = "1.0.0"
@@ -269,16 +271,21 @@ _GAMME_EDITORIAL_ROLES: dict[str, str] = {
 def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
     """gamme `entity_data.editorial.<section>` → blocks[] role-aware (ADR-086 §2bis).
     Prose curée+sourcée niveau GAMME (1/gamme, pas de duplicate). Ordre déterministe (taxonomie).
-    ZÉRO filler : section absente/invalide (sans content_md ou sans source_ids) → ignorée."""
+    ZÉRO filler : section absente/invalide (sans content_md ou sans source_ids) → ignorée.
+    Étapes par montage (source-policy.md §9.4) : recopiées, content_md fabriqué à partir d'elles ;
+    une forme fautive arrête l'export, elle n'est jamais écartée en silence."""
     editorial = ed.get("editorial")
     if not isinstance(editorial, dict):
         return []
+    issues = mounting_issues(editorial)
+    if issues:
+        raise click.ClickException("montages refusés : " + " | ".join(issues))
     blocks: list[dict] = []
     for section, role in _GAMME_EDITORIAL_ROLES.items():  # itère la taxonomie = ordre stable
         entry = editorial.get(section)
         if not isinstance(entry, dict):
             continue
-        content = entry.get("content_md")
+        content = render_mountings_content_md(entry) if "mountings" in entry else entry.get("content_md")
         sources = entry.get("source_ids")
         if not content or not isinstance(sources, list) or not sources:
             continue  # bloc invalide → non émis, jamais inventé
@@ -289,6 +296,7 @@ def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
             "source_ids": list(sources),
             "truth_level": entry.get("truth_level") or "editorial",
             "usefulness_target": entry.get("usefulness_target") or section,
+            **{field: entry[field] for field in MOUNTING_FIELDS if field in entry},
         })
     return blocks
 

@@ -239,6 +239,19 @@ Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` 
 - **Champ sans objet : ne pas l'écrire.** Un consommable, un faisceau ou un pneu peut n'avoir ni dépose ni pose. Un champ absent n'affiche rien et ne bloque rien ; ne pas le remplir pour le score.
 - `replacement_guidance`, l'ancienne section commune, reste acceptée. Une fiche nouvelle emploie les champs ci-dessus.
 
+**Étapes par montage.** Quand une pièce existe en plusieurs montages (« Filtre vissé », « Cartouche »), `removal_procedure`, `installation_procedure` et `post_install_checks` acceptent en plus :
+
+| Champ          | Ce qu'il contient                                | Forme                                                   |
+| -------------- | ------------------------------------------------ | ------------------------------------------------------- |
+| `mountings`    | Une entrée par montage que les sources décrivent | `name`, `hint` (facultatif), `content_md`, `source_ids` |
+| `warning_md`   | Une consigne de sécurité sourcée, pour tous      | phrases, sans liste                                     |
+| `checklist_md` | « Avant la remise en service », pour tous        | liste `- **Point** : contrôle`                          |
+
+- Le `content_md` d'un montage est une seule liste, numérotée pour la dépose et la pose, à puces pour les contrôles. Chaque ligne s'écrit `**Geste court** : explication`.
+- `name` est unique dans le bloc et s'écrit pareil dans tous les blocs. Un montage peut manquer dans un bloc ; ne jamais créer d'entrée vide ni recopier les étapes d'un autre montage.
+- Les `source_ids` d'un montage figurent aussi dans ceux du bloc. Une consigne de `warning_md` ou de `checklist_md` a sa source dans ceux du bloc.
+- Le `content_md` du bloc reste obligatoire : c'est exactement le texte que rend `render_mountings_content_md` (`_scripts/editorial_sections.py`), que l'export refabrique. Tout écart est refusé.
+
 ## Références
 
 - ADR-031 — Raw / Wiki / RAG / SEO Separation (vault)

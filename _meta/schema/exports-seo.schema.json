@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/ak125/automecanik-wiki/_meta/schema/exports-seo.schema.json",
   "title": "automecanik-wiki exports/seo/ contract v1.1.0",
-  "description": "Schema strict pour wiki/exports/seo/<entity_type>/<slug>.json. Vue dérivée éphémère du wiki canon. Référence : ADR-059 SEO Runtime Projection §Décision (accepted 2026-05-13). v1.1.0 (ADR-086, 2026-06-13) : blocks portent source_ids[] préfixés + truth_level + usefulness_target — le canon WIKI structuré (entity_data.dimensions/decision_brief/maintenance/related_parts) est projeté en facts/blocks role-aware.",
+  "description": "Schema strict pour wiki/exports/seo/<entity_type>/<slug>.json. Vue dérivée éphémère du wiki canon. Référence : ADR-059 SEO Runtime Projection §Décision (accepted 2026-05-13). v1.1.0 (ADR-086, 2026-06-13) : blocks portent source_ids[] préfixés + truth_level + usefulness_target — le canon WIKI structuré (entity_data.dimensions/decision_brief/maintenance/related_parts) est projeté en facts/blocks role-aware. Ajout du 2026-12-23 (mandat ML), sans changement de version émise : un bloc de dépose, de pose ou de contrôles peut porter mountings, warning_md et checklist_md ; absents, l’export est inchangé.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -116,8 +116,31 @@
             "enum": ["db_owned", "sourced", "inferred", "editorial"],
             "description": "ADR-086 : db_owned (DB) | sourced (web/oem) | inferred (dérivé) | editorial (reformulé)."
           },
-          "usefulness_target": { "type": ["string", "null"] }
-        }
+          "usefulness_target": { "type": ["string", "null"] },
+          "mountings": {
+            "description": "Étapes séparées par montage, recopiées de la fiche. content_md en est le texte complet.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "content_md", "source_ids"],
+              "properties": {
+                "name": { "type": "string", "minLength": 1 },
+                "hint": { "type": "string", "minLength": 1 },
+                "content_md": { "type": "string", "minLength": 1 },
+                "source_ids": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "type": "string", "pattern": "^(db|web|raw|oem|specialist):" }
+                }
+              }
+            }
+          },
+          "warning_md": { "type": "string", "minLength": 1 },
+          "checklist_md": { "type": "string", "minLength": 1 }
+        },
+        "dependencies": { "warning_md": ["mountings"], "checklist_md": ["mountings"] }
       }
     },
     "roles_allowed": {

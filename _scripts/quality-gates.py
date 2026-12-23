@@ -2,7 +2,7 @@
 """Run quality gates §2 + §5.bis of _meta/quality-gates.md on wiki/proposals files.
 
 Gates §2 (legacy v1.0) — read-only, aucune écriture DB :
-    schema_invalid           — frontmatter required keys missing
+    schema_invalid           — frontmatter required keys missing ; section de la page R3 mal formée (source-policy.md §9.4)
     sources_missing          — source_refs vide (sauf truth_level=L4)
     slug_collision           — slug déjà présent dans entity-registry
     pollution_detected       — fragments scrape (Textar, Brembo, "Skip to main content"…)
@@ -554,7 +554,43 @@ def gate_schema_invalid(fm: dict) -> list[str]:
     missing = [k for k in required if k not in fm]
     if missing:
         return [f"schema_invalid: missing keys {missing}"]
-    return []
+    return [f"schema_invalid: {issue}" for issue in _r3_section_issues(fm)]
+
+
+def _r3_section_issues(fm: dict) -> list[str]:
+    """Sections récentes de la page R3 (`SECTION_FORMAT`) : un seul champ mal formé écarte la page
+    entière côté site. Le schéma `editorialBlock` fait foi pour les champs ; s'y ajoutent
+    `truth_level: sourced` et la forme ligne à ligne. Les sections antérieures ne sont pas lues."""
+    if fm.get("entity_type") != "gamme":
+        return []
+    entity = fm.get("entity_data")
+    editorial = entity.get("editorial") if isinstance(entity, dict) else None
+    if not isinstance(editorial, dict):
+        return []
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from editorial_sections import SECTION_FORMAT, format_issues
+    present = [s for s in SECTION_FORMAT if s in editorial]
+    if not present:
+        return []
+    import jsonschema
+    schema = json.loads((REPO_ROOT / "_meta/schema/entity-data/gamme.schema.json").read_text(encoding="utf-8"))
+    validator = jsonschema.Draft202012Validator(schema["$defs"]["editorialBlock"])
+    issues: list[str] = []
+    for section in present:
+        block, name = editorial[section], f"entity_data.editorial.{section}"
+        for error in validator.iter_errors(block):
+            where = ".".join([name, *map(str, error.absolute_path)])
+            detail = (f"{len(error.instance)} caractères, {error.validator_value} au moins"
+                      if error.validator == "minLength" else error.message[:160])
+            issues.append(f"{where} : {detail}")
+        if not isinstance(block, dict):
+            continue
+        level = block.get("truth_level")
+        if level is not None and level != "sourced":
+            issues.append(f"{name}.truth_level : « sourced » attendu, {level!r} trouvé")
+        if isinstance(block.get("content_md"), str):
+            issues += [f"{name}.content_md, {defect}" for defect in format_issues(section, block["content_md"])]
+    return issues
 
 
 def gate_sources_missing(fm: dict) -> list[str]:

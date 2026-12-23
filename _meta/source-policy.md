@@ -216,6 +216,27 @@ La validation demeure automatique par le décideur existant. Aucun nouveau profi
 
 Voir le [spécimen éditorial](../_audit/editorial-scope-filtre-a-huile-20260912.md), document de cadrage qui ne constitue pas une fiche promue.
 
+### §9.4 — Sections de la page conseil (R3)
+
+Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` (`_meta/schema/entity-data/gamme.schema.json`) ; leurs titres et leur forme sont dans `_scripts/editorial_sections.py`.
+
+| Champ                    | Ce qu'il contient                                                    | Forme                    |
+| ------------------------ | -------------------------------------------------------------------- | ------------------------ |
+| `before_replacement`     | Types de montage, puis ce qu'on réunit avant de commencer            | phrases, puis liste `- ` |
+| `safety_warnings`        | Les dangers de l'intervention et la conduite à tenir                 | phrases, sans liste      |
+| `removal_procedure`      | Accès, puis dépose de l'ancienne pièce, dans l'ordre                 | `1. `, `2. `, …          |
+| `installation_procedure` | Pose de la pièce neuve, dans l'ordre, jusqu'à la remise en service   | `1. `, `2. `, …          |
+| `common_mistakes`        | Une erreur, sa conséquence, le bon geste                             | liste `- `               |
+| `post_install_checks`    | Ce qu'on vérifie une fois la pièce posée, et ce qui impose d'arrêter | liste `- `               |
+
+- **Une étape ou une idée par ligne**, sans ligne vide dans une liste. Ni titre, ni tableau, ni sous-liste, ni HTML : la page ne les affiche pas. `truth_level` vaut `sourced`. `_scripts/quality-gates.py` refuse la fiche sinon (`schema_invalid`, avec le champ et la ligne), car un seul champ mal formé écarte la page entière.
+- **Une précaution de sécurité s'écrit deux fois** : dans `safety_warnings` et dans l'étape concernée. C'est la seule répétition admise ; tout autre fait n'est écrit que dans un champ.
+- **Sans dépose ni pose, `safety_warnings` n'est pas affiché** (état du site au 23 décembre 2026) : la précaution s'écrit alors aussi dans une section affichée, par exemple `maintenance_interval` ou `failure_symptoms`.
+- **Aucun chiffre sans source.** Couple, cote, pression, température, délai et kilométrage citent leur source et le véhicule ou la référence concernés ; sinon, renvoyer à la notice.
+- **Une source seule** : le journal des principes du monorepo (P52) s'applique. Un fait général ou un chiffre reste hors du texte ; une précaution de sécurité reste, attribuée à sa source.
+- **Champ sans objet : ne pas l'écrire.** Un consommable, un faisceau ou un pneu peut n'avoir ni dépose ni pose. Un champ absent n'affiche rien et ne bloque rien ; ne pas le remplir pour le score.
+- `replacement_guidance`, l'ancienne section commune, reste acceptée. Une fiche nouvelle emploie les champs ci-dessus.
+
 ## Références
 
 - ADR-031 — Raw / Wiki / RAG / SEO Separation (vault)

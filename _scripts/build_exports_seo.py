@@ -254,6 +254,12 @@ _GAMME_EDITORIAL_ROLES: dict[str, str] = {
     "quality_tiers": "R6_GUIDE_ACHAT",
     "standards_norms": "R4_REFERENCE",
     "replacement_guidance": "R3_CONSEILS",
+    "before_replacement": "R3_CONSEILS",
+    "safety_warnings": "R3_CONSEILS",
+    "removal_procedure": "R3_CONSEILS",
+    "installation_procedure": "R3_CONSEILS",
+    "common_mistakes": "R3_CONSEILS",
+    "post_install_checks": "R3_CONSEILS",
     "faq": "R3_CONSEILS",  # FAQ gamme = cluster gamme (R3), PAS R0_HOME (home) — cohérent roles_allowed
 }
 

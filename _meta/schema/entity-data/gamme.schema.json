@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/ak125/automecanik-wiki/_meta/schema/entity-data/gamme.schema.json",
-  "title": "entity_data v2.4.0 — gamme (R1/R3/R4/R6)",
-  "description": "Données spécifiques aux gammes de pièces auto. Chargé par frontmatter.schema.json quand entity_type == 'gamme'. v2.0.0 ajoute le bloc maintenance (canon ADR-032 §D1). v2.1.0 (additive, 2026-05-27 Task 8a) ajoute le bloc optionnel `dimensions` pour les compatibility_factors + motorisation_profiles produits par scripts/wiki-generators/promote-raw-gammes-to-wiki.py (canon B5 compatibility_proven_by_runtime_url_and_db). v2.2.0 (additive, 2026-05-28) ajoute le bloc optionnel `decision_brief` — facettes décisionnelles sourcées (function_oneliner + selection_criteria_top + compatibility_summary) projetées déterministiquement depuis dimensions. Aucun texte généré stocké. Capte les signaux Google AI Mode Decide/Summarize sans toucher R2/R8 runtime. v2.3.0 (additive, ADR-086 §2bis) ajoute `editorial` (sections éditoriales gamme curées+sourcées, cluster R1/R3/R4/R6, prose humaine-validée projetée en blocks[] role-aware — distinct du decision_brief déterministe ; niveau GAMME, 1/gamme, zéro risque duplicate) + `media` (couture image-ready, chantier image gouverné SÉPARÉ). diagnostic_relations[] reste top-level frontmatter (canon ADR-033 §D1). v2.4.0 (additive, ADR-088) ajoute `related_gammes` + `commerce_intent` (optionnels, défaut []) — parité avec vehicle.schema.json v1.2.0 ; alimentent la dimension D (mapping commerce) du score shadow, validés contre le manifest commité (reality-check 0-DB). Report-only : n'enclenche aucun cutover, n'impose rien aux fiches existantes.",
+  "title": "entity_data v2.5.0 — gamme (R1/R3/R4/R6)",
+  "description": "Données spécifiques aux gammes de pièces auto. Chargé par frontmatter.schema.json quand entity_type == 'gamme'. v2.0.0 ajoute le bloc maintenance (canon ADR-032 §D1). v2.1.0 (additive, 2026-05-27 Task 8a) ajoute le bloc optionnel `dimensions` pour les compatibility_factors + motorisation_profiles produits par scripts/wiki-generators/promote-raw-gammes-to-wiki.py (canon B5 compatibility_proven_by_runtime_url_and_db). v2.2.0 (additive, 2026-05-28) ajoute le bloc optionnel `decision_brief` — facettes décisionnelles sourcées (function_oneliner + selection_criteria_top + compatibility_summary) projetées déterministiquement depuis dimensions. Aucun texte généré stocké. Capte les signaux Google AI Mode Decide/Summarize sans toucher R2/R8 runtime. v2.3.0 (additive, ADR-086 §2bis) ajoute `editorial` (sections éditoriales gamme curées+sourcées, cluster R1/R3/R4/R6, prose humaine-validée projetée en blocks[] role-aware — distinct du decision_brief déterministe ; niveau GAMME, 1/gamme, zéro risque duplicate) + `media` (couture image-ready, chantier image gouverné SÉPARÉ). diagnostic_relations[] reste top-level frontmatter (canon ADR-033 §D1). v2.4.0 (additive, ADR-088) ajoute `related_gammes` + `commerce_intent` (optionnels, défaut []) — parité avec vehicle.schema.json v1.2.0 ; alimentent la dimension D (mapping commerce) du score shadow, validés contre le manifest commité (reality-check 0-DB). Report-only : n'enclenche aucun cutover, n'impose rien aux fiches existantes. v2.5.0 (additive, 2026-12-23, mandat LU) ajoute à `editorial` des sections optionnelles pour la page conseil R3 : before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes, post_install_checks. `replacement_guidance` reste accepté.",
   "type": "object",
   "required": ["pg_id", "family"],
   "additionalProperties": false,
@@ -238,7 +238,7 @@
       }
     },
     "editorial": {
-      "description": "Canon v2.3.0 (additive, ADR-086 §2bis) — sections ÉDITORIALES gamme curées + sourcées (cluster R1/R3/R4/R6), prose humaine-validée stockée comme content_md, projetée en blocks[] role-aware par build_exports_seo (section→role via taxonomie ADR-086). Niveau GAMME (1/gamme) → zéro risque duplicate (R2 per-véhicule compose, ne stocke pas). Distinct du decision_brief déterministe. Les sections DÉTERMINISTES (vehicle_selector, compatibility, related_parts) NE sont PAS ici (composées depuis dimensions/DB). Chaque section absente → aucun bloc émis (zéro filler).",
+      "description": "Canon v2.3.0 (additive, ADR-086 §2bis) — sections ÉDITORIALES gamme curées + sourcées (cluster R1/R3/R4/R6), prose humaine-validée stockée comme content_md, projetée en blocks[] role-aware par build_exports_seo (section→role via taxonomie ADR-086). Niveau GAMME (1/gamme) → zéro risque duplicate (R2 per-véhicule compose, ne stocke pas). Distinct du decision_brief déterministe. Les sections DÉTERMINISTES (vehicle_selector, compatibility, related_parts) NE sont PAS ici (composées depuis dimensions/DB). Chaque section absente → aucun bloc émis (zéro filler). Contenu et forme des sections de la page R3 : _meta/source-policy.md §9.4 (forme contrôlée par _scripts/quality-gates.py).",
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -250,6 +250,12 @@
         "quality_tiers": { "$ref": "#/$defs/editorialBlock" },
         "standards_norms": { "$ref": "#/$defs/editorialBlock" },
         "replacement_guidance": { "$ref": "#/$defs/editorialBlock" },
+        "before_replacement": { "$ref": "#/$defs/editorialBlock" },
+        "safety_warnings": { "$ref": "#/$defs/editorialBlock" },
+        "removal_procedure": { "$ref": "#/$defs/editorialBlock" },
+        "installation_procedure": { "$ref": "#/$defs/editorialBlock" },
+        "common_mistakes": { "$ref": "#/$defs/editorialBlock" },
+        "post_install_checks": { "$ref": "#/$defs/editorialBlock" },
         "faq": { "$ref": "#/$defs/editorialBlock" }
       }
     },

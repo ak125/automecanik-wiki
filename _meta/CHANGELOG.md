@@ -3,6 +3,16 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## \[1.4.0\] — 2026-12-23
+
+Sections de la page conseil R3 (mandat LU). Ajout rétrocompatible : tous les champs sont optionnels, aucune fiche existante ne change, aucun export existant ne change.
+
+- `entity-data/gamme.schema.json` v2.5.0 : `editorial` accepte `before_replacement`, `safety_warnings`, `removal_procedure`, `installation_procedure`, `common_mistakes` et `post_install_checks`, avec texte et source obligatoires comme les autres sections. `replacement_guidance` reste accepté.
+- `_scripts/build_exports_seo.py` : ces sections partent en rôle `R3_CONSEILS`. `_scripts/editorial_sections.py` : leurs titres et leur forme.
+- `_scripts/quality-gates.py` : `schema_invalid` refuse aussi une de ces sections mal formée, en nommant le champ et la ligne. Les sections antérieures ne sont pas concernées.
+- `_scripts/author_from_raw.py` : les aspects RAW `common_mistakes` et `selection_anti_mistakes` vont dans `common_mistakes`, et non plus dans `replacement_guidance`. `_scripts/gen_coverage_map.py` garde leurs faits sous l'ancien titre pour une fiche qui l'utilise encore.
+- Règle de rédaction : `_meta/source-policy.md` §9.4.
+
 ## \[1.3.0\] — 2026-10-16
 
 ADR-116 (relations hors sécurité relues par une règle de preuve), mise en œuvre report-only. Ajout rétrocompatible : les deux champs sont optionnels, aucune fiche existante ne change, et le décideur n'en écrit aucun tant que `RELATION_REVIEW_ADR` est vide (ADR-116 D4).

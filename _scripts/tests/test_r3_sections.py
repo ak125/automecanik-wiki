@@ -23,7 +23,7 @@ SPEC = importlib.util.spec_from_file_location("quality_gates_r3", ROOT / "_scrip
 GATES = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(GATES)
 
-NEW_SECTIONS = ("before_replacement", "safety_warnings", "removal_procedure", "installation_procedure",
+NEW_SECTIONS = ("before_replacement", "safety_warnings", "pre_install_checks", "professional_help", "removal_procedure", "installation_procedure",
                 "common_mistakes", "post_install_checks")
 
 

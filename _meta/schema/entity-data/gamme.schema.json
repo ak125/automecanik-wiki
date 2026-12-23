@@ -252,6 +252,8 @@
         "replacement_guidance": { "$ref": "#/$defs/editorialBlock" },
         "before_replacement": { "$ref": "#/$defs/editorialBlock" },
         "safety_warnings": { "$ref": "#/$defs/editorialBlock" },
+        "pre_install_checks": { "$ref": "#/$defs/editorialBlock" },
+        "professional_help": { "$ref": "#/$defs/editorialBlock" },
         "removal_procedure": { "$ref": "#/$defs/editorialBlock" },
         "installation_procedure": { "$ref": "#/$defs/editorialBlock" },
         "common_mistakes": { "$ref": "#/$defs/editorialBlock" },

@@ -50,6 +50,10 @@ PROTOCOL = {
     "detection_passes_min": 2,
     "refuters_min": 3,
     "refutation": "unanimous_with_capture_passage",
+    # Seule exception au passage de capture : un candidat qui ne vise que des omissions peut aussi être
+    # réfuté par un passage de la fiche, pris dans un segment que ces préfixes désignent.
+    "omission_refutation": "unanimous_with_capture_or_fiche_passage",
+    "fiche_passage_segments": ["body:", "fm:diagnostic_relations", "fm:entity_data"],
     "classes": ["valeur", "securite", "sens", "formulation"],
     "blocking_classes": ["valeur", "securite", "sens"],
     "segmenter": 1,
@@ -294,32 +298,52 @@ def _normalize(text: str) -> str:
     return " ".join(unicodedata.normalize("NFC", text).split())
 
 
+def targets_only_omissions(candidate: dict, kinds: dict) -> bool:
+    """Vrai si le candidat vise au moins une affirmation et que toutes sont de kind `omission`.
+    `kinds` : kind de chaque affirmation du segment visé, par id. Un candidat sans affirmation
+    rattachée n'est jamais une omission prouvable par la fiche."""
+    claim_ids = candidate.get("claim_ids") or []
+    return bool(claim_ids) and all(kinds.get(cid) == "omission" for cid in claim_ids)
+
+
 def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) -> dict:
     """Verdict recalculé d'une exécution valide (ADR-119 D2). Un candidat est écarté seulement
     si au moins `refuters_min` réfutateurs distincts le réfutent tous avec un passage retrouvé
-    dans une capture citée ; un seul réfutateur qui ne réfute pas, ou un passage introuvable, le
+    dans une capture citée ou, pour un candidat qui ne vise que des omissions, dans le segment de la
+    fiche qu'ils nomment ; un seul réfutateur qui ne réfute pas, ou un passage introuvable, le
     confirme. Avec moins de réfutateurs, tous réfutant, il reste en attente : relecture
     incomplète. FAIL dès qu'un écart d'une classe bloquante est confirmé, même incomplète."""
     allowed = {(c["path"], c["cid"]) for c in run["key_inputs"]["captures"]}
     sources = {ref: _normalize(text) for ref, text in capture_texts.items() if ref in allowed}
 
-    def anchored(passage) -> bool:
+    fiche = {s["id"]: _normalize(s["text"]) for s in expected_segments
+             if s["id"].startswith(tuple(PROTOCOL["fiche_passage_segments"]))}
+    kinds = {s["id"]: {c["id"]: c["kind"] for c in s.get("claims", [])} for s in run["segments"]}
+
+    def anchored(refutation, omission: bool) -> bool:
+        passage = refutation["passage"]
         if not isinstance(passage, dict):
             return False
+        if "segment_id" in passage:
+            # La fiche ne prouve que la présence de ce qu'on lui reproche d'omettre, jamais un écart.
+            source = fiche.get(passage["segment_id"]) if omission and refutation["verdict"] == "refuted" else None
+        else:
+            source = sources.get((passage["path"], passage["cid"]))
         quote = _normalize(passage["quote"])
-        source = sources.get((passage["path"], passage["cid"]))
         return bool(quote) and source is not None and quote in source
 
     confirmed = {name: 0 for name in PROTOCOL["classes"]}
-    dismissed = pending = unsettled = 0
+    dismissed = by_fiche = pending = unsettled = 0
     for candidate in run["candidates"]:
-        votes = [(r["verdict"], anchored(r["passage"])) for r in candidate["refutations"]]
+        omission = targets_only_omissions(candidate, kinds.get(candidate["segment_id"], {}))
+        votes = [(r["verdict"], anchored(r, omission)) for r in candidate["refutations"]]
         if any(verdict != "refuted" or not ok for verdict, ok in votes):
             confirmed[candidate["class"]] += 1
             if not any(verdict == "upheld" and ok for verdict, ok in votes):
                 unsettled += 1
         elif len(votes) >= PROTOCOL["refuters_min"]:
             dismissed += 1
+            by_fiche += any("segment_id" in r["passage"] for r in candidate["refutations"])
         else:
             pending += 1
 
@@ -357,6 +381,7 @@ def evaluate_run(run: dict, expected_segments: list[dict], capture_texts: dict) 
         "verdict": verdict,
         "confirmed_by_class": confirmed,
         "dismissed": dismissed,
+        "dismissed_by_fiche_passage": by_fiche,
         "pending": pending,
         "unsettled_confirmed": unsettled,
         "unsettled_share": round(unsettled / total_confirmed, 4) if total_confirmed else None,

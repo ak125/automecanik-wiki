@@ -165,6 +165,87 @@ def test_candidate_not_unanimously_refuted_with_passage_is_confirmed(w, verdicts
     assert run["unsettled_share"] == float(unsettled)
 
 
+# Preuve par la fiche : « La plaquette frotte sur le disque. » est body:2, « Remplacer par essieu. » body:3.
+FICHE_PASSAGE = {"segment_id": "body:3", "quote": "Remplacer par essieu."}
+OMISSION, AFFIRMATION = {"kind": "omission"}, {"kind": "affirmation"}
+
+
+def _fiche_run(w, passages, *, claims=(OMISSION,), claim_ids=None, verdicts=None, klass="securite"):
+    """Exécution dont l'unique candidat vise des affirmations `claims` de body:2 et porte `passages`."""
+    candidate = _candidate(w, klass, verdicts or ["refuted"] * len(passages))
+    candidate["claim_ids"] = [f"a{n}" for n in range(1, len(claims) + 1)] if claim_ids is None else claim_ids
+    for refutation, passage in zip(candidate["refutations"], passages):
+        refutation["passage"] = passage
+    run = _run(w, candidates=[candidate])
+    segment = next(s for s in run["segments"] if s["id"] == "body:2")
+    segment["claims"] = [{"id": f"a{n}", "text": "x", **claim} for n, claim in enumerate(claims, start=1)]
+    return run
+
+
+def _capture_passage(w):
+    return {"path": CAPTURE_PATH, "cid": w.cid, "quote": QUOTE}
+
+
+def test_omission_is_dismissed_by_the_fiche_passage_that_states_it(w):
+    _record(w, _fiche_run(w, [FICHE_PASSAGE] * 3))
+    status = _status(w)
+    assert status["pass"] is True, status
+    assert (status["runs"][0]["dismissed"], status["runs"][0]["dismissed_by_fiche_passage"]) == (1, 1)
+
+
+def test_omission_may_be_refuted_by_captures_and_fiche_together(w):
+    _record(w, _fiche_run(w, [_capture_passage(w), FICHE_PASSAGE, _capture_passage(w)],
+                          claims=(OMISSION, OMISSION)))
+    assert _status(w)["runs"][0]["dismissed_by_fiche_passage"] == 1
+
+
+@pytest.mark.parametrize("claims, claim_ids", [
+    ((AFFIRMATION,), None),
+    ((OMISSION, AFFIRMATION), None),
+    ((OMISSION,), []),
+])
+@pytest.mark.parametrize("klass", ["valeur", "securite", "sens"])
+def test_fiche_never_proves_anything_but_a_pure_omission(w, claims, claim_ids, klass):
+    _record(w, _fiche_run(w, [FICHE_PASSAGE] * 3, claims=claims, claim_ids=claim_ids, klass=klass))
+    status = _status(w)
+    assert status["status"] == "FAIL" and status["runs"][0]["confirmed_by_class"][klass] == 1
+    # Le même candidat reste réfutable par une capture.
+    run = _fiche_run(w, [_capture_passage(w)] * 3, claims=claims, claim_ids=claim_ids, klass=klass)
+    assert sr.evaluate_run(run, sr.segments(w.fm, w.body), {(CAPTURE_PATH, w.cid): CAPTURE})["dismissed"] == 1
+
+
+@pytest.mark.parametrize("passage", [
+    {"segment_id": "body:4", "quote": "Remplacer par essieu."},  # présent, mais dans un autre segment
+    {"segment_id": "body:3", "quote": "Remplacer par essieu complet."},  # absent mot pour mot
+    {"segment_id": "body:99", "quote": "Remplacer par essieu."},  # segment inconnu
+    {"segment_id": "fm:title", "quote": "Plaquette"},  # champ qui ne porte pas le contenu lu
+    {"segment_id": "body:3", "quote": "   "},
+    None,
+])
+def test_one_unfound_fiche_passage_confirms_the_omission(w, passage):
+    _record(w, _fiche_run(w, [FICHE_PASSAGE, FICHE_PASSAGE, passage]))
+    status = _status(w)
+    assert status["status"] == "FAIL" and status["runs"][0]["dismissed_by_fiche_passage"] == 0
+
+
+@pytest.mark.parametrize("verdict", ["upheld", "undecidable"])
+def test_fiche_passage_never_settles_a_vote_that_does_not_refute(w, verdict):
+    _record(w, _fiche_run(w, [FICHE_PASSAGE] * 3, verdicts=["refuted", "refuted", verdict]))
+    run = _status(w)["runs"][0]
+    assert run["verdict"] == "FAIL" and run["unsettled_confirmed"] == 1
+
+
+def test_fiche_passage_still_needs_every_refuter(w):
+    _record(w, _fiche_run(w, [FICHE_PASSAGE] * 2))
+    assert _status(w)["status"] == "INCOMPLETE"
+
+
+def test_passage_is_either_from_a_capture_or_from_the_fiche(w):
+    run = _fiche_run(w, [{**_capture_passage(w), "segment_id": "body:3"}] * 3)
+    with pytest.raises(sr.RunInvalid):
+        sr.validate_run(run, sr.load_run_schema(w.root))
+
+
 def test_passage_from_an_uncited_capture_never_dismisses(w):
     candidate = _candidate(w, "valeur", ["refuted"] * 3)
     candidate["refutations"][0]["passage"]["cid"] = "sha256:" + "0" * 64
@@ -330,6 +411,9 @@ def test_protocol_is_never_looser_than_adr_119():
     assert sr.PROTOCOL["detection_passes_min"] >= 2
     assert sr.PROTOCOL["refuters_min"] >= 3
     assert sr.PROTOCOL["refutation"] == "unanimous_with_capture_passage"
+    # Décision de Marwane du 2026-12-23 : l'exception des omissions, et rien d'autre.
+    assert sr.PROTOCOL["omission_refutation"] == "unanimous_with_capture_or_fiche_passage"
+    assert sr.PROTOCOL["fiche_passage_segments"] == ["body:", "fm:diagnostic_relations", "fm:entity_data"]
     assert {"valeur", "securite", "sens"} <= set(sr.PROTOCOL["blocking_classes"])
     assert set(sr.PROTOCOL["blocking_classes"]) <= set(sr.PROTOCOL["classes"])
 
@@ -635,7 +719,9 @@ def test_executor_records_an_upheld_gap_as_a_fail(w, ex, capsys, jobs):
     refutations = [c for c in calls if c["kind"] == "refutation"]
     assert len(refutations) == 6 and sorted(c["model"] for c in refutations) == ["model-a"] * 4 + ["model-b"] * 2
     payload = json.loads(refutations[0]["prompt"][len(sre.REFUTATION_PROMPT):])
-    assert set(payload) == {"candidate", "captures"}
+    assert set(payload) == {"candidate", "fiche", "captures"}
+    assert payload["fiche"] == [{"id": s["id"], "text": s["text"]} for s in sr.segments(w.fm, w.body)]
+    assert payload["candidate"]["fiche_passage_allowed"] is False
     assert payload["candidate"]["segment"] == {"id": "body:2", "text": "La plaquette frotte sur le disque."}
 
 
@@ -686,7 +772,7 @@ def test_failed_refuter_neither_confirms_nor_dismisses(w, ex, capsys, refutation
     json.dumps({"segments": [{"id": "body:2", "no_claims": True}],
                 "candidates": [{"class": "grave", "segment_id": "body:2", "statement": "x"}]}),
     json.dumps({"segments": [{"id": "body:2", "no_claims": True}],
-                "candidates": [{"class": "sens", "segment_id": "body:2", "claims": [0], "statement": "x"}]}),
+                "candidates": [{"class": "sens", "segment_id": "body:2", "claims": ["0"], "statement": "x"}]}),
     json.dumps({"segments": [{"id": "body:2", "no_claims": True}],
                 "candidates": [{"class": "sens", "segment_id": "body:3", "statement": "x"}]}),
 ])
@@ -697,6 +783,44 @@ def test_detection_out_of_contract_drops_the_pass(w, ex, capsys, answer):
     run = status["runs"][0]
     assert status["status"] == "ERROR" and "réponse" in run["error"]
     assert "passes: 0 < 2" in run["incomplete"]
+
+
+def _omission_detection(w, candidate):
+    """Passe où body:2 porte une affirmation (indice 0) et une omission (indice 1)."""
+    answer = json.loads(_detection(w, [{"class": "securite", "segment_id": "body:2",
+                                        "statement": "La fiche omet l'essieu.", **candidate}]))
+    entry = next(e for e in answer["segments"] if e["id"] == "body:2")
+    entry["claims"].append({"text": "Remplacer par essieu.", "kind": "omission"})
+    return json.dumps(answer, ensure_ascii=False)
+
+
+FICHE_VERDICT = json.dumps({"verdict": "refuted", "passage": FICHE_PASSAGE})
+
+
+def test_executor_dismisses_an_omission_written_elsewhere_in_the_fiche(w, ex, capsys):
+    code, calls = ex.run(_omission_detection(w, {"kind": "omission", "claims": [1]}), FICHE_VERDICT)
+    assert code == 0 and _status(w)["runs"][0]["dismissed_by_fiche_passage"] == 2
+    payloads = [json.loads(c["prompt"][len(sre.REFUTATION_PROMPT):]) for c in calls if c["kind"] == "refutation"]
+    assert all(p["candidate"]["fiche_passage_allowed"] is True for p in payloads)
+
+
+@pytest.mark.parametrize("candidate", [
+    {"kind": "omission", "claims": [2]},  # numérotation à partir de 1
+    {"kind": "omission", "claims": [1, 9]},  # un seul indice faux suffit à retirer tous les liens
+    {"kind": "omission", "claims": [-1]},
+    {"kind": "affirmation", "claims": [1]},  # indice valide, mais il désigne une omission
+    {"claims": [1]},
+])
+def test_misnumbered_claims_keep_the_pass_and_the_candidate_without_any_link(w, ex, capsys, candidate):
+    code, calls = ex.run(_omission_detection(w, candidate), FICHE_VERDICT)
+    assert code == 0 and [c["kind"] for c in calls].count("refutation") == 6
+    run = _status(w)["runs"][0]
+    assert run["error"] is None and run["confirmed_by_class"]["securite"] == 2
+    recorded = json.loads(next((w.root / sr.REVIEW_DIR).rglob("*.json")).read_text(encoding="utf-8"))
+    assert [c["claim_ids"] for c in recorded["candidates"]] == [[], []]
+    # Une capture peut toujours réfuter le candidat.
+    ex.run(_omission_detection(w, candidate), _verdict(w, "refuted"))
+    assert sorted(r["verdict"] for r in _status(w)["runs"]) == ["FAIL", "PASS"]
 
 
 def test_fenced_json_answer_is_read(w, ex, capsys):
@@ -742,10 +866,12 @@ def test_refutation_prompt_puts_the_shared_part_first_on_stdin(w, ex, capsys):
     other = {**SECURITY_GAP, "class": "sens", "statement": "Autre écart."}
     _, calls = ex.run(_detection(w, [SECURITY_GAP, other]), _verdict(w, "refuted"), extra=["--jobs", "4"])
     prompts = [c["prompt"] for c in calls if c["kind"] == "refutation"]
-    shared = sre.refutation_shared([{"path": CAPTURE_PATH, "cid": w.cid, "text": CAPTURE}])
+    fiche = [{"id": s["id"], "text": s["text"]} for s in sr.segments(w.fm, w.body)]
+    shared = sre.refutation_shared(fiche, [{"path": CAPTURE_PATH, "cid": w.cid, "text": CAPTURE}])
     assert len(prompts) == 12 and len(set(prompts)) == 2
     assert shared.startswith(sre.REFUTATION_PROMPT) and all(p.startswith(shared) for p in prompts)
-    assert all(list(json.loads(p[len(sre.REFUTATION_PROMPT):])) == ["captures", "candidate"] for p in prompts)
+    assert all(list(json.loads(p[len(sre.REFUTATION_PROMPT):])) == ["fiche", "captures", "candidate"]
+               for p in prompts)
 
 
 def test_context_file_carries_the_shared_part_and_stdin_the_rest(w, ex, capsys, file_command):

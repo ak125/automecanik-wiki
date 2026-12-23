@@ -144,8 +144,8 @@
           "enum": ["refuted", "upheld", "undecidable"]
         },
         "passage": {
-          "description": "Passage d'une capture citée, recopié à l'identique : le décideur le cherche dans la capture.",
-          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/passage"}]
+          "description": "Passage recopié à l'identique : le décideur le cherche dans la capture citée, ou dans le segment de la fiche. Un passage de la fiche ne compte que pour réfuter un candidat dont toutes les affirmations visées sont des omissions.",
+          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/passage"}, {"$ref": "#/$defs/fiche_passage"}]
         }
       }
     },
@@ -156,6 +156,15 @@
       "properties": {
         "path": {"$ref": "#/$defs/text"},
         "cid": {"$ref": "#/$defs/cid"},
+        "quote": {"$ref": "#/$defs/text"}
+      }
+    },
+    "fiche_passage": {
+      "type": "object",
+      "required": ["segment_id", "quote"],
+      "additionalProperties": false,
+      "properties": {
+        "segment_id": {"$ref": "#/$defs/text"},
         "quote": {"$ref": "#/$defs/text"}
       }
     }

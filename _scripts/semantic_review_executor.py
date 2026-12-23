@@ -17,8 +17,9 @@ confirme ni n'écarte jamais un candidat.
 La commande est une liste d'arguments où `{model}` est remplacé par l'identifiant du modèle ; elle
 lit l'invite sur stdin et écrit la réponse sur stdout. Aucune commande ni aucun modèle par défaut.
 
-L'invite d'une réfutation a deux parties : la partie commune (consigne, puis captures), identique
-octet pour octet pour toutes les réfutations d'une exécution, puis la partie propre au candidat. Si
+L'invite d'une réfutation a deux parties : la partie commune (consigne, segments de la fiche, puis
+captures), identique octet pour octet pour toutes les réfutations d'une exécution, puis la partie
+propre au candidat. Si
 la commande contient `{context_file}`, il est remplacé par le chemin d'un fichier qui porte la partie
 commune et stdin ne reçoit que la suite ; sinon stdin reçoit tout, partie commune en premier. Le
 premier appel de chaque modèle se termine avant le lancement de ses autres appels : le fournisseur
@@ -54,8 +55,14 @@ Pour chaque segment du paquet, sans en omettre aucun :
 - relève toutes ses affirmations (kind "affirmation"), valeurs, unités, conditions et précautions
   comprises ;
 - relève comme affirmation de kind "omission" toute condition, précaution ou cause qu'une capture
-  citée rattache au même sujet et que le segment laisse de côté ;
+  citée rattache au même sujet et que la fiche entière laisse de côté. Cherche-la dans tous les
+  segments avant de la relever : elle n'est pas omise si un autre segment écrit la même condition,
+  sur le même sujet, avec la même portée. Une mention voisine, plus faible ou limitée à un autre cas
+  ne suffit pas : l'omission demeure. Relève-la une fois, dans le segment qui traite ce sujet ;
 - ou déclare qu'il n'en porte aucune ("no_claims": true).
+Une phrase qui devient fausse ou dangereuse lue seule, parce qu'il lui manque sa condition (résumé,
+FAQ), n'est pas une omission, même si un autre segment donne cette condition : c'est une affirmation
+déformée, candidate en "sens" ou en "securite".
 
 Relève ensuite comme écart candidat toute affirmation qu'aucune capture citée ne porte, toute
 affirmation contredite, déformée ou sur-généralisée par une capture, toute omission, et toute
@@ -71,8 +78,13 @@ manqué ne le sera jamais.
 Réponds uniquement par un objet JSON, sans autre texte :
 {"segments": [{"id": "<id>", "claims": [{"text": "...", "kind": "affirmation"}]},
               {"id": "<id>", "no_claims": true}],
- "candidates": [{"class": "securite", "segment_id": "<id>", "claims": [0], "statement": "..."}]}
-`claims` d'un candidat : indices, à partir de 0, des affirmations de son segment qu'il vise.
+ "candidates": [{"class": "securite", "segment_id": "<id>", "kind": "affirmation", "claims": [0],
+                 "statement": "..."}]}
+`kind` d'un candidat : "omission" s'il reproche seulement à la fiche entière de laisser quelque chose
+de côté, "affirmation" dans tous les autres cas.
+`claims` d'un candidat : indices des affirmations de son segment qu'il vise, dans l'ordre de la liste
+`claims` de ce segment ; la première porte l'indice 0, et la numérotation repart de 0 à chaque segment.
+Un candidat "omission" ne vise que des affirmations de kind "omission".
 
 Paquet :
 """
@@ -80,20 +92,35 @@ Paquet :
 REFUTATION_PROMPT = """Relecture de sens — réfutation (ADR-119 D2)
 
 Un écart candidat a été relevé dans le texte publié d'une fiche technique automobile. Tu ne
-disposes que du paquet JSON ci-dessous : l'écart, le segment qu'il vise et les captures RAW que
-la fiche cite. N'utilise aucune autre source : ta connaissance propre ne peut pas écarter un
-candidat.
+disposes que du paquet JSON ci-dessous : tous les segments de la fiche ("fiche"), les captures RAW
+qu'elle cite ("captures"), puis l'écart et le segment qu'il vise ("candidate"). N'utilise aucune autre
+source : ta connaissance propre ne peut pas écarter un candidat.
 
-- "refuted" : le candidat n'est pas un écart ; cite le passage d'une capture qui le montre ;
-- "upheld" : une capture confirme l'écart ; cite le passage ;
-- "undecidable" : aucune capture ne tranche ; "passage": null.
-Le passage est recopié à l'identique depuis la capture, avec son "path" et son "cid".
+- "refuted" : le candidat n'est pas un écart ; cite le passage qui le montre ;
+- "upheld" : une capture confirme l'écart ; cite son passage ;
+- "undecidable" : rien ne tranche ; "passage": null.
+
+Le passage qui réfute vient d'une capture. La fiche ne se prouve jamais elle-même : qu'elle répète ou
+corrige ailleurs une valeur ou une affirmation ne réfute rien. Une seule exception, quand
+"fiche_passage_allowed" vaut true, c'est-à-dire quand le candidat reproche seulement à la fiche
+d'omettre quelque chose : il est aussi réfuté par le passage de la fiche qui l'écrit, dans un segment
+FICHE_SEGMENTS, si ce passage porte la même condition, sur le même sujet, avec la même portée. Une
+mention voisine, plus faible, plus vague ou limitée à un autre cas ne suffit pas. Si l'omission porte sur
+plusieurs éléments, chacun doit être écrit ; s'il en manque un, le candidat n'est pas réfuté. Si la
+phrase visée devient fausse ou dangereuse lue seule, le candidat n'est pas réfuté non plus, même si la
+condition est écrite ailleurs.
+
+Le passage est recopié à l'identique, d'un seul tenant : depuis une capture, avec son "path" et son
+"cid" ; depuis la fiche, avec le "segment_id" de son segment.
 
 Réponds uniquement par un objet JSON, sans autre texte :
 {"verdict": "refuted", "passage": {"path": "...", "cid": "sha256:...", "quote": "..."}}
+ou, si "fiche_passage_allowed" vaut true :
+{"verdict": "refuted", "passage": {"segment_id": "...", "quote": "..."}}
 
 Paquet :
-"""
+""".replace("FICHE_SEGMENTS", ", ".join(f'"{p}*"' if p.endswith(":") else f'"{p}"'
+                                        for p in sr.PROTOCOL["fiche_passage_segments"]))
 
 CONTEXT_FILE = "{context_file}"
 VERDICTS = ("refuted", "upheld", "undecidable")
@@ -110,16 +137,18 @@ def _require(condition, message: str) -> None:
         raise ReviewerFailed(f"réponse hors contrat: {message}")
 
 
-def refutation_shared(captures: list) -> str:
-    """Partie commune des réfutations : la consigne et le début du paquet JSON, avec toutes les
-    captures. `refutation_own` ferme ce paquet."""
-    return REFUTATION_PROMPT + json.dumps({"captures": captures}, ensure_ascii=False,
+def refutation_shared(fiche: list, captures: list) -> str:
+    """Partie commune des réfutations : la consigne et le début du paquet JSON, avec tous les segments
+    de la fiche (`id`, `text`) et toutes les captures. `refutation_own` ferme ce paquet."""
+    return REFUTATION_PROMPT + json.dumps({"fiche": fiche, "captures": captures}, ensure_ascii=False,
                                           indent=2).removesuffix("\n}") + ",\n"
 
 
-def refutation_own(candidate: dict, segment_text: str) -> str:
-    """Partie propre à un candidat : la fin du paquet JSON ouvert par `refutation_shared`."""
+def refutation_own(candidate: dict, segment_text: str, omission: bool) -> str:
+    """Partie propre à un candidat : la fin du paquet JSON ouvert par `refutation_shared`. `omission` :
+    résultat de `semantic_review.targets_only_omissions`, que le décideur recalcule."""
     subject = {"class": candidate["class"], "statement": candidate["statement"],
+               "fiche_passage_allowed": omission,
                "segment": {"id": candidate["segment_id"], "text": segment_text}}
     return json.dumps({"candidate": subject}, ensure_ascii=False, indent=2).removeprefix("{\n")
 
@@ -194,7 +223,9 @@ def ask(command: list[str], model: str, prompt: str, timeout, *, context_file: P
 
 def parse_detection(answer: dict, segment_ids: set) -> tuple[dict, list]:
     """Segments couverts par la passe (avec leurs affirmations) et ses candidats. Une entrée hors
-    contrat rejette toute la passe."""
+    contrat rejette toute la passe, sauf un indice d'affirmation mal numéroté : le candidat reste, sans
+    affirmation rattachée, donc réfutable par une capture seulement. Il en va de même d'un candidat dont
+    les indices ne désignent que des omissions alors qu'il ne s'annonce pas comme `omission`."""
     entries, candidates = answer.get("segments"), answer.get("candidates")
     _require(isinstance(entries, list) and isinstance(candidates, list), "segments et candidates attendus")
     covered: dict[str, list] = {}
@@ -217,9 +248,11 @@ def parse_detection(answer: dict, segment_ids: set) -> tuple[dict, list]:
         _require(c.get("segment_id") in covered, "candidat hors des segments couverts")
         _require(isinstance(c.get("statement"), str) and c["statement"].strip(), "énoncé vide")
         indexes = c.get("claims", [])
-        _require(isinstance(indexes, list) and all(
-            type(i) is int and 0 <= i < len(covered[c["segment_id"]]) for i in indexes),
-            "affirmation inconnue")
+        _require(isinstance(indexes, list) and all(type(i) is int for i in indexes), "indices attendus")
+        targets = covered[c["segment_id"]]
+        if not all(0 <= i < len(targets) for i in indexes) or (
+                c.get("kind") != "omission" and all(targets[i]["kind"] == "omission" for i in indexes)):
+            indexes = []
         found.append({"class": c["class"], "segment_id": c["segment_id"],
                       "claims": sorted(set(indexes)), "statement": c["statement"]})
     return covered, found
@@ -227,14 +260,14 @@ def parse_detection(answer: dict, segment_ids: set) -> tuple[dict, list]:
 
 def parse_refutation(answer: dict) -> tuple[str, dict | None]:
     """Verdict et passage d'un réfutateur. Un passage bien formé est consigné tel quel : le
-    décideur le cherche dans les captures de la clé."""
+    décideur le cherche dans les captures de la clé ou, pour une omission, dans la fiche."""
     _require(answer.get("verdict") in VERDICTS, "verdict inconnu")
     _require("passage" in answer, "passage attendu")
     passage = answer["passage"]
     if passage is not None:
-        _require(isinstance(passage, dict) and set(passage) == {"path", "cid", "quote"}
+        _require(isinstance(passage, dict) and set(passage) in ({"path", "cid", "quote"}, {"segment_id", "quote"})
                  and all(isinstance(v, str) and v.strip() for v in passage.values())
-                 and sr._CID.match(passage["cid"]), "passage malformé")
+                 and ("cid" not in passage or sr._CID.match(passage["cid"])), "passage malformé")
     return answer["verdict"], passage
 
 
@@ -266,9 +299,8 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
     texts = {s["id"]: s["text"] for s in packet["segments"]}
     hashes = {s["id"]: s["sha256"] for s in packet["segments"]}
     captures = packet["captures"]
-    detection_input = json.dumps(
-        {"segments": [{"id": sid, "text": text} for sid, text in texts.items()], "captures": captures},
-        ensure_ascii=False, indent=2)
+    fiche = [{"id": sid, "text": text} for sid, text in texts.items()]
+    detection_input = json.dumps({"segments": fiche, "captures": captures}, ensure_ascii=False, indent=2)
     pass_specs = [(f"p{i}", models[i % len(models)]) for i in range(passes)]
     errors = []
 
@@ -281,7 +313,7 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
         detection_context = Path(context_dir) / "detection.txt"
         detection_context.write_bytes(DETECTION_PROMPT.encode("utf-8"))
         refutation_context = Path(context_dir) / "refutation.txt"
-        refutation_context.write_bytes(refutation_shared(captures).encode("utf-8"))
+        refutation_context.write_bytes(refutation_shared(fiche, captures).encode("utf-8"))
 
         def detect(spec):
             pass_id, model = spec
@@ -310,7 +342,9 @@ def execute(fm: dict, body: str, raw_root, command: list[str], models: list[str]
 
         def refute(job):
             candidate, refuter_id, model = job
-            prompt = refutation_own(candidate, texts[candidate["segment_id"]])
+            kinds = {claim["id"]: claim["kind"] for claim in claims[candidate["segment_id"]]}
+            prompt = refutation_own(candidate, texts[candidate["segment_id"]],
+                                    sr.targets_only_omissions(candidate, kinds))
             return _attempt(lambda: parse_refutation(
                 ask(command, model, prompt, timeout, context_file=refutation_context,
                     on_usage=note(f"{candidate['id']}-{refuter_id}", model))))

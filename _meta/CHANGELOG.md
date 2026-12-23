@@ -12,7 +12,8 @@ Sections de la page conseil R3 (mandat LU). Ajout rétrocompatible : tous les ch
 - `_scripts/quality-gates.py` : `schema_invalid` refuse aussi une de ces sections mal formée, en nommant le champ et la ligne. Les sections antérieures ne sont pas concernées.
 - `_scripts/author_from_raw.py` : les aspects RAW `common_mistakes` et `selection_anti_mistakes` vont dans `common_mistakes`, et non plus dans `replacement_guidance`. `_scripts/gen_coverage_map.py` garde leurs faits sous l'ancien titre pour une fiche qui l'utilise encore.
 - Règle de rédaction : `_meta/source-policy.md` §9.4.
-- `pre_install_checks` et `professional_help` : mêmes règles, pour les blocs « choix avant montage » et « en atelier ». À confirmer par Marwane.
+- `pre_install_checks` et `professional_help` : mêmes règles, pour les blocs « choix avant montage » et « en atelier ».
+- Hook `wiki-quality-gates` : installe `jsonschema`, nécessaire dès qu'une fiche remplit un de ces champs. `_scripts/tests/test_quality_gates_hook.py` y passe une fiche d'essai.
 
 ## \[1.3.0\] — 2026-10-16
 

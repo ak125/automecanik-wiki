@@ -329,7 +329,7 @@ entity_data:
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce (Brembo) . Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
+        - Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce (Brembo). Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
         - Prendre des plaquettes identiques, même marque et même type, pour les deux roues de l'essieu (ATE).
         - Vérifier si le jeu contient les accessoires : ressorts, clips, vis, témoin d'usure (ZF).
         - Vérifier l'épaisseur du disque : sous le minimum gravé, le remplacer aussi (ATE, HELLA).
@@ -482,7 +482,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/plaquette-de-frein.md
   sha256: 64642c141f7ac36e6fad8bf1a7c8836568c70e17bda6329e92cdcada3aa62f01
-content_hash: sha256:857a589cfa7a47b7ba908e005e34e2c755f812664f96df131fbdb943045c3c83
+content_hash: sha256:2e8693916f3200caa85f31f1e61c0f83dc80813b553666eaae021b0431f2b1ac
 ---
 
 ## Définition
@@ -566,7 +566,7 @@ Beaucoup de ces précautions sont portées par au moins deux éditeurs indépend
 
 ## Vérifier la pièce avant la pose
 
-- Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce (Brembo) . Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
+- Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce (Brembo). Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
 - Prendre des plaquettes identiques, même marque et même type, pour les deux roues de l'essieu (ATE).
 - Vérifier si le jeu contient les accessoires : ressorts, clips, vis, témoin d'usure (ZF).
 - Vérifier l'épaisseur du disque : sous le minimum gravé, le remplacer aussi (ATE, HELLA).

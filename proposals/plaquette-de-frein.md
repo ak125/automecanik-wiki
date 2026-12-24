@@ -282,7 +282,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : bords coupants, outil pointu et pistons à surveiller (Brembo) revenus dans le texte ; homologation ECE R90 obligatoire appuyée par une deuxième page, HELLA.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -370,6 +370,7 @@ entity_data:
         - **Le témoin d'usure** : selon le véhicule, toutes les plaquettes n'en portent pas un.
         - **Le disque** : des plaquettes neuves se montent seulement sur un disque plus épais que son minimum.
       source_ids:
+      - oem:hella_homologation_r90_20261224
       - oem:bremboparts_remplacement_kit
       - oem:ate_plaquettes_frein_20261222
       - oem:bremboparts_oe_vs_equivalent
@@ -406,6 +407,7 @@ entity_data:
 
         Préférer un jeu livré avec ses accessoires de montage, comme les ressorts et les clips.
       source_ids:
+      - oem:hella_homologation_r90_20261224
       - oem:zf_installation_plaquettes
       - oem:bremboparts_oe_vs_equivalent
       - oem:hella_plaquette_structure_20261224
@@ -515,14 +517,14 @@ entity_data:
         2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
         3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
         4. Poser tout de suite la voiture sur des chandelles.
-        5. Mettre des gants et un masque, puis déposer la roue.
+        5. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, certaines pièces ont des bords coupants.
         6. Travailler un côté à la fois : l'autre côté sert de modèle.
         7. Débrancher le témoin d'usure avant de sortir l'étrier.
         8. Noter la place et le sens des plaquettes, des ressorts et des clips.
         9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
         10. Démonter les vis de l'étrier, sans débrancher le flexible.
         11. Suspendre aussitôt l'étrier avec un crochet : s'il pend, le flexible peut être abîmé.
-        12. Retirer les anciennes plaquettes.
+        12. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
         13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
       source_ids:
       - oem:ate_montage_plaquettes_20261224
@@ -546,7 +548,7 @@ entity_data:
         3. Contrôler le soufflet du piston et vérifier que l'étrier glisse librement sur ses guides. Remplacer les pièces abîmées.
         4. Ouvrir le réservoir de liquide de frein et surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde.
         5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
-        6. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
+        6. Repousser le piston lentement avec un repousse-piston. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
         7. Monter les ressorts et les clips neufs, à la même place que les anciens.
         8. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
         9. Vérifier que les plaquettes bougent librement dans leur logement.
@@ -801,14 +803,14 @@ Confier le travail à un professionnel dans ces cas :
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
 3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
 4. Poser tout de suite la voiture sur des chandelles.
-5. Mettre des gants et un masque, puis déposer la roue.
+5. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, certaines pièces ont des bords coupants.
 6. Travailler un côté à la fois : l'autre côté sert de modèle.
 7. Débrancher le témoin d'usure avant de sortir l'étrier.
 8. Noter la place et le sens des plaquettes, des ressorts et des clips.
 9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
 10. Démonter les vis de l'étrier, sans débrancher le flexible.
 11. Suspendre aussitôt l'étrier avec un crochet : s'il pend, le flexible peut être abîmé.
-12. Retirer les anciennes plaquettes.
+12. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
 13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
 
 ## Pose de la pièce
@@ -818,7 +820,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Contrôler le soufflet du piston et vérifier que l'étrier glisse librement sur ses guides. Remplacer les pièces abîmées.
 4. Ouvrir le réservoir de liquide de frein et surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde.
 5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
-6. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
+6. Repousser le piston lentement avec un repousse-piston. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
 7. Monter les ressorts et les clips neufs, à la même place que les anciens.
 8. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
 9. Vérifier que les plaquettes bougent librement dans leur logement.
@@ -910,6 +912,9 @@ Elles sont affichées « Selon … » et remises au département 11 :
 - Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin ;
 - selon ATE, sans cela, le premier freinage ne marche pas ;
 - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints ;
+- Selon Brembo, certaines pièces ont des bords coupants : mettre des gants ;
+- Selon Brembo, ne pas utiliser d'outil pointu pour retirer les plaquettes ;
+- Selon Brembo, reculer un piston peut faire sortir les autres : les surveiller tous ;
 - selon ATE, le freinage n'est plus équilibré.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
@@ -918,7 +923,7 @@ Aucune.
 
 ### Faits à un seul éditeur, hors du texte
 
-Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE) ; Étrier à plusieurs pistons : quand un piston recule, un autre peut sortir (Brembo) ; Un outil pointu peut abîmer les pièces (Brembo) ; Bords coupants (Brembo).
+Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
 
 ### FAQ
 

@@ -1010,6 +1010,27 @@ sources:
       Portée : rodage : ce qu'il a en commun avec les autres sources. Ne fonde PAS le nombre d'arrêts ni les vitesses.
       Licence unknown ; examen interne WIKI uniquement.
 
+  - slug: hella_homologation_r90_20261224
+    title: 'HELLA — Legal requirements for brake pads and linings (ECE R90)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-a6eddb84bb87e69814f966241c358bda3ec35c1830c7c66bd242470b06f1b856
+      expected_sha256: 'sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World sur le règlement ECE R90 (en anglais) (capture RAW du 2026-12-24, sha256:35e9a128…, branche RAW du mandat MS, non poussée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/legal-requirements-for-brake-pads-linings/
+      Passages retenus : plaquettes et garnitures de rechange vendues ou posées dans l'Union européenne seulement avec l'homologation.
+      Portée : voitures jusqu'à 3,5 tonnes ; la page ne nomme pas le tambour.
+      Ne fonde PAS : l'obligation pour les garnitures de tambour.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: delphi_remplacer_disques_plaquettes_20261224
     title: 'Delphi — How to replace front discs and brake pads'
     type: oem_workshop                     # → max confidence: high

@@ -1,6 +1,6 @@
 fiche: filtre-a-carburant
 schema_version: 1.0.0
-generated_at: '2026-12-23'
+generated_at: '2026-12-24'
 coverage_entries:
 - claim_id: fac-function-001
   section: '## Rôle technique'
@@ -36,13 +36,21 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-function-005
   section: '## Rôle technique'
-  text_anchor: il sépare l'eau du gazole et la garde au fond du filtre
+  text_anchor: il sépare l'eau du gazole
   source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-variants-006
+- claim_id: fac-function-006
+  section: '## Rôle technique'
+  text_anchor: il sépare l'eau du gazole
+  source_slug: filtron_filtre_carburant_hiver_20261115
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-variants-007
   section: '### Formes et types'
   text_anchor: le boîtier et l'élément filtrant forment une seule pièce
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -50,17 +58,9 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-variants-007
-  section: '### Formes et types'
-  text_anchor: il se monte sur la conduite de carburant et se remplace en entier
-  source_slug: mann_filter_filtre_carburant_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: fac-variants-008
   section: '### Formes et types'
-  text_anchor: il se remplace sans changer le boîtier
+  text_anchor: il se monte sur la conduite de carburant et se remplace en entier. Il existe en plastique et en métal
   source_slug: mann_filter_filtre_carburant_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -68,13 +68,21 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-variants-009
   section: '### Formes et types'
+  text_anchor: il se remplace sans changer le boîtier
+  source_slug: mann_filter_filtre_carburant_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fac-variants-010
+  section: '### Formes et types'
   text_anchor: certains véhicules en ont un
   source_slug: ryco_faq_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-variants-010
+- claim_id: fac-variants-011
   section: '### Formes et types'
   text_anchor: il a le plus souvent un décanteur, qui garde l'eau séparée du gazole
   source_slug: filtron_filtre_carburant_hiver_20261115
@@ -82,7 +90,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-selection-criteria-011
+- claim_id: fac-selection-criteria-012
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche avec la marque, le type ou le code moteur
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -90,7 +98,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-selection-criteria-012
+- claim_id: fac-selection-criteria-013
   section: '## Critères de choix selon le véhicule'
   text_anchor: le consulter pour être sûr de prendre le bon filtre
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -98,7 +106,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-selection-criteria-013
+- claim_id: fac-selection-criteria-014
   section: '## Critères de choix selon le véhicule'
   text_anchor: il change avec la marque et le modèle du véhicule
   source_slug: ryco_faq_filtres
@@ -106,29 +114,21 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-selection-criteria-014
-  section: '## Critères de choix selon le véhicule'
-  text_anchor: Delphi conseille un filtre d'origine sur ces systèmes d'injection
-  source_slug: delphi_filtre_carburant_common_rail_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: fac-selection-criteria-015
   section: '## Critères de choix selon le véhicule'
-  text_anchor: Filtron emploie des matériaux qui résistent à ce carburant dans tous ses filtres à carburant
-  source_slug: filtron_filtre_carburant_biocomposants_20261222
+  text_anchor: ce système supporte très mal l'air et la saleté dans le carburant
+  source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-selection-criteria-016
   section: '## Critères de choix selon le véhicule'
-  text_anchor: Kia demande des pièces fournies par un atelier professionnel
-  source_slug: kia_ceed2021_remplacement_filtre_carburant_20261222
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
+  text_anchor: Prendre le filtre prévu pour le véhicule
+  source_slug: mann_filter_filtre_carburant_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fac-failure-symptoms-017
   section: '## Symptômes & diagnostic'
@@ -218,7 +218,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-quality-tiers-028
+- claim_id: fac-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: il peut signaler de l'eau dans le filtre
+  source_slug: renault_kangoo2024_messages_anomalie_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-quality-tiers-029
   section: '## Marques & qualité'
   text_anchor: HELLA propose des filtres pour les moteurs diesel et essence
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -226,7 +234,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-quality-tiers-029
+- claim_id: fac-quality-tiers-030
   section: '## Marques & qualité'
   text_anchor: MANN-FILTER propose des filtres vissés, des filtres en ligne et des éléments filtrants
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -234,7 +242,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-quality-tiers-030
+- claim_id: fac-quality-tiers-031
   section: '## Marques & qualité'
   text_anchor: Filtron emploie des matériaux qui résistent à l'essence E10
   source_slug: filtron_filtre_carburant_biocomposants_20261222
@@ -242,23 +250,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-quality-tiers-031
-  section: '## Marques & qualité'
-  text_anchor: Delphi et Ryco publient aussi des conseils de remplacement
-  source_slug: delphi_remplacer_filtre_carburant_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: fac-quality-tiers-032
   section: '## Marques & qualité'
-  text_anchor: Delphi et Ryco publient aussi des conseils de remplacement
-  source_slug: ryco_faq_filtres
+  text_anchor: Delphi conseille un filtre d'origine sur les systèmes d'injection Common Rail
+  source_slug: delphi_filtre_carburant_common_rail_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-quality-tiers-033
+  section: '## Marques & qualité'
+  text_anchor: Ryco publie aussi des conseils de remplacement
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-quality-tiers-034
   section: '## Marques & qualité'
   text_anchor: MANN-FILTER conseille un filtre de bonne qualité, pour que ni la saleté ni l'eau ne circulent avec le carburant
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -266,7 +274,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-maintenance-interval-034
+- claim_id: fac-maintenance-interval-035
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -274,7 +282,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-maintenance-interval-035
+- claim_id: fac-maintenance-interval-036
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
   source_slug: delphi_remplacer_filtre_carburant_20261115
@@ -282,7 +290,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-maintenance-interval-036
+- claim_id: fac-maintenance-interval-037
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -290,7 +298,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-maintenance-interval-037
+- claim_id: fac-maintenance-interval-038
   section: '## Entretien & bonnes pratiques'
   text_anchor: Certains véhicules ont un filtre prévu pour toute leur vie, sans remplacement
   source_slug: ryco_faq_filtres
@@ -298,25 +306,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-maintenance-interval-038
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Remplacer le filtre plus souvent si le carburant est de qualité douteuse
-  source_slug: ryco_faq_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: fac-maintenance-interval-039
   section: '## Entretien & bonnes pratiques'
-  text_anchor: 'vider l''eau du décanteur avant l''hiver : elle peut geler et endommager le filtre'
-  source_slug: filtron_filtre_carburant_hiver_20261115
+  text_anchor: Il peut falloir remplacer le filtre plus souvent si le carburant est de qualité douteuse
+  source_slug: ryco_faq_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-maintenance-interval-040
   section: '## Entretien & bonnes pratiques'
-  text_anchor: Filtron conseille aussi de changer le filtre avant chaque hiver
+  text_anchor: 'le décanteur doit être vidé avant l''hiver : l''eau qu''il contient peut geler et endommager le filtre'
   source_slug: filtron_filtre_carburant_hiver_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -324,7 +324,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-maintenance-interval-041
   section: '## Entretien & bonnes pratiques'
-  text_anchor: la paraffine du gazole peut le boucher par temps froid
+  text_anchor: la paraffine du gazole peut aussi boucher le filtre
   source_slug: filtron_filtre_carburant_hiver_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -372,15 +372,15 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-before-replacement-047
   section: '## Avant de remplacer la pièce'
-  text_anchor: S'installer dans un endroit bien ventilé, loin de toute flamme
-  source_slug: delphi_pompe_carburant_securite_20261223
+  text_anchor: Choisir un endroit très propre, pour que la saleté n'entre pas dans le circuit
+  source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-before-replacement-048
   section: '## Avant de remplacer la pièce'
-  text_anchor: Préparer des lunettes et des gants
+  text_anchor: Préparer des lunettes, des gants
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -388,7 +388,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-before-replacement-049
   section: '## Avant de remplacer la pièce'
-  text_anchor: Préparer des lunettes et des gants
+  text_anchor: Préparer des lunettes, des gants
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -396,23 +396,23 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-before-replacement-050
   section: '## Avant de remplacer la pièce'
-  text_anchor: des outils, un chiffon et un récipient pour le carburant
-  source_slug: ryco_entretien_4x4_filtre_carburant_20261223
+  text_anchor: un extincteur
+  source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-before-replacement-051
   section: '## Avant de remplacer la pièce'
-  text_anchor: Garder un extincteur à portée de main
-  source_slug: delphi_pompe_carburant_securite_20261223
+  text_anchor: des outils, un chiffon et un récipient pour le carburant
+  source_slug: ryco_entretien_4x4_filtre_carburant_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-before-replacement-052
-  section: '## Avant de remplacer la pièce'
-  text_anchor: pour que la saleté n'entre pas dans le circuit
+- claim_id: fac-safety-warnings-052
+  section: '## Précautions de sécurité'
+  text_anchor: Porter des lunettes de protection et des gants
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -421,14 +421,14 @@ coverage_entries:
 - claim_id: fac-safety-warnings-053
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes de protection et des gants
-  source_slug: mahle_changer_filtre_carburant_proprete_20261115
+  source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fac-safety-warnings-054
   section: '## Précautions de sécurité'
-  text_anchor: Porter des lunettes de protection et des gants
+  text_anchor: Ne pas fumer
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -436,7 +436,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-safety-warnings-055
   section: '## Précautions de sécurité'
-  text_anchor: Travailler dans un endroit bien ventilé, loin de toute flamme nue
+  text_anchor: travailler dans un endroit bien ventilé, loin de toute flamme et de toute étincelle
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -444,7 +444,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-safety-warnings-056
   section: '## Précautions de sécurité'
-  text_anchor: Ne pas fumer et garder un extincteur à portée de main
+  text_anchor: Garder un extincteur à portée de main
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -468,7 +468,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-safety-warnings-059
   section: '## Précautions de sécurité'
-  text_anchor: du carburant libéré sous pression peut provoquer un incendie et des blessures
+  text_anchor: du carburant sous pression peut provoquer un incendie et des blessures
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -476,61 +476,21 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-safety-warnings-060
   section: '## Précautions de sécurité'
+  text_anchor: il peut être chaud et son ventilateur peut démarrer à tout moment
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-safety-warnings-061
+  section: '## Précautions de sécurité'
   text_anchor: Nettoyer tout de suite le carburant renversé
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-safety-warnings-061
-  section: '## Précautions de sécurité'
-  text_anchor: Protéger l'alternateur, le démarreur et les supports du moteur des projections de carburant
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-safety-warnings-062
-  section: '## Précautions de sécurité'
-  text_anchor: Le moteur peut être chaud et son ventilateur peut démarrer à tout moment
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-safety-warnings-063
-  section: '## Précautions de sécurité'
-  text_anchor: Ne modifier aucune partie du circuit de carburant
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-safety-warnings-064
-  section: '## Précautions de sécurité'
-  text_anchor: Si une odeur de carburant persiste, arrêter le véhicule dès que la circulation le permet, couper le contact
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-safety-warnings-065
-  section: '## Précautions de sécurité'
-  text_anchor: allumer les feux de détresse, faire sortir les passagers et les éloigner de la circulation
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-safety-warnings-066
-  section: '## Précautions de sécurité'
-  text_anchor: puis appeler un réparateur agréé
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-pre-install-checks-067
+- claim_id: fac-pre-install-checks-062
   section: '## Vérifier la pièce avant la pose'
   text_anchor: consulter le manuel pour en être sûr
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -538,7 +498,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-pre-install-checks-068
+- claim_id: fac-pre-install-checks-063
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les comparer avant la pose
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -546,7 +506,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-pre-install-checks-069
+- claim_id: fac-pre-install-checks-064
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Deux filtres semblables à l'extérieur peuvent être différents à l'intérieur
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -554,7 +514,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-pre-install-checks-070
+- claim_id: fac-pre-install-checks-065
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est à la bonne taille pour sa gorge
   source_slug: ryco_joints_toriques_couvercle_filtre
@@ -562,7 +522,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-pre-install-checks-071
+- claim_id: fac-pre-install-checks-066
   section: '## Vérifier la pièce avant la pose'
   text_anchor: repérer les marques sur le filtre en ligne
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -570,7 +530,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-pre-install-checks-072
+- claim_id: fac-pre-install-checks-067
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les laisser sur le filtre jusqu'au raccordement
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -578,23 +538,31 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-professional-help-073
+- claim_id: fac-professional-help-068
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Delphi conseille de laisser ce remplacement aux professionnels
+  text_anchor: En cas de doute, confier ce remplacement à un professionnel
   source_slug: delphi_remplacer_filtre_carburant_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-professional-help-074
+- claim_id: fac-professional-help-069
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Ryco conseille aussi un mécanicien à ceux qui ne sont pas sûrs d'eux
+  text_anchor: En cas de doute, confier ce remplacement à un professionnel
   source_slug: ryco_entretien_voiture_quatre_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-professional-help-075
+- claim_id: fac-professional-help-070
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Du carburant renversé ou souillé peut causer des dommages
+  source_slug: delphi_remplacer_filtre_carburant_20261115
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-professional-help-071
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: faire vidanger l'eau et vérifier le système en atelier
   source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
@@ -602,23 +570,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-professional-help-076
+- claim_id: fac-professional-help-072
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: contacter un réparateur agréé dès que possible
+  text_anchor: dès que possible
   source_slug: renault_kangoo2024_messages_anomalie_20261115
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-professional-help-077
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: arrêter le véhicule et contacter un réparateur agréé
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-professional-help-078
+- claim_id: fac-professional-help-073
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: un diagnostic du circuit de filtration peut être utile
   source_slug: delphi_filtre_carburant_common_rail_20261115
@@ -626,31 +586,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-079
-  section: '## Dépose de la pièce'
-  text_anchor: Se placer dans un endroit bien ventilé, loin de toute flamme et de toute étincelle
-  source_slug: delphi_pompe_carburant_securite_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-removal-procedure-080
-  section: '## Dépose de la pièce'
-  text_anchor: avec des lunettes et des gants
-  source_slug: mahle_changer_filtre_carburant_proprete_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-removal-procedure-081
-  section: '## Dépose de la pièce'
-  text_anchor: avec des lunettes et des gants
-  source_slug: delphi_pompe_carburant_securite_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-removal-procedure-082
+- claim_id: fac-removal-procedure-074
   section: '## Dépose de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -658,7 +594,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-083
+- claim_id: fac-removal-procedure-075
   section: '## Dépose de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
   source_slug: delphi_pompe_carburant_securite_20261223
@@ -666,7 +602,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-084
+- claim_id: fac-removal-procedure-076
   section: '## Dépose de la pièce'
   text_anchor: Suivre le manuel du véhicule
   source_slug: ryco_faq_filtres
@@ -674,7 +610,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-085
+- claim_id: fac-removal-procedure-077
   section: '## Dépose de la pièce'
   text_anchor: Placer un récipient sous le filtre pour recueillir le carburant
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -682,15 +618,31 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-086
+- claim_id: fac-removal-procedure-078
   section: '## Dépose de la pièce'
-  text_anchor: mettre des pinces sur la conduite, pour que l'air n'entre pas dans le circuit
+  text_anchor: Protéger l'alternateur, le démarreur et les supports du moteur des projections
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-removal-procedure-079
+  section: '## Dépose de la pièce'
+  text_anchor: poser le véhicule sur des chandelles
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-removal-procedure-080
+  section: '## Dépose de la pièce'
+  text_anchor: Mettre des pinces sur la conduite, pour que l'air n'entre pas dans le circuit
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-087
+- claim_id: fac-removal-procedure-081
   section: '## Dépose de la pièce'
   text_anchor: desserrer lentement le raccord à chaque bout, car il peut rester de la pression
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -698,7 +650,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-088
+- claim_id: fac-removal-procedure-082
   section: '## Dépose de la pièce'
   text_anchor: Sortir ensuite le filtre de son support
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -706,7 +658,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-089
+- claim_id: fac-removal-procedure-083
   section: '## Dépose de la pièce'
   text_anchor: sortir l'ancien filtre sans renverser le carburant
   source_slug: ryco_cartouche_carburant_r2619p_20261223
@@ -714,7 +666,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-090
+- claim_id: fac-removal-procedure-084
   section: '## Dépose de la pièce'
   text_anchor: Vider ensuite le boîtier
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -722,7 +674,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-091
+- claim_id: fac-removal-procedure-085
   section: '## Dépose de la pièce'
   text_anchor: Boucher les conduites ouvertes
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -730,7 +682,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-092
+- claim_id: fac-removal-procedure-086
   section: '## Dépose de la pièce'
   text_anchor: retirer l'ancien joint, nettoyer le boîtier et le couvercle, puis chercher une fissure ou un filetage abîmé
   source_slug: ryco_joints_toriques_couvercle_filtre
@@ -738,23 +690,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-removal-procedure-093
-  section: '## Dépose de la pièce'
-  text_anchor: Porter l'ancien filtre à la déchèterie
-  source_slug: ademe_dechet_filtre_automobile_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-removal-procedure-094
-  section: '## Dépose de la pièce'
-  text_anchor: ainsi que le carburant recueilli
-  source_slug: ademe_dechet_carburants_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-installation-procedure-095
+- claim_id: fac-installation-procedure-087
   section: '## Pose de la pièce'
   text_anchor: Mettre un joint neuf à chaque remplacement
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -762,7 +698,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-096
+- claim_id: fac-installation-procedure-088
   section: '## Pose de la pièce'
   text_anchor: Mettre un joint neuf à chaque remplacement
   source_slug: ryco_joints_toriques_couvercle_filtre
@@ -770,15 +706,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-097
+- claim_id: fac-installation-procedure-089
   section: '## Pose de la pièce'
-  text_anchor: Enduire le joint de carburant propre
+  text_anchor: l'enduire de carburant propre
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-098
+- claim_id: fac-installation-procedure-090
   section: '## Pose de la pièce'
   text_anchor: Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -786,7 +722,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-099
+- claim_id: fac-installation-procedure-091
   section: '## Pose de la pièce'
   text_anchor: Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé
   source_slug: ryco_cartouche_carburant_r2619p_20261223
@@ -794,23 +730,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-100
+- claim_id: fac-installation-procedure-092
   section: '## Pose de la pièce'
-  text_anchor: MAHLE conseille de le remplir de carburant propre avant la pose
+  text_anchor: pour savoir s'il faut le remplir de carburant avant la pose, suivre la notice du véhicule ou du fabricant du filtre
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-101
+- claim_id: fac-installation-procedure-093
   section: '## Pose de la pièce'
-  text_anchor: Delphi signale que ce n'est pas toujours à faire
+  text_anchor: pour savoir s'il faut le remplir de carburant avant la pose, suivre la notice du véhicule ou du fabricant du filtre
   source_slug: delphi_remplacer_filtre_carburant_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-102
+- claim_id: fac-installation-procedure-094
   section: '## Pose de la pièce'
   text_anchor: respecter le sens marqué sur le filtre
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -818,7 +754,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-103
+- claim_id: fac-installation-procedure-095
   section: '## Pose de la pièce'
   text_anchor: Retirer les bouchons de transport juste avant de raccorder le filtre
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -826,7 +762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-104
+- claim_id: fac-installation-procedure-096
   section: '## Pose de la pièce'
   text_anchor: Raccorder les conduites sans les vriller ni les plier
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -834,15 +770,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-105
+- claim_id: fac-installation-procedure-097
   section: '## Pose de la pièce'
-  text_anchor: refermer complètement le boîtier, puis rebrancher le capteur s'il y en a un
+  text_anchor: Ne modifier aucune partie du circuit de carburant
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-installation-procedure-098
+  section: '## Pose de la pièce'
+  text_anchor: refermer complètement le boîtier, puis rebrancher le capteur
   source_slug: ryco_cartouche_carburant_r2619p_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-106
+- claim_id: fac-installation-procedure-099
   section: '## Pose de la pièce'
   text_anchor: Purger l'air du circuit selon la méthode prévue pour le véhicule
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -850,7 +794,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-installation-procedure-107
+- claim_id: fac-installation-procedure-100
   section: '## Pose de la pièce'
   text_anchor: Purger l'air du circuit selon la méthode prévue pour le véhicule
   source_slug: ryco_entretien_4x4_filtre_carburant_20261223
@@ -858,7 +802,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-108
+- claim_id: fac-common-mistakes-101
   section: '## Erreurs à éviter'
   text_anchor: une fuite est possible
   source_slug: ryco_joints_toriques_couvercle_filtre
@@ -866,23 +810,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-109
+- claim_id: fac-common-mistakes-102
   section: '## Erreurs à éviter'
-  text_anchor: monter à chaque fois le joint neuf fourni avec le filtre
+  text_anchor: monter un joint neuf à chaque fois
   source_slug: ryco_joints_toriques_couvercle_filtre
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-110
+- claim_id: fac-common-mistakes-103
   section: '## Erreurs à éviter'
-  text_anchor: monter à chaque fois le joint neuf fourni avec le filtre
+  text_anchor: monter un joint neuf à chaque fois
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-111
+- claim_id: fac-common-mistakes-104
   section: '## Erreurs à éviter'
   text_anchor: il peut s'écraser et fuir
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -890,7 +834,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-112
+- claim_id: fac-common-mistakes-105
   section: '## Erreurs à éviter'
   text_anchor: il peut s'écraser et fuir
   source_slug: ryco_joints_toriques_couvercle_filtre
@@ -898,7 +842,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-113
+- claim_id: fac-common-mistakes-106
   section: '## Erreurs à éviter'
   text_anchor: du carburant peut fuir ou de l'air entrer
   source_slug: ryco_cartouche_carburant_r2619p_20261223
@@ -906,23 +850,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-114
+- claim_id: fac-common-mistakes-107
   section: '## Erreurs à éviter'
-  text_anchor: dévisser, aligner les repères et recommencer
+  text_anchor: le rouvrir et recommencer
   source_slug: ryco_cartouche_carburant_r2619p_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-115
-  section: '## Erreurs à éviter'
-  text_anchor: les enlever juste avant le raccordement
-  source_slug: mahle_changer_filtre_carburant_proprete_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-common-mistakes-116
+- claim_id: fac-common-mistakes-108
   section: '## Erreurs à éviter'
   text_anchor: la pompe d'injection supporte mal l'air
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -930,7 +866,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-117
+- claim_id: fac-common-mistakes-109
   section: '## Erreurs à éviter'
   text_anchor: Insister sur le démarreur
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -938,15 +874,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-common-mistakes-118
-  section: '## Erreurs à éviter'
-  text_anchor: il ne se nettoie pas
-  source_slug: ryco_faq_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-post-install-checks-119
+- claim_id: fac-post-install-checks-110
   section: '## Contrôles après la pose'
   text_anchor: vérifier que le circuit est amorcé avant de démarrer
   source_slug: ryco_cartouche_carburant_r2619p_20261223
@@ -954,7 +882,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-post-install-checks-120
+- claim_id: fac-post-install-checks-111
   section: '## Contrôles après la pose'
   text_anchor: démarrer le moteur et chercher toute fuite de carburant
   source_slug: ryco_entretien_4x4_filtre_carburant_20261223
@@ -962,7 +890,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-post-install-checks-121
+- claim_id: fac-post-install-checks-112
   section: '## Contrôles après la pose'
   text_anchor: démarrer le moteur et chercher toute fuite de carburant
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -970,7 +898,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-post-install-checks-122
+- claim_id: fac-post-install-checks-113
   section: '## Contrôles après la pose'
   text_anchor: démarrer le moteur et chercher toute fuite de carburant
   source_slug: delphi_pompe_carburant_securite_20261223
@@ -978,7 +906,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-post-install-checks-123
+- claim_id: fac-post-install-checks-114
   section: '## Contrôles après la pose'
   text_anchor: contrôler le fonctionnement et l'étanchéité
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
@@ -986,15 +914,31 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-post-install-checks-124
+- claim_id: fac-post-install-checks-115
   section: '## Contrôles après la pose'
-  text_anchor: arrêter le véhicule, couper le contact et contacter un réparateur agréé
+  text_anchor: arrêter le véhicule dès que la circulation le permet, couper le contact
   source_slug: renault_kangoo2p2_reservoir_carburant_20261115
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-125
+- claim_id: fac-post-install-checks-116
+  section: '## Contrôles après la pose'
+  text_anchor: allumer les feux de détresse. Faire sortir les passagers et les éloigner de la circulation
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-post-install-checks-117
+  section: '## Contrôles après la pose'
+  text_anchor: puis appeler un réparateur agréé
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-faq-118
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Suivre le programme d'entretien du constructeur
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -1002,7 +946,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-126
+- claim_id: fac-faq-119
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Suivre le programme d'entretien du constructeur
   source_slug: delphi_remplacer_filtre_carburant_20261115
@@ -1010,23 +954,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-127
+- claim_id: fac-faq-120
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
-  text_anchor: Le remplacer plus souvent si le carburant est de qualité douteuse
+  text_anchor: Il peut falloir le remplacer plus souvent si le carburant est de qualité douteuse
   source_slug: ryco_faq_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-128
-  section: '### Quand changer le filtre à carburant, essence ou diesel ?'
-  text_anchor: Filtron conseille de le changer avant chaque hiver
-  source_slug: filtron_filtre_carburant_hiver_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fac-faq-129
+- claim_id: fac-faq-121
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Le moteur perd de la puissance, hésite ou démarre mal
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -1034,7 +970,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-130
+- claim_id: fac-faq-122
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Il peut aussi caler à basse vitesse ou consommer nettement plus
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -1042,7 +978,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-131
+- claim_id: fac-faq-123
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Un voyant peut s'allumer
   source_slug: mann_filter_filtre_carburant_gamme_20261222
@@ -1050,7 +986,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-132
+- claim_id: fac-faq-124
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: il se remplit de saleté et d'humidité, et devient moins efficace
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -1058,7 +994,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-133
+- claim_id: fac-faq-125
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: il réduit le débit de carburant
   source_slug: hella_techworld_filtres_carburant_gamme_20261222
@@ -1066,7 +1002,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fac-faq-134
+- claim_id: fac-faq-126
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: La méthode dépend du véhicule et de l'emplacement du filtre
   source_slug: ryco_faq_filtres
@@ -1074,23 +1010,39 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-135
+- claim_id: fac-faq-127
   section: '### Comment changer un filtre à carburant ?'
-  text_anchor: Le carburant sous pression peut provoquer un incendie et des blessures
+  text_anchor: le carburant peut être sous pression
+  source_slug: mahle_changer_filtre_carburant_proprete_20261115
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-faq-128
+  section: '### Comment changer un filtre à carburant ?'
+  text_anchor: le carburant peut être sous pression
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-136
+- claim_id: fac-faq-129
   section: '### Comment changer un filtre à carburant ?'
-  text_anchor: Delphi conseille de laisser ce travail aux professionnels
+  text_anchor: En cas de doute, confier ce travail à un professionnel
   source_slug: delphi_remplacer_filtre_carburant_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-137
+- claim_id: fac-faq-130
+  section: '### Comment changer un filtre à carburant ?'
+  text_anchor: En cas de doute, confier ce travail à un professionnel
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-faq-131
   section: '### Peut-on nettoyer un filtre à carburant ?'
   text_anchor: pas quand il est souillé par des saletés ou de l'humidité
   source_slug: ryco_faq_filtres
@@ -1098,39 +1050,47 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-138
+- claim_id: fac-faq-132
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
-  text_anchor: Conduire la voiture dans un atelier pour faire vidanger l'eau et vérifier le système
+  text_anchor: Faire vidanger l'eau et vérifier le système en atelier
   source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-139
+- claim_id: fac-faq-133
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
-  text_anchor: Sans vidange, l'eau peut endommager le circuit de carburant
+  text_anchor: dès que possible
+  source_slug: renault_kangoo2024_messages_anomalie_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-faq-134
+  section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
+  text_anchor: l'eau peut endommager le circuit de carburant
   source_slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-140
+- claim_id: fac-faq-135
   section: '### Comment réamorcer le circuit après une panne de gazole ?'
-  text_anchor: ouvrir la vis de purge du filtre s'il y en a une, puis presser la poire jusqu'à ce qu'elle durcisse
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
+  text_anchor: 'La méthode dépend du véhicule : suivre sa notice'
+  source_slug: ryco_entretien_4x4_filtre_carburant_20261223
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-141
+- claim_id: fac-faq-136
   section: '### Comment réamorcer le circuit après une panne de gazole ?'
-  text_anchor: mettre le contact et attendre quelques minutes avant de démarrer
-  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
-  evidence_type: oem_owner_manual_excerpt
+  text_anchor: la pompe d'injection supporte mal l'air
+  source_slug: mahle_changer_filtre_carburant_proprete_20261115
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-142
+- claim_id: fac-faq-137
   section: '### Que faire de l''ancien filtre et du carburant recueilli ?'
   text_anchor: Porter le filtre usagé à la déchèterie
   source_slug: ademe_dechet_filtre_automobile_20261223
@@ -1138,9 +1098,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fac-faq-143
+- claim_id: fac-faq-138
   section: '### Que faire de l''ancien filtre et du carburant recueilli ?'
-  text_anchor: Porter aussi le carburant dans une déchèterie qui accepte les déchets dangereux
+  text_anchor: dans une déchèterie qui accepte les déchets dangereux
   source_slug: ademe_dechet_carburants_20261223
   evidence_type: oem_technical_page
   confidence: high

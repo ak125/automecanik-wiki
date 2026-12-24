@@ -700,6 +700,103 @@ sources:
       remplacement n'indique pas la qualité du filtre. Ne désigne pas le filtre
       comme cause unique. STATUS to_capture : activation = acte owner.
 
+  # ─── Mandat MH (2026-12-23) : filtre à carburant, champs R3 ───
+  - slug: delphi_pompe_carburant_securite_20261223
+    title: 'Delphi — retirer et remplacer la pompe à carburant : consignes de sécurité'
+    type: oem_workshop
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5cc3f7987f35f747a0c519e801dfe6451bfb56d07587d60af23c9399445a09ed
+      expected_sha256: 'sha256:558ffd290d7b547d97331d405868a28d2337d3042e25380747a8db62bef53757'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-mh-delphi-pompe-securite-20261223-5cc3f798.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.delphiautoparts.com/fr-ca/resource-center/article/comment-retirer-et-remplacer-votre-pompe-%C3%A0-carburant
+      Portée : circuit de carburant, page sur la POMPE et non sur le filtre. Seules les consignes de sécurité sont retenues : lunettes, gants, endroit ventilé, aucune flamme ni étincelle, extincteur, pression à évacuer, contrôle des fuites.
+      Ne fonde pas : une méthode pour évacuer la pression, une étape propre au filtre.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ryco_cartouche_carburant_r2619p_20261223
+    title: 'Ryco — poser la cartouche de filtre à gazole R2619P'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5c9c680b14787106d68a7e7dd63bcaf3747ccf3b4a9bba4f9709f95117ab39eb
+      expected_sha256: 'sha256:f550a7e333117b640dd1e142f73bbb35caf9b470228727b23a9b8391b0f5cd06'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-cartouche-diesel-20261223-5c9c680b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/r2619p-fuel-filter-fitment
+      Portée : cartouche diesel R2619P seulement. Joint humecté de gazole, repères alignés, bague vissée jusqu’au clic, amorçage avant le démarrage.
+      Ne fonde pas : la pose d’une autre cartouche, un couple de serrage.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ryco_entretien_4x4_filtre_carburant_20261223
+    title: 'Ryco — entretenir un 4x4 : partie filtre à carburant'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e07abc2fdec47357f867d63a388fac5938132ceeb45161fd0a8287745d6908f7
+      expected_sha256: 'sha256:55aad2f934d9992e32cc398f6963ca6be5fffe8cbb06cc14d0cd3ff45de9af69'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-4x4-entretien-20261223-e07abc2f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-service-your-4wd
+      Portée : générique. Matériel, méthode qui change avec le type de filtre, purge, contrôle des fuites.
+      La méthode pour retirer la pression (fusible de la pompe, moteur qui cale) n’a que cet éditeur en RAW : hors de la fiche, remise au département 11.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ademe_dechet_carburants_20261223
+    title: 'ADEME — Que faire de mon essence et autres carburants et combustibles ?'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-840751a75836fd529369b2149653de6a29b408dfd2892422518442e10929370f
+      expected_sha256: 'sha256:bdc7366877dc9b51d233421775232d5a7a5d85bfa2b03507bdfa7998423687ed'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-carburant-usage-20-840751a7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/essence-et-autres-carburants-et-combustibles/
+      Portée : France, carburant usagé ou récupéré.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ademe_dechet_filtre_automobile_20261223
+    title: 'ADEME — Que faire de mon enjoliveur et filtre (automobile) ?'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-07bf214f6762ad86a44d78bb1d4900f1615c9216596f10b09bad79f87c4cad88
+      expected_sha256: 'sha256:2e1c47e88df169aebd780983d24f3fb9f1da13e28145aff3e2f9847a44e4c556'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-filtre-usage-20261-07bf214f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/enjoliveur-et-filtre-automobile/
+      Portée : France, filtre automobile inutilisable. La page ne parle pas du carburant resté dans le filtre.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: mahle_oem_joint_filtre_huile
     title: 'MAHLE Aftermarket — remplacement du filtre à huile : joints et serrage'
     type: oem_manual                            # → max confidence: high
@@ -1350,412 +1447,3 @@ sources:
       Licence : acte officiel de l'Union réutilisable sauf mention spéciale
       (décision 2011/833/UE) ; attribution « © Union européenne » et indication
       des coupes ou paraphrases. Activation owner requise.
-
-  # ─── Mandat MH (2026-12-23) : filtre à carburant, champs R3 ───
-  - slug: hella_techworld_filtres_carburant_gamme_20261222
-    title: 'HELLA TECH WORLD — page de gamme des filtres à carburant'
-    type: marketing                     # → max confidence: medium
-    publisher: 'HELLA TECH WORLD'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-40e802be050277ea665d511325c07a8681cbf5feb96730eeb2f21e112a79af66
-      expected_sha256: 'sha256:27c6ef7c88540310d3ff75301aca2eee6d5fa0d598d8ff5ee73d974adaec48b1'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-filtre-a-carburant-hella-gamme-20261222-40e802be.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Page de gamme d'un équipementier (capture RAW 2026-12-22, sha256:27c6ef7c…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
-      URL canonique : https://www.hella.com/techworld/en/car-parts/filters/fuel-filters/
-      Type marketing : page de présentation de gamme, comme la page de gamme des filtres à air du catalogue.
-      Passages retenus : « HELLA offers high-quality fuel filters for both diesel and petrol engines » ; « A clogged filter can restrict fuel flow, leading to reduced power, engine hesitation, or difficulty starting the vehicle. » ; « Over time, the filter becomes saturated with dirt and moisture, reducing its effectiveness and increasing the risk of unfiltered fuel reaching the engine. » ; « HELLA recommends following manufacturer guidelines for filter replacement intervals »
-      Portée : la tenue aux hautes pressions et le soulagement de la pompe sont des arguments du fabricant, à un seul éditeur.
-      Ne fonde PAS : un intervalle de remplacement ; un classement de marques ; le texte d'interface de la page (recherche de pièces, adresse d'un distributeur).
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: mann_filter_filtre_carburant_gamme_20261222
-    title: 'MANN-FILTER — page de gamme des filtres à carburant'
-    type: marketing                     # → max confidence: medium
-    publisher: 'MANN+HUMMEL (MANN-FILTER)'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-6bda87d59b2b5f88ca6029fb1aead42caee5b3766c10663dbe8945fa1adc4ad9
-      expected_sha256: 'sha256:7b7e25875bd4ce59a954741ecaf4653d7ed0c05bb607fa51a3b22c4de38a0296'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mann-filter-com-wl-filtre-a-carburant-mann-gamme-20261222-6bda87d5.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Page de gamme d'un fabricant de filtres (capture RAW 2026-12-22, sha256:7b7e2587…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
-      URL canonique : https://www.mann-filter.com/en/parts/fuel-filter.html
-      Type marketing : page de présentation de gamme, comme la page de gamme HELLA TECH WORLD du catalogue.
-      Passages retenus : « Consult your machine or engine's instruction manual to find out when to change your filter, and to make sure you get the right replacement. » ; « This filter combines the housing and filter element in one complete unit » ; « Poor acceleration or a decrease in power » ; « Complete failure to start »
-      Portée : la consommation en hausse et le témoin d'alerte ne sont cités que par cette page.
-      Ne fonde PAS : le préfiltre pour poids lourds et moteurs industriels de la page (hors du véhicule particulier) ; ses chiffres ; un classement de marques.
-      Même groupe que Filtron : un seul éditeur de preuve avec filtron_filtre_carburant_hiver_20261115.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: delphi_remplacer_filtre_carburant_20261115
-    title: 'Delphi — Comment remplacer votre filtre à carburant'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Delphi Technologies'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-10616d4fc0437d316abde5c72271548c6d41561a47a14552d0abfc5c55710cad
-      expected_sha256: 'sha256:7378bd98b762c7e4a2ce2d3a49e9ad726670dd441892dc488ae0e16479cbc8f2'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-remplacemen-10616d4f.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Tutoriel d'équipementier, rubrique Masters of Motion (texte d'accompagnement d'une vidéo) (capture RAW 2026-11-15, sha256:7378bd98…, déjà sur RAW main).
-      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-remplacer-votre-filtre-%C3%A0-carburant
-      Type oem_manual : comme les autres pages techniques Delphi du catalogue.
-      Passages retenus : « Le filtre à carburant maintient le flux de carburant dans le moteur du véhicule exempt de contaminants. » ; « Si le filtre obstrue le flux de carburant, le moteur peut même ne pas démarrer. » ; « il vaut mieux laisser la tâche aux professionnels »
-      Portée : texte de la page seulement ; la vidéo n'est pas archivée, ses consignes ne sont pas reprises.
-      Ne fonde PAS : l'échéance citée en exemple (un seul éditeur, hors de la fiche) ; une procédure de dépose.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: delphi_filtre_carburant_common_rail_20261115
-    title: 'Delphi — Filtres à carburant obstrués sur les systèmes Common Rail'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Delphi Technologies'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-827c5aacc1e786378f302b0c16de4cf0b0944d32844e004e5c8ec3ec958c9153
-      expected_sha256: 'sha256:494fee488ec64938f642a3af6f894bc6cde1af6891d114882e047dd2ffd1470b'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-common-rail-827c5aac.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Note technique d'équipementier, rubrique Toolbox (capture RAW 2026-11-15, sha256:494fee48…, déjà sur RAW main).
-      URL canonique : https://www.delphiautoparts.com/fra/fr/toolbox/filtres-carburant-obstrues-sur-les-systemes-common-rail
-      Type oem_manual : comme les autres pages techniques Delphi du catalogue.
-      Passages retenus : « Les systèmes d'injection Common Rail requièrent un niveau supérieur de filtration pour garantir la longévité de leurs composants. » ; « Lorsque le filtre commence à s'obstruer, le débit de carburant est étranglé si la demande en carburant est importante. » ; « un manque de puissance à forte charge » ; « Il est conseillé d'installer un filtre d'origine sur tous les systèmes d'injection Common Rail afin de garantir la sécurité du circuit hydraulique. »
-      Portée : moteurs diesel à rampe commune ; le mécanisme (débit étranglé, chute de pression, mode dégradé, calage) et le contrôle au manomètre ne sont portés que par cette page.
-      Ne fonde PAS : les valeurs de pression et de dépression de la page (un seul éditeur, hors de la fiche) ; l'outil de mesure qu'elle nomme ; un intervalle de remplacement.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: filtron_filtre_carburant_hiver_20261115
-    title: 'Filtron — Quand remplacer le filtre à carburant (hiver)'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Filtron (MANN+HUMMEL)'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-607df51b42be9db0b5a67820e33a5f3ef8cbd5553424d7b401aac2af1e96d5fe
-      expected_sha256: 'sha256:8a61c710d5d7d6177db2c69db591d56c644591b423228a9902dd277a7c3058ce'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-hiver-20261115-607df51b.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Guide technique du fabricant de filtres (capture RAW 2026-11-15, sha256:8a61c710…, déjà sur RAW main).
-      URL canonique : https://filtron.eu/fr/insights/filter-guide/when-to-replace-fuel-filter.html
-      Type oem_manual : comme les autres guides Filtron du catalogue.
-      Passages retenus : « Dans le cas des filtres à carburant de moteur diesel, la séparation de l'eau est également importante. » ; « Avant l'hiver, le décanteur doit être vidé, car l'eau qu'il contient peut geler et provoquer l'endommagement du filtre. » ; « De plus en plus de véhicules modernes sont équipés d'un capteur pour détecter l'excès d'eau dans le filtre »
-      Portée : la vidange manuelle du décanteur, le gel, la paraffine, la condensation et le remplacement avant l'hiver ne sont portés que par cette page ; les notices Kia et Renault renvoient à un atelier pour l'eau du filtre. La fiche expose chaque consigne par source.
-      Ne fonde PAS : une température ; les chiffres commerciaux de la page.
-      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_carburant_gamme_20261222.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: filtron_filtre_carburant_biocomposants_20261222
-    title: 'Filtron — Filtre à carburant et biocomposants'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Filtron (MANN+HUMMEL)'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-634f10f3f3846bec2f4119fd6c8e5426dc300d6d3c88f5f69e55bc1684853cdc
-      expected_sha256: 'sha256:99909d7b5b7d6dc214afa2d4d5fe4a04d388b4bb43375331b306400175d94c94'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-biocomposants-20261-634f10f3.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Conseil aux mécaniciens du fabricant de filtres (capture RAW 2026-12-22, sha256:99909d7b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
-      URL canonique : https://filtron.eu/en/about-us/tips-for-mechanics/filtr-paliwa-a-biokomponenty
-      Type oem_manual : comme les autres guides Filtron du catalogue.
-      Passages retenus : « Fuel of this type has a much-more-aggressive effect on certain materials and can react with them. » ; « it is very important that automotive parts which come into contact with fuel are biocomponent resistant »
-      Portée : un seul éditeur, sur ses propres produits ; la fiche l'attribue et le marque à confirmer.
-      Ne fonde PAS : la teneur en bioéthanol, les plages de température des joints, les chiffres commerciaux de la page.
-      Même groupe que MANN-FILTER : un seul éditeur de preuve avec mann_filter_filtre_carburant_gamme_20261222.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: kia_ceed2021_vidange_eau_filtre_carburant_20261222
-    title: 'Kia Ceed 2021 — notice : vidange de l''eau du filtre à carburant (diesel)'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Kia'
-    publisher_class: constructeur
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-97afe79bb6c0f618d180f0e1277b541f63cb72a567863be4ebbad90f5cc0599c
-      expected_sha256: 'sha256:003119dc1fa9105945974b21d144be9149ac18f1e864e4a13a2d06b4655be73d'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-2-97afe79b.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:003119dc…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
-      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_13_1.html
-      Passages retenus : « Le filtre à carburant du moteur diesel joue un rôle important de séparation d'eau du carburant. Il accumule l'eau au fond du filtre. » ; « Si ce témoin d'avertissement s'allume, conduire votre voiture dans un atelier professionnel pour faire vidanger l'eau et faire vérifier le système. » ; « Si l'eau accumulée dans le filtre à carburant n'est pas vidangée, des dégâts aux organes importants tels que le circuit d'alimentation en carburant peuvent être causés par l'eau du filtre. »
-      Portée : un véhicule (Ceed 2021, moteur diesel). La mise en garde est reprise en entier, attribuée.
-      Ne fonde PAS : une procédure de vidange ; un intervalle.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: kia_ceed2021_remplacement_filtre_carburant_20261222
-    title: 'Kia Ceed 2021 — notice : remplacement de la cartouche de filtre à carburant'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Kia'
-    publisher_class: constructeur
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-712d9555c0c60102b5990fca7ffbe797ab3b12453ddec63a28b13f13812d66e9
-      expected_sha256: 'sha256:1b35639ecad1d1d8cd7f414c89a43272baa2d0bf417b29e56fe5f963f4751049'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-r-712d9555.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:1b35639e…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
-      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_13_2.html
-      Passages retenus : « Lors du remplacement de la cartouche de filtre à carburant, utiliser des pièces de rechange provenant d'un atelier professionnel. »
-      Portée : un véhicule (Ceed 2021, moteur diesel).
-      Ne fonde PAS : une procédure de remplacement ; un intervalle ; une marque de filtre.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: renault_kangoo2p2_reservoir_carburant_20261115
-    title: 'Renault Kangoo 2 phase 2 — notice : réservoir de carburant'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Renault'
-    publisher_class: constructeur
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-48436346151898a33856efb2d398894410c58ab2c2b205f377d7f0993e22ab2c
-      expected_sha256: 'sha256:b4add7a8b3e2307882d1cb6a7995559c4275e8143eaa94a9b13915c2655c670f'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-48436346.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Notice d'utilisation en ligne du constructeur, section « Fuel tank » (version anglaise) (capture RAW 2026-11-15, sha256:b4add7a8…, déjà sur RAW main).
-      URL canonique : https://www.user-manual.renault.com/en/content/x61/section-1-getting-know-your-vehicle/fuel-tank-13
-      Passages retenus : « After a breakdown caused by completely running out of fuel, the system must be reprimed before the engine is restarted » ; « The peripheral components (alternator, starter, engine mountings, etc.) should be protected against splashes of fuel. » ; « No modifications whatsoever are permitted on any part of the fuel supply system » ; « Do not mix even small amounts of petrol (unleaded or E85) with diesel. »
-      Portée : un véhicule (Kangoo 2 phase 2). Les précautions liées au circuit de carburant sont reprises en entier, attribuées, « à confirmer » (une seule notice).
-      Ne fonde PAS : les capacités de réservoir et les autres valeurs de la page ; les consignes de remplissage du réservoir (moteur arrêté, risque d'incendie, réactif, carburants à l'éthanol), hors du sujet de la fiche et listées comme non reprises ; les positions de la clé.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: renault_kangoo2024_messages_anomalie_20261115
-    title: 'Renault Kangoo (2024) — notice : messages d''anomalie de fonctionnement'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'Renault'
-    publisher_class: constructeur
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-7ed46e83bdce6375818ca5aee205fb5d3f3760bb700b4e242febeae61f27021d
-      expected_sha256: 'sha256:5a62d2be5b756d233c83ee8c0ba6cabd0b9df97f8710f457e599a99336b61681'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-7ed46e83.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Notice d'utilisation en ligne du constructeur, section « Operating fault messages » (version anglaise) (capture RAW 2026-11-15, sha256:5a62d2be…, déjà sur RAW main).
-      URL canonique : https://www.user-manual.renault.com/en/content/xfk/getting-know-your-vehicle/trip-computer/operating-fault-messages
-      Passages retenus : « Indicates the presence of water in the diesel filter; contact an approved Dealer as soon as possible. »
-      Portée : un véhicule (Kangoo, notice en ligne datée de 2024 à 2025).
-      Ne fonde PAS : les autres messages du tableau ; une procédure de vidange.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: mahle_changer_filtre_carburant_proprete_20261115
-    title: 'MAHLE Aftermarket — Changer le filtre à carburant : la propreté avant tout'
-    type: oem_manual                    # → max confidence: high
-    publisher: 'MAHLE Aftermarket'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-9ed17df4d64cb1219f32ca28fa5eab216f0a7992ca67e57ac1ffc894440c7400
-      expected_sha256: 'sha256:46847b8c74f12773861befe4af9de85a17a40cf38717cef007484ec3ebc66bb9'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-filtre-a-huile-atelier-mahle-20-9ed17df4.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Article atelier d'équipementier, portail Workshop Heroes (capture RAW 2026-11-15, sha256:46847b8c…, déjà sur RAW main).
-      URL canonique : https://workshop-heroes.mahle.com/en/article/stay-clean-at-all-times
-      Type oem_manual : celui des autres pages MAHLE du catalogue. La capture est rangée sous sources/auto-captures/filtre-a-huile/, où elle a été faite ; son sujet est le filtre à carburant.
-      Passages retenus : « Safety first: protective glasses and gloves are mandatory. » ; « often there is residual pressure in the system, which should be eliminated » ; « Regardless of whether it is a diesel or gasoline engine » ; « A final performance and leakage test must always be carried out. »
-      Portée : règles d'atelier pour le remplacement, moteur diesel ou essence. Lunettes, gants et pression résiduelle sont repris en entier, attribués, « à confirmer » (une seule source).
-      Ne fonde PAS : l'ordre de grandeur des tolérances cité par la page ; les désignations de modèles du fabricant.
-      Licence : la capture RAW porte license: null, license_status: unknown ;
-      valeur alignée sur les autres captures (revue interne).
-
-  - slug: ryco_faq_filtres
-    title: 'Ryco — questions fréquentes sur les filtres'
-    type: oem_workshop
-    publisher: 'Ryco Filters'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-1ee8f825aa1cbcdc186661def9cca2023ad90658923492ae58897db426bdc9f1
-      expected_sha256: 'sha256:e74a3ee90bb5e8c71d1b4c52d118fde0e1823b5ddde97464f6ab7b7760c1024d'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-faq-20261223-1ee8f825.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://rycofilters.com.au/faqs
-      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
-      Portée : générique : fuite après la pose, filtre bloqué, serrage. Intervalles australiens : ne pas reprendre.
-      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ryco_entretien_voiture_quatre_filtres
-    title: 'Ryco — entretenir sa voiture : huile et quatre filtres'
-    type: oem_workshop
-    publisher: 'Ryco Filters'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-d9d90aff50ede30b7d131891686387b2e7ea9e40cc9aa7ace548b62eb97b96b0
-      expected_sha256: 'sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://www.rycofilters.com.au/articles/how-to-service-your-car
-      Gammes servies : filtre-a-huile ; aussi filtre-a-air, filtre-a-carburant, filtre-d-habitacle.
-      Portée : générique, filtre vissé : préparation, chandelles, double joint, ordre des filtres.
-      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ryco_joints_toriques_couvercle_filtre
-    title: 'Ryco — remplacer les joints toriques d’un boîtier de filtre'
-    type: oem_workshop
-    publisher: 'Ryco Filters'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-93315224e30e77394b2ade93f72175470e9edb8cdba86aabf563ec43c54cff20
-      expected_sha256: 'sha256:81dc7457eb375c941a6f6269fb1041dd7232f748ff0411b5d823b951780b5883'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-joints-toriques-20261223-93315224.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips
-      Gammes servies : filtre-a-huile ; aussi filtre-a-carburant.
-      Portée : filtre à cartouche, générique : gorge, huilage, serrage au couple du manuel, contrôle de fuite. Cotes de joint à une seule source.
-      Fichier sur la branche de la PR RAW #101 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: delphi_pompe_carburant_securite_20261223
-    title: 'Delphi — retirer et remplacer la pompe à carburant : consignes de sécurité'
-    type: oem_workshop
-    publisher: 'Delphi'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-5cc3f7987f35f747a0c519e801dfe6451bfb56d07587d60af23c9399445a09ed
-      expected_sha256: 'sha256:558ffd290d7b547d97331d405868a28d2337d3042e25380747a8db62bef53757'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-mh-delphi-pompe-securite-20261223-5cc3f798.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://www.delphiautoparts.com/fr-ca/resource-center/article/comment-retirer-et-remplacer-votre-pompe-%C3%A0-carburant
-      Portée : circuit de carburant, page sur la POMPE et non sur le filtre. Seules les consignes de sécurité sont retenues : lunettes, gants, endroit ventilé, aucune flamme ni étincelle, extincteur, pression à évacuer, contrôle des fuites.
-      Ne fonde pas : une méthode pour évacuer la pression, une étape propre au filtre.
-      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ryco_cartouche_carburant_r2619p_20261223
-    title: 'Ryco — poser la cartouche de filtre à gazole R2619P'
-    type: oem_workshop
-    publisher: 'Ryco Filters'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-5c9c680b14787106d68a7e7dd63bcaf3747ccf3b4a9bba4f9709f95117ab39eb
-      expected_sha256: 'sha256:f550a7e333117b640dd1e142f73bbb35caf9b470228727b23a9b8391b0f5cd06'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-cartouche-diesel-20261223-5c9c680b.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://www.rycofilters.com.au/articles/r2619p-fuel-filter-fitment
-      Portée : cartouche diesel R2619P seulement. Joint humecté de gazole, repères alignés, bague vissée jusqu’au clic, amorçage avant le démarrage.
-      Ne fonde pas : la pose d’une autre cartouche, un couple de serrage.
-      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ryco_entretien_4x4_filtre_carburant_20261223
-    title: 'Ryco — entretenir un 4x4 : partie filtre à carburant'
-    type: oem_workshop
-    publisher: 'Ryco Filters'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-e07abc2fdec47357f867d63a388fac5938132ceeb45161fd0a8287745d6908f7
-      expected_sha256: 'sha256:55aad2f934d9992e32cc398f6963ca6be5fffe8cbb06cc14d0cd3ff45de9af69'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-4x4-entretien-20261223-e07abc2f.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://www.rycofilters.com.au/articles/how-to-service-your-4wd
-      Portée : générique. Matériel, méthode qui change avec le type de filtre, purge, contrôle des fuites.
-      La méthode pour retirer la pression (fusible de la pompe, moteur qui cale) n’a que cet éditeur en RAW : hors de la fiche, remise au département 11.
-      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ademe_dechet_carburants_20261223
-    title: 'ADEME — Que faire de mon essence et autres carburants et combustibles ?'
-    type: brochure
-    publisher: 'ADEME'
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-840751a75836fd529369b2149653de6a29b408dfd2892422518442e10929370f
-      expected_sha256: 'sha256:bdc7366877dc9b51d233421775232d5a7a5d85bfa2b03507bdfa7998423687ed'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-carburant-usage-20-840751a7.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://quefairedemesdechets.ademe.fr/dechet/essence-et-autres-carburants-et-combustibles/
-      Portée : France, carburant usagé ou récupéré.
-      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
-
-  - slug: ademe_dechet_filtre_automobile_20261223
-    title: 'ADEME — Que faire de mon enjoliveur et filtre (automobile) ?'
-    type: brochure
-    publisher: 'ADEME'
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: src-auto-capture-07bf214f6762ad86a44d78bb1d4900f1615c9216596f10b09bad79f87c4cad88
-      expected_sha256: 'sha256:2e1c47e88df169aebd780983d24f3fb9f1da13e28145aff3e2f9847a44e4c556'
-    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-filtre-usage-20261-07bf214f.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
-      URL : https://quefairedemesdechets.ademe.fr/dechet/enjoliveur-et-filtre-automobile/
-      Portée : France, filtre automobile inutilisable. La page ne parle pas du carburant resté dans le filtre.
-      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.

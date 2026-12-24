@@ -392,7 +392,7 @@ entity_data:
         - Vous n'avez pas de quoi poser la voiture sur des chandelles.
         - La voiture a un frein à main électrique.
         - Il faut ouvrir les freins arrière et vous ne l'avez jamais fait.
-        - Après la pose, le frein à main tient mal ou une roue reste freinée.
+        - Après le remontage, le frein à main tient mal ou une roue reste freinée.
       source_ids:
       - oem:hella_conduites_cables_20261224
       - oem:brembo_notice_machoires_20261222
@@ -424,7 +424,7 @@ entity_data:
     installation_procedure:
       content_md: |-
         1. Remettre le câble neuf dans le même passage et dans toutes ses attaches, comme le montre la notice.
-        2. Vérifier sa position. Selon HELLA, il ne doit ni frotter, ni être tordu, ni passer tout près de l'échappement : abîmé, il peut bloquer le frein à main.
+        2. Vérifier sa position. Selon HELLA, il ne doit ni frotter, ni être tordu, ni passer tout près de l'échappement, et la suspension doit pouvoir bouger : abîmé, il peut bloquer le frein à main.
         3. Raccrocher le câble côté roues, puis au levier.
         4. Refermer les freins arrière et remettre les roues. Appuyer ensuite plusieurs fois sur la pédale pour remettre les pièces des freins en place.
         5. Régler le câble seulement après, avec la méthode du constructeur.
@@ -645,7 +645,7 @@ Confier la voiture à un professionnel dans ces cas :
 - Vous n'avez pas de quoi poser la voiture sur des chandelles.
 - La voiture a un frein à main électrique.
 - Il faut ouvrir les freins arrière et vous ne l'avez jamais fait.
-- Après la pose, le frein à main tient mal ou une roue reste freinée.
+- Après le remontage, le frein à main tient mal ou une roue reste freinée.
 
 ## Dépose de la pièce
 
@@ -660,7 +660,7 @@ Confier la voiture à un professionnel dans ces cas :
 ## Pose de la pièce
 
 1. Remettre le câble neuf dans le même passage et dans toutes ses attaches, comme le montre la notice.
-2. Vérifier sa position. Selon HELLA, il ne doit ni frotter, ni être tordu, ni passer tout près de l'échappement : abîmé, il peut bloquer le frein à main.
+2. Vérifier sa position. Selon HELLA, il ne doit ni frotter, ni être tordu, ni passer tout près de l'échappement, et la suspension doit pouvoir bouger : abîmé, il peut bloquer le frein à main.
 3. Raccrocher le câble côté roues, puis au levier.
 4. Refermer les freins arrière et remettre les roues. Appuyer ensuite plusieurs fois sur la pédale pour remettre les pièces des freins en place.
 5. Régler le câble seulement après, avec la méthode du constructeur.
@@ -722,6 +722,8 @@ Seulement avec une vraie expérience des freins et de quoi poser la voiture sur 
 Fiche réécrite le **2026-12-24 (mandat MT)**, sans promotion. Elle remplacera la proposition de la PR #169, laissée ouverte. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : deux dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
+
+Dangers complétés (mandat MV, 2026-12-24) : la place à laisser à la suspension, notée dans le dossier, rejoint la consigne « Selon HELLA » sur le passage du câble. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

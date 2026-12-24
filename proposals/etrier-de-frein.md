@@ -90,6 +90,21 @@ source_refs:
   cid: sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0
   captured_at: '2026-12-23'
   confidence: medium
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-montage-20261222-61137c52.md
+  cid: sha256:472bb13caba34980498f070e56fb5375c42fffca8197f5cce2645f1290bd4f80
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+  cid: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-kangoo-roue-20261223-99e44263.md
+  cid: sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6
+  captured_at: '2026-12-23'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -135,15 +150,24 @@ source_refs:
 - kind: external_url
   url: https://www.ate-freinage.fr/changer-des-plaquettes-de-frein/
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ate-freinage.fr/blog/montage-disque-frein/
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.user-manual.renault.com/fr/content/renault-kangoo-3/conseils-pratiques-0/pneumatiques/changement-de-roue
+  captured_at: '2026-12-23'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
-confidence_score: 0.8
+confidence_score: 0.81
 exportable:
   rag: false
   seo: false
@@ -155,7 +179,7 @@ diagnostic_relations:
 - symptom_slug: brake_pulling_side
   system_slug: freinage
   relation_to_part: possible_cause
-  part_role: 'hypothèse — étrier grippé ou guides bloqués : la voiture tire d''un côté au freinage (ATE), usure inégale et échauffement (HELLA)'
+  part_role: 'hypothèse — étrier grippé ou guides bloqués : la voiture tire d''un côté au freinage, le frein peut chauffer'
   evidence:
     confidence: medium
     source_policy: 1_high
@@ -167,7 +191,7 @@ diagnostic_relations:
 - symptom_slug: brake_soft_pedal
   system_slug: freinage
   relation_to_part: possible_cause
-  part_role: 'hypothèse — fuite à l''étrier ou air resté dans le circuit : pédale molle (ATE, HELLA)'
+  part_role: 'hypothèse — fuite de liquide ou air resté dans le circuit : pédale molle'
   evidence:
     confidence: medium
     source_policy: 1_high
@@ -205,14 +229,16 @@ entity_data:
       - oem:brembo_kit_reparation_etriers_20261222
       - oem:hella_frein_electrique_20261224
       - oem:hella_disques_frein_20261021
+      - oem:hella_liquide_frein_20261224
+      - oem:hella_colonnettes_20261224
       truth_level: sourced
     variants:
       content_md: |-
         - **Étrier flottant** : ses pistons sont d'un seul côté, et son corps glisse sur des guides, appelés aussi colonnettes. C'est le plus répandu.
         - **Étrier fixe** : il ne bouge pas et a des pistons des deux côtés. Il équipe surtout les voitures sportives ou haut de gamme.
         - **Étrier arrière avec frein à main intégré** : il tient aussi la voiture à l'arrêt. Sur certaines voitures, un moteur électrique le commande.
-        - **Étrier reconditionné** : un ancien étrier remis en état, avec ses pièces usées remplacées. L'ancien étrier peut être repris en échange, contre une consigne.
-        - **Corps et support** : un étrier flottant est fait d'un corps qui glisse et d'un support fixe. Ce sont deux pièces.
+        - **Étrier reconditionné** : un ancien étrier remis en état, avec ses pièces usées remplacées.
+        - **Corps et support** : un étrier flottant est fait de deux pièces, un corps qui glisse et un support fixe.
       source_ids:
       - oem:bremboparts_technologie_etriers
       - oem:hella_colonnettes_20261224
@@ -220,21 +246,20 @@ entity_data:
       - oem:hella_frein_electrique_20261224
       - oem:zf_epb_plaquettes_20261224
       - oem:brembo_kit_reparation_etriers_20261222
+      - oem:bremboparts_remplacement_kit
       - oem:hella_disques_frein_20261021
       truth_level: sourced
     selection_criteria:
       content_md: |-
         - **Le véhicule** : la pièce doit convenir à la marque et au modèle.
-        - **L'essieu** : un étrier avant et un étrier arrière sont différents.
-        - **Le côté** : étrier gauche ou étrier droit.
-        - **Le nombre de pistons** : il doit être le même que celui prévu par le constructeur.
-        - **Le frein à main** : certains étriers arrière le contiennent, d'autres non.
-        - **Neuf ou reconditionné** : les deux existent. Dans les deux cas, la pièce doit correspondre au véhicule.
+        - **La place et le nombre de pistons** : avant ou arrière, gauche ou droite, selon la notice du fabricant de la pièce.
+        - **Le frein à main** : certains étriers arrière le contiennent.
+        - **Neuf ou reconditionné** : les deux existent.
       source_ids:
       - oem:brembo_notice_etrier_20261224
       - oem:ate_etriers_frein_20261222
-      - oem:hella_frein_electrique_20261224
       - oem:zf_pannes_etrier_20261222
+      - oem:bremboparts_remplacement_kit
       truth_level: sourced
     failure_symptoms:
       content_md: |-
@@ -245,9 +270,9 @@ entity_data:
         - **Fuite de liquide** autour du piston ou du flexible.
         - **Pédale molle**.
 
-        Le blocage vient le plus souvent du piston ou des guides. Contrôler les deux : des guides qui glissent bien ne prouvent pas que le piston est libre.
+        Le piston ou les guides peuvent se bloquer : contrôler les deux.
 
-        Ne pas rouler avec un étrier grippé : le disque peut surchauffer et la voiture peut devenir difficile à maîtriser dans un freinage d'urgence.
+        Un étrier grippé peut faire surchauffer le frein. Faire contrôler la voiture par un professionnel sans attendre.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:hella_disques_frein_20261021
@@ -258,13 +283,12 @@ entity_data:
       truth_level: sourced
     quality_tiers:
       content_md: |-
-        ATE, TRW (marque de ZF) et Brembo proposent des étriers de rechange. ATE vend des étriers neufs et des étriers reconditionnés. Il conseille le neuf pour une voiture récente ou un étrier abîmé dans sa structure, et le reconditionné pour réduire la dépense. ZF annonce le même niveau de qualité pour ses étriers TRW reconditionnés que pour les neufs. Brembo remplace les pièces internes de ses étriers rénovés, puis nettoie et traite le corps.
-
-        Cette liste n'est pas un classement.
+        Les étriers de frein se vendent neufs ou reconditionnés. Un étrier reconditionné est un ancien étrier remis en état. Dans les deux cas, il doit convenir à la marque et au modèle de la voiture.
       source_ids:
       - oem:ate_etriers_frein_20261222
-      - oem:zf_pannes_etrier_20261222
       - oem:brembo_kit_reparation_etriers_20261222
+      - oem:zf_pannes_etrier_20261222
+      - oem:brembo_notice_etrier_20261224
       truth_level: sourced
     maintenance_interval:
       content_md: |-
@@ -272,7 +296,7 @@ entity_data:
 
         Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur pose demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
 
-        Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il est trop bas, chercher une fuite et contrôler l'usure des plaquettes. Changer le liquide au rythme donné par le constructeur.
+        Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il baisse, contrôler l'usure des plaquettes et faire chercher une fuite par un professionnel. Changer le liquide au rythme donné par le constructeur.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:zf_pannes_etrier_20261222
@@ -282,41 +306,44 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_etrier_20261224
       - oem:hella_liquide_frein_20261224
+      - oem:ate_montage_disque_20261222
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Remplacer un étrier oblige à ouvrir le circuit de freinage. Il faut donc purger ce circuit après la pose, pour en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
+        Remplacer un étrier oblige à ouvrir le circuit de freinage, puis à le purger, c'est-à-dire à en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
 
-        - Réunir un cric, des chandelles et une clé dynamométrique.
-        - Préparer un tuyau transparent et un récipient pour la purge.
-        - Prendre du liquide de frein neuf, du type demandé par le constructeur.
-        - Prévoir des gants, un masque et du papier absorbant.
-        - Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
-        - Chercher les couples de serrage et l'ordre de purge dans la documentation du constructeur.
+        - Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+        - Un outil pour repousser le piston.
+        - Un récipient pour le liquide, du papier absorbant et le matériel de purge demandé par le constructeur.
+        - Le liquide de frein demandé par le constructeur.
+        - Les gants, le masque, le produit de nettoyage et la graisse demandés par la notice de la pièce.
+        - Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la purge.
+        - Les valeurs de serrage et l'ordre de purge donnés par le constructeur.
       source_ids:
-      - oem:ate_flexibles_frein_20261222
-      - oem:brembo_notice_etrier_20261224
       - oem:hella_frein_electrique_20261224
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_plaquettes_20261224
-      - oem:hella_liquide_frein_20261224
-      - oem:hella_disques_frein_20261021
-      - oem:brembo_notice_plaquettes_20261222
+      - oem:brembo_notice_etrier_20261224
       - oem:ate_etriers_frein_20261222
+      - oem:hella_liquide_frein_20261224
+      - oem:bremboparts_remplacement_kit
+      - oem:nissan_juke2024_cric_levage
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:hella_colonnettes_20261224
       truth_level: sourced
     safety_warnings:
       content_md: |-
         Au moindre doute, confier le travail à un professionnel.
 
-        Étrier électrique : ne pas le démonter sans l'outil de diagnostic.
+        Frein à main électrique : ne pas démonter l'étrier sans l'outil de diagnostic.
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
         Ne jamais laisser l'étrier pendre au bout du flexible.
 
-        Éviter tout contact du liquide de frein avec la peau et les yeux.
+        Liquide de frein : suivre les consignes de sécurité de son fabricant.
 
-        Ne pas rouler si la pédale est molle ou si du liquide fuit.
+        Pédale molle ou fuite : ne pas rouler, appeler un professionnel.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_etrier_20261224
@@ -331,8 +358,8 @@ entity_data:
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce. Les critères de choix sont sur la [page des étriers de frein](/pieces/etrier-de-frein-78.html).
-        - Vérifier l'essieu, le côté et le nombre de pistons.
+        - Vérifier que l'[étrier de frein](/pieces/etrier-de-frein-78.html) convient à la marque et au modèle de la voiture.
+        - Vérifier sa place et le nombre de pistons avec la notice de la pièce.
         - Contrôler le soufflet du piston et les caoutchoucs des guides : ils ne doivent pas être abîmés.
         - Vérifier que les guides bougent facilement.
       source_ids:
@@ -344,14 +371,14 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Les fabricants recommandent un technicien qualifié pour remplacer un étrier. Un étrier mal monté peut provoquer un accident.
+        Les fabricants recommandent un technicien qualifié pour remplacer un étrier.
 
         Confier le travail à un professionnel dans ces cas :
 
-        - Le frein de stationnement est électrique et vous n'avez pas l'outil de diagnostic.
-        - La voiture a l'ABS ou l'ESP, et sa purge demande un outil de diagnostic.
+        - Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
+        - La voiture a l'ABS ou l'ESP et vous n'avez pas l'outillage pour la purge.
         - La pédale reste molle après la purge.
-        - Du liquide fuit encore après la pose.
+        - Du liquide fuit après la pose.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_etrier_20261224
@@ -359,51 +386,53 @@ entity_data:
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_frein_electrique_20261224
       - oem:hella_liquide_frein_20261224
+      - oem:bremboparts_remplacement_kit
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Frein de stationnement électrique : mettre d'abord l'étrier arrière en position d'atelier avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever la voiture.
-        2. Garer la voiture sur un sol stable et caler les roues qui restent au sol.
-        3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
-        4. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
-        5. Mettre des gants et un masque.
-        6. Noter la place et le sens des plaquettes, des ressorts et des fixations.
+        1. Mettre les gants et le masque demandés par la notice de la pièce.
+        2. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+        3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic.
+        4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
+        5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
+        6. Noter la place des plaquettes et des ressorts.
         7. Débrancher le témoin d'usure, s'il y en a un.
-        8. Retirer le ressort de maintien doucement : il est sous tension et peut blesser.
-        9. Avant de reculer un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
-        10. Fermer le circuit comme le demande la notice, pour que le liquide ne s'écoule pas.
-        11. Desserrer le raccord du flexible pendant que l'étrier est encore fixé.
-        12. Retirer les vis et détacher l'étrier, dans l'ordre donné par la notice. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
-        13. Essuyer aussitôt le liquide qui coule, puis rincer à l'eau. Garder le flexible en hauteur pour limiter l'écoulement.
-        14. Contrôler le flexible et le remplacer s'il est abîmé.
+        8. Tenir le ressort de maintien pendant qu'on le retire : il ne doit pas se détendre d'un coup.
+        9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
+        10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
+        11. Débrancher le flexible et retirer les vis de l'étrier, dans l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
+        12. Essuyer aussitôt le liquide qui coule : il attaque la peinture.
+        13. Contrôler le flexible et le remplacer s'il est abîmé.
       source_ids:
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_frein_electrique_20261224
-      - oem:brembo_notice_plaquettes_20261222
-      - oem:nissan_juke2024_cric_levage
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_etrier_20261224
       - oem:hella_disques_frein_20261021
       - oem:bremboparts_remplacement_kit
+      - oem:brembo_notice_remplacement_disque_20261222
+      - oem:nissan_juke2024_cric_levage
+      - oem:hella_liquide_frein_20261224
+      - oem:ate_flexibles_frein_20261222
+      - oem:renault_kangoo_changement_roue_cric
+      - oem:brembo_notice_plaquettes_20261222
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        1. Nettoyer le support de l'étrier comme le demande la notice, et vérifier qu'il n'est pas abîmé.
-        2. Vérifier que les guides bougent librement. Pour les graisser, suivre la notice de l'étrier. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs.
-        3. Remettre les ressorts et les plaquettes dans le sens noté, garniture contre le disque. Ne pas mettre de graisse sur la garniture ni sur le disque.
-        4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, au couple donné par le constructeur.
-        5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu et qu'il tient dans son support.
+        1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
+        2. Vérifier que les guides bougent librement.
+        3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
+        4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
+        5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
         6. Rebrancher le témoin d'usure, s'il y en a un.
-        7. Rouvrir le circuit, comme le demande la notice.
-        8. Brancher le tuyau transparent sur la vis de purge et mettre l'autre bout dans le récipient. Ouvrir la vis.
-        9. Appuyer plusieurs fois sur la pédale, jusqu'à ce que le liquide sorte. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale.
-        10. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
-        11. Faire de même aux autres vis de purge, dans l'ordre donné par la notice de la voiture. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-        12. Étrier livré déjà rempli de liquide : suivre la notice de la pièce pour la purge.
-        13. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
-        14. Frein de stationnement électrique : le remettre en service avec l'outil de diagnostic.
-        15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix au couple donné.
+        7. Rouvrir le circuit, comme le demande le constructeur.
+        8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
+        9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
+        10. Ouvrir la vis de purge et recueillir le liquide dans un récipient, jusqu'à ce qu'il sorte sans bulle d'air.
+        11. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
+        12. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
+        13. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
       source_ids:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_etrier_20261224
@@ -411,18 +440,20 @@ entity_data:
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_etriers_frein_20261222
       - oem:ate_flexibles_frein_20261222
-      - oem:hella_liquide_frein_20261224
       - oem:hella_frein_electrique_20261224
+      - oem:bremboparts_remplacement_kit
       - oem:ate_changer_plaquettes_20261224
+      - oem:hella_liquide_frein_20261224
+      - oem:renault_kangoo_changement_roue_cric
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier peut être abîmé → mettre d'abord le frein en position d'atelier.
+        - **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
         - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
         - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-        - **Graisser avec le mauvais produit** : les caoutchoucs peuvent gonfler → prendre le produit que demande la notice.
-        - **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et rincer à l'eau.
-        - **Serrer au hasard** : un mauvais couple peut abîmer les freins → suivre le couple du constructeur.
+        - **Prendre n'importe quel produit** : les caoutchoucs peuvent s'abîmer → prendre celui que demande la notice.
+        - **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt.
+        - **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
@@ -433,32 +464,31 @@ entity_data:
       - oem:brembo_notice_etrier_20261224
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
-      - oem:hella_colonnettes_20261224
       - oem:brembo_kit_reparation_etriers_20261222
+      - oem:hella_colonnettes_20261224
       - oem:bremboparts_remplacement_kit
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
-        - Si la pédale reste molle, ne pas rouler : de l'air ou une fuite peut rester dans le circuit.
-        - Moteur en marche, pédale appuyée, vérifier que l'étrier ne fuit pas.
+        - Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
         - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
-        - Vérifier que les feux stop s'allument.
-        - Faire un premier essai à basse vitesse.
+        - Vérifier que l'étrier ne fuit pas.
+        - Faire les autres contrôles demandés par le constructeur et par le fabricant de la pièce.
+        - Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
+        - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
       - oem:hella_liquide_frein_20261224
       - oem:brembo_notice_etrier_20261224
       - oem:bremboparts_remplacement_kit
-      - oem:ate_etriers_frein_20261222
-      - oem:ate_flexibles_frein_20261222
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_changer_plaquettes_20261224
+      - oem:ate_etriers_frein_20261222
       truth_level: sourced
     faq:
       content_md: |-
         ### Peut-on rouler avec un étrier grippé ?
 
-        Non. Le disque peut surchauffer, les plaquettes s'usent vite et la voiture peut devenir difficile à maîtriser dans un freinage d'urgence. Faire réparer sans attendre.
+        Un étrier grippé peut faire surchauffer le frein et user les plaquettes trop vite. Faire contrôler la voiture par un professionnel sans attendre.
 
         ### Faut-il purger les freins après avoir changé un étrier ?
 
@@ -466,28 +496,30 @@ entity_data:
 
         ### Vaut-il mieux un étrier neuf ou reconditionné ?
 
-        Les deux peuvent convenir. Un étrier reconditionné est remis en état avec des pièces neuves. Dans les deux cas, il doit correspondre au véhicule.
+        Les deux existent. Un étrier reconditionné est un ancien étrier remis en état. Dans les deux cas, il doit convenir à la marque et au modèle de la voiture.
 
         ### Peut-on réparer un étrier au lieu de le changer ?
 
-        Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose demande une personne qualifiée.
+        Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose est à confier à un professionnel.
 
         ### Le problème vient-il du piston ou des guides ?
 
-        Il faut contrôler les deux. Les guides doivent bouger facilement d'avant en arrière. Un piston rouillé ou un soufflet abîmé peut aussi bloquer l'étrier.
+        Les deux peuvent se bloquer. Il faut contrôler les guides, le piston et son soufflet.
 
         ### Pourquoi la pédale est-elle molle après la pose ?
 
-        De l'air est peut-être resté dans le circuit, ou du liquide fuit. Ne pas rouler et refaire la purge.
+        De l'air est peut-être resté dans le circuit. Ne pas rouler et faire contrôler la voiture par un professionnel.
       source_ids:
       - oem:ate_etriers_frein_20261222
-      - oem:brembo_kit_reparation_etriers_20261222
       - oem:hella_liquide_frein_20261224
       - oem:ate_flexibles_frein_20261222
-      - oem:zf_pannes_etrier_20261222
+      - oem:brembo_kit_reparation_etriers_20261222
       - oem:hella_colonnettes_20261224
+      - oem:brembo_notice_etrier_20261224
+      - oem:zf_pannes_etrier_20261222
+      - oem:ate_montage_disque_20261222
       truth_level: sourced
-content_hash: sha256:93484275775cb607330348ecbff7a6d689d555e3516b3c730e071710c70c2381
+content_hash: sha256:4edb26cc6c0e0efe143e6c6d7d9b52ede11208286836503e5f39112042d73ce0
 ---
 
 ## Définition
@@ -504,7 +536,7 @@ Quand on appuie sur la pédale, le liquide de frein pousse les pistons de l'étr
 
 - **À quoi il sert** : serrer les plaquettes contre le disque.
 - **Quand le contrôler** : à chaque changement de plaquettes.
-- **Comment le choisir** : selon le véhicule, l'essieu, le côté et le nombre de pistons.
+- **Comment le choisir** : selon le véhicule, avec la notice du fabricant de la pièce.
 - **Le point à ne pas manquer** : purger le circuit après la pose, et utiliser un outil de diagnostic si le frein de stationnement est électrique.
 
 ## Fonctionnement
@@ -520,28 +552,26 @@ La pédale met le liquide de frein sous pression. Le liquide pousse les pistons 
 - **Fuite de liquide** autour du piston ou du flexible.
 - **Pédale molle**.
 
-Le blocage vient le plus souvent du piston ou des guides. Contrôler les deux : des guides qui glissent bien ne prouvent pas que le piston est libre.
+Le piston ou les guides peuvent se bloquer : contrôler les deux.
 
-Ne pas rouler avec un étrier grippé : le disque peut surchauffer et la voiture peut devenir difficile à maîtriser dans un freinage d'urgence.
+Un étrier grippé peut faire surchauffer le frein. Faire contrôler la voiture par un professionnel sans attendre.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Critères de choix selon le véhicule
 
 - **Le véhicule** : la pièce doit convenir à la marque et au modèle.
-- **L'essieu** : un étrier avant et un étrier arrière sont différents.
-- **Le côté** : étrier gauche ou étrier droit.
-- **Le nombre de pistons** : il doit être le même que celui prévu par le constructeur.
-- **Le frein à main** : certains étriers arrière le contiennent, d'autres non.
-- **Neuf ou reconditionné** : les deux existent. Dans les deux cas, la pièce doit correspondre au véhicule.
+- **La place et le nombre de pistons** : avant ou arrière, gauche ou droite, selon la notice du fabricant de la pièce.
+- **Le frein à main** : certains étriers arrière le contiennent.
+- **Neuf ou reconditionné** : les deux existent.
 
 ### Formes et types
 
 - **Étrier flottant** : ses pistons sont d'un seul côté, et son corps glisse sur des guides, appelés aussi colonnettes. C'est le plus répandu.
 - **Étrier fixe** : il ne bouge pas et a des pistons des deux côtés. Il équipe surtout les voitures sportives ou haut de gamme.
 - **Étrier arrière avec frein à main intégré** : il tient aussi la voiture à l'arrêt. Sur certaines voitures, un moteur électrique le commande.
-- **Étrier reconditionné** : un ancien étrier remis en état, avec ses pièces usées remplacées. L'ancien étrier peut être repris en échange, contre une consigne.
-- **Corps et support** : un étrier flottant est fait d'un corps qui glisse et d'un support fixe. Ce sont deux pièces.
+- **Étrier reconditionné** : un ancien étrier remis en état, avec ses pièces usées remplacées.
+- **Corps et support** : un étrier flottant est fait de deux pièces, un corps qui glisse et un support fixe.
 
 ## Entretien & bonnes pratiques
 
@@ -549,117 +579,113 @@ Contrôler l'étrier à chaque changement de plaquettes : le piston, son souffle
 
 Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur pose demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
 
-Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il est trop bas, chercher une fuite et contrôler l'usure des plaquettes. Changer le liquide au rythme donné par le constructeur.
+Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il baisse, contrôler l'usure des plaquettes et faire chercher une fuite par un professionnel. Changer le liquide au rythme donné par le constructeur.
 
 ## Avant de remplacer la pièce
 
-Remplacer un étrier oblige à ouvrir le circuit de freinage. Il faut donc purger ce circuit après la pose, pour en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
+Remplacer un étrier oblige à ouvrir le circuit de freinage, puis à le purger, c'est-à-dire à en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
 
-- Réunir un cric, des chandelles et une clé dynamométrique.
-- Préparer un tuyau transparent et un récipient pour la purge.
-- Prendre du liquide de frein neuf, du type demandé par le constructeur.
-- Prévoir des gants, un masque et du papier absorbant.
-- Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
-- Chercher les couples de serrage et l'ordre de purge dans la documentation du constructeur.
+- Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+- Un outil pour repousser le piston.
+- Un récipient pour le liquide, du papier absorbant et le matériel de purge demandé par le constructeur.
+- Le liquide de frein demandé par le constructeur.
+- Les gants, le masque, le produit de nettoyage et la graisse demandés par la notice de la pièce.
+- Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la purge.
+- Les valeurs de serrage et l'ordre de purge donnés par le constructeur.
 
 ## Précautions de sécurité
 
 Au moindre doute, confier le travail à un professionnel.
 
-Étrier électrique : ne pas le démonter sans l'outil de diagnostic.
+Frein à main électrique : ne pas démonter l'étrier sans l'outil de diagnostic.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
 Ne jamais laisser l'étrier pendre au bout du flexible.
 
-Éviter tout contact du liquide de frein avec la peau et les yeux.
+Liquide de frein : suivre les consignes de sécurité de son fabricant.
 
-Ne pas rouler si la pédale est molle ou si du liquide fuit.
+Pédale molle ou fuite : ne pas rouler, appeler un professionnel.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Vérifier la pièce avant la pose
 
-- Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce. Les critères de choix sont sur la [page des étriers de frein](/pieces/etrier-de-frein-78.html).
-- Vérifier l'essieu, le côté et le nombre de pistons.
+- Vérifier que l'[étrier de frein](/pieces/etrier-de-frein-78.html) convient à la marque et au modèle de la voiture.
+- Vérifier sa place et le nombre de pistons avec la notice de la pièce.
 - Contrôler le soufflet du piston et les caoutchoucs des guides : ils ne doivent pas être abîmés.
 - Vérifier que les guides bougent facilement.
 
 ## Quand confier l'intervention à un professionnel
 
-Les fabricants recommandent un technicien qualifié pour remplacer un étrier. Un étrier mal monté peut provoquer un accident.
+Les fabricants recommandent un technicien qualifié pour remplacer un étrier.
 
 Confier le travail à un professionnel dans ces cas :
 
-- Le frein de stationnement est électrique et vous n'avez pas l'outil de diagnostic.
-- La voiture a l'ABS ou l'ESP, et sa purge demande un outil de diagnostic.
+- Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
+- La voiture a l'ABS ou l'ESP et vous n'avez pas l'outillage pour la purge.
 - La pédale reste molle après la purge.
-- Du liquide fuit encore après la pose.
+- Du liquide fuit après la pose.
 
 ## Dépose de la pièce
 
-1. Frein de stationnement électrique : mettre d'abord l'étrier arrière en position d'atelier avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever la voiture.
-2. Garer la voiture sur un sol stable et caler les roues qui restent au sol.
-3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
-4. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
-5. Mettre des gants et un masque.
-6. Noter la place et le sens des plaquettes, des ressorts et des fixations.
+1. Mettre les gants et le masque demandés par la notice de la pièce.
+2. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic.
+4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
+5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
+6. Noter la place des plaquettes et des ressorts.
 7. Débrancher le témoin d'usure, s'il y en a un.
-8. Retirer le ressort de maintien doucement : il est sous tension et peut blesser.
-9. Avant de reculer un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
-10. Fermer le circuit comme le demande la notice, pour que le liquide ne s'écoule pas.
-11. Desserrer le raccord du flexible pendant que l'étrier est encore fixé.
-12. Retirer les vis et détacher l'étrier, dans l'ordre donné par la notice. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
-13. Essuyer aussitôt le liquide qui coule, puis rincer à l'eau. Garder le flexible en hauteur pour limiter l'écoulement.
-14. Contrôler le flexible et le remplacer s'il est abîmé.
+8. Tenir le ressort de maintien pendant qu'on le retire : il ne doit pas se détendre d'un coup.
+9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
+10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
+11. Débrancher le flexible et retirer les vis de l'étrier, dans l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
+12. Essuyer aussitôt le liquide qui coule : il attaque la peinture.
+13. Contrôler le flexible et le remplacer s'il est abîmé.
 
 ## Pose de la pièce
 
-1. Nettoyer le support de l'étrier comme le demande la notice, et vérifier qu'il n'est pas abîmé.
-2. Vérifier que les guides bougent librement. Pour les graisser, suivre la notice de l'étrier. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs.
-3. Remettre les ressorts et les plaquettes dans le sens noté, garniture contre le disque. Ne pas mettre de graisse sur la garniture ni sur le disque.
-4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, au couple donné par le constructeur.
-5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu et qu'il tient dans son support.
+1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
+2. Vérifier que les guides bougent librement.
+3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
+4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
+5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
 6. Rebrancher le témoin d'usure, s'il y en a un.
-7. Rouvrir le circuit, comme le demande la notice.
-8. Brancher le tuyau transparent sur la vis de purge et mettre l'autre bout dans le récipient. Ouvrir la vis.
-9. Appuyer plusieurs fois sur la pédale, jusqu'à ce que le liquide sorte. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale.
-10. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
-11. Faire de même aux autres vis de purge, dans l'ordre donné par la notice de la voiture. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-12. Étrier livré déjà rempli de liquide : suivre la notice de la pièce pour la purge.
-13. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
-14. Frein de stationnement électrique : le remettre en service avec l'outil de diagnostic.
-15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix au couple donné.
+7. Rouvrir le circuit, comme le demande le constructeur.
+8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
+9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
+10. Ouvrir la vis de purge et recueillir le liquide dans un récipient, jusqu'à ce qu'il sorte sans bulle d'air.
+11. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
+12. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
+13. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
 
 ## Erreurs à éviter
 
-- **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier peut être abîmé → mettre d'abord le frein en position d'atelier.
+- **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
 - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
 - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-- **Graisser avec le mauvais produit** : les caoutchoucs peuvent gonfler → prendre le produit que demande la notice.
-- **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et rincer à l'eau.
-- **Serrer au hasard** : un mauvais couple peut abîmer les freins → suivre le couple du constructeur.
+- **Prendre n'importe quel produit** : les caoutchoucs peuvent s'abîmer → prendre celui que demande la notice.
+- **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt.
+- **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
 
 ## Contrôles après la pose
 
-- Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
-- Si la pédale reste molle, ne pas rouler : de l'air ou une fuite peut rester dans le circuit.
-- Moteur en marche, pédale appuyée, vérifier que l'étrier ne fuit pas.
+- Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
 - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
-- Vérifier que les feux stop s'allument.
-- Faire un premier essai à basse vitesse.
+- Vérifier que l'étrier ne fuit pas.
+- Faire les autres contrôles demandés par le constructeur et par le fabricant de la pièce.
+- Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
+- Si tout est bon, faire un premier essai à basse vitesse.
 
 ## Marques & qualité
 
-ATE, TRW (marque de ZF) et Brembo proposent des étriers de rechange. ATE vend des étriers neufs et des étriers reconditionnés. Il conseille le neuf pour une voiture récente ou un étrier abîmé dans sa structure, et le reconditionné pour réduire la dépense. ZF annonce le même niveau de qualité pour ses étriers TRW reconditionnés que pour les neufs. Brembo remplace les pièces internes de ses étriers rénovés, puis nettoie et traite le corps.
-
-Cette liste n'est pas un classement.
+Les étriers de frein se vendent neufs ou reconditionnés. Un étrier reconditionné est un ancien étrier remis en état. Dans les deux cas, il doit convenir à la marque et au modèle de la voiture.
 
 ## FAQ
 
 ### Peut-on rouler avec un étrier grippé ?
 
-Non. Le disque peut surchauffer, les plaquettes s'usent vite et la voiture peut devenir difficile à maîtriser dans un freinage d'urgence. Faire réparer sans attendre.
+Un étrier grippé peut faire surchauffer le frein et user les plaquettes trop vite. Faire contrôler la voiture par un professionnel sans attendre.
 
 ### Faut-il purger les freins après avoir changé un étrier ?
 
@@ -667,23 +693,25 @@ Oui. Le circuit a été ouvert, et l'air qui reste ramollit la pédale. Si l'ét
 
 ### Vaut-il mieux un étrier neuf ou reconditionné ?
 
-Les deux peuvent convenir. Un étrier reconditionné est remis en état avec des pièces neuves. Dans les deux cas, il doit correspondre au véhicule.
+Les deux existent. Un étrier reconditionné est un ancien étrier remis en état. Dans les deux cas, il doit convenir à la marque et au modèle de la voiture.
 
 ### Peut-on réparer un étrier au lieu de le changer ?
 
-Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose demande une personne qualifiée.
+Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose est à confier à un professionnel.
 
 ### Le problème vient-il du piston ou des guides ?
 
-Il faut contrôler les deux. Les guides doivent bouger facilement d'avant en arrière. Un piston rouillé ou un soufflet abîmé peut aussi bloquer l'étrier.
+Les deux peuvent se bloquer. Il faut contrôler les guides, le piston et son soufflet.
 
 ### Pourquoi la pédale est-elle molle après la pose ?
 
-De l'air est peut-être resté dans le circuit, ou du liquide fuit. Ne pas rouler et refaire la purge.
+De l'air est peut-être resté dans le circuit. Ne pas rouler et faire contrôler la voiture par un professionnel.
 
 ## Provenance & qualité
 
-Révision **proposée le 2026-12-24 (mandat MP, complément MP-1)**, sans promotion. Elle remplacera la proposition #160 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sans promotion. Elle remplacera la proposition #160 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+
+Compléments MP-2 et MP-3 (24 décembre 2026) : aucun nom de source ne figure dans les champs exportés, niveaux de qualité compris. Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur, au fabricant de la pièce ou à un professionnel. Le mot « notice » figure une fois par bloc au plus.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 

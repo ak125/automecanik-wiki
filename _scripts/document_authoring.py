@@ -128,7 +128,7 @@ def prepare_document(slug, raw_root, proposals_dir, selection_path):
     for section, (heading, key) in SECTION_SPEC.items():
         if section not in sections:
             continue
-        prose = _section_prose(sections[section])
+        prose = _section_prose(sections[section], section)
         if len(prose) < MIN_LEN:
             raise ValueError("document_section_too_short")
         editorial[key] = {"content_md": prose, "source_ids": section_sources[section], "truth_level": "inferred"}

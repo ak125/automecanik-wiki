@@ -86,7 +86,7 @@ def _numeric_exactitude(slug: str, raw_root: Path, family: str | None, ranges: d
     """
     import numeric_exactitude as NE
     catalog = cov_mod._load_catalog()
-    claims = cov_mod._collect_claims(slug, raw_root)
+    claims = cov_mod._collect_claims(slug, raw_root, valid_sections)
     resolved = [{
         "text": c["claim"],
         "source_status": _resolve_status(c, catalog, valid_sections),

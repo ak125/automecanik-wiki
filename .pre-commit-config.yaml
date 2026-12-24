@@ -87,7 +87,10 @@ repos:
       - id: wiki-quality-gates
         name: Run quality gates §2 (schema, sources, catalog_leak, commercial_promise, safety_unsourced)
         entry: python3 _scripts/quality-gates.py
-        language: system
+        language: python
+        additional_dependencies:
+          - jsonschema>=4.18
+          - PyYAML>=6.0
         files: ^(wiki|proposals)/.*\.md$
         exclude: ^(wiki|proposals)/_
 

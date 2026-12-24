@@ -150,9 +150,13 @@ def _load_catalog() -> dict:
     return {"slugs": slugs, "domain_to_slug": domain_to_slug}
 
 
-def _collect_claims(slug: str, raw_root: Path) -> list[dict]:
-    """[{claim, url, domain, conf, section, aspect, level}] depuis buckets + source-index level."""
+def _collect_claims(slug: str, raw_root: Path, valid_sections: set | None = None) -> list[dict]:
+    """[{claim, url, domain, conf, section, aspect, level}] depuis buckets + source-index level.
+
+    `valid_sections` (H2/H3 de la fiche) : une fiche qui n'a pas le titre d'une section détachée mais
+    garde celui de sa section d'origine (`FORMER_SECTION`) y conserve ses claims."""
     from author_from_raw import ASPECT_TO_SECTION, SECTION_SPEC, _parse_bucket  # réutilise le mapping contrôlé
+    from editorial_sections import FORMER_SECTION
     bdir = raw_root / "sources" / "web-research" / slug
     if not bdir.is_dir():
         return []
@@ -174,6 +178,10 @@ def _collect_claims(slug: str, raw_root: Path) -> list[dict]:
         if section is None:
             continue
         h2 = SECTION_SPEC[section][0]
+        former = FORMER_SECTION.get(section)
+        if former and valid_sections and h2 not in valid_sections:
+            former_h2 = SECTION_SPEC[former][0]
+            h2 = former_h2 if former_h2 in valid_sections else h2
         for f in facts:
             url = ""  # _parse_bucket ne rend que source_id ; re-scan pour l'URL
         # re-scan direct pour garder l'URL complète
@@ -211,7 +219,7 @@ def generate(slug: str, fiche_md: str, raw_root: Path) -> tuple[dict, dict]:
     fm, body = _split_fm(fiche_md)
     valid_sections = set(_fiche_h2h3(body))
     catalog = _load_catalog()
-    claims = _collect_claims(slug, raw_root)
+    claims = _collect_claims(slug, raw_root, valid_sections)
 
     entries: list[dict] = []           # tier VALIDE (FK ok) → comptent dim A
     to_validate: dict[str, dict] = {}  # tier CANDIDAT (par domaine) → rapport, ne comptent pas

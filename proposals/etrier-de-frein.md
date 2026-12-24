@@ -343,7 +343,7 @@ entity_data:
       content_md: |-
         Contrôler l'étrier à chaque changement de plaquettes : le piston, son soufflet et les guides. Les guides doivent bouger facilement.
 
-        Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur pose demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
+        Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur montage demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
 
         Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il baisse, contrôler l'usure des plaquettes et faire chercher une fuite par un professionnel. Changer le liquide au rythme donné par le constructeur.
       source_ids:
@@ -423,7 +423,7 @@ entity_data:
         - Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
         - La voiture a l'ABS ou l'ESP et vous n'avez pas l'outillage pour la purge.
         - La pédale reste molle après la purge.
-        - Du liquide fuit après la pose.
+        - Du liquide fuit après le remontage.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_frein_electrique_20261224
@@ -439,7 +439,7 @@ entity_data:
         2. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
         3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic. Sans cet outil, ne pas démonter l'étrier arrière.
         4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
-        5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
+        5. Poser tout de suite la voiture sur des chandelles, puis démonter la roue.
         6. Noter la place des plaquettes et des ressorts.
         7. Débrancher le témoin d'usure, s'il y en a un.
         8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
@@ -471,8 +471,8 @@ entity_data:
       content_md: |-
         1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
         2. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs : ils gonflent. Vérifier que les guides bougent librement.
-        3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
-        4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
+        3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque : la voiture peut mal freiner.
+        4. Monter l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
         5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
         6. Rebrancher le témoin d'usure, s'il y en a un.
         7. Rouvrir le circuit, comme le demande le constructeur.
@@ -501,10 +501,11 @@ entity_data:
       - oem:renault_kangoo_changement_roue_cric
       - oem:delphi_bruit_freins_20261224
       - oem:brembo_notice_remplacement_disque_20261222
+      - oem:hella_montage_disque_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après la pose.
+        - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après le remontage.
         - **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler. → Prendre celui que demande la notice.
         - **Serrer au hasard** : un mauvais serrage peut abîmer les freins. → Suivre la valeur du constructeur, avec une clé dynamométrique.
       source_ids:
@@ -521,7 +522,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale est ferme.
-        - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
+        - Vérifier que le niveau du liquide est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier que l'étrier ne fuit pas : selon Brembo, le faire aussi moteur en marche.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
@@ -548,13 +549,13 @@ entity_data:
 
         ## Peut-on réparer un étrier au lieu de le changer ?
 
-        Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose est à confier à un professionnel.
+        Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur montage est à confier à un professionnel.
 
         ## Le problème vient-il du piston ou des guides ?
 
         Les deux peuvent se bloquer. Il faut contrôler les guides, le piston et son soufflet.
 
-        ## Pourquoi la pédale est-elle molle après la pose ?
+        ## Pourquoi la pédale est-elle molle après le remontage ?
 
         De l'air est peut-être resté dans le circuit. Faire contrôler la voiture par un professionnel.
       source_ids:
@@ -588,7 +589,7 @@ entity_data:
         - oem:brembo_notice_etrier_20261224
         - oem:zf_pannes_etrier_20261222
       - question: Peut-on réparer un étrier au lieu de le changer ?
-        answer_md: Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose est à confier à un professionnel.
+        answer_md: Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur montage est à confier à un professionnel.
         source_ids:
         - oem:brembo_kit_reparation_etriers_20261222
         - oem:hella_colonnettes_20261224
@@ -599,7 +600,7 @@ entity_data:
         - oem:ate_montage_disque_20261222
         - oem:hella_colonnettes_20261224
         - oem:zf_pannes_etrier_20261222
-      - question: Pourquoi la pédale est-elle molle après la pose ?
+      - question: Pourquoi la pédale est-elle molle après le remontage ?
         answer_md: De l'air est peut-être resté dans le circuit. Faire contrôler la voiture par un professionnel.
         source_ids:
         - oem:ate_etriers_frein_20261222
@@ -622,7 +623,7 @@ Quand on appuie sur la pédale, le liquide de frein pousse les pistons de l'étr
 - **À quoi il sert** : serrer les plaquettes contre le disque.
 - **Quand le contrôler** : à chaque changement de plaquettes.
 - **Comment le choisir** : selon le véhicule, avec la notice du fabricant de la pièce.
-- **Le point à ne pas manquer** : purger le circuit après la pose, et utiliser un outil de diagnostic si le frein de stationnement est électrique.
+- **Le point à ne pas manquer** : purger le circuit après le remontage, et utiliser un outil de diagnostic si le frein de stationnement est électrique.
 
 ## Fonctionnement
 
@@ -662,7 +663,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 Contrôler l'étrier à chaque changement de plaquettes : le piston, son soufflet et les guides. Les guides doivent bouger facilement.
 
-Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur pose demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
+Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté. S'ils sont abîmés, la rouille peut bloquer le piston ou les guides. Remplacer toute pièce abîmée. Des kits de réparation existent pour les guides, les pistons et les joints : leur montage demande une personne qualifiée. Pour graisser les guides, suivre la notice de l'étrier.
 
 Le niveau du liquide de frein doit rester entre les repères minimum et maximum. S'il baisse, contrôler l'usure des plaquettes et faire chercher une fuite par un professionnel. Changer le liquide au rythme donné par le constructeur.
 
@@ -706,7 +707,7 @@ Confier le travail à un professionnel dans ces cas :
 - Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
 - La voiture a l'ABS ou l'ESP et vous n'avez pas l'outillage pour la purge.
 - La pédale reste molle après la purge.
-- Du liquide fuit après la pose.
+- Du liquide fuit après le remontage.
 
 ## Dépose de la pièce
 
@@ -714,7 +715,7 @@ Confier le travail à un professionnel dans ces cas :
 2. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
 3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic. Sans cet outil, ne pas démonter l'étrier arrière.
 4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
-5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
+5. Poser tout de suite la voiture sur des chandelles, puis démonter la roue.
 6. Noter la place des plaquettes et des ressorts.
 7. Débrancher le témoin d'usure, s'il y en a un.
 8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
@@ -728,8 +729,8 @@ Confier le travail à un professionnel dans ces cas :
 
 1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
 2. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs : ils gonflent. Vérifier que les guides bougent librement.
-3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
-4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
+3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque : la voiture peut mal freiner.
+4. Monter l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
 5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
 6. Rebrancher le témoin d'usure, s'il y en a un.
 7. Rouvrir le circuit, comme le demande le constructeur.
@@ -745,14 +746,14 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Erreurs à éviter
 
-- **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après la pose.
+- **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après le remontage.
 - **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler. → Prendre celui que demande la notice.
 - **Serrer au hasard** : un mauvais serrage peut abîmer les freins. → Suivre la valeur du constructeur, avec une clé dynamométrique.
 
 ## Contrôles après la pose
 
 - Vérifier que la pédale est ferme.
-- Vérifier que le niveau du liquide est entre les repères minimum et maximum.
+- Vérifier que le niveau du liquide est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que l'étrier ne fuit pas : selon Brembo, le faire aussi moteur en marche.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
@@ -776,13 +777,13 @@ Les deux existent. Un étrier reconditionné est un ancien étrier remis en éta
 
 ### Peut-on réparer un étrier au lieu de le changer ?
 
-Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur pose est à confier à un professionnel.
+Parfois. Des kits de réparation existent pour les guides, les pistons et les joints. Leur montage est à confier à un professionnel.
 
 ### Le problème vient-il du piston ou des guides ?
 
 Les deux peuvent se bloquer. Il faut contrôler les guides, le piston et son soufflet.
 
-### Pourquoi la pédale est-elle molle après la pose ?
+### Pourquoi la pédale est-elle molle après le remontage ?
 
 De l'air est peut-être resté dans le circuit. Faire contrôler la voiture par un professionnel.
 
@@ -793,6 +794,8 @@ Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sa
 Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
+
+Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

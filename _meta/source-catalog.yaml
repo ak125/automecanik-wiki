@@ -1083,6 +1083,133 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Flexible de frein, blocs R3 (mandat MR, 2026-12-24) ───
+  - slug: hella_flexibles_conduites_20261224
+    title: 'HELLA — Brake hoses and brake lines'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-8a35396ffc3b4e120bf97f740b4ebfa5a2309a77a512ceef23d8f413aa96a22b
+      expected_sha256: 'sha256:b11632e886dd34afa673fa5904b3a564241008fe3c0b1ed6d4a887f3aec54a31'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-flexibles-conduites-20261224-8a35396f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake hoses and brake lines » (en anglais) (capture RAW du 2026-12-24, sha256:b11632e8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/sg/ti/brake-hoses-and-brake-lines/
+      Passages retenus : contrôle à chaque entretien ; fissures, bulles, corrosion ; montage sans tension ni torsion.
+      Portée : flexibles et conduites de frein.
+      Ne fonde PAS : une durée de vie ni un remplacement par paire.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_conduites_cables_20261224
+    title: 'HELLA — Brake line and hand brake cables'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-735457860afa53d0ea10af4338db50a3a361f0ff03fbdbb13716cd2b6bb9fc62
+      expected_sha256: 'sha256:d6b194f85cb1b0d4d544e3e3bd26a68baf42492cd79fbead76b7ac58e95ca58a'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-conduites-cables-20261224-73545786.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake line and hand brake cables » (en anglais) (capture RAW du 2026-12-24, sha256:d6b194f8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/au/technical/brakes/brake-line-and-hand-brake-cables/
+      Passages retenus : normes des flexibles ; frottement, fissures, bulles, corrosion ; un mauvais montage met des vies en danger.
+      Portée : flexibles, conduites et câbles de frein à main.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_flexibles_frein_20261224
+    title: 'Kia — Notice MQ4A 2026 : Brake hoses and lines'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-a8e4c651449a76ec011af7fedd91929ca887258646441da7354d56bd555dec73
+      expected_sha256: 'sha256:e0ae90769c599f5d7d3edc1e1c2dd9d089e31c5e3cee6f0061bbe287e4e62b13'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/ownersmanual-kia-com-wl-mr-kia-flexibles-20261224-a8e4c651.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia, page « Brake hoses and lines » (en anglais) (capture RAW du 2026-12-24, sha256:e0ae9076…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/MQ4A/2026/en_US/topics/t00805.html
+      Passages retenus : contrôle visuel : pose, frottement, fissures, fuite ; pièce abîmée remplacée tout de suite.
+      Portée : entretien des véhicules Kia de la notice.
+      Ne fonde PAS : un rythme de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: jurid_purge_freins_20261224
+    title: 'Jurid — Brake efficiency: brake fluid, bleeding and brake hoses'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
+      expected_sha256: 'sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Jurid sur le liquide de frein, la purge et les flexibles (en anglais) (capture RAW du 2026-12-24, sha256:1014f741…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/technical-support/light-vehicles/technical-tips/brake-efficiency.html
+      Passages retenus : type de liquide du constructeur ; ordre de purge ; flexible gonflé ou qui fuit ; flexible ni plié ni tordu.
+      Portée : voitures à disques ou à tambours.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_flexibles_20261224
+    title: 'Delphi — Brake hoses'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-425ebf27b2eb2ff2cac39c8eb1366b06cc47c8b5b9b4005f97893224d6f2b466
+      expected_sha256: 'sha256:9e639d6c69041396eac29b77894f79dfa9e5f5f139baf8587ee9f34cc2fe0656'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/delphiautoparts-com-wl-mr-delphi-flexibles-20261224-425ebf27.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Brake Hoses » (en anglais) (capture RAW du 2026-12-24, sha256:9e639d6c…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/products-and-technologies/braking-steering-suspension/braking/brake-hoses
+      Passages retenus : rôle du flexible ; étrier ou cylindre de roue ; caoutchouc et tresses.
+      Portée : flexibles de rechange Delphi.
+      Ne fonde PAS : une promesse de meilleur freinage.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_fuite_liquide_20261224
+    title: 'ATE — Fuite de liquide de frein : symptômes et réparation'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE (Continental)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
+      expected_sha256: 'sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Fuite de liquide de frein » (capture RAW du 2026-12-24, sha256:216663d7…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/blog/fuite-liquide-frein/
+      Passages retenus : signes de fuite ; ne pas rouler ; cylindre de roue et mâchoires souillées ; purge obligatoire ; remplacement par paire en général.
+      Portée : circuit hydraulique de freinage.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

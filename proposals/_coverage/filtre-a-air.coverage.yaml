@@ -780,7 +780,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-safety-warnings-098
   section: '## Précautions de sécurité'
-  text_anchor: Couper le contact et laisser refroidir le moteur
+  text_anchor: il peut démarrer même moteur arrêté
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -788,7 +788,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-safety-warnings-099
   section: '## Précautions de sécurité'
-  text_anchor: Couper le contact et laisser refroidir le moteur
+  text_anchor: il peut démarrer même moteur arrêté
   source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -796,7 +796,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-safety-warnings-100
   section: '## Précautions de sécurité'
-  text_anchor: Couper le contact et laisser refroidir le moteur
+  text_anchor: il peut démarrer même moteur arrêté
   source_slug: kia_cd2023_ventilateur_moteur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -804,53 +804,37 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-safety-warnings-101
   section: '## Précautions de sécurité'
-  text_anchor: il peut démarrer même moteur arrêté
-  source_slug: renault_clio5p1_niveaux_filtres_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-safety-warnings-102
-  section: '## Précautions de sécurité'
-  text_anchor: il peut démarrer même moteur arrêté
-  source_slug: nissan_precautions_entretien_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-safety-warnings-103
-  section: '## Précautions de sécurité'
-  text_anchor: il peut démarrer même moteur arrêté
-  source_slug: kia_cd2023_ventilateur_moteur_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-safety-warnings-104
-  section: '## Précautions de sécurité'
   text_anchor: Selon Nissan, ne pas démarrer sans filtre
   source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-safety-warnings-105
+- claim_id: air-safety-warnings-102
   section: '## Précautions de sécurité'
-  text_anchor: ne jamais verser de carburant dans l'entrée d'air du moteur
-  source_slug: nissan_xtrail2024_filtre_air_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-safety-warnings-106
-  section: '## Précautions de sécurité'
-  text_anchor: Selon Renault, mettre les essuie-vitres sur arrêt
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-pre-install-checks-107
+- claim_id: air-safety-warnings-103
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-safety-warnings-104
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-pre-install-checks-105
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le vérifier dans le catalogue du fabricant
   source_slug: mann_filter_filtre_air_gamme_20261222
@@ -858,7 +842,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-pre-install-checks-108
+- claim_id: air-pre-install-checks-106
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le vérifier dans le catalogue du fabricant
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -866,7 +850,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-pre-install-checks-109
+- claim_id: air-pre-install-checks-107
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier si la notice du véhicule demande une pièce d'origine
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
@@ -874,7 +858,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-pre-install-checks-110
+- claim_id: air-pre-install-checks-108
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier si la notice du véhicule demande une pièce d'origine
   source_slug: renault_master3_conseils_entretien_antipollution_20261115
@@ -882,7 +866,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-professional-help-111
+- claim_id: air-professional-help-109
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Confier ce remplacement à un mécanicien ou au réseau de la marque
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
@@ -890,9 +874,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-professional-help-112
+- claim_id: air-professional-help-110
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Confier ce remplacement à un mécanicien ou au réseau de la marque
+  source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-111
+  section: '## Dépose de la pièce'
+  text_anchor: Débrancher ce qui gêne l'ouverture du boîtier
+  source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-112
+  section: '## Dépose de la pièce'
+  text_anchor: Débrancher ce qui gêne l'ouverture du boîtier
   source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -900,32 +900,32 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-113
   section: '## Dépose de la pièce'
-  text_anchor: Débrancher ce qui gêne l'ouverture du boîtier
-  source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+  text_anchor: Retirer l'ancien filtre
+  source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-114
   section: '## Dépose de la pièce'
-  text_anchor: Débrancher ce qui gêne l'ouverture du boîtier
-  source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
+  text_anchor: Retirer l'ancien filtre
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-115
   section: '## Dépose de la pièce'
-  text_anchor: Retirer l'ancien filtre
-  source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
+  text_anchor: Ne laisser entrer ni poussière ni saleté dans le conduit
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-116
   section: '## Dépose de la pièce'
-  text_anchor: Retirer l'ancien filtre
-  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  text_anchor: Ne laisser entrer ni poussière ni saleté dans le conduit
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -933,52 +933,12 @@ coverage_entries:
 - claim_id: air-removal-procedure-117
   section: '## Dépose de la pièce'
   text_anchor: Ne laisser entrer ni poussière ni saleté dans le conduit
-  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-118
-  section: '## Dépose de la pièce'
-  text_anchor: Ne laisser entrer ni poussière ni saleté dans le conduit
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-119
-  section: '## Dépose de la pièce'
-  text_anchor: Ne laisser entrer ni poussière ni saleté dans le conduit
   source_slug: filtron_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-removal-procedure-120
-  section: '## Dépose de la pièce'
-  text_anchor: Couper le contact et attendre que le moteur refroidisse
-  source_slug: renault_clio5p1_niveaux_filtres_20261115
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-121
-  section: '## Dépose de la pièce'
-  text_anchor: Couper le contact et attendre que le moteur refroidisse
-  source_slug: nissan_precautions_entretien_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-122
-  section: '## Dépose de la pièce'
-  text_anchor: Couper le contact et attendre que le moteur refroidisse
-  source_slug: kia_cd2023_ventilateur_moteur_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-123
+- claim_id: air-removal-procedure-118
   section: '## Dépose de la pièce'
   text_anchor: c'est un conduit d'air ou la prise du débitmètre d'air
   source_slug: nissan_qashqai_epower2024_filtre_air_20261222
@@ -986,7 +946,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-removal-procedure-124
+- claim_id: air-removal-procedure-119
   section: '## Dépose de la pièce'
   text_anchor: c'est un conduit d'air ou la prise du débitmètre d'air
   source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
@@ -994,7 +954,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-removal-procedure-125
+- claim_id: air-removal-procedure-120
   section: '## Dépose de la pièce'
   text_anchor: défaire ses attaches ou ses vis
   source_slug: ryco_faq_filtres
@@ -1002,9 +962,49 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-removal-procedure-126
+- claim_id: air-removal-procedure-121
   section: '## Dépose de la pièce'
   text_anchor: défaire ses attaches ou ses vis
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-122
+  section: '## Dépose de la pièce'
+  text_anchor: défaire ses attaches ou ses vis
+  source_slug: filtron_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-123
+  section: '## Dépose de la pièce'
+  text_anchor: Nettoyer le fond du boîtier avec un chiffon humide
+  source_slug: filtron_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-124
+  section: '## Dépose de la pièce'
+  text_anchor: Nettoyer le fond du boîtier avec un chiffon humide
+  source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-125
+  section: '## Dépose de la pièce'
+  text_anchor: Ne pas pousser la saleté vers le moteur
+  source_slug: filtron_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-removal-procedure-126
+  section: '## Dépose de la pièce'
+  text_anchor: Ne pas pousser la saleté vers le moteur
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1012,88 +1012,88 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-127
   section: '## Dépose de la pièce'
-  text_anchor: défaire ses attaches ou ses vis
-  source_slug: filtron_remplacement_filtre_air_20261223
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-128
   section: '## Dépose de la pièce'
-  text_anchor: Nettoyer le fond du boîtier avec un chiffon humide
-  source_slug: filtron_remplacement_filtre_air_20261223
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-129
   section: '## Dépose de la pièce'
-  text_anchor: Nettoyer le fond du boîtier avec un chiffon humide
-  source_slug: nissan_xtrail2024_filtre_air_20261222
-  evidence_type: oem_technical_page
+  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-130
   section: '## Dépose de la pièce'
-  text_anchor: Ne pas pousser la saleté vers le moteur
-  source_slug: filtron_remplacement_filtre_air_20261223
+  text_anchor: Selon Renault, mettre aussi les essuie-vitres sur arrêt
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-131
   section: '## Dépose de la pièce'
-  text_anchor: Ne pas pousser la saleté vers le moteur
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  text_anchor: ne jamais verser de carburant dans l'entrée d'air
+  source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-132
   section: '## Dépose de la pièce'
-  text_anchor: Selon Filtron, il ne doit pas être fissuré
-  source_slug: filtron_remplacement_filtre_air_20261223
+  text_anchor: Selon Nissan, tant que le filtre est retiré, rester prudent
+  source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-removal-procedure-133
   section: '## Dépose de la pièce'
-  text_anchor: Selon Nissan, rester prudent près du moteur
-  source_slug: nissan_xtrail2024_filtre_air_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-removal-procedure-134
-  section: '## Dépose de la pièce'
-  text_anchor: Selon Nissan, rester prudent près du moteur
+  text_anchor: Selon Nissan, tant que le filtre est retiré, rester prudent
   source_slug: nissan_juke2024_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-removal-procedure-135
-  section: '## Dépose de la pièce'
-  text_anchor: ses conduits d'air ne doivent pas fuir
+- claim_id: air-installation-procedure-134
+  section: '## Pose de la pièce'
+  text_anchor: Vérifier que son joint est bien en place
   source_slug: filtron_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-installation-procedure-135
+  section: '## Pose de la pièce'
+  text_anchor: Vérifier que son joint est bien en place
+  source_slug: ryco_filtre_air_bons_gestes_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-installation-procedure-136
   section: '## Pose de la pièce'
-  text_anchor: Vérifier que son joint est bien en place
-  source_slug: filtron_remplacement_filtre_air_20261223
+  text_anchor: Remettre le couvercle et fermer ses attaches
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-installation-procedure-137
   section: '## Pose de la pièce'
-  text_anchor: Vérifier que son joint est bien en place
-  source_slug: ryco_filtre_air_bons_gestes_20261223
+  text_anchor: Remettre le couvercle et fermer ses attaches
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1101,28 +1101,12 @@ coverage_entries:
 - claim_id: air-installation-procedure-138
   section: '## Pose de la pièce'
   text_anchor: Remettre le couvercle et fermer ses attaches
-  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-installation-procedure-139
-  section: '## Pose de la pièce'
-  text_anchor: Remettre le couvercle et fermer ses attaches
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-installation-procedure-140
-  section: '## Pose de la pièce'
-  text_anchor: Remettre le couvercle et fermer ses attaches
   source_slug: ryco_filtre_air_bons_gestes_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-installation-procedure-141
+- claim_id: air-installation-procedure-139
   section: '## Pose de la pièce'
   text_anchor: Remettre en place tout ce qui a été débranché
   source_slug: nissan_qashqai_epower2024_filtre_air_20261222
@@ -1130,7 +1114,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-installation-procedure-142
+- claim_id: air-installation-procedure-140
   section: '## Pose de la pièce'
   text_anchor: Remettre en place tout ce qui a été débranché
   source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
@@ -1138,7 +1122,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-installation-procedure-143
+- claim_id: air-installation-procedure-141
   section: '## Pose de la pièce'
   text_anchor: fermer ses attaches ou ses vis
   source_slug: ryco_faq_filtres
@@ -1146,7 +1130,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-installation-procedure-144
+- claim_id: air-installation-procedure-142
   section: '## Pose de la pièce'
   text_anchor: fermer ses attaches ou ses vis
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
@@ -1154,7 +1138,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-145
+- claim_id: air-common-mistakes-143
   section: '## Erreurs à éviter'
   text_anchor: de l'air non filtré entre dans le moteur et peut l'abîmer
   source_slug: filtron_joint_filtre_air_20261223
@@ -1162,7 +1146,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-146
+- claim_id: air-common-mistakes-144
   section: '## Erreurs à éviter'
   text_anchor: de l'air non filtré entre dans le moteur et peut l'abîmer
   source_slug: ryco_filtre_air_bons_gestes_20261223
@@ -1170,7 +1154,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-147
+- claim_id: air-common-mistakes-145
   section: '## Erreurs à éviter'
   text_anchor: contrôler tout le joint avant de refermer
   source_slug: filtron_remplacement_filtre_air_20261223
@@ -1178,7 +1162,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-148
+- claim_id: air-common-mistakes-146
   section: '## Erreurs à éviter'
   text_anchor: contrôler tout le joint avant de refermer
   source_slug: ryco_filtre_air_bons_gestes_20261223
@@ -1186,7 +1170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-149
+- claim_id: air-common-mistakes-147
   section: '## Erreurs à éviter'
   text_anchor: le moteur perd de la puissance et consomme plus
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -1194,23 +1178,23 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
+- claim_id: air-common-mistakes-148
+  section: '## Erreurs à éviter'
+  text_anchor: le moteur perd de la puissance et consomme plus
+  source_slug: delphi_filtre_air_debitmetre_20261022
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-common-mistakes-149
+  section: '## Erreurs à éviter'
+  text_anchor: le moteur perd de la puissance et consomme plus
+  source_slug: delphi_filtre_air_debitmetre_20261022
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: air-common-mistakes-150
-  section: '## Erreurs à éviter'
-  text_anchor: le moteur perd de la puissance et consomme plus
-  source_slug: delphi_filtre_air_debitmetre_20261022
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-common-mistakes-151
-  section: '## Erreurs à éviter'
-  text_anchor: le moteur perd de la puissance et consomme plus
-  source_slug: delphi_filtre_air_debitmetre_20261022
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-common-mistakes-152
   section: '## Erreurs à éviter'
   text_anchor: suivre le programme d'entretien du véhicule
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -1218,7 +1202,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-common-mistakes-153
+- claim_id: air-common-mistakes-151
   section: '## Erreurs à éviter'
   text_anchor: suivre le programme d'entretien du véhicule
   source_slug: nissan_xtrail2024_filtre_air_20261222
@@ -1226,7 +1210,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-154
+- claim_id: air-common-mistakes-152
   section: '## Erreurs à éviter'
   text_anchor: des saletés passent et peuvent abîmer le moteur
   source_slug: ryco_idees_recues_filtre_air_20261224
@@ -1234,7 +1218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-common-mistakes-155
+- claim_id: air-common-mistakes-153
   section: '## Erreurs à éviter'
   text_anchor: des saletés passent et peuvent abîmer le moteur
   source_slug: filtron_joint_filtre_air_20261223
@@ -1242,7 +1226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-156
+- claim_id: air-post-install-checks-154
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elles sont toutes rebranchées
   source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
@@ -1250,7 +1234,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-157
+- claim_id: air-post-install-checks-155
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elles sont toutes rebranchées
   source_slug: nissan_qashqai_epower2024_filtre_air_20261222
@@ -1258,7 +1242,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-158
+- claim_id: air-post-install-checks-156
   section: '## Contrôles après la pose'
   text_anchor: vérifier que le filtre est en place
   source_slug: nissan_xtrail2024_filtre_air_20261222
@@ -1266,7 +1250,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-159
+- claim_id: air-post-install-checks-157
   section: '## Contrôles après la pose'
   text_anchor: vérifier que le filtre est en place
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
@@ -1274,7 +1258,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-160
+- claim_id: air-post-install-checks-158
   section: '## Contrôles après la pose'
   text_anchor: le couvercle est bien fermé
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
@@ -1282,7 +1266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-161
+- claim_id: air-post-install-checks-159
   section: '## Contrôles après la pose'
   text_anchor: le couvercle est bien fermé
   source_slug: ryco_filtre_air_bons_gestes_20261223
@@ -1290,7 +1274,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-162
+- claim_id: air-post-install-checks-160
   section: '## Contrôles après la pose'
   text_anchor: contrôler que le joint du filtre est bien en place
   source_slug: filtron_joint_filtre_air_20261223
@@ -1298,7 +1282,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-post-install-checks-163
+- claim_id: air-post-install-checks-161
   section: '## Contrôles après la pose'
   text_anchor: contrôler que le joint du filtre est bien en place
   source_slug: mahle_filtres_air_types_20261224
@@ -1306,10 +1290,26 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-faq-164
+- claim_id: air-faq-162
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
   text_anchor: Cela dépend du filtre et du véhicule
   source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-163
+  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
+  text_anchor: Cela dépend du filtre et du véhicule
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-164
+  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
+  text_anchor: Cela dépend du filtre et du véhicule
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1317,7 +1317,7 @@ coverage_entries:
 - claim_id: air-faq-165
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
   text_anchor: Cela dépend du filtre et du véhicule
-  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1325,23 +1325,23 @@ coverage_entries:
 - claim_id: air-faq-166
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
   text_anchor: Cela dépend du filtre et du véhicule
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  source_slug: ryco_filtre_air_bons_gestes_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-faq-167
-  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
-  text_anchor: Cela dépend du filtre et du véhicule
-  source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+  section: '### Peut-on rouler sans filtre à air ?'
+  text_anchor: Non, jamais
+  source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: air-faq-168
-  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
-  text_anchor: Cela dépend du filtre et du véhicule
-  source_slug: ryco_filtre_air_bons_gestes_20261223
+  section: '### Peut-on rouler sans filtre à air ?'
+  text_anchor: Non, jamais
+  source_slug: nissan_juke2024_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1349,28 +1349,12 @@ coverage_entries:
 - claim_id: air-faq-169
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Non, jamais
-  source_slug: nissan_xtrail2024_filtre_air_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-faq-170
-  section: '### Peut-on rouler sans filtre à air ?'
-  text_anchor: Non, jamais
-  source_slug: nissan_juke2024_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-faq-171
-  section: '### Peut-on rouler sans filtre à air ?'
-  text_anchor: Non, jamais
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-172
+- claim_id: air-faq-170
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Sans filtre, le moteur s'use plus vite
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
@@ -1378,7 +1362,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-173
+- claim_id: air-faq-171
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Sans filtre, le moteur s'use plus vite
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -1386,7 +1370,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-faq-174
+- claim_id: air-faq-172
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: ce sont deux pièces différentes
   source_slug: renault_clio5p1_niveaux_filtres_20261115
@@ -1394,7 +1378,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-175
+- claim_id: air-faq-173
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: ce sont deux pièces différentes
   source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
@@ -1402,7 +1386,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-176
+- claim_id: air-faq-174
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: Le filtre à air protège le moteur
   source_slug: delphi_filtre_air_debitmetre_20261022
@@ -1410,7 +1394,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-177
+- claim_id: air-faq-175
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: Le filtre à air protège le moteur
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -1418,7 +1402,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-faq-178
+- claim_id: air-faq-176
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: Il est dans un boîtier, sur l'arrivée d'air du moteur
   source_slug: nissan_qashqai_epower2024_filtre_air_20261222
@@ -1426,7 +1410,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-179
+- claim_id: air-faq-177
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: Il est dans un boîtier, sur l'arrivée d'air du moteur
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
@@ -1434,7 +1418,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-180
+- claim_id: air-faq-178
   section: '### Le filtre à air et le filtre d''habitacle sont-ils la même pièce ?'
   text_anchor: Il est dans un boîtier, sur l'arrivée d'air du moteur
   source_slug: wikipedia_fr_filtre_a_air
@@ -1442,7 +1426,7 @@ coverage_entries:
   confidence: low
   source_policy: manual_review
   source_status: captured
-- claim_id: air-faq-181
+- claim_id: air-faq-179
   section: '### Un filtre à air encrassé gêne-t-il un moteur turbo ?'
   text_anchor: Un filtre bouché peut faire perdre de la puissance à un moteur turbo
   source_slug: mahle_turbo_perte_puissance_20261022
@@ -1450,7 +1434,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-182
+- claim_id: air-faq-180
   section: '### Un filtre à air encrassé gêne-t-il un moteur turbo ?'
   text_anchor: Un filtre bouché peut faire perdre de la puissance à un moteur turbo
   source_slug: garrett_diagnostic_turbo_20261022
@@ -1458,7 +1442,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-183
+- claim_id: air-faq-181
   section: '### Un filtre à air peut-il abîmer le débitmètre ?'
   text_anchor: Des saletés peuvent alors atteindre ce capteur
   source_slug: delphi_filtre_air_debitmetre_20261022
@@ -1466,7 +1450,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-184
+- claim_id: air-faq-182
   section: '### Un filtre à air peut-il abîmer le débitmètre ?'
   text_anchor: Des saletés peuvent alors atteindre ce capteur
   source_slug: filtron_joint_filtre_air_20261223
@@ -1474,7 +1458,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-185
+- claim_id: air-faq-183
   section: '### Quand faut-il changer le filtre à air ?'
   text_anchor: Un repère courant est une fois par an
   source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
@@ -1482,7 +1466,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-186
+- claim_id: air-faq-184
   section: '### Quand faut-il changer le filtre à air ?'
   text_anchor: Un repère courant est une fois par an
   source_slug: ryco_faq_filtres
@@ -1490,7 +1474,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-187
+- claim_id: air-faq-185
   section: '### Quand faut-il changer le filtre à air ?'
   text_anchor: plus souvent sur des routes poussiéreuses
   source_slug: ryco_faq_filtres
@@ -1498,7 +1482,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-188
+- claim_id: air-faq-186
   section: '### Quand faut-il changer le filtre à air ?'
   text_anchor: plus souvent sur des routes poussiéreuses
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
@@ -1506,9 +1490,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-189
+- claim_id: air-faq-187
   section: '### Comment savoir si le filtre à air est sale ?'
   text_anchor: Il faut ouvrir son boîtier et le regarder
+  source_slug: delphi_filtre_air_debitmetre_20261022
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-188
+  section: '### Comment savoir si le filtre à air est sale ?'
+  text_anchor: Il faut ouvrir son boîtier et le regarder
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-189
+  section: '### Comment savoir si le filtre à air est sale ?'
+  text_anchor: une consommation en hausse ou une fumée noire
   source_slug: delphi_filtre_air_debitmetre_20261022
   evidence_type: oem_technical_page
   confidence: high
@@ -1516,29 +1516,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-faq-190
   section: '### Comment savoir si le filtre à air est sale ?'
-  text_anchor: Il faut ouvrir son boîtier et le regarder
-  source_slug: ryco_faq_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-faq-191
-  section: '### Comment savoir si le filtre à air est sale ?'
-  text_anchor: une consommation en hausse ou une fumée noire
-  source_slug: delphi_filtre_air_debitmetre_20261022
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: air-faq-192
-  section: '### Comment savoir si le filtre à air est sale ?'
   text_anchor: une consommation en hausse ou une fumée noire
   source_slug: web_carglass_types_filtre_habitacle_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-faq-193
+- claim_id: air-faq-191
   section: '### Comment savoir si le filtre à air est sale ?'
   text_anchor: une consommation en hausse ou une fumée noire
   source_slug: hella_techworld_filtres_air_gamme_20261022
@@ -1546,7 +1530,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: air-faq-194
+- claim_id: air-faq-192
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Le filtre protège aussi du feu
   source_slug: nissan_xtrail2024_filtre_air_20261222
@@ -1554,7 +1538,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-195
+- claim_id: air-faq-193
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Le filtre protège aussi du feu
   source_slug: nissan_juke2024_filtre_air_20261223
@@ -1562,10 +1546,90 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: air-faq-196
+- claim_id: air-faq-194
   section: '### Peut-on rouler sans filtre à air ?'
   text_anchor: Le filtre protège aussi du feu
   source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-195
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: confier le travail à un mécanicien
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-196
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: confier le travail à un mécanicien
+  source_slug: ryco_ford_ranger_raptor_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-197
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: la notice décrit alors les gestes
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-198
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: la notice décrit alors les gestes
+  source_slug: nissan_qashqai_epower2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-199
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: choisir un filtre prévu pour ce moteur
+  source_slug: mann_filter_filtre_air_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: air-faq-200
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: choisir un filtre prévu pour ce moteur
+  source_slug: hella_techworld_filtres_air_gamme_20261022
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: air-faq-201
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: avec un joint qui ferme bien
+  source_slug: filtron_joint_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-202
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: avec un joint qui ferme bien
+  source_slug: ryco_filtre_air_bons_gestes_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-203
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: certaines demandent une pièce d'origine
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: air-faq-204
+  section: '### Filtre à air d''origine ou d''une autre marque ?'
+  text_anchor: certaines demandent une pièce d'origine
+  source_slug: renault_master3_conseils_entretien_antipollution_20261115
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

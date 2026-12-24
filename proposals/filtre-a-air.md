@@ -226,7 +226,7 @@ provenance:
   promoted_from: proposals/filtre-a-air.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat LZ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#156, 3cfb5bf8), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en cinq questions séparées. Sept captures nouvelles (PR RAW 102, non fusionnée) : Filtron (remplacement, joint, gamme), Nissan Juke 2024, Kia 2023 code BD, Ryco (bons gestes, Ford Ranger Raptor). Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL), Renault et Nissan aussi (Alliance). Quatre précautions affichées n''ont qu''un éditeur et commencent par « Selon … » (Nissan, Renault, Filtron) : à confirmer par le département 11. Une valeur chiffrée, « une fois par an », a deux éditeurs (Filtron, Ryco). no_disputed_claims reste true : depuis le mandat MQ, les divergences (nettoyage du filtre, filtres portant de l''huile, qui peut faire le travail) ne sont plus dans le texte affiché ; elles sont notées en Provenance. pg_id : 510 dans la fiche promue, 8 dans cette révision ; changement d''identité renvoyé à l''owner (P54). Seule la capture Wikipédia est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de véhicule ; nom de source au bloc des marques et dans ces quatre précautions ; gestes propres à une notice renvoyés à la notice du véhicule. À relire. Complément MQ-3 : faits retirés remis quand un deuxième éditeur a été trouvé (six captures, PR RAW 108, non fusionnée).'
+review_notes: 'Révisée le 2026-12-23 (mandat LZ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#156, 3cfb5bf8), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en cinq questions séparées. Sept captures nouvelles (PR RAW 102, non fusionnée) : Filtron (remplacement, joint, gamme), Nissan Juke 2024, Kia 2023 code BD, Ryco (bons gestes, Ford Ranger Raptor). Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL), Renault et Nissan aussi (Alliance). Les précautions affichées qui commencent par « Selon … » n''ont qu''un éditeur (groupe Renault et Nissan) : à confirmer par le département 11. Une valeur chiffrée, « une fois par an », a deux éditeurs (Filtron, Ryco). no_disputed_claims reste true : depuis le mandat MQ, les divergences (nettoyage du filtre, filtres portant de l''huile, qui peut faire le travail) ne sont plus dans le texte affiché ; elles sont notées en Provenance. pg_id : 510 dans la fiche promue, 8 dans cette révision ; changement d''identité renvoyé à l''owner (P54). Seule la capture Wikipédia est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de véhicule ; nom de source au bloc des marques et dans ces précautions ; gestes propres à une notice renvoyés à la notice du véhicule. À relire. Complément MQ-3 : faits retirés remis quand un deuxième éditeur a été trouvé (six captures, PR RAW 108, non fusionnée). Complément MQ-5 : « laisser refroidir le moteur » n''a qu''un éditeur (la notice Kia vise le bouchon du radiateur) et porte « Selon Renault et Nissan » ; contrôle du boîtier (Filtron seul) sorti du texte ; deux questions ajoutées à la FAQ. Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
 no_disputed_claims: true
 confidence_score: 0.9
 exportable:
@@ -434,15 +434,13 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Couper le contact et laisser refroidir le moteur avant de travailler sous le capot.
+        Selon Renault et Nissan, couper le contact et laisser refroidir le moteur avant de travailler sous le capot.
 
         Garder les mains loin du ventilateur : il peut démarrer même moteur arrêté.
 
         Ne jamais rouler sans filtre à air.
 
-        Selon Nissan, ne pas démarrer sans filtre et ne jamais verser de carburant dans l'entrée d'air du moteur : risque de blessures graves.
-
-        Selon Renault, mettre les essuie-vitres sur arrêt avant d'intervenir : risque de blessures.
+        Selon Nissan, ne pas démarrer sans filtre : risque de blessures graves.
 
         En cas de doute, confier le travail à un mécanicien.
       source_ids:
@@ -474,23 +472,21 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Couper le contact et attendre que le moteur refroidisse.
+        1. Selon Renault et Nissan, couper le contact et laisser refroidir le moteur. Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
         2. Débrancher ce qui gêne l'ouverture du boîtier. Selon la voiture, c'est un conduit d'air ou la prise du débitmètre d'air.
         3. Ouvrir le couvercle : défaire ses attaches ou ses vis.
-        4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage. Selon Nissan, rester prudent près du moteur tant que le filtre est retiré : risque de brûlures.
+        4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage. Selon Nissan, tant que le filtre est retiré, rester prudent près du moteur et ne jamais verser de carburant dans l'entrée d'air : risque de brûlures ou de blessures graves.
         5. Nettoyer le fond du boîtier avec un chiffon humide. Ne pas pousser la saleté vers le moteur.
-        6. Regarder l'état du boîtier. Selon Filtron, il ne doit pas être fissuré, ses joints, ses crochets et ses vis ne doivent pas être abîmés, et ses conduits d'air ne doivent pas fuir.
       source_ids:
       - oem:nissan_qashqai_epower2024_filtre_air_20261222
       - oem:ryco_ford_ranger_raptor_filtre_air_20261223
       - oem:kia_sorento2022_remplacement_filtre_air_20261222
       - oem:kia_bd2023_remplacement_filtre_air_20261223
       - oem:filtron_remplacement_filtre_air_20261223
-      - oem:renault_clio5p1_niveaux_filtres_20261115
-      - oem:nissan_precautions_entretien_20261224
-      - oem:kia_cd2023_ventilateur_moteur_20261224
       - oem:ryco_faq_filtres
       - oem:nissan_xtrail2024_filtre_air_20261222
+      - oem:renault_clio5p1_niveaux_filtres_20261115
+      - oem:nissan_precautions_entretien_20261224
       - oem:nissan_juke2024_filtre_air_20261223
       truth_level: sourced
     installation_procedure:
@@ -564,6 +560,14 @@ entity_data:
         ## Un filtre à air peut-il abîmer le débitmètre ?
 
         Oui, s'il est mal étanche. Des saletés peuvent alors atteindre ce capteur, qui mesure l'air aspiré par le moteur, et fausser sa mesure.
+
+        ## Peut-on changer le filtre à air soi-même ?
+
+        Oui, sur certaines voitures : la notice décrit alors les gestes. Si l'accès est difficile, confier le travail à un mécanicien.
+
+        ## Filtre à air d'origine ou d'une autre marque ?
+
+        Regarder d'abord la notice : certaines demandent une pièce d'origine. Dans tous les cas, choisir un filtre prévu pour ce moteur, avec un joint qui ferme bien.
       source_ids:
       - oem:nissan_xtrail2024_filtre_air_20261222
       - oem:kia_sorento2022_remplacement_filtre_air_20261222
@@ -582,6 +586,8 @@ entity_data:
       - oem:filtron_joint_filtre_air_20261223
       - oem:ryco_faq_filtres
       - web:web_carglass_types_filtre_habitacle_20261224
+      - oem:mann_filter_filtre_air_gamme_20261222
+      - oem:renault_master3_conseils_entretien_antipollution_20261115
       truth_level: sourced
   media:
   - slot: hero
@@ -695,19 +701,17 @@ Le filtre à air est logé dans un boîtier fermé par un couvercle. L'accès ch
 
 ## Précautions de sécurité
 
-Couper le contact et laisser refroidir le moteur avant de travailler sous le capot.
+Selon Renault et Nissan, couper le contact et laisser refroidir le moteur avant de travailler sous le capot.
 
 Garder les mains loin du ventilateur : il peut démarrer même moteur arrêté.
 
 Ne jamais rouler sans filtre à air.
 
-Selon Nissan, ne pas démarrer sans filtre et ne jamais verser de carburant dans l'entrée d'air du moteur : risque de blessures graves.
-
-Selon Renault, mettre les essuie-vitres sur arrêt avant d'intervenir : risque de blessures.
+Selon Nissan, ne pas démarrer sans filtre : risque de blessures graves.
 
 En cas de doute, confier le travail à un mécanicien.
 
-Précautions portées par deux éditeurs indépendants ou plus : contact coupé et moteur froid, ventilateur (Renault et Nissan, Kia) ; ne pas rouler sans filtre (Nissan, Kia) ; ne rien laisser entrer dans l'admission (Kia, Filtron). Les précautions qui commencent par « Selon … » n'ont qu'un éditeur : à confirmer par le département 11.
+Précautions portées par deux éditeurs indépendants ou plus : ventilateur qui peut démarrer moteur arrêté (Renault et Nissan, Kia) ; ne pas rouler sans filtre (Nissan, Kia) ; ne rien laisser entrer dans l'admission (Kia, Filtron). Les précautions qui commencent par « Selon … » n'ont qu'un éditeur : à confirmer par le département 11.
 
 ## Vérifier la pièce avant la pose
 
@@ -720,12 +724,11 @@ Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès
 
 ## Dépose de la pièce
 
-1. Couper le contact et attendre que le moteur refroidisse.
+1. Selon Renault et Nissan, couper le contact et laisser refroidir le moteur. Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
 2. Débrancher ce qui gêne l'ouverture du boîtier. Selon la voiture, c'est un conduit d'air ou la prise du débitmètre d'air.
 3. Ouvrir le couvercle : défaire ses attaches ou ses vis.
-4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage. Selon Nissan, rester prudent près du moteur tant que le filtre est retiré : risque de brûlures.
+4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage. Selon Nissan, tant que le filtre est retiré, rester prudent près du moteur et ne jamais verser de carburant dans l'entrée d'air : risque de brûlures ou de blessures graves.
 5. Nettoyer le fond du boîtier avec un chiffon humide. Ne pas pousser la saleté vers le moteur.
-6. Regarder l'état du boîtier. Selon Filtron, il ne doit pas être fissuré, ses joints, ses crochets et ses vis ne doivent pas être abîmés, et ses conduits d'air ne doivent pas fuir.
 
 ## Pose de la pièce
 
@@ -779,6 +782,14 @@ Oui. Un filtre bouché peut faire perdre de la puissance à un moteur turbo.
 
 Oui, s'il est mal étanche. Des saletés peuvent alors atteindre ce capteur, qui mesure l'air aspiré par le moteur, et fausser sa mesure.
 
+### Peut-on changer le filtre à air soi-même ?
+
+Oui, sur certaines voitures : la notice décrit alors les gestes. Si l'accès est difficile, confier le travail à un mécanicien.
+
+### Filtre à air d'origine ou d'une autre marque ?
+
+Regarder d'abord la notice : certaines demandent une pièce d'origine. Dans tous les cas, choisir un filtre prévu pour ce moteur, avec un joint qui ferme bien.
+
 ## Provenance & qualité
 
 Révision **proposée le 2026-12-23 (mandat LZ)**, sans promotion. Elle remplace la proposition du mandat KT : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Les citations empilées sont réécrites en phrases courtes, chacune attribuée. Les pages en anglais (Delphi, HELLA, MANN-FILTER, MAHLE, Garrett, Ryco, Kia 2023 et Filtron pour sa gamme) sont traduites.
@@ -804,13 +815,13 @@ Complément MQ-3 (2026-12-24), règle P52 : un fait à deux éditeurs indépenda
 Précautions à un seul éditeur, affichées, **à confirmer par le département 11** :
 
 - « Selon Nissan » : ne pas démarrer sans filtre, ne jamais verser de carburant sur le corps de papillon ; rester prudent près du moteur tant que le filtre est retiré.
+- « Selon Renault et Nissan » (une seule alliance) : contact coupé et moteur refroidi. La notice Kia ne le dit que pour le bouchon du radiateur : elle ne compte pas.
 - « Selon Renault » : essuie-vitres sur arrêt.
-- « Selon Filtron » : boîtier, joints, crochets et vis en bon état, conduits d'air sans fuite.
 
 Propre à un véhicule, hors du texte : consignes haute tension du système e-POWER (Nissan Qashqai e-POWER 2024).
 
 Voyant moteur : Delphi le cite parmi les signes d'un filtre à remplacer, HELLA parmi ceux d'un débitmètre défaillant. Tous deux disent que des poussières mal filtrées abîment ce capteur : c'est ce que dit la phrase affichée.
 
-Faits à un seul éditeur, à confirmer, hors du texte : ratés du moteur, filtre enduit d'huile à éviter, contrôle des fils du débitmètre, contrôle du filtre à la vidange (Delphi) ; air pollué (HELLA) ; essai sur route (Ryco) ; effet d'une autre pièce que celle d'origine sur le débitmètre (Kia) et sur la conformité antipollution (Renault).
+Faits à un seul éditeur, à confirmer, hors du texte : boîtier sans fissure, joints, crochets et vis en bon état, conduits d'air sans fuite (Filtron) ; ratés du moteur, filtre enduit d'huile à éviter, contrôle des fils du débitmètre, contrôle du filtre à la vidange (Delphi) ; air pollué (HELLA) ; essai sur route (Ryco) ; effet d'une autre pièce que celle d'origine sur le débitmètre (Kia) et sur la conformité antipollution (Renault).
 
 Complément MQ-2 (2026-12-24) : étapes et contrôles dans l'ordre du geste, « À réunir » complété, réponses données sur place, mots techniques expliqués ou remplacés.

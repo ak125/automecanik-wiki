@@ -871,6 +871,91 @@ sources:
       texte réglementaire référencé par URL, archive à matérialiser.
 
   # ─── Plaquette-de-frein : équipementiers OE (web-research) + catalogue interne ───
+  # ─── Étrier de frein, blocs R3 (mandat MP, 2026-12-24) ───
+  - slug: brembo_notice_etrier_20261224
+    title: 'Brembo — Instructions for replacing the brake caliper'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-5c7bb64541e1b00851ad08e5290eacdc8fdc29d70d9802adabad90d0a2e2655d
+      expected_sha256: 'sha256:908380800db61550c9368f129e1faa2294f142a57fc70ac91811318a63423ddb'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-mp-brembo-remplacer-etrier-20261224-5c7bb645.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Brembo « Instructions for replacing the brake caliper » (en anglais) (capture RAW du 2026-12-24, sha256:90838080…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503
+      Passages retenus : repérage des pièces ; circuit fermé avant d'ouvrir le raccord ; raccord desserré avant les vis ; purge pas à pas ; essai d'étanchéité ; liquide de frein et peau, yeux, peinture.
+      Portée : étriers fixes de voiture, trois types ; consignes générales de sécurité pour toute pose.
+      Ne fonde PAS : les couples de serrage, les dimensions de vis, un ordre des roues, un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_colonnettes_20261224
+    title: 'HELLA — Floating calliper guide pins, practical repair tips'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-25ebfc80b835ea13e2131e5ad3ddb0979c23bb14320eeb59b0162ab5e25b6f0e
+      expected_sha256: 'sha256:a1ced67be517e43573fef729bb9912e369672112adefc1a753e78ab0ad80fbbd'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-colonnettes-20261224-25ebfc80.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Floating calliper guide pins » (en anglais) (capture RAW du 2026-12-24, sha256:a1ced67b…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/technical/brakes/floating-calliper-guide-pins/
+      Passages retenus : guides libres et propres ; effets d'un guidage grippé ; pièces abîmées remplacées ; caoutchoucs gonflés par un mauvais lubrifiant ; kits de réparation.
+      Portée : étriers flottants.
+      Ne fonde PAS : un choix de graisse : ATE vend des étriers aux manchons de guidage sans lubrification.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_liquide_frein_20261224
+    title: 'HELLA — Changing the brake fluid'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-5378a31f6b03025c9f6a3102b29e21e535ca11d182ad9eb36aec719298c02534
+      expected_sha256: 'sha256:f5a4d6c37d8f6d985100a50778480ea42c6ad9a0f59ffd0a912f17291013411f'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-liquide-de-frein-20261224-5378a31f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Changing the brake fluid » (en anglais) (capture RAW du 2026-12-24, sha256:f5a4d6c3…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/technical/brakes/changing-the-brake-fluid/
+      Passages retenus : niveau entre MIN et MAX ; purge pas à pas ; ordre des roues propre au véhicule ; ABS et ESP ; pédale ferme après la purge ; type de liquide.
+      Portée : circuits de freinage au liquide à base de glycol.
+      Ne fonde PAS : les pourcentages d'eau, les températures, un délai de remplacement chiffré, un ordre des roues valable pour toutes les voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_frein_electrique_20261224
+    title: 'HELLA — Maintaining electric parking brakes correctly'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-1fcd2897874b663e0675cfd7227d272261cf17f7e08c7edbff21b20356310d61
+      expected_sha256: 'sha256:81d3303812af73bd3d44674bb6ed921daa60533b90d8c532a17e866528e35267'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-frein-electrique-20261224-1fcd2897.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Electric parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:81d33038…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/au/technical/brakes/electric-parking-brake/
+      Passages retenus : moteur monté sur l'étrier arrière ; appareil de diagnostic avant de repousser le piston, puis remise en service ; mâchoires logées dans le disque arrière.
+      Portée : deux exemples, Audi A8 (4E) et BMW Série 7 (E65).
+      Ne fonde PAS : les réglages chiffrés, les vitesses, les kilométrages, une règle pour toutes les voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: bremboparts_technologie_etriers
     title: 'Brembo — Technologie et fonction des étriers de frein (fixes vs flottants)'
     type: oem_manual                            # → max confidence: high

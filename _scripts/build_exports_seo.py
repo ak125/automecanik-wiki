@@ -539,6 +539,28 @@ def _compute_consumers_allowed(fm: dict, entity_type: str) -> list[str]:
     return list(CONSUMERS_BY_ENTITY_TYPE_DEFAULT.get(entity_type, ["seo", "rag"]))
 
 
+# Dates de la fiche, recopiées telles quelles dans l'export quand elles existent.
+FICHE_DATE_FIELDS = ("updated_at", "reviewed_at")
+
+
+def _fiche_dates(fm: dict, source_path: Path) -> dict[str, str]:
+    """`updated_at` (dernière modification) et `reviewed_at` (relecture faite) de la fiche.
+
+    Une date absente ou nulle reste absente : ni date du jour, ni date de commit, ni l'une pour
+    l'autre. Une date sans guillemets n'est plus le texte écrit (YAML la convertit) : refusée,
+    comme dans `validate-frontmatter.py`.
+    """
+    dates: dict[str, str] = {}
+    for field in FICHE_DATE_FIELDS:
+        value = fm.get(field)
+        if value is None:
+            continue
+        if not isinstance(value, str):
+            raise click.ClickException(f"{field} doit être un texte entre guillemets: {source_path}")
+        dates[field] = value
+    return dates
+
+
 def build_export(
     source_path: Path,
     wiki_root: Path,
@@ -592,6 +614,7 @@ def build_export(
         # (pas d'horloge murale, pas le HEAD bruité) — voir _wiki_file_commit_meta.
         # Deux runs sur le même canon = byte-identiques.
         "generated_at": commit_date,
+        **_fiche_dates(fm, source_path),
         "builder_version": BUILDER_VERSION,
         "facts": facts,
         "sources": sources,

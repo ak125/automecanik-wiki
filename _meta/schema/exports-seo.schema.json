@@ -60,6 +60,18 @@
       "type": "string",
       "format": "date-time"
     },
+    "updated_at": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Facultatif. Dernière modification de la fiche, recopiée telle quelle de son frontmatter. Absente si la fiche n'en a pas. Ne dit pas que la fiche a été relue."
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T",
+      "description": "Facultatif. Relecture faite, recopiée telle quelle du frontmatter. Absente si la fiche n'a pas été relue ; jamais déduite de updated_at ni de generated_at."
+    },
     "builder_version": {
       "type": "string",
       "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"

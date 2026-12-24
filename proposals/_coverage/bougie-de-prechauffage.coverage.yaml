@@ -1,0 +1,604 @@
+fiche: bougie-de-prechauffage
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: bougie-prechauf-function-001
+  section: '## Rôle technique'
+  text_anchor: aide un moteur diesel à démarrer quand il est froid
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-002
+  section: '## Rôle technique'
+  text_anchor: aide un moteur diesel à démarrer quand il est froid
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-003
+  section: '## Rôle technique'
+  text_anchor: aide un moteur diesel à démarrer quand il est froid
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-004
+  section: '## Rôle technique'
+  text_anchor: crée un point chaud qui permet au gazole de s'enflammer
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-005
+  section: '## Rôle technique'
+  text_anchor: crée un point chaud qui permet au gazole de s'enflammer
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-006
+  section: '## Rôle technique'
+  text_anchor: crée un point chaud qui permet au gazole de s'enflammer
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-007
+  section: '## Rôle technique'
+  text_anchor: continuer à chauffer un moment après le démarrage
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-008
+  section: '## Rôle technique'
+  text_anchor: continuer à chauffer un moment après le démarrage
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-009
+  section: '## Rôle technique'
+  text_anchor: Ce n'est pas une bougie d'allumage
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-010
+  section: '## Rôle technique'
+  text_anchor: Ce n'est pas une bougie d'allumage
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-function-011
+  section: '## Rôle technique'
+  text_anchor: Ce n'est pas une bougie d'allumage
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-012
+  section: '## Symptômes & diagnostic'
+  text_anchor: Moteur diesel difficile à démarrer à froid
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-013
+  section: '## Symptômes & diagnostic'
+  text_anchor: Moteur diesel difficile à démarrer à froid
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-014
+  section: '## Symptômes & diagnostic'
+  text_anchor: Voyant de préchauffage qui reste allumé moteur chaud
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-015
+  section: '## Symptômes & diagnostic'
+  text_anchor: Voyant de préchauffage qui reste allumé moteur chaud
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-016
+  section: '## Symptômes & diagnostic'
+  text_anchor: ce voyant s'éteint avant le démarrage
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-failure-symptoms-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: ce voyant s'éteint avant le démarrage
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-before-replacement-018
+  section: '## Avant de remplacer la pièce'
+  text_anchor: son boîtier de commande ou le câblage peuvent être en cause
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-before-replacement-019
+  section: '## Avant de remplacer la pièce'
+  text_anchor: son boîtier de commande ou le câblage peuvent être en cause
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-before-replacement-020
+  section: '## Avant de remplacer la pièce'
+  text_anchor: son boîtier de commande ou le câblage peuvent être en cause
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-021
+  section: '## Précautions de sécurité'
+  text_anchor: devient assez chaud pour enflammer du gazole
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-022
+  section: '## Précautions de sécurité'
+  text_anchor: devient assez chaud pour enflammer du gazole
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-023
+  section: '## Précautions de sécurité'
+  text_anchor: devient assez chaud pour enflammer du gazole
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-024
+  section: '## Précautions de sécurité'
+  text_anchor: Ne la touchez pas après une mise du contact
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-025
+  section: '## Précautions de sécurité'
+  text_anchor: Ne la touchez pas après une mise du contact
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-026
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le contact avant de débrancher un connecteur
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-027
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le contact avant de débrancher un connecteur
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-safety-warnings-028
+  section: '## Précautions de sécurité'
+  text_anchor: Un moteur qui vient de tourner brûle aussi
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: bougie-prechauf-safety-warnings-029
+  section: '## Précautions de sécurité'
+  text_anchor: Un moteur qui vient de tourner brûle aussi
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-pre-install-checks-030
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: bougie de préchauffage pour diesel, jamais une bougie d'allumage
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-pre-install-checks-031
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: bougie de préchauffage pour diesel, jamais une bougie d'allumage
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-pre-install-checks-032
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: bougie de préchauffage pour diesel, jamais une bougie d'allumage
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-professional-help-033
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: le voyant de préchauffage reste allumé avec des bougies neuves
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-professional-help-034
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: le voyant de préchauffage reste allumé avec des bougies neuves
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-removal-procedure-035
+  section: '## Dépose de la pièce'
+  text_anchor: Couper le contact avant de débrancher le connecteur
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-removal-procedure-036
+  section: '## Dépose de la pièce'
+  text_anchor: Couper le contact avant de débrancher le connecteur
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-installation-procedure-037
+  section: '## Pose de la pièce'
+  text_anchor: est bien une bougie de préchauffage
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-installation-procedure-038
+  section: '## Pose de la pièce'
+  text_anchor: est bien une bougie de préchauffage
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-installation-procedure-039
+  section: '## Pose de la pièce'
+  text_anchor: est bien une bougie de préchauffage
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-installation-procedure-040
+  section: '## Pose de la pièce'
+  text_anchor: attendre que le voyant s'éteigne, puis démarrer
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-installation-procedure-041
+  section: '## Pose de la pièce'
+  text_anchor: attendre que le voyant s'éteigne, puis démarrer
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-042
+  section: '## Erreurs à éviter'
+  text_anchor: attendre l'extinction
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-043
+  section: '## Erreurs à éviter'
+  text_anchor: attendre l'extinction
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-044
+  section: '## Erreurs à éviter'
+  text_anchor: démarrer sans accélérer
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-045
+  section: '## Erreurs à éviter'
+  text_anchor: démarrer sans accélérer
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-046
+  section: '## Erreurs à éviter'
+  text_anchor: elles n'ont pas le même rôle
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-047
+  section: '## Erreurs à éviter'
+  text_anchor: elles n'ont pas le même rôle
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-common-mistakes-048
+  section: '## Erreurs à éviter'
+  text_anchor: elles n'ont pas le même rôle
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-049
+  section: '## Contrôles après la pose'
+  text_anchor: le voyant de préchauffage s'allume, puis s'éteint
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-050
+  section: '## Contrôles après la pose'
+  text_anchor: le voyant de préchauffage s'allume, puis s'éteint
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-051
+  section: '## Contrôles après la pose'
+  text_anchor: le voyant de préchauffage s'allume, puis s'éteint
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-052
+  section: '## Contrôles après la pose'
+  text_anchor: le voyant de préchauffage s'allume, puis s'éteint
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-053
+  section: '## Contrôles après la pose'
+  text_anchor: le moteur part normalement, sans accélérer
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-054
+  section: '## Contrôles après la pose'
+  text_anchor: le moteur part normalement, sans accélérer
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-055
+  section: '## Contrôles après la pose'
+  text_anchor: si le voyant revient, faire contrôler le système
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-056
+  section: '## Contrôles après la pose'
+  text_anchor: si le voyant revient, faire contrôler le système
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-057
+  section: '## Contrôles après la pose'
+  text_anchor: si le voyant revient, faire contrôler le système
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-post-install-checks-058
+  section: '## Contrôles après la pose'
+  text_anchor: si le voyant revient, faire contrôler le système
+  source_slug: nissan_qashqai_epower2024_remplacement_bougies_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-059
+  section: '### Quels sont les signes d''une bougie de préchauffage HS ?'
+  text_anchor: Un diesel qui démarre mal quand il est froid
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-060
+  section: '### Quels sont les signes d''une bougie de préchauffage HS ?'
+  text_anchor: Un diesel qui démarre mal quand il est froid
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-061
+  section: '### Quels sont les signes d''une bougie de préchauffage HS ?'
+  text_anchor: Le voyant de préchauffage peut aussi rester allumé moteur chaud
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-062
+  section: '### Quels sont les signes d''une bougie de préchauffage HS ?'
+  text_anchor: Le voyant de préchauffage peut aussi rester allumé moteur chaud
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-063
+  section: '### Que faire si le voyant de préchauffage reste allumé en roulant ?'
+  text_anchor: Faites contrôler le système de préchauffage par un atelier
+  source_slug: kia_voyant_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-064
+  section: '### Que faire si le voyant de préchauffage reste allumé en roulant ?'
+  text_anchor: Faites contrôler le système de préchauffage par un atelier
+  source_slug: nissan_qashqai_epower2024_remplacement_bougies_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-065
+  section: '### Que faire si le voyant de préchauffage reste allumé en roulant ?'
+  text_anchor: le voyant s'éteint avant le démarrage
+  source_slug: renault_voyants_prechauffage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-066
+  section: '### Que faire si le voyant de préchauffage reste allumé en roulant ?'
+  text_anchor: le voyant s'éteint avant le démarrage
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-067
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: attendez que le voyant de préchauffage s'éteigne
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-068
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: attendez que le voyant de préchauffage s'éteigne
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-069
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: Démarrez ensuite sans accélérer
+  source_slug: renault_megane4_demarrage_cle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-070
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: Démarrez ensuite sans accélérer
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-071
+  section: '### Quelle différence avec une bougie d''allumage ?'
+  text_anchor: La bougie de préchauffage chauffe, dans un moteur diesel
+  source_slug: wikipedia_fr_bougie_prechauffage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-072
+  section: '### Quelle différence avec une bougie d''allumage ?'
+  text_anchor: La bougie de préchauffage chauffe, dans un moteur diesel
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-073
+  section: '### Quelle différence avec une bougie d''allumage ?'
+  text_anchor: La bougie de préchauffage chauffe, dans un moteur diesel
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-074
+  section: '### Quelle différence avec une bougie d''allumage ?'
+  text_anchor: La bougie d'allumage fait une étincelle, dans un moteur à essence
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: bougie-prechauf-faq-075
+  section: '### Quelle différence avec une bougie d''allumage ?'
+  text_anchor: La bougie d'allumage fait une étincelle, dans un moteur à essence
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

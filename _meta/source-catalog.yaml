@@ -782,6 +782,91 @@ sources:
       coupé avant toute intervention ; risque de brûlure. Capacités non reprises.
       STATUS to_capture : activation = acte owner (complément n° 3 T, palier 1).
 
+  # ─── Bougie de préchauffage, blocs R3 (mandat MZ, 2026-12-24) ───
+  - slug: wikipedia_fr_bougie_prechauffage_20261224
+    title: 'Wikipedia FR — Bougie de préchauffage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-0642dde7841d2178a05fb0259fad890f3cd737d358d49b9210dde6eba57f1da1
+      expected_sha256: 'sha256:1e6d5ea2cf545d920125b47529ff7437537f6ac896647e40dab27c3acb38121a'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/fr-wikipedia-org-wl-mz-prechauffage-wikipedia-20261224-0642dde7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie de préchauffage (capture RAW du 2026-12-24, sha256:1e6d5ea2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_de_pr%C3%A9chauffage
+      Passages retenus : rôle dans un diesel ; point chaud ; post-chauffage ; démarrage difficile sans préchauffage.
+      Portée : générique, moteurs diesel.
+      Ne fonde PAS : une méthode de remplacement, une valeur ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_capteur_pression_prechauffage_20261224
+    title: 'Delphi — Capteurs de pression intégrés aux bougies de préchauffage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-123715a13749c5dee961fe70b661e3d8ca9b10f763cd2b96e761b59e44d56a1e
+      expected_sha256: 'sha256:c52b757510da7708ecd95453f3bf6f86373d25c45f4af6afd7129f2841b24679'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/delphiautoparts-com-wl-mz-prechauffage-delphi-capteur-pressi-123715a1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur le capteur de pression de cylindre (capture RAW du 2026-12-24, sha256:c52b7575…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-v%C3%A9rifier-et-remplacer-un-capteur-de-pression-diesel-dans-la-bouteille
+      Passages retenus : capteur de pression intégré à certaines bougies de préchauffage.
+      Portée : générique, certains diesels.
+      Ne fonde PAS : une méthode valable pour toutes les bougies, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_voyant_prechauffage_20261224
+    title: 'Kia — Voyant de préchauffage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-586aa458917891cf27847d10f4c456561b905848f4fe26a2cf839440205d2f23
+      expected_sha256: 'sha256:32dc853edc84d48b6cb8316a5f51f1eba64801d950017cc0b63672339ac277cf'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-mz-prechauffage-kia-voyant-20261224-586aa458.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le voyant de préchauffage (capture RAW du 2026-12-24, sha256:32dc853e…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/doc/77877899-7c15-4284-8936-c1f0ad99ff77/topics/chapter4_13_2.html
+      Passages retenus : voyant qui reste allumé ou clignote moteur chaud : défaut possible du préchauffage, contrôle en atelier.
+      Portée : notice Kia, diesel.
+      Ne fonde PAS : une cause précise de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: renault_voyants_prechauffage_20261224
+    title: 'Renault — Voyants, préchauffage diesel'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-e54c61e470bd1c408c649585302a216e8c68ffa2be742b1a6a851c3d36eae98c
+      expected_sha256: 'sha256:a21f30d601f6da4200c77d53c2db81462f860bae18cb1061a7a77b8b25ffd1fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-mz-prechauffage-renault-voyants-2-e54c61e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur les voyants (capture RAW du 2026-12-24, sha256:a21f30d6…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/content/xfk/getting-know-your-vehicle/warning-lights
+      Passages retenus : voyant de préchauffage : bougies en marche, extinction quand le préchauffage est fini.
+      Portée : notice Renault, diesel.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: renault_talisman_niveau_huile
     title: 'Renault Talisman — notice : niveau d’huile moteur, généralités'
     type: oem_manual                            # → max confidence: high

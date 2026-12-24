@@ -148,6 +148,11 @@ source_refs:
   cid: sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c
   captured_at: '2026-12-02'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-levage-20261223-81b290a8.md
+  cid: sha256:207240faf0a100aa93152ff748b2718ae71258939551cdb30d66a386ad6c1179
+  captured_at: '2026-12-23'
+  confidence: high
 - kind: external_url
   url: https://www.hella.com/techworld/en/car-parts/filters/fuel-filters/
   captured_at: '2026-12-22'
@@ -229,6 +234,9 @@ source_refs:
 - kind: external_url
   url: https://eur-lex.europa.eu/eli/dir/2014/45/oj
   captured_at: '2026-12-02'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html
+  captured_at: '2026-12-23'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: proposals/filtre-a-carburant.md
@@ -506,6 +514,7 @@ entity_data:
       - oem:ryco_joints_toriques_couvercle_filtre
       - oem:hella_pompe_haute_pression_20261224
       - oem:nissan_precautions_entretien_20261224
+      - oem:kia_sorento2024_cric_outils
       - oem:kia_pu2023_purge_filtre_carburant_20261224
       - oem:ryco_mazda3_filtre_carburant_20261224
       truth_level: sourced

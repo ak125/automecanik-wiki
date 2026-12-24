@@ -1333,8 +1333,8 @@ coverage_entries:
 - claim_id: fac-removal-procedure-167
   section: '## Dépose de la pièce'
   text_anchor: Ne jamais se glisser dessous s'il n'est tenu que par un cric
-  source_slug: delphi_pompe_carburant_securite_20261223
-  evidence_type: oem_technical_page
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture

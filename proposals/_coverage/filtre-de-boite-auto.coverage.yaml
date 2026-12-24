@@ -1,0 +1,876 @@
+fiche: filtre-de-boite-auto
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: fba-function-001
+  section: '## Rôle technique'
+  text_anchor: garde propre l'huile de la boîte
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-002
+  section: '## Rôle technique'
+  text_anchor: garde propre l'huile de la boîte
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-003
+  section: '## Rôle technique'
+  text_anchor: Il retient les particules d'usure
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-004
+  section: '## Rôle technique'
+  text_anchor: Il retient les particules d'usure
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-005
+  section: '## Rôle technique'
+  text_anchor: Il retient les particules d'usure
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-006
+  section: '## Rôle technique'
+  text_anchor: Il retient les particules d'usure
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-007
+  section: '## Rôle technique'
+  text_anchor: Une huile sale peut gêner
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-008
+  section: '## Rôle technique'
+  text_anchor: Une huile sale peut gêner
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-function-009
+  section: '## Rôle technique'
+  text_anchor: Une huile sale peut gêner
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-010
+  section: '### Formes et types'
+  text_anchor: Chaque filtre est prévu pour un type de boîte
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-011
+  section: '### Formes et types'
+  text_anchor: Chaque filtre est prévu pour un type de boîte
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-012
+  section: '### Formes et types'
+  text_anchor: Chaque filtre est prévu pour un type de boîte
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-013
+  section: '### Formes et types'
+  text_anchor: Il se vend seul ou dans un kit de vidange
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-014
+  section: '### Formes et types'
+  text_anchor: Il se vend seul ou dans un kit de vidange
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-variants-015
+  section: '### Formes et types'
+  text_anchor: Il se vend seul ou dans un kit de vidange
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-016
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le filtre se cherche à partir des deux
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-017
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le filtre se cherche à partir des deux
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-018
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le filtre se cherche à partir des deux
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-019
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le kit réunit le filtre, les joints
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-020
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le kit réunit le filtre, les joints
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-021
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le kit réunit le filtre, les joints
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-022
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Son contenu dépend de la boîte
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-023
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Son contenu dépend de la boîte
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-selection-criteria-024
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: prendre celle que demande le document
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-025
+  section: '## Symptômes & diagnostic'
+  text_anchor: Vitesses qui passent mal
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-026
+  section: '## Symptômes & diagnostic'
+  text_anchor: Vitesses qui passent mal
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: Vitesses qui passent mal
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: Vitesses qui passent mal
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: Vitesses qui passent mal
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-033
+  section: '## Symptômes & diagnostic'
+  text_anchor: suivre tout de suite la notice
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-034
+  section: '## Symptômes & diagnostic'
+  text_anchor: suivre tout de suite la notice
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-failure-symptoms-035
+  section: '## Symptômes & diagnostic'
+  text_anchor: suivre tout de suite la notice
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-quality-tiers-036
+  section: '## Marques & qualité'
+  text_anchor: MANN-FILTER, ZF, febi et MAHLE
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-quality-tiers-037
+  section: '## Marques & qualité'
+  text_anchor: MANN-FILTER, ZF, febi et MAHLE
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-quality-tiers-038
+  section: '## Marques & qualité'
+  text_anchor: MANN-FILTER, ZF, febi et MAHLE
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-quality-tiers-039
+  section: '## Marques & qualité'
+  text_anchor: MANN-FILTER, ZF, febi et MAHLE
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-040
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le filtre se change en même temps
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-041
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le filtre se change en même temps
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-042
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le filtre se change en même temps
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-043
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le document d'entretien du véhicule indique
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-044
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le document d'entretien du véhicule indique
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-045
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne pas ajouter d'huile
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-046
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne pas ajouter d'huile
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-maintenance-interval-047
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Sur un véhicule hybride
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-048
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Ce remplacement se fait en atelier
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-049
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Ce remplacement se fait en atelier
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-050
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Ce remplacement se fait en atelier
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-051
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le document d'entretien du véhicule
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-before-replacement-052
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le document d'entretien du véhicule
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-before-replacement-053
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le type de boîte du véhicule
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-054
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le type de boîte du véhicule
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-before-replacement-055
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le type de boîte du véhicule
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-056
+  section: '## Précautions de sécurité'
+  text_anchor: Confier ce remplacement à un professionnel
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-057
+  section: '## Précautions de sécurité'
+  text_anchor: Confier ce remplacement à un professionnel
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-058
+  section: '## Précautions de sécurité'
+  text_anchor: il doit être formé à la haute tension
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-059
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas ajouter d'huile
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-060
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas ajouter d'huile
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-061
+  section: '## Précautions de sécurité'
+  text_anchor: Si un message d'alerte
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-062
+  section: '## Précautions de sécurité'
+  text_anchor: Si un message d'alerte
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-safety-warnings-063
+  section: '## Précautions de sécurité'
+  text_anchor: Si un message d'alerte
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-064
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier qu'il est prévu pour le véhicule
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-065
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier qu'il est prévu pour le véhicule
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-066
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier qu'il est prévu pour le véhicule
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-067
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier que le filtre et les joints y sont
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-068
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier que le filtre et les joints y sont
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-pre-install-checks-069
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier que le filtre et les joints y sont
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-070
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Beaucoup de boîtes automatiques
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-071
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Beaucoup de boîtes automatiques
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-072
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la vidange de la boîte, avec un filtre
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-073
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la vidange de la boîte, avec un filtre
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-074
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la vidange de la boîte, avec un filtre
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-075
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: demander un professionnel formé
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-common-mistakes-076
+  section: '## Erreurs à éviter'
+  text_anchor: les vitesses passent mal
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-common-mistakes-077
+  section: '## Erreurs à éviter'
+  text_anchor: les vitesses passent mal
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-common-mistakes-078
+  section: '## Erreurs à éviter'
+  text_anchor: les vitesses passent mal
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-079
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: En même temps que l'huile
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-080
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: En même temps que l'huile
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-081
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: En même temps que l'huile
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-082
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: Le document d'entretien du véhicule indique
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-083
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: Le document d'entretien du véhicule indique
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-084
+  section: '### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?'
+  text_anchor: Son document d'entretien dit
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-085
+  section: '### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?'
+  text_anchor: Son document d'entretien dit
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-086
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: Les vitesses passent mal
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-087
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: Les vitesses passent mal
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-088
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: Les vitesses passent mal
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-089
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: Les vitesses passent mal
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-090
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-091
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-092
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: C'est le signe d'une huile de boîte sale
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-093
+  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
+  text_anchor: beaucoup de boîtes automatiques sont difficiles
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-094
+  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
+  text_anchor: beaucoup de boîtes automatiques sont difficiles
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-095
+  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
+  text_anchor: le professionnel doit être formé
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-096
+  section: '### Quelle huile mettre avec le filtre neuf ?'
+  text_anchor: Certains kits comprennent l'huile
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-097
+  section: '### Quelle huile mettre avec le filtre neuf ?'
+  text_anchor: Certains kits comprennent l'huile
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-098
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: Le filtre et les joints
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-099
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: Le filtre et les joints
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-100
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: Le filtre et les joints
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-101
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: il contient aussi des aimants, des vis ou un carter
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-102
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: il contient aussi des aimants, des vis ou un carter
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-103
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: il contient aussi des aimants, des vis ou un carter
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-104
+  section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
+  text_anchor: les fabricants prévoient les deux ensemble
+  source_slug: zf_kits_vidange_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-105
+  section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
+  text_anchor: les fabricants prévoient les deux ensemble
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-106
+  section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
+  text_anchor: les fabricants prévoient les deux ensemble
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-107
+  section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
+  text_anchor: Suivre tout de suite la notice
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-108
+  section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
+  text_anchor: Suivre tout de suite la notice
+  source_slug: renault_arkana_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-109
+  section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
+  text_anchor: Suivre tout de suite la notice
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

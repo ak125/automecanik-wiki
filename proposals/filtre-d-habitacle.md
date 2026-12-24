@@ -317,14 +317,10 @@ entity_data:
 
         Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
-        Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
+        Selon Renault, mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
 
         Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul.
-
-        En cas de doute, confier le remplacement du filtre à un mécanicien.
       source_ids:
-      - oem:ryco_entretien_voiture_quatre_filtres
-      - oem:hella_smart450_filtre_habitacle_20261223
       - oem:nissan_climatisation_haute_pression_20261224
       - oem:renault_mag_climatisation_entretien_20261115
       - oem:renault_clio5p1_niveaux_filtres_20261115
@@ -345,10 +341,10 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Sur certaines voitures, l'accès au filtre est difficile. Un mécanicien peut alors faire ce remplacement.
+        Sur certaines voitures, l'accès au filtre est difficile. Dans ce cas, ou en cas de doute, confier le remplacement du filtre à un mécanicien.
       source_ids:
-      - oem:hella_smart450_filtre_habitacle_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:hella_smart450_filtre_habitacle_20261223
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -428,7 +424,7 @@ entity_data:
 
         ## Peut-on changer le filtre d'habitacle soi-même ?
 
-        Oui, quand la notice du véhicule décrit les gestes. Si l'accès est difficile ou en cas de doute, confier ce travail à un mécanicien.
+        Oui, quand la notice du véhicule décrit les gestes et que l'accès est facile.
       source_ids:
       - oem:kia_ceed2024_filtre_habitacle_20261223
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
@@ -441,8 +437,70 @@ entity_data:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:hella_smart450_filtre_habitacle_20261223
       - oem:valeo_filtres_habitacle_20261115
-      - oem:ryco_entretien_voiture_quatre_filtres
       truth_level: sourced
+      qa:
+      - question: Quand changer le filtre d'habitacle ?
+        answer_md: Le repère le plus courant est une fois par an ou tous les 15 000 km. Le programme d'entretien du véhicule donne l'échéance exacte.
+        source_ids:
+        - oem:kia_ceed2024_filtre_habitacle_20261223
+        - oem:hella_techworld_filtres_habitacle_gamme_20261222
+        - oem:mann_filter_filtre_habitacle_gamme_20261115
+        - oem:ryco_habitacle_emplacements_20261223
+        - oem:valeo_filtres_habitacle_20261115
+        - oem:mahle_filtre_habitacle_remplacement_20261222
+      - question: Comment savoir s'il faut changer le filtre d'habitacle ?
+        answer_md: 'Les signes sont de mauvaises odeurs, un débit d''air réduit et une ventilation bruyante. Les vitres peuvent aussi s''embuer. En cas de doute, regarder le filtre : s''il est très sale, le changer.'
+        source_ids:
+        - oem:delphi_filtre_habitacle_role_20261223
+        - oem:mann_filter_filtre_habitacle_gamme_20261115
+        - web:web_carglass_filtre_habitacle_20260612
+        - oem:hella_techworld_filtres_habitacle_gamme_20261222
+        - oem:mahle_filtre_habitacle_remplacement_20261222
+        - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
+        - oem:mahle_aftermarket_filtres_habitacle_20261223
+      - question: Comment changer le filtre d'habitacle ?
+        answer_md: 'Dégager l''accès au filtre, sortir l''ancien, puis poser le neuf dans le bon sens. L''accès change selon le véhicule : sa notice le montre.'
+        source_ids:
+        - oem:ryco_habitacle_emplacements_20261223
+        - oem:hella_smart450_filtre_habitacle_20261223
+      - question: À quoi sert le filtre d'habitacle ?
+        answer_md: Il nettoie l'air qui entre dans la voiture. Il retient la poussière, le pollen et la suie.
+        source_ids:
+        - oem:hella_techworld_filtres_habitacle_gamme_20261222
+        - oem:delphi_filtre_habitacle_role_20261223
+      - question: Où se trouve le filtre d'habitacle ?
+        answer_md: Le plus souvent derrière la boîte à gants ou sous la planche de bord. Il est parfois au pied du pare-brise, côté extérieur.
+        source_ids:
+        - oem:hella_techworld_filtres_habitacle_gamme_20261222
+        - oem:delphi_filtre_habitacle_role_20261223
+        - oem:ryco_habitacle_emplacements_20261223
+        - oem:hella_smart450_filtre_habitacle_20261223
+      - question: Dans quel sens monter le filtre d'habitacle ?
+        answer_md: Suivre la flèche du filtre ou ses instructions de montage. Mal posé, il filtre moins bien.
+        source_ids:
+        - oem:ryco_habitacle_emplacements_20261223
+        - oem:mahle_filtre_habitacle_remplacement_20261222
+        - oem:kia_ceed2024_filtre_habitacle_20261223
+      - question: Pourquoi changer le filtre d'habitacle ?
+        answer_md: Un filtre bouché laisse passer moins d'air. Des moisissures et des bactéries peuvent s'y développer. Respirer un air pollué peut nuire à la santé.
+        source_ids:
+        - oem:delphi_filtre_habitacle_role_20261223
+        - oem:hella_techworld_filtres_habitacle_gamme_20261222
+        - oem:mahle_aftermarket_filtres_habitacle_20261223
+        - oem:mahle_filtre_habitacle_remplacement_20261222
+        - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
+      - question: Toutes les voitures ont-elles un filtre d'habitacle ?
+        answer_md: 'Non, pas toutes. Les voitures récentes en ont un le plus souvent. Certaines voitures plus anciennes n''en ont pas : regarder la notice.'
+        source_ids:
+        - web:web_carglass_filtre_habitacle_20260612
+        - oem:valeo_filtres_habitacle_20261115
+        - oem:ryco_habitacle_emplacements_20261223
+        - oem:mahle_aftermarket_filtres_habitacle_20261223
+      - question: Peut-on changer le filtre d'habitacle soi-même ?
+        answer_md: Oui, quand la notice du véhicule décrit les gestes et que l'accès est facile.
+        source_ids:
+        - oem:kia_ceed2024_filtre_habitacle_20261223
+        - oem:ryco_habitacle_emplacements_20261223
 revision_of:
   path: wiki/gamme/filtre-d-habitacle.md
   sha256: 28915d6cde4c6c3f88d21fd5c91541933befd2b75c37dc45bdda3447ccf66572
@@ -450,7 +508,7 @@ revision_of:
 
 ## Définition
 
-Le filtre d'habitacle nettoie l'air qui entre dans la voiture par la ventilation ([HELLA](https://www.hella.com/techworld/en/car-parts/filters/cabin-air-filters/)). On l'appelle aussi filtre à pollen ([MANN-FILTER](https://www.mann-filter.com/fr-fr/produits/filtre-habitacle.html)).
+Le filtre d'habitacle nettoie l'air qui entre dans la voiture par la ventilation. On l'appelle aussi filtre à pollen.
 
 Les autres filtres du véhicule ont leur fiche : [[filtre-a-air]], [[filtre-a-huile]], [[filtre-a-carburant]].
 
@@ -460,14 +518,14 @@ Le filtre d'habitacle, aussi appelé filtre à pollen, nettoie l'air qui entre d
 
 ## En bref (facettes décisionnelles)
 
-- **À quoi il sert** : retenir la poussière, le pollen et la suie de l'air qui entre dans la voiture ([HELLA](https://www.hella.com/techworld/en/car-parts/filters/cabin-air-filters/)).
-- **Quand le changer** : selon le programme d'entretien ; repère courant, une fois par an ou tous les 15 000 km ([MANN-FILTER](https://www.mann-filter.com/fr-fr/produits/filtre-habitacle.html), [Ryco](https://rycofilters.com.au/articles/cabin-air-locations)).
-- **Signes cités** : mauvaises odeurs, débit d'air réduit, ventilation bruyante ([Delphi](https://www.delphiautoparts.com/resource-center/article/why-it-s-important-to-replace-your-cabin-air-filter)).
-- **Où il se trouve** : derrière la boîte à gants le plus souvent, sinon sous la planche de bord ou sous le capot ([Ryco](https://rycofilters.com.au/articles/cabin-air-locations)).
+- **À quoi il sert** : retenir la poussière, le pollen et la suie de l'air qui entre dans la voiture.
+- **Quand le changer** : selon le programme d'entretien. Le repère le plus courant est une fois par an ou tous les 15 000 km.
+- **Signes possibles** : mauvaises odeurs, débit d'air réduit, ventilation bruyante.
+- **Où il se trouve** : le plus souvent derrière la boîte à gants ou sous la planche de bord, parfois au pied du pare-brise.
 
 ## Fonctionnement
 
-Le ventilateur aspire l'air extérieur, qui traverse le filtre avant d'arriver dans la voiture ([HELLA](https://www.hella.com/techworld/en/car-parts/filters/cabin-air-filters/)). Quand le filtre se charge de saleté, l'air passe plus difficilement et le moteur du ventilateur force davantage ([MAHLE](https://workshop-heroes.mahle.com/en/article/fresh-filter-fresh-air)).
+L'air extérieur traverse le filtre avant d'arriver dans la voiture. Un filtre bouché laisse passer moins d'air.
 
 ## Symptômes & diagnostic
 
@@ -478,7 +536,7 @@ Le ventilateur aspire l'air extérieur, qui traverse le filtre avant d'arriver d
 - **Chauffage ou climatisation moins efficace**.
 - **Filtre visiblement très sale**.
 
-La liste de ces signes est à confirmer par le département 11.
+Ces signes peuvent aussi avoir d'autres causes.
 
 ## Critères de choix selon le véhicule
 
@@ -512,13 +570,9 @@ Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisa
 
 Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
-Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
+Selon Renault, mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
 
 Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul.
-
-En cas de doute, confier le remplacement du filtre à un mécanicien.
-
-Précaution portée par deux éditeurs indépendants : ventilateur qui peut démarrer seul (Renault, Kia) ; doute confié à un mécanicien (Ryco, HELLA). Les phrases qui commencent par « Selon … » n'ont qu'un éditeur (Renault et Nissan, une seule alliance) : à confirmer par le département 11.
 
 ## Vérifier la pièce avant la pose
 
@@ -528,7 +582,7 @@ Précaution portée par deux éditeurs indépendants : ventilateur qui peut dém
 
 ## Quand confier l'intervention à un professionnel
 
-Sur certaines voitures, l'accès au filtre est difficile. Un mécanicien peut alors faire ce remplacement.
+Sur certaines voitures, l'accès au filtre est difficile. Dans ce cas, ou en cas de doute, confier le remplacement du filtre à un mécanicien.
 
 ## Dépose de la pièce
 
@@ -593,7 +647,7 @@ Non, pas toutes. Les voitures récentes en ont un le plus souvent. Certaines voi
 
 ### Peut-on changer le filtre d'habitacle soi-même ?
 
-Oui, quand la notice du véhicule décrit les gestes. Si l'accès est difficile ou en cas de doute, confier ce travail à un mécanicien.
+Oui, quand la notice du véhicule décrit les gestes et que l'accès est facile.
 
 ## Provenance & qualité
 
@@ -631,3 +685,5 @@ Remis avec deux éditeurs : « une fois par an ou tous les 15 000 km » (MANN-FI
 Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : circuit de climatisation (haute pression, gaz nocif), moteur arrêté et refroidi avant de travailler sous le capot (Renault et Nissan) ; essuie-vitres sur arrêt (Renault).
 
 Faits à un seul éditeur, à confirmer, hors du texte : nettoyage du logement, auvent et cadre du filtre sous le capot (Ryco) ; butées et sangle de la boîte à gants, autres pièces à ne pas abîmer, bruit d'un filtre mal posé (Kia) ; ajustement exact au logement, peu d'air avec le ventilateur au maximum, boîtier à ajouter sur certaines voitures anciennes, charbon actif à la place d'un filtre simple (MAHLE) ; numéro d'origine inscrit sur la pièce, pose du couvercle sur la Smart 450 (HELLA) ; revêtement contre les moisissures (MANN-FILTER) ; filtre écrasé ou abîmé (Delphi).
+
+Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » est réservé à un danger pour les personnes. Une précaution est écrite une seule fois : dans l'encadré, ou à l'étape où elle sert. Définition, En bref et Fonctionnement reprennent des phrases déjà sourcées dans les champs, sans lien ni nom de source. La liste des signes reste à confirmer par le département 11. Les précautions en « Selon … » sont celles de Renault et Nissan (circuit de climatisation ; contact coupé, moteur refroidi) et de Renault (essuie-vitres) : à confirmer par le département 11. La notice Renault écrit « Risque de blessures » pour les essuie-vitres, sans expliquer comment. À deux éditeurs : ventilateur qui peut démarrer seul (Renault, Kia) ; doute confié à un mécanicien (Ryco, HELLA).

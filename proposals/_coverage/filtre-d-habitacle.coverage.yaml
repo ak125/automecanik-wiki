@@ -620,37 +620,21 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-078
   section: '## Précautions de sécurité'
-  text_anchor: En cas de doute
-  source_slug: ryco_entretien_voiture_quatre_filtres
-  evidence_type: oem_technical_page
+  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
+  source_slug: nissan_climatisation_haute_pression_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-079
   section: '## Précautions de sécurité'
-  text_anchor: En cas de doute
-  source_slug: hella_smart450_filtre_habitacle_20261223
-  evidence_type: oem_technical_page
+  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
+  source_slug: nissan_climatisation_haute_pression_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-080
-  section: '## Précautions de sécurité'
-  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
-  source_slug: nissan_climatisation_haute_pression_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-safety-warnings-081
-  section: '## Précautions de sécurité'
-  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
-  source_slug: nissan_climatisation_haute_pression_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-safety-warnings-082
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
   source_slug: renault_mag_climatisation_entretien_20261115
@@ -658,23 +642,23 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
+- claim_id: fdh-safety-warnings-081
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-082
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: fdh-safety-warnings-083
-  section: '## Précautions de sécurité'
-  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
-  source_slug: renault_clio5p1_niveaux_filtres_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-safety-warnings-084
-  section: '## Précautions de sécurité'
-  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
-  source_slug: renault_clio5p1_niveaux_filtres_20261115
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-safety-warnings-085
   section: '## Précautions de sécurité'
   text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
   source_slug: nissan_precautions_entretien_20261224
@@ -682,7 +666,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-safety-warnings-086
+- claim_id: fdh-safety-warnings-084
   section: '## Précautions de sécurité'
   text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
   source_slug: renault_clio5p1_niveaux_filtres_20261115
@@ -690,7 +674,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-safety-warnings-087
+- claim_id: fdh-safety-warnings-085
   section: '## Précautions de sécurité'
   text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
   source_slug: kia_cd2023_ventilateur_moteur_20261224
@@ -698,15 +682,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-safety-warnings-088
+- claim_id: fdh-safety-warnings-086
   section: '## Précautions de sécurité'
-  text_anchor: 'Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures'
+  text_anchor: Selon Renault, mettre les essuie-vitres sur arrêt
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-safety-warnings-089
+- claim_id: fdh-safety-warnings-087
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
   source_slug: renault_mag_climatisation_entretien_20261115
@@ -714,7 +698,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-090
+- claim_id: fdh-pre-install-checks-088
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -722,7 +706,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-091
+- claim_id: fdh-pre-install-checks-089
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
   source_slug: valeo_filtres_habitacle_20261115
@@ -730,7 +714,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-092
+- claim_id: fdh-pre-install-checks-090
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les lire avant la pose
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
@@ -738,7 +722,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-093
+- claim_id: fdh-pre-install-checks-091
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les lire avant la pose
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -746,7 +730,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-094
+- claim_id: fdh-pre-install-checks-092
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le repérer sur le filtre neuf
   source_slug: ryco_habitacle_emplacements_20261223
@@ -754,10 +738,26 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-095
+- claim_id: fdh-pre-install-checks-093
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le repérer sur le filtre neuf
   source_slug: mahle_filtre_habitacle_remplacement_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-professional-help-094
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: en cas de doute, confier le remplacement du filtre à un mécanicien
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-professional-help-095
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: en cas de doute, confier le remplacement du filtre à un mécanicien
+  source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1486,30 +1486,6 @@ coverage_entries:
   section: '### Peut-on changer le filtre d''habitacle soi-même ?'
   text_anchor: quand la notice du véhicule décrit les gestes
   source_slug: ryco_habitacle_emplacements_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-187
-  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
-  text_anchor: confier ce travail à un mécanicien
-  source_slug: hella_smart450_filtre_habitacle_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-188
-  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
-  text_anchor: confier ce travail à un mécanicien
-  source_slug: ryco_entretien_voiture_quatre_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-189
-  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
-  text_anchor: confier ce travail à un mécanicien
-  source_slug: ryco_entretien_voiture_quatre_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

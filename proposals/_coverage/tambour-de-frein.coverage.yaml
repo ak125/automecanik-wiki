@@ -604,7 +604,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-safety-warnings-076
   section: '## Précautions de sécurité'
-  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est déposé
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -988,7 +988,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-removal-procedure-124
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -996,7 +996,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-removal-procedure-125
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1324,7 +1324,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-common-mistakes-166
   section: '## Erreurs à éviter'
-  text_anchor: Le relâcher complètement avant de déposer le tambour
+  text_anchor: Le relâcher complètement avant de démonter le tambour
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1332,7 +1332,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-common-mistakes-167
   section: '## Erreurs à éviter'
-  text_anchor: Le relâcher complètement avant de déposer le tambour
+  text_anchor: Le relâcher complètement avant de démonter le tambour
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1564,7 +1564,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-faq-196
   section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
-  text_anchor: L'huile le protège de la rouille avant la pose
+  text_anchor: L'huile le protège de la rouille avant le montage
   source_slug: hella_stockage_freins_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1572,7 +1572,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-faq-197
   section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
-  text_anchor: L'huile le protège de la rouille avant la pose
+  text_anchor: L'huile le protège de la rouille avant le montage
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1630,6 +1630,30 @@ coverage_entries:
   section: '### Peut-on changer les tambours soi-même ?'
   text_anchor: Les fabricants réservent ce travail
   source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: tambour-installation-procedure-205
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: tambour-post-install-checks-206
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: tambour-failure-symptoms-207
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon ZF, la voiture peut déraper
+  source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

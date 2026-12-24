@@ -484,7 +484,7 @@ entity_data:
         6. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
         7. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
         8. Régler le frein à main avec la méthode du constructeur.
-        9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         10. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
       source_ids:
       - oem:brembo_notice_freins_tambour_20261222
@@ -500,6 +500,7 @@ entity_data:
       - oem:renault_kangoo_changement_roue_cric
       - oem:bremboparts_remplacement_kit
       - oem:hella_liquide_frein_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -518,7 +519,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale de frein a une course normale.
-        - Vérifier le niveau du liquide de frein et l'absence de fuite.
+        - Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Selon Brembo, vérifier que le frein à main fonctionne correctement.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
         - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
@@ -529,6 +530,7 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:brembo_notice_machoires_20261222
       - oem:ate_duree_vie_disque_20261222
+      - oem:brembo_notice_plaquettes_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -734,7 +736,7 @@ Confier le travail à un professionnel dans ces cas :
 6. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
 7. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
 8. Régler le frein à main avec la méthode du constructeur.
-9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 10. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
 
 ## Erreurs à éviter
@@ -747,7 +749,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale de frein a une course normale.
-- Vérifier le niveau du liquide de frein et l'absence de fuite.
+- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Selon Brembo, vérifier que le frein à main fonctionne correctement.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
@@ -793,6 +795,8 @@ Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplace
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les notices Brembo comptent pour un, les pages ATE aussi.
 
 Dangers complétés (mandat MV, 2026-12-24) : le blocage d'une roue arrière peut faire déraper la voiture (« Selon ZF », seul éditeur à nommer ce risque). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; le risque d'un mauvais niveau de liquide est écrit avec « Selon Brembo » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

@@ -893,6 +893,48 @@ sources:
       Ne fonde PAS : les couples de serrage, les dimensions de vis, un ordre des roues, un véhicule précis.
       Licence unknown ; examen interne WIKI uniquement.
 
+  - slug: jurid_purge_freins_20261224
+    title: 'Jurid — Brake efficiency: brake fluid, bleeding and brake hoses'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
+      expected_sha256: 'sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Jurid sur le liquide de frein, la purge et les flexibles (en anglais) (capture RAW du 2026-12-24, sha256:1014f741…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/technical-support/light-vehicles/technical-tips/brake-efficiency.html
+      Passages retenus : type de liquide du constructeur ; ordre de purge ; flexible gonflé ou qui fuit ; flexible ni plié ni tordu.
+      Portée : voitures à disques ou à tambours.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_fuite_liquide_20261224
+    title: 'ATE — Fuite de liquide de frein : symptômes et réparation'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE (Continental)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
+      expected_sha256: 'sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Fuite de liquide de frein » (capture RAW du 2026-12-24, sha256:216663d7…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/blog/fuite-liquide-frein/
+      Passages retenus : signes de fuite ; ne pas rouler ; cylindre de roue et mâchoires souillées ; purge obligatoire ; remplacement par paire en général.
+      Portée : circuit hydraulique de freinage.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_colonnettes_20261224
     title: 'HELLA — Floating calliper guide pins, practical repair tips'
     type: oem_workshop                     # → max confidence: high

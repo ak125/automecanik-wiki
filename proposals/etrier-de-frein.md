@@ -213,7 +213,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : fermeture de la vis de purge pédale enfoncée et tuyau de purge, deux éditeurs (Brembo, Jurid) ; purge par dépression (ATE), flexible en hauteur et fuites moteur en marche (Brembo), un seul éditeur chacun.'
 no_disputed_claims: true
 confidence_score: 0.81
 exportable:
@@ -445,7 +445,7 @@ entity_data:
         8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
         9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
         10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
-        11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé.
+        11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide.
         12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
         13. Contrôler le flexible et le remplacer s'il est abîmé.
       source_ids:
@@ -478,14 +478,16 @@ entity_data:
         7. Rouvrir le circuit, comme le demande le constructeur.
         8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
         9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-        10. Ouvrir la vis de purge et appuyer plusieurs fois sur la pédale : le liquide sort, le recueillir dans un récipient.
-        11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
+        10. Brancher un tuyau sur la vis de purge et mettre l'autre bout dans un récipient. Ouvrir la vis, puis appuyer plusieurs fois sur la pédale : le liquide sort.
+        11. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
         12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
         13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
         14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
         15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
         16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
+      - oem:ate_fuite_liquide_20261224
+      - oem:jurid_purge_freins_20261224
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_etrier_20261224
       - oem:hella_colonnettes_20261224
@@ -520,7 +522,7 @@ entity_data:
       content_md: |-
         - Vérifier que la pédale est ferme.
         - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
-        - Vérifier que l'étrier ne fuit pas.
+        - Vérifier que l'étrier ne fuit pas : selon Brembo, le faire aussi moteur en marche.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
       - oem:brembo_notice_etrier_20261224
@@ -718,7 +720,7 @@ Confier le travail à un professionnel dans ces cas :
 8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
 9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
 10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
-11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé.
+11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide.
 12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
 13. Contrôler le flexible et le remplacer s'il est abîmé.
 
@@ -733,8 +735,8 @@ Confier le travail à un professionnel dans ces cas :
 7. Rouvrir le circuit, comme le demande le constructeur.
 8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
 9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-10. Ouvrir la vis de purge et appuyer plusieurs fois sur la pédale : le liquide sort, le recueillir dans un récipient.
-11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
+10. Brancher un tuyau sur la vis de purge et mettre l'autre bout dans un récipient. Ouvrir la vis, puis appuyer plusieurs fois sur la pédale : le liquide sort.
+11. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
 12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
 13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
 14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
@@ -751,7 +753,7 @@ Confier le travail à un professionnel dans ces cas :
 
 - Vérifier que la pédale est ferme.
 - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
-- Vérifier que l'étrier ne fuit pas.
+- Vérifier que l'étrier ne fuit pas : selon Brembo, le faire aussi moteur en marche.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
 ## Marques & qualité
@@ -807,16 +809,18 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 ### Rien trouvé dans les sources captées
 
-Reconnaître le côté par la position de la vis de purge ; rondelles d'étanchéité neuves au raccord ; bagues en EPDM ; décrochage du câble de frein à main ; colonnette à tenir pendant le desserrage . Ces sujets ne sont pas dans la fiche.
+Tuyau plongé dans le liquide pour ne pas réaspirer d'air pendant la purge. Reconnaître le côté par la position de la vis de purge ; rondelles d'étanchéité neuves au raccord ; bagues en EPDM ; décrochage du câble de frein à main ; colonnette à tenir pendant le desserrage . Ces sujets ne sont pas dans la fiche.
 
 ### Précautions à un seul éditeur, à confirmer
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
+- Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit ;
+- Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide ;
+- Selon Brembo, chercher les fuites aussi moteur en marche ;
 - Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer ;
 - Selon Brembo, un étrier mal monté peut provoquer un accident : au moindre doute, confier le travail à un professionnel ;
 - Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin ;
-- Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale ;
 - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
@@ -825,7 +829,7 @@ Frein de stationnement électrique TRW (notice ZF) : mettre l'étrier en mode en
 
 ### Faits à un seul éditeur, hors du texte
 
-Ancien étrier repris contre une consigne (ATE) ; Tuyau transparent sur la vis de purge (Brembo) ; Flexible tenu en hauteur pour limiter l'écoulement (Brembo) ; Contrôle des fuites moteur en marche (Brembo) ; Neuf conseillé pour une voiture récente, reconditionné pour dépenser moins (ATE) ; Des guides qui glissent bien ne prouvent pas que le piston est libre (Aucune page ne l'écrit) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
+Ancien étrier repris contre une consigne (ATE) ; Neuf conseillé pour une voiture récente, reconditionné pour dépenser moins (ATE) ; Des guides qui glissent bien ne prouvent pas que le piston est libre (Aucune page ne l'écrit) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
 
 ### FAQ
 

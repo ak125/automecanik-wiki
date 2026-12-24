@@ -1052,21 +1052,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: disque-pre-install-checks-132
   section: '## Vérifier la pièce avant la pose'
-  text_anchor: vérifier avant le montage l'état de l'anneau
-  source_slug: hella_montage_disque_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-pre-install-checks-133
-  section: '## Vérifier la pièce avant la pose'
   text_anchor: Regarder si le disque est revêtu
   source_slug: ate_changer_disque_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-pre-install-checks-134
+- claim_id: disque-pre-install-checks-133
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Regarder si le disque est revêtu
   source_slug: hella_disque_revetu_20261224
@@ -1074,9 +1066,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-pre-install-checks-135
+- claim_id: disque-pre-install-checks-134
   section: '## Vérifier la pièce avant la pose'
   text_anchor: comparer leurs cotes à celles demandées
+  source_slug: delphi_remplacer_disques_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-pre-install-checks-135
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: même diamètre et même hauteur
   source_slug: delphi_remplacer_disques_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1085,15 +1085,15 @@ coverage_entries:
 - claim_id: disque-pre-install-checks-136
   section: '## Vérifier la pièce avant la pose'
   text_anchor: même diamètre et même hauteur
-  source_slug: delphi_remplacer_disques_plaquettes_20261224
+  source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-pre-install-checks-137
-  section: '## Vérifier la pièce avant la pose'
-  text_anchor: même diamètre et même hauteur
-  source_slug: hella_montage_disque_20261224
+- claim_id: disque-professional-help-137
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: vous n'avez pas l'outil de diagnostic
+  source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1101,20 +1101,12 @@ coverage_entries:
 - claim_id: disque-professional-help-138
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
-  source_slug: zf_epb_plaquettes_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-professional-help-139
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: vous n'avez pas l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-professional-help-140
+- claim_id: disque-professional-help-139
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: reste collé au moyeu
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1122,7 +1114,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-141
+- claim_id: disque-professional-help-140
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le moyeu est abîmé ou n'est plus plan
   source_slug: oem_zf_trw_brake_judder
@@ -1130,7 +1122,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-professional-help-142
+- claim_id: disque-professional-help-141
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le moyeu est abîmé ou n'est plus plan
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1138,9 +1130,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-143
+- claim_id: disque-professional-help-142
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après le montage
+  source_slug: ate_montage_disque_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: disque-professional-help-143
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les vibrations continuent
   source_slug: ate_montage_disque_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -1148,21 +1148,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: disque-professional-help-144
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Les vibrations continuent
-  source_slug: ate_montage_disque_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: disque-professional-help-145
-  section: '## Quand confier l''intervention à un professionnel'
   text_anchor: reste collé au moyeu
   source_slug: delphi_remplacer_disques_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-146
+- claim_id: disque-professional-help-145
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les vibrations continuent
   source_slug: jurid_defauts_disques_20261224
@@ -1170,7 +1162,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-147
+- claim_id: disque-professional-help-146
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le disque porte le roulement de roue
   source_slug: hella_montage_disque_20261224
@@ -1178,7 +1170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-148
+- claim_id: disque-professional-help-147
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le disque porte le roulement de roue
   source_slug: ate_freins_tambour_20261222
@@ -1186,7 +1178,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-professional-help-149
+- claim_id: disque-professional-help-148
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après le montage
   source_slug: bremboparts_remplacement_kit
@@ -1194,7 +1186,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-150
+- claim_id: disque-removal-procedure-149
   section: '## Dépose de la pièce'
   text_anchor: Caler les roues qui restent au sol
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1202,7 +1194,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-151
+- claim_id: disque-removal-procedure-150
   section: '## Dépose de la pièce'
   text_anchor: le poser sur des chandelles
   source_slug: ate_montage_disque_20261222
@@ -1210,7 +1202,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-removal-procedure-152
+- claim_id: disque-removal-procedure-151
   section: '## Dépose de la pièce'
   text_anchor: Finir un côté avant de commencer l'autre
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1218,7 +1210,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-153
+- claim_id: disque-removal-procedure-152
   section: '## Dépose de la pièce'
   text_anchor: le côté encore monté sert de modèle
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1226,7 +1218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-154
+- claim_id: disque-removal-procedure-153
   section: '## Dépose de la pièce'
   text_anchor: Débrancher le témoin d'usure
   source_slug: hella_disques_frein_20261021
@@ -1234,7 +1226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-155
+- claim_id: disque-removal-procedure-154
   section: '## Dépose de la pièce'
   text_anchor: sans débrancher le flexible
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1242,10 +1234,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-156
+- claim_id: disque-removal-procedure-155
   section: '## Dépose de la pièce'
   text_anchor: sans débrancher le flexible
   source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-removal-procedure-156
+  section: '## Dépose de la pièce'
+  text_anchor: Déposer le support d'étrier
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1253,20 +1253,12 @@ coverage_entries:
 - claim_id: disque-removal-procedure-157
   section: '## Dépose de la pièce'
   text_anchor: Déposer le support d'étrier
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-removal-procedure-158
-  section: '## Dépose de la pièce'
-  text_anchor: Déposer le support d'étrier
   source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-159
+- claim_id: disque-removal-procedure-158
   section: '## Dépose de la pièce'
   text_anchor: Retirer la vis de fixation du disque
   source_slug: hella_disques_frein_20261021
@@ -1274,7 +1266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-160
+- claim_id: disque-removal-procedure-159
   section: '## Dépose de la pièce'
   text_anchor: Retirer la vis de fixation du disque
   source_slug: ate_changer_disque_20261224
@@ -1282,7 +1274,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-removal-procedure-161
+- claim_id: disque-removal-procedure-160
   section: '## Dépose de la pièce'
   text_anchor: Si la rouille colle le disque
   source_slug: ate_changer_disque_20261224
@@ -1290,7 +1282,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-removal-procedure-162
+- claim_id: disque-removal-procedure-161
   section: '## Dépose de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
   source_slug: zf_epb_plaquettes_20261224
@@ -1298,7 +1290,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-163
+- claim_id: disque-removal-procedure-162
   section: '## Dépose de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
@@ -1306,7 +1298,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-removal-procedure-164
+- claim_id: disque-removal-procedure-163
   section: '## Dépose de la pièce'
   text_anchor: ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1314,7 +1306,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-165
+- claim_id: disque-removal-procedure-164
   section: '## Dépose de la pièce'
   text_anchor: il est tendu et peut blesser
   source_slug: hella_disques_frein_20261021
@@ -1322,7 +1314,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-166
+- claim_id: disque-removal-procedure-165
   section: '## Dépose de la pièce'
   text_anchor: sans plier, tordre ni tendre le flexible
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1330,7 +1322,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-167
+- claim_id: disque-removal-procedure-166
   section: '## Dépose de la pièce'
   text_anchor: sans plier, tordre ni tendre le flexible
   source_slug: hella_disques_frein_20261021
@@ -1338,10 +1330,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-168
+- claim_id: disque-removal-procedure-167
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
   source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-removal-procedure-168
+  section: '## Dépose de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1349,7 +1349,7 @@ coverage_entries:
 - claim_id: disque-removal-procedure-169
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
-  source_slug: hella_montage_disque_20261224
+  source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1357,20 +1357,12 @@ coverage_entries:
 - claim_id: disque-removal-procedure-170
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-removal-procedure-171
-  section: '## Dépose de la pièce'
-  text_anchor: Mettre des gants et un masque
   source_slug: nissan_juke2024_cric_levage
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-172
+- claim_id: disque-removal-procedure-171
   section: '## Dépose de la pièce'
   text_anchor: Finir un côté avant de commencer l'autre
   source_slug: hella_montage_disque_20261224
@@ -1378,7 +1370,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-173
+- claim_id: disque-removal-procedure-172
   section: '## Dépose de la pièce'
   text_anchor: Débrancher le témoin d'usure
   source_slug: ate_montage_plaquettes_20261224
@@ -1386,7 +1378,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-174
+- claim_id: disque-removal-procedure-173
   section: '## Dépose de la pièce'
   text_anchor: il est tendu et peut blesser
   source_slug: bremboparts_remplacement_kit
@@ -1394,7 +1386,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-175
+- claim_id: disque-removal-procedure-174
   section: '## Dépose de la pièce'
   text_anchor: Suspendre aussitôt l'étrier au châssis
   source_slug: ate_changer_disque_20261224
@@ -1402,7 +1394,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-removal-procedure-176
+- claim_id: disque-removal-procedure-175
   section: '## Dépose de la pièce'
   text_anchor: Suspendre aussitôt l'étrier au châssis
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1410,7 +1402,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-177
+- claim_id: disque-removal-procedure-176
   section: '## Dépose de la pièce'
   text_anchor: Suspendre aussitôt l'étrier au châssis
   source_slug: hella_disques_frein_20261021
@@ -1418,7 +1410,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-removal-procedure-178
+- claim_id: disque-removal-procedure-177
   section: '## Dépose de la pièce'
   text_anchor: démonter la roue
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1426,7 +1418,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-179
+- claim_id: disque-removal-procedure-178
   section: '## Dépose de la pièce'
   text_anchor: démonter la roue
   source_slug: hella_montage_disque_20261224
@@ -1434,7 +1426,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-180
+- claim_id: disque-removal-procedure-179
   section: '## Dépose de la pièce'
   text_anchor: le poser sur des chandelles
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -1442,7 +1434,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-removal-procedure-181
+- claim_id: disque-removal-procedure-180
   section: '## Dépose de la pièce'
   text_anchor: Caler les roues qui restent au sol
   source_slug: kia_cric_20261224
@@ -1450,7 +1442,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-182
+- claim_id: disque-installation-procedure-181
   section: '## Pose de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
   source_slug: ate_changer_disque_20261224
@@ -1458,7 +1450,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-183
+- claim_id: disque-installation-procedure-182
   section: '## Pose de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
   source_slug: hella_montage_disque_20261224
@@ -1466,9 +1458,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-184
+- claim_id: disque-installation-procedure-183
   section: '## Pose de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-184
+  section: '## Pose de la pièce'
+  text_anchor: plane et sans dommage
   source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1477,7 +1477,7 @@ coverage_entries:
 - claim_id: disque-installation-procedure-185
   section: '## Pose de la pièce'
   text_anchor: plane et sans dommage
-  source_slug: brembo_notice_remplacement_disque_20261222
+  source_slug: hella_disque_deux_parties_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1485,20 +1485,12 @@ coverage_entries:
 - claim_id: disque-installation-procedure-186
   section: '## Pose de la pièce'
   text_anchor: plane et sans dommage
-  source_slug: hella_disque_deux_parties_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-installation-procedure-187
-  section: '## Pose de la pièce'
-  text_anchor: plane et sans dommage
   source_slug: oem_zf_trw_brake_judder
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-188
+- claim_id: disque-installation-procedure-187
   section: '## Pose de la pièce'
   text_anchor: serrer sa vis au couple du constructeur
   source_slug: hella_montage_disque_20261224
@@ -1506,10 +1498,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-189
+- claim_id: disque-installation-procedure-188
   section: '## Pose de la pièce'
   text_anchor: Contrôler avec un comparateur
   source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-189
+  section: '## Pose de la pièce'
+  text_anchor: Contrôler avec un comparateur
+  source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1517,20 +1517,12 @@ coverage_entries:
 - claim_id: disque-installation-procedure-190
   section: '## Pose de la pièce'
   text_anchor: Contrôler avec un comparateur
-  source_slug: hella_montage_disque_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-installation-procedure-191
-  section: '## Pose de la pièce'
-  text_anchor: Contrôler avec un comparateur
   source_slug: ate_duree_vie_disque_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-192
+- claim_id: disque-installation-procedure-191
   section: '## Pose de la pièce'
   text_anchor: Suivre la tolérance du constructeur
   source_slug: hella_montage_disque_20261224
@@ -1538,7 +1530,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-193
+- claim_id: disque-installation-procedure-192
   section: '## Pose de la pièce'
   text_anchor: les guides coulissent
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1546,7 +1538,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-194
+- claim_id: disque-installation-procedure-193
   section: '## Pose de la pièce'
   text_anchor: en surveillant le niveau du liquide de frein
   source_slug: hella_disques_frein_20261021
@@ -1554,7 +1546,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-195
+- claim_id: disque-installation-procedure-194
   section: '## Pose de la pièce'
   text_anchor: Monter les plaquettes neuves
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1562,7 +1554,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-196
+- claim_id: disque-installation-procedure-195
   section: '## Pose de la pièce'
   text_anchor: Monter les plaquettes neuves
   source_slug: hella_montage_disque_20261224
@@ -1570,7 +1562,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-197
+- claim_id: disque-installation-procedure-196
   section: '## Pose de la pièce'
   text_anchor: Monter les plaquettes neuves
   source_slug: ate_changer_disque_20261224
@@ -1578,7 +1570,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-198
+- claim_id: disque-installation-procedure-197
   section: '## Pose de la pièce'
   text_anchor: le flexible n'est pas tordu
   source_slug: hella_disques_frein_20261021
@@ -1586,7 +1578,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-199
+- claim_id: disque-installation-procedure-198
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1594,7 +1586,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-200
+- claim_id: disque-installation-procedure-199
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: hella_disques_frein_20261021
@@ -1602,7 +1594,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-201
+- claim_id: disque-installation-procedure-200
   section: '## Pose de la pièce'
   text_anchor: jusqu'à ce qu'elle se déplace normalement
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1610,7 +1602,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-202
+- claim_id: disque-installation-procedure-201
   section: '## Pose de la pièce'
   text_anchor: se recule en le tournant ou par une vis de réglage
   source_slug: brembo_notice_plaquettes_20261222
@@ -1618,9 +1610,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-203
+- claim_id: disque-installation-procedure-202
   section: '## Pose de la pièce'
   text_anchor: sans outil à percussion
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-203
+  section: '## Pose de la pièce'
+  text_anchor: remplacer des plaquettes souillées
   source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1629,20 +1629,12 @@ coverage_entries:
 - claim_id: disque-installation-procedure-204
   section: '## Pose de la pièce'
   text_anchor: remplacer des plaquettes souillées
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-installation-procedure-205
-  section: '## Pose de la pièce'
-  text_anchor: remplacer des plaquettes souillées
   source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-206
+- claim_id: disque-installation-procedure-205
   section: '## Pose de la pièce'
   text_anchor: Remettre la roue et serrer au couple du constructeur
   source_slug: hella_disques_frein_20261021
@@ -1650,9 +1642,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-207
+- claim_id: disque-installation-procedure-206
   section: '## Pose de la pièce'
   text_anchor: Remettre la roue et serrer au couple du constructeur
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-207
+  section: '## Pose de la pièce'
+  text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
   source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1661,20 +1661,12 @@ coverage_entries:
 - claim_id: disque-installation-procedure-208
   section: '## Pose de la pièce'
   text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-installation-procedure-209
-  section: '## Pose de la pièce'
-  text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
   source_slug: ate_montage_disque_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-210
+- claim_id: disque-installation-procedure-209
   section: '## Pose de la pièce'
   text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1682,7 +1674,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-211
+- claim_id: disque-installation-procedure-210
   section: '## Pose de la pièce'
   text_anchor: un disque nu porte une huile de protection à enlever
   source_slug: ate_changer_disque_20261224
@@ -1690,7 +1682,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-212
+- claim_id: disque-installation-procedure-211
   section: '## Pose de la pièce'
   text_anchor: un disque nu porte une huile de protection à enlever
   source_slug: hella_montage_disque_20261224
@@ -1698,7 +1690,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-213
+- claim_id: disque-installation-procedure-212
   section: '## Pose de la pièce'
   text_anchor: un disque revêtu garde son revêtement
   source_slug: ate_changer_disque_20261224
@@ -1706,7 +1698,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-214
+- claim_id: disque-installation-procedure-213
   section: '## Pose de la pièce'
   text_anchor: un disque revêtu garde son revêtement
   source_slug: hella_disque_revetu_20261224
@@ -1714,7 +1706,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-215
+- claim_id: disque-installation-procedure-214
   section: '## Pose de la pièce'
   text_anchor: Si elle reste molle, ne pas rouler
   source_slug: bremboparts_remplacement_kit
@@ -1722,7 +1714,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-216
+- claim_id: disque-installation-procedure-215
   section: '## Pose de la pièce'
   text_anchor: Si elle reste molle, ne pas rouler
   source_slug: ate_montage_disque_20261222
@@ -1730,7 +1722,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-217
+- claim_id: disque-installation-procedure-216
   section: '## Pose de la pièce'
   text_anchor: les guides coulissent
   source_slug: ate_changer_plaquettes_20261224
@@ -1738,7 +1730,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-218
+- claim_id: disque-installation-procedure-217
   section: '## Pose de la pièce'
   text_anchor: en retirer un peu avant
   source_slug: ate_changer_plaquettes_20261224
@@ -1746,7 +1738,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-219
+- claim_id: disque-installation-procedure-218
   section: '## Pose de la pièce'
   text_anchor: Repousser le piston
   source_slug: ate_changer_plaquettes_20261224
@@ -1754,7 +1746,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-220
+- claim_id: disque-installation-procedure-219
   section: '## Pose de la pièce'
   text_anchor: Un piston lié au frein à main mécanique
   source_slug: ate_changer_plaquettes_20261224
@@ -1762,7 +1754,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-installation-procedure-221
+- claim_id: disque-installation-procedure-220
   section: '## Pose de la pièce'
   text_anchor: Vérifier que le flexible n'est pas tordu
   source_slug: brembo_notice_plaquettes_20261222
@@ -1770,7 +1762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-installation-procedure-222
+- claim_id: disque-installation-procedure-221
   section: '## Pose de la pièce'
   text_anchor: quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir
   source_slug: bremboparts_remplacement_kit
@@ -1778,10 +1770,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-installation-procedure-223
+- claim_id: disque-installation-procedure-222
   section: '## Pose de la pièce'
   text_anchor: serrer sa vis au couple du constructeur
   source_slug: jurid_defauts_disques_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-223
+  section: '## Pose de la pièce'
+  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1836,7 +1836,7 @@ coverage_entries:
   source_status: captured
 - claim_id: disque-common-mistakes-230
   section: '## Erreurs à éviter'
-  text_anchor: elles abîment le disque neuf et freinent moins bien
+  text_anchor: elles freinent moins bien et abîment le disque neuf
   source_slug: ate_changer_disque_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1868,16 +1868,16 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: disque-common-mistakes-234
   section: '## Erreurs à éviter'
-  text_anchor: un mauvais montage abîme le roulement
-  source_slug: hella_montage_disque_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  text_anchor: le disque peut se déformer
+  source_slug: ate_disque_voile_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: disque-common-mistakes-235
   section: '## Erreurs à éviter'
-  text_anchor: un mauvais montage abîme le roulement
-  source_slug: hella_montage_disque_20261224
+  text_anchor: le disque peut se déformer
+  source_slug: jurid_defauts_disques_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2026,15 +2026,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-post-install-checks-254
-  section: '## Contrôles après la pose'
-  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: disque-faq-255
+- claim_id: disque-faq-254
   section: '### Quand changer les disques de frein ?'
   text_anchor: même s'il est encore épais
   source_slug: ate_montage_disque_20261222
@@ -2042,7 +2034,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-256
+- claim_id: disque-faq-255
   section: '### Quand changer les disques de frein ?'
   text_anchor: même s'il est encore épais
   source_slug: hella_montage_disque_20261224
@@ -2050,7 +2042,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-257
+- claim_id: disque-faq-256
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
   source_slug: ate_disque_voile_20261222
@@ -2058,7 +2050,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-258
+- claim_id: disque-faq-257
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
   source_slug: brembo_surchauffe_disque_20261222
@@ -2066,7 +2058,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-259
+- claim_id: disque-faq-258
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
   source_slug: ate_disque_voile_20261222
@@ -2074,7 +2066,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-260
+- claim_id: disque-faq-259
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
   source_slug: delphi_disques_voiles_20261207
@@ -2082,7 +2074,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-261
+- claim_id: disque-faq-260
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -2090,7 +2082,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-262
+- claim_id: disque-faq-261
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
   source_slug: ate_montage_disque_20261222
@@ -2098,7 +2090,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-263
+- claim_id: disque-faq-262
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
   source_slug: hella_disque_deux_parties_20261224
@@ -2106,7 +2098,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-264
+- claim_id: disque-faq-263
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: des plaquettes neuves peuvent aller sur un disque en bon état
   source_slug: ate_duree_vie_disque_20261222
@@ -2114,7 +2106,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-265
+- claim_id: disque-faq-264
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: des plaquettes neuves peuvent aller sur un disque en bon état
   source_slug: hella_epaisseur_minimale_20261207
@@ -2122,7 +2114,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-266
+- claim_id: disque-faq-265
   section: '### Comment enlever un disque de frein grippé ?'
   text_anchor: Retirer d'abord sa vis
   source_slug: hella_disques_frein_20261021
@@ -2130,7 +2122,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: disque-faq-267
+- claim_id: disque-faq-266
   section: '### Comment enlever un disque de frein grippé ?'
   text_anchor: Retirer d'abord sa vis
   source_slug: ate_changer_disque_20261224
@@ -2138,7 +2130,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-268
+- claim_id: disque-faq-267
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Freiner transforme l'énergie
   source_slug: brembo_disques_ventiles_20261222
@@ -2146,7 +2138,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-269
+- claim_id: disque-faq-268
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Freiner transforme l'énergie
   source_slug: hella_disque_deux_parties_20261224
@@ -2154,7 +2146,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-270
+- claim_id: disque-faq-269
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: des disques trop usés
   source_slug: ate_montage_disque_20261222
@@ -2162,7 +2154,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-271
+- claim_id: disque-faq-270
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: des disques trop usés
   source_slug: brembo_surchauffe_disque_20261222
@@ -2170,9 +2162,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-272
+- claim_id: disque-faq-271
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Un étrier resté serré
+  source_slug: brembo_surchauffe_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-faq-272
+  section: '### Pourquoi les disques de frein chauffent-ils ?'
+  text_anchor: Des taches bleues
   source_slug: brembo_surchauffe_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -2181,15 +2181,15 @@ coverage_entries:
 - claim_id: disque-faq-273
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Des taches bleues
-  source_slug: brembo_surchauffe_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  source_slug: ate_changer_disque_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: disque-faq-274
-  section: '### Pourquoi les disques de frein chauffent-ils ?'
-  text_anchor: Des taches bleues
-  source_slug: ate_changer_disque_20261224
+  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
+  text_anchor: se voile surtout après une surchauffe
+  source_slug: ate_disque_voile_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -2197,20 +2197,12 @@ coverage_entries:
 - claim_id: disque-faq-275
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: se voile surtout après une surchauffe
-  source_slug: ate_disque_voile_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: disque-faq-276
-  section: '### Comment savoir si un disque est voilé, et pourquoi ?'
-  text_anchor: se voile surtout après une surchauffe
   source_slug: brembo_surchauffe_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-277
+- claim_id: disque-faq-276
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un montage sur un moyeu sale
   source_slug: ate_disque_voile_20261222
@@ -2218,7 +2210,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: disque-faq-278
+- claim_id: disque-faq-277
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un montage sur un moyeu sale
   source_slug: delphi_disques_voiles_20261207
@@ -2226,7 +2218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-279
+- claim_id: disque-faq-278
   section: '### Quand changer les disques de frein ?'
   text_anchor: Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous
   source_slug: hella_epaisseur_minimale_20261207
@@ -2234,7 +2226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-280
+- claim_id: disque-faq-279
   section: '### Quand changer les disques de frein ?'
   text_anchor: Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous
   source_slug: brembo_indications_rodage_20261207
@@ -2242,7 +2234,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-281
+- claim_id: disque-faq-280
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Un moyeu sale ou un roulement usé peut donner le même signe
   source_slug: delphi_disques_voiles_20261207
@@ -2250,7 +2242,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-282
+- claim_id: disque-faq-281
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Un moyeu sale ou un roulement usé peut donner le même signe
   source_slug: hella_montage_disque_20261224
@@ -2258,10 +2250,26 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: disque-faq-283
+- claim_id: disque-faq-282
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Un étrier resté serré
   source_slug: jurid_defauts_disques_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-faq-283
+  section: '### Peut-on changer ses disques soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à une personne qualifiée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: disque-faq-284
+  section: '### Peut-on changer ses disques soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à une personne qualifiée
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

@@ -495,7 +495,6 @@ entity_data:
         - Poser le disque neuf contre l'ancien : même diamètre et même hauteur.
         - Contrôler que le disque neuf n'a reçu aucun choc.
         - Sur un disque ventilé, repérer le sens de montage.
-        - Selon HELLA, vérifier avant le montage l'état de l'anneau d'un disque avec piste ABS.
         - Regarder si le disque est revêtu : il ne se prépare pas comme un disque nu.
       source_ids:
       - oem:hella_montage_disque_20261224
@@ -567,6 +566,7 @@ entity_data:
         10. Rebrancher le témoin d'usure, s'il y en a un.
         11. Remettre la roue et serrer au couple du constructeur.
         12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
+        13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
       - oem:ate_changer_disque_20261224
       - oem:hella_montage_disque_20261224
@@ -584,12 +584,11 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Moyeu mal nettoyé** : le disque neuf tourne de travers et vibre → nettoyer sa face jusqu'au métal.
-        - **Roues serrées trop fort ou de travers** : le disque peut se déformer → serrer au couple, avec une clé dynamométrique.
-        - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins → finir à la clé dynamométrique.
-        - **Un seul disque remplacé** : le freinage devient inégal → remplacer la paire.
-        - **Anciennes plaquettes gardées** : elles abîment le disque neuf et freinent moins bien → monter des plaquettes neuves.
-        - **Disque à roulement monté au marteau** : le roulement est en danger → monter sans frapper. Selon HELLA, un mauvais montage abîme le roulement.
+        - **Moyeu mal nettoyé** : le disque neuf tourne de travers et vibre. → Nettoyer sa face jusqu'au métal.
+        - **Roues serrées trop fort ou de travers** : le disque peut se déformer. → Serrer au couple, avec une clé dynamométrique.
+        - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins. → Finir à la clé dynamométrique.
+        - **Un seul disque remplacé** : le freinage devient inégal. → Remplacer la paire.
+        - **Anciennes plaquettes gardées** : Selon ATE, elles freinent moins bien et abîment le disque neuf. → Monter des plaquettes neuves.
       source_ids:
       - oem:ate_montage_disque_20261222
       - oem:delphi_disques_voiles_20261207
@@ -599,13 +598,12 @@ entity_data:
       - oem:ate_changer_disque_20261224
       - oem:jurid_defauts_disques_20261224
       - oem:delphi_remplacer_disques_plaquettes_20261224
-      - oem:hella_montage_disque_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
         - Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
-        - Vérifier qu'il n'y a pas de fuite. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+        - Vérifier qu'il n'y a pas de fuite.
         - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
         - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
         - Pendant les premières centaines de kilomètres, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé : les freins neufs freinent moins bien.
@@ -641,6 +639,10 @@ entity_data:
         ## Pourquoi les disques de frein chauffent-ils ?
 
         Freiner transforme l'énergie de la voiture en chaleur. Une longue descente ou des disques trop usés les font surchauffer. Un étrier resté serré aussi. Des taches bleues sur le disque en sont le signe : le faire contrôler.
+
+        ## Peut-on changer ses disques soi-même ?
+
+        Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
       source_ids:
       - oem:ate_montage_disque_20261222
       - oem:hella_montage_disque_20261224
@@ -657,7 +659,7 @@ entity_data:
       - oem:brembo_indications_rodage_20261207
       - oem:jurid_defauts_disques_20261224
       truth_level: sourced
-content_hash: sha256:f0b447e5e745379d8b6303d0b798d8a20c3d57685f71bec877e3afe18e978ec4
+content_hash: sha256:87bc337076884e0dedcf4ade853ddf7e178bc6812ad15b42e3fef5b7d055b4b7
 ---
 
 ## Définition
@@ -752,7 +754,6 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 - Poser le disque neuf contre l'ancien : même diamètre et même hauteur.
 - Contrôler que le disque neuf n'a reçu aucun choc.
 - Sur un disque ventilé, repérer le sens de montage.
-- Selon HELLA, vérifier avant le montage l'état de l'anneau d'un disque avec piste ABS.
 - Regarder si le disque est revêtu : il ne se prépare pas comme un disque nu.
 
 ## Quand confier l'intervention à un professionnel
@@ -792,21 +793,21 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 10. Rebrancher le témoin d'usure, s'il y en a un.
 11. Remettre la roue et serrer au couple du constructeur.
 12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
+13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
-- **Moyeu mal nettoyé** : le disque neuf tourne de travers et vibre → nettoyer sa face jusqu'au métal.
-- **Roues serrées trop fort ou de travers** : le disque peut se déformer → serrer au couple, avec une clé dynamométrique.
-- **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins → finir à la clé dynamométrique.
-- **Un seul disque remplacé** : le freinage devient inégal → remplacer la paire.
-- **Anciennes plaquettes gardées** : elles abîment le disque neuf et freinent moins bien → monter des plaquettes neuves.
-- **Disque à roulement monté au marteau** : le roulement est en danger → monter sans frapper. Selon HELLA, un mauvais montage abîme le roulement.
+- **Moyeu mal nettoyé** : le disque neuf tourne de travers et vibre. → Nettoyer sa face jusqu'au métal.
+- **Roues serrées trop fort ou de travers** : le disque peut se déformer. → Serrer au couple, avec une clé dynamométrique.
+- **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins. → Finir à la clé dynamométrique.
+- **Un seul disque remplacé** : le freinage devient inégal. → Remplacer la paire.
+- **Anciennes plaquettes gardées** : Selon ATE, elles freinent moins bien et abîment le disque neuf. → Monter des plaquettes neuves.
 
 ## Contrôles après la pose
 
 - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
 - Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
-- Vérifier qu'il n'y a pas de fuite. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+- Vérifier qu'il n'y a pas de fuite.
 - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
 - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
 - Pendant les premières centaines de kilomètres, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé : les freins neufs freinent moins bien.
@@ -838,6 +839,10 @@ Retirer d'abord sa vis de fixation. Si le disque reste collé, ne pas improviser
 ### Pourquoi les disques de frein chauffent-ils ?
 
 Freiner transforme l'énergie de la voiture en chaleur. Une longue descente ou des disques trop usés les font surchauffer. Un étrier resté serré aussi. Des taches bleues sur le disque en sont le signe : le faire contrôler.
+
+### Peut-on changer ses disques soi-même ?
+
+Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
 
 ## Provenance & qualité
 

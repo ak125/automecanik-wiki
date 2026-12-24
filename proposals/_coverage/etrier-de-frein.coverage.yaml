@@ -1660,7 +1660,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-208
   section: '## Pose de la pièce'
-  text_anchor: Ouvrir la vis de purge
+  text_anchor: Ouvrir la vis
   source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1668,7 +1668,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-209
   section: '## Pose de la pièce'
-  text_anchor: Ouvrir la vis de purge
+  text_anchor: Ouvrir la vis
   source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1676,7 +1676,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-210
   section: '## Pose de la pièce'
-  text_anchor: Ouvrir la vis de purge
+  text_anchor: Ouvrir la vis
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1684,7 +1684,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-211
   section: '## Pose de la pièce'
-  text_anchor: Ouvrir la vis de purge
+  text_anchor: Ouvrir la vis
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high

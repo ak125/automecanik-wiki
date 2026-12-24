@@ -102,6 +102,26 @@ source_refs:
   cid: sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758
   captured_at: '2026-12-23'
   confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-bon-filtre-20261223-b390fd21.md
+  cid: sha256:ae410bb8119702c012ce9b0bd8912465061141c882382dd748a50b73616f514b
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/mann-filter-com-wl-lv-mann-filtre-huile-20261223-bda78912.md
+  cid: sha256:5a8360dab4b0c283f17857359bcf102c3f7793e8728c20f214a6f06aa6758101
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-filtre-huile-20261-d1c8de21.md
+  cid: sha256:4b6a3697d6410025bd761e9f86746cfadfaff7c9ad0f18fae56203e04f1dfea6
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/renault-fr-wl-filtre-a-huile-revision-renault-20261117-304c05bd.md
+  cid: sha256:cdad28e2327749850f0b1b472a02efd244fb01768acd18691fb84ee543ed0c37
+  captured_at: '2026-11-17'
+  confidence: medium
 - kind: external_url
   url: https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html
   captured_at: '2026-09-13'
@@ -116,9 +136,9 @@ provenance:
   promoted_from: proposals/filtre-a-huile.md
   promoted_at: '2026-09-30T22:42:35+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Complément LP-5 : pre_install_checks et professional_help remplis, failure_symptoms en un signe et une vérification par ligne, related_parts corrigée. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22. Mandat ML (2026-12-23) : dépose, pose et contrôles séparés par montage. « Filtre vissé » reprend le texte précédent, avec un titre par étape ; s''y ajoutent le bac de récupération, la cloche pour un filtre bloqué et la consigne sur le cric. « Cartouche » est nouvelle. Dans ces trois blocs, le texte ne nomme plus sa source, sauf une consigne propre à un véhicule ou à une référence ; la source reste dans source_ids. Les captures Ryco, MAHLE (couvercles) et Nissan (vidange, levage) ne sont pas encore actives au catalogue. À confirmer par le département 11 : la liste est dans « Provenance & qualité ». Mandat MO (2026-12-24) : texte affiché plus court et sans nom de véhicule ; cinq consignes dans safety_warnings, cric et chandelles une seule fois ; contrôles après la pose en six lignes par montage ; remise du bouchon de vidange ajoutée au filtre vissé. Les sources restent dans source_ids et dans les notes de la couverture. À relire.'
+review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Complément LP-5 : pre_install_checks et professional_help remplis, failure_symptoms en un signe et une vérification par ligne, related_parts corrigée. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22. Mandat ML (2026-12-23) : dépose, pose et contrôles séparés par montage. « Filtre vissé » reprend le texte précédent, avec un titre par étape ; s''y ajoutent le bac de récupération, la cloche pour un filtre bloqué et la consigne sur le cric. « Cartouche » est nouvelle. Dans ces trois blocs, le texte ne nomme plus sa source, sauf une consigne propre à un véhicule ou à une référence ; la source reste dans source_ids. Les captures Ryco, MAHLE (couvercles) et Nissan (vidange, levage) ne sont pas encore actives au catalogue. À confirmer par le département 11 : la liste est dans « Provenance & qualité ». Mandat MO (2026-12-24) : texte affiché plus court et sans nom de véhicule ; cinq consignes dans safety_warnings, cric et chandelles une seule fois ; contrôles après la pose en six lignes par montage ; remise du bouchon de vidange ajoutée au filtre vissé. Les sources restent dans source_ids et dans les notes de la couverture. À relire. Complément MO-3 (même jour) : plus aucun nom de source dans le texte affiché, sauf la liste de marques de quality_tiers ; les phrases portées par un seul fabricant sont retirées ou remplacées par un renvoi. À relire.'
 no_disputed_claims: true
-confidence_score: 0.92
+confidence_score: 0.90
 exportable:
   rag: false
   seo: true
@@ -167,73 +187,74 @@ entity_data:
   - remplacement_piece
   - diagnostic_avant_achat
   maintenance:
-    educational_advice: Selon MAHLE, remplacer le filtre à huile dans les intervalles d'entretien
-      fixés par le constructeur du véhicule ; un filtre de qualité ne peut fonctionner
-      correctement que s'il a été monté correctement.
+    educational_advice: Remplacer le filtre à huile dans les intervalles d'entretien fixés
+      par le constructeur du véhicule. Même un bon filtre doit être monté correctement
+      pour bien fonctionner.
     related_pages:
     - huile-moteur
     - filtre-a-air
   decision_brief:
-    function_oneliner: 'Selon MAHLE, ses filtres à huile empêchent de façon fiable les impuretés d''entrer dans le circuit de lubrification.'
+    function_oneliner: 'Le filtre à huile empêche les impuretés d''entrer dans le circuit de lubrification.'
     selection_criteria_top:
     - 'Filtre vissé, changé en entier, ou cartouche, élément seul renouvelé.'
-    - 'Même aspect, intérieur différent : clapets, filetage, média.'
-    - 'Selon MAHLE, remplacement dans les intervalles fixés par le constructeur.'
-    compatibility_summary: 'Selon MAHLE, l''intérieur varie selon le moteur : clapet anti-retour, filetage, by-pass, média, finesse de filtration, surpression admissible.'
+    - 'Même aspect, intérieur différent : clapets, média.'
+    - 'Remplacement dans les intervalles fixés par le constructeur du véhicule.'
+    compatibility_summary: 'L''intérieur du filtre varie selon le moteur : clapets et média filtrant. Suivre la notice du véhicule ou les indications du fabricant du filtre.'
     source_kind: web_research_oe
     cross_check_status: SOURCED_OE
   editorial:
     function:
       content_md: |-
-        Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile, les performances et le rendement du moteur. Les joints et les raccords séparent l'huile sale de l'huile filtrée.
+        Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile et les performances du moteur.
 
-        Un filtre vissé peut aussi comporter des clapets. Leur présence dépend de la conception du filtre, fixée par le constructeur du moteur ou du véhicule :
+        Un filtre vissé peut aussi comporter des clapets. Leur présence dépend du moteur :
 
-        - **Clapet anti-retour** : il empêche l'huile de s'échapper du filtre quand le moteur est arrêté. Il est requis dans un filtre vissé sur le côté ou sur le dessus du bloc moteur. Il assure aussi une arrivée d'huile suffisante au démarrage.
+        - **Clapet anti-retour** : il empêche l'huile de s'échapper du filtre quand le moteur est arrêté. Il aide aussi l'huile à arriver au moteur au démarrage.
         - **Clapet de dérivation (by-pass)** : il s'ouvre sous la montée de pression quand le filtre est colmaté, ou quand l'huile est froide et épaisse. Le moteur reçoit alors une huile non filtrée : une huile sale vaut toujours mieux que pas d'huile du tout, car un manque de lubrification peut endommager le moteur.
-        - **Clapet anti-siphon** : placé du côté de l'huile propre, il garde le filtre plein. Au démarrage, l'huile arrive vite et le frottement à sec est nettement réduit.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_clapets_filtre_huile
+      - oem:ryco_faq_filtres
+      - oem:mann_filter_filtres_huile_gamme
       truth_level: sourced
     variants:
       content_md: |-
-        MAHLE décrit deux formes de filtre à huile :
+        Il existe deux formes de filtre à huile :
 
-        - **Filtre vissé** : le boîtier et l'élément filtrant sont inséparables. Le filtre se change en entier.
-        - **Cartouche** : elle équipe les filtres à boîtier démontable. Seul l'élément filtrant sale est renouvelé, ce qui économise de la matière et des frais d'élimination.
+        - **Filtre vissé** : il se visse sur le moteur et se change en entier.
+        - **Cartouche** : elle se loge dans un boîtier démontable. Seul l'élément filtrant est renouvelé ; le boîtier reste en place.
 
-        Le média filtrant varie aussi. À côté du papier et de la cellulose, MAHLE propose des médias entièrement synthétiques, sans cellulose : un non-tissé de polyester à deux couches, l'une de support, l'autre de filtration. Selon le fabricant, ce non-tissé retient nettement plus d'impuretés, pour une perte de pression égale ou plus faible, et vieillit mieux que la cellulose.
+        Le média filtrant varie aussi d'un filtre à l'autre.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
+      - oem:mann_filter_filtres_huile_gamme
+      - oem:ryco_faq_filtres
+      - oem:filtron_oem_remplacement_filtre_huile
       truth_level: sourced
     selection_criteria:
       content_md: |-
-        Le bon filtre dépend du moteur, pas de l'apparence. Selon MAHLE, beaucoup de filtres se ressemblent mais sont très différents à l'intérieur selon le moteur. Peuvent changer d'un filtre à l'autre :
+        Le bon filtre dépend du moteur, pas de l'apparence. Des filtres qui se ressemblent peuvent être très différents à l'intérieur. Peuvent changer d'un filtre à l'autre :
 
-        - la présence ou non d'un clapet anti-retour ;
-        - le filetage de raccordement ;
-        - la pression d'ouverture du by-pass ;
-        - le média filtrant et la finesse de filtration ;
-        - la surpression admissible en fonctionnement.
+        - la présence de clapets et leur pression d'ouverture ;
+        - le média filtrant.
 
-        Deux autres points comptent :
+        Les dimensions et le filetage ne suffisent donc pas pour choisir. Pour la bonne référence, suivre la notice du véhicule ou les indications du fabricant du filtre.
 
-        - **L'intervalle de remplacement** : plus il est long, plus la qualité du filtre compte.
-        - **Les conséquences d'une erreur** : selon Filtron, un filtre inadapté ou insuffisant peut trop résister au passage de l'huile. C'est l'une des causes possibles d'un témoin de pression d'huile qui reste allumé après le remplacement ; il faut alors couper le moteur immédiatement et contrôler le niveau d'huile.
+        Si le témoin de pression d'huile reste allumé après le remplacement, couper le moteur immédiatement et contrôler le niveau d'huile.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_voyant_pression_huile
+      - oem:filtron_choisir_bon_filtre
       truth_level: sourced
     failure_symptoms:
       content_md: |-
         Un symptôme seul ne désigne pas le filtre à huile : le témoin de pression d'huile a plusieurs causes possibles.
 
-        - **Le témoin s'allume au démarrage, puis s'éteint après quelques secondes** : ce fonctionnement peut être normal ; le vérifier dans la notice du véhicule. Après un remplacement, c'est aussi normal : le filtre neuf est vide un bref instant.
+        - **Le témoin s'allume au démarrage, puis s'éteint après quelques secondes** : ce fonctionnement peut être normal ; le vérifier dans la notice du véhicule.
         - **Le témoin s'allume en roulant, avec le témoin d'arrêt impératif et un signal sonore** : s'arrêter impérativement et immédiatement, de façon compatible avec les conditions de circulation. Couper le contact et ne pas redémarrer le moteur. Vérifier le niveau d'huile ; s'il est normal, l'alerte a une autre cause. Faire appel à un représentant de la marque.
         - **Aucun retour visuel ou sonore** : le tableau de bord est défaillant. S'arrêter immédiatement, de façon compatible avec les conditions de circulation, bien immobiliser le véhicule et faire appel à un représentant de la marque.
         - **Le témoin ne s'éteint pas après le remplacement du filtre** : suivre d'abord la consigne d'arrêt du moteur donnée dans les contrôles après la pose.
-        - **Le témoin reste allumé alors que le niveau est correct** : moteur coupé, vérifier les causes possibles. Ce sont un capteur de pression d'huile défaillant, son câble endommagé, une pompe à huile qui contient de l'air, une conduite obstruée entre la pompe et le carter, une forte usure du moteur, ou l'état du filtre.
+        - **Le témoin reste allumé alors que le niveau est correct** : laisser le moteur coupé et faire appel à un professionnel.
         - **Une fuite apparaît près du filtre après la pose** : regarder les causes données dans les erreurs à éviter.
 
         L'affichage du témoin dépend du véhicule : suivre aussi sa notice.
@@ -243,11 +264,17 @@ entity_data:
       truth_level: sourced
     quality_tiers:
       content_md: |-
-        MAHLE cite trois caractéristiques importantes de qualité de ses filtres vissés : le papier filtrant MICROSTAR, le clapet de dérivation (by-pass) et le clapet anti-retour.
+        Exemples de marques qui proposent des filtres à huile :
 
-        La qualité du filtre ne suffit pas : pour MAHLE, celle du montage et de l'entretien compte autant. Un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement.
+        - Filtron
+        - MAHLE
+        - MANN-FILTER
+
+        Même un bon filtre doit être monté correctement pour bien fonctionner.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
+      - oem:filtron_oem_remplacement_filtre_huile
+      - oem:mann_filter_filtres_huile_gamme
       truth_level: sourced
     maintenance_interval:
       content_md: |-
@@ -304,15 +331,16 @@ entity_data:
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Un filtre inadapté ou insuffisant peut trop résister au passage de l'huile. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
-        - **Date de péremption du filtre** : la contrôler avant la pose. Un filtre rempli après cette date est une cause possible d'un témoin de pression d'huile qui reste allumé.
+        - **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
+        - **Date limite d'utilisation** : suivre les indications du fabricant du filtre.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_voyant_pression_huile
+      - oem:filtron_choisir_bon_filtre
       truth_level: sourced
     professional_help:
       content_md: |-
-        Un garage peut remplacer un filtre vissé. Faire appel à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
+        Un garage peut remplacer le filtre à huile. Faire appel à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
 
         - **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié.
         - **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé.
@@ -320,6 +348,7 @@ entity_data:
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
       - oem:renault_captur2_niveau_vidange_huile
+      - oem:renault_entretien_revision_filtre_huile
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -492,8 +521,8 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Laisser l'ancien joint collé** : il peut provoquer une fuite et allumer le témoin de pression d'huile, même si le filtre neuf est bien vissé → le chercher avec soin, car l'huile usagée est noire et le joint se voit mal.
-        - **Trop serrer le filtre** : la surface peut s'abîmer et le filtre peut fuir → suivre la notice du véhicule ou du fabricant du filtre.
+        - **Laisser l'ancien joint collé** : il peut provoquer une fuite → vérifier qu'il est retiré avant de poser le filtre neuf.
+        - **Trop serrer le filtre** : ne pas forcer → suivre la notice du véhicule ou du fabricant du filtre.
         - **Se fier au seul tableau de bord pour le niveau d'huile** : il peut n'alerter qu'au niveau minimum → lire le niveau à la jauge, selon la notice du véhicule.
       source_ids:
       - oem:mahle_oem_joint_filtre_huile
@@ -574,11 +603,9 @@ entity_data:
 
         Parce qu'un filtre gardé trop longtemps peut se colmater : l'huile passe alors par le clapet de dérivation, s'il en a un, sans être filtrée.
 
-        Le média vieillit aussi. La nitration excessive de l'huile et le biodiesel qui s'y accumule le fragilisent. Quand il atteint sa limite de fragilisation, il ne retient plus d'impuretés, même s'il n'est pas encore colmaté.
-
         ## L'échéance est-elle la même en essence et en diesel ?
 
-        Pas toujours. Elle peut différer entre un moteur essence et un moteur diesel du même modèle. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
+        Elle dépend du véhicule et de son moteur. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
 
         ## Peut-on changer le filtre à huile sans faire la vidange ?
 
@@ -588,21 +615,18 @@ entity_data:
 
         Oui : changer le filtre, c'est changer les joints. La dépose, la pose et les erreurs à éviter disent quoi faire de l'ancien et du neuf.
 
-        ## Un témoin d'huile qui s'éteint vite prouve-t-il que le filtre est bon ?
-
-        Non. Le temps que met le témoin de pression d'huile à s'éteindre après le remplacement n'indique pas la qualité du filtre.
-
         ## Que faire du filtre et de l'huile usagés ?
 
-        Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont ni dans les ordures ménagères ni en décharge.
+        Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont pas dans les ordures ménagères.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:filtron_oem_clapets_filtre_huile
       - oem:kia_programme_entretien_huile_filtre
-      - oem:filtron_oem_voyant_pression_huile
       - oem:mahle_oem_joint_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:ryco_joints_toriques_couvercle_filtre
+      - oem:ademe_dechet_filtre_huile
       truth_level: sourced
   media:
   - slot: hero
@@ -711,19 +735,19 @@ Sources : [notice Nissan Juke, levage](https://www.nissan.fr/etre-proprietaire-d
 
 ## Vérifier la pièce avant la pose
 
-- **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Un filtre inadapté ou insuffisant peut trop résister au passage de l'huile. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
-- **Date de péremption du filtre** : la contrôler avant la pose. Un filtre rempli après cette date est une cause possible d'un témoin de pression d'huile qui reste allumé.
+- **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
+- **Date limite d'utilisation** : suivre les indications du fabricant du filtre.
 
-Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html). *Précautions à confirmer par le département 11.*
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html), [Filtron, choix du filtre](https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html). *Précautions à confirmer par le département 11.*
 
 ## Quand confier l'intervention à un professionnel
 
-Un garage peut remplacer un filtre vissé. Faire appel à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
+Un garage peut remplacer le filtre à huile. Faire appel à un professionnel dans les deux cas ci-dessous. Le témoin allumé en roulant est traité dans les symptômes, et le niveau d'huile trop haut dans les contrôles après la pose.
 
 - **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié.
 - **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change). *Précautions à confirmer par le département 11.*
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [Renault, révision](https://www.renault.fr/entretien/revision.html). *Précautions à confirmer par le département 11.*
 
 ## Dépose de la pièce
 
@@ -787,8 +811,8 @@ Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/ho
 
 ## Erreurs à éviter
 
-- **Laisser l'ancien joint collé** : il peut provoquer une fuite et allumer le témoin de pression d'huile, même si le filtre neuf est bien vissé → le chercher avec soin, car l'huile usagée est noire et le joint se voit mal.
-- **Trop serrer le filtre** : la surface peut s'abîmer et le filtre peut fuir → suivre la notice du véhicule ou du fabricant du filtre.
+- **Laisser l'ancien joint collé** : il peut provoquer une fuite → vérifier qu'il est retiré avant de poser le filtre neuf.
+- **Trop serrer le filtre** : ne pas forcer → suivre la notice du véhicule ou du fabricant du filtre.
 - **Se fier au seul tableau de bord pour le niveau d'huile** : il peut n'alerter qu'au niveau minimum → lire le niveau à la jauge, selon la notice du véhicule.
 
 Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change). *Précautions à confirmer par le département 11.*
@@ -825,13 +849,11 @@ MAHLE cite trois caractéristiques importantes de qualité de ses filtres à hui
 
 Parce qu'un filtre gardé trop longtemps peut se colmater : l'huile passe alors par le clapet de dérivation, s'il en a un, sans être filtrée.
 
-Le média vieillit aussi. La nitration excessive de l'huile et le biodiesel qui s'y accumule le fragilisent. Quand il atteint sa limite de fragilisation, il ne retient plus d'impuretés, même s'il n'est pas encore colmaté.
-
 Sources : [Filtron](https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/).
 
 ### L'échéance est-elle la même en essence et en diesel ?
 
-Pas toujours. Elle peut différer entre un moteur essence et un moteur diesel du même modèle. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
+Elle dépend du véhicule et de son moteur. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
 
 Sources : [programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html).
 
@@ -845,19 +867,13 @@ Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/ho
 
 Oui : changer le filtre, c'est changer les joints. La dépose, la pose et les erreurs à éviter disent quoi faire de l'ancien et du neuf.
 
-Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp).
-
-### Un témoin d'huile qui s'éteint vite prouve-t-il que le filtre est bon ?
-
-Non. Le temps que met le témoin de pression d'huile à s'éteindre après le remplacement n'indique pas la qualité du filtre.
-
-Sources : [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html).
+Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips).
 
 ### Que faire du filtre et de l'huile usagés ?
 
-Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont ni dans les ordures ménagères ni en décharge.
+Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont pas dans les ordures ménagères.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html).
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [ADEME, filtre à huile](https://quefairedemesdechets.ademe.fr/dechet/filtres-a-huile/).
 
 ## Provenance & qualité
 
@@ -868,6 +884,8 @@ Répartition du même jour (complément LP-4), à relire : `replacement_guidance
 Étapes par montage du même jour (mandat ML), à relire : `removal_procedure`, `installation_procedure` et `post_install_checks` séparent « Filtre vissé » et « Cartouche ». Le texte affiché de ces trois blocs ne nomme plus sa source, sauf une consigne propre à un véhicule ou à une référence (retirée depuis, mandat MO). Les captures Ryco, MAHLE sur les couvercles et Nissan sur la vidange et le levage ne sont pas encore actives au catalogue : la fiche ne peut pas être promue avant.
 
 Texte raccourci le 2026-12-24 (mandat MO), à relire : `safety_warnings` tient en cinq consignes, les autres précautions sont dans l'étape où le geste se fait. La consigne sur le cric et les chandelles n'est plus que dans `safety_warnings`, affiché au-dessus de la dépose. Le texte affiché ne nomme plus de véhicule ni de notice : une consigne propre à un véhicule est retirée ou remplacée par un renvoi à la notice ; une consigne de sécurité à une seule source est gardée quand elle rend le geste plus prudent, et reste à confirmer par le département 11. La remise du bouchon de vidange est ajoutée à la pose du filtre vissé. Des phrases de la liste KE-55 sont reprises quand elles sont plus courtes et exactes ; plus aucune source n'est nommée entre parenthèses. Écart entre fabricants, non affiché : la valeur de serrage du filtre vissé diffère entre Filtron (indications du filtre ou de l'emballage, plus fortes sur un diesel) et la notice Nissan Juke ; Ryco dit que serrer à la main suffit ; la fiche dit de suivre la notice du véhicule ou les indications du fabricant du filtre. Second écart, non affiché : MAHLE interdit de serrer le filtre avec l'outil de dépose, Ryco explique comment serrer avec le sien ; la fiche dit seulement de ne pas trop serrer. La liste des conditions d'usage sévère, propre au programme Kia ProCeed 2021, n'est plus que dans « Entretien & bonnes pratiques ».
+
+Noms de sources retirés le 2026-12-24 (complément MO-3), à relire : le texte affiché ne nomme plus aucune source, sauf la liste de marques de `quality_tiers`. Filtron et MANN-FILTER sont du même groupe (MANN+HUMMEL) et comptent pour un éditeur. Une phrase portée par un seul fabricant est retirée du texte affiché, ou remplacée par un renvoi à la notice, au fabricant du filtre ou à un professionnel ; sa preuve reste dans le corps de la fiche ou dans RAW. Sont concernés : clapet anti-siphon et position du clapet anti-retour, causes d'un témoin resté allumé, filtre neuf vide un bref instant, extinction du témoin et qualité du filtre, date de péremption, filtre inadapté (Filtron) ; raccords, média synthétique, fragilisation du média, intervalle et qualité, papier MICROSTAR, filetage, finesse et surpression, témoin allumé par un joint resté collé, dégâts d'un serrage excessif (MAHLE) ; échéance différente en essence et en diesel (Kia).
 
 **À confirmer par le département 11** (un seul éditeur, ou un seul groupe ; Renault et Nissan comptent pour un) :
 

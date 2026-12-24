@@ -200,5 +200,18 @@ notes: |
   - joint resté collé : mahle_oem_joint_filtre_huile (filtres OC 593/3 et OC 593/4),
     ryco_entretien_voiture_quatre_filtres ; serrage excessif : mahle_oem_joint_filtre_huile,
     filtron_oem_remplacement_filtre_huile ;
-  - filtre changé avec l'huile, vidange avant la dépose, déchets : filtron_oem_remplacement_filtre_huile ;
-  - témoin après un remplacement, causes possibles, date de péremption : filtron_oem_voyant_pression_huile.
+  - filtre changé avec l'huile, vidange avant la dépose : filtron_oem_remplacement_filtre_huile ;
+  - déchets : filtron_oem_remplacement_filtre_huile, ademe_dechet_filtre_huile ;
+  - témoin resté allumé après un remplacement, date limite d'utilisation : filtron_oem_voyant_pression_huile.
+
+  Complément MO-3 (2026-12-24) : plus aucun nom de source dans le texte affiché,
+  sauf la liste de marques. Seconds appuis ajoutés (aucun claim ajouté) :
+  - rôle et clapets : ryco_faq_filtres, mann_filter_filtres_huile_gamme ;
+  - deux formes de filtre : mann_filter_filtres_huile_gamme, ryco_faq_filtres,
+    filtron_oem_remplacement_filtre_huile ;
+  - même aspect, intérieur différent : filtron_choisir_bon_filtre ;
+  - remplacement en garage : renault_entretien_revision_filtre_huile ;
+  - joints changés avec le filtre : ryco_joints_toriques_couvercle_filtre.
+  Filtron et MANN-FILTER : même groupe, un seul éditeur. Les claims portés par un
+  seul fabricant (anti-siphon, qualité selon l'intervalle, papier MICROSTAR)
+  ne sont plus que dans le corps de la fiche.

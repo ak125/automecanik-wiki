@@ -1083,6 +1083,91 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Mâchoires de frein, blocs R3 (mandat MP, 2026-12-24) ───
+  - slug: hella_kits_machoires_20261224
+    title: 'HELLA — Brake shoes and brake shoe kits'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-76847a6b37d5ed40259e70807041fdcd854aad9bc614000cd663f77879521c97
+      expected_sha256: 'sha256:23991aa885e27cf4c9d8d5c7ad408a017db3afc637f00c3c741bcb7c5ea319fa'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-machoires-kits-20261224-76847a6b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « HELLA brake shoes and brake shoe kits » (en anglais) (capture RAW du 2026-12-24, sha256:23991aa8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/sg/ti/hella-brake-shoes-and-brake-shoe-kits
+      Passages retenus : contenu d'un kit de mâchoires prémonté ; ressorts, rattrapage et cylindres fournis ; pièces pour les deux côtés.
+      Portée : kits de mâchoires pour freins à tambour.
+      Ne fonde PAS : une obligation générale de changer les ressorts : la page décrit l'intérêt du kit.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_rattrapage_tambour_20261224
+    title: 'HELLA — Renault, Citroën, Peugeot : freinage insuffisant du frein de service et de stationnement'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-884593160fac7cb0c40d9b6a75e39c3d4a287ee1e39921209b6f81d38dcecb46
+      expected_sha256: 'sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-rattrapage-20261224-88459316.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil de réparation HELLA Tech World (capture RAW du 2026-12-24, sha256:b95e93a8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/bi/renault-citroen-peugeot-freinage-insuffisant-du-frein-de-service-et-de-stationnement/
+      Passages retenus : dispositif de rattrapage automatique qui fonctionne mal ; agrafe d'arrêt montée verticalement sur la mâchoire.
+      Portée : Renault, Citroën et Peugeot à freins à tambour.
+      Ne fonde PAS : la bonne position de l'agrafe, montrée seulement par une figure ; les autres marques.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_notes_garnitures_20261224
+    title: 'HELLA — Notes de montage pour garnitures de freins'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-59116bfed609a591dae8ff930d142f5424e2a02300d64325ac7b862d9366c9ed
+      expected_sha256: 'sha256:b44c055ab41445ea63bc72b8822bff33d0a92c6d6951b9cd728c7cec68233a7a'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-notes-garnitures-20261224-59116bfe.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil de montage HELLA Tech World (capture RAW du 2026-12-24, sha256:b44c055a…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/bi/notes-de-montage-pour-garnitures-de-freins/
+      Passages retenus : instruction de montage fournie avec les garnitures à disque et à tambour ; application ciblée de la graisse ; suivre l'instruction.
+      Portée : garnitures de freins à disque et à tambour.
+      Ne fonde PAS : les points exacts à graisser.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_disques_types_20261224
+    title: 'HELLA — Brake disks'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-efc2e54fa7b67a648d34118d2e036f39796063c888e11a11d20ad4654dc0ec82
+      expected_sha256: 'sha256:95110a6ddf469a63f8e81562ddab29b8676b91deaf3bfdeedbb8eaa0f8b57459'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-disques-types-20261224-efc2e54f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake disks » (en anglais) (capture RAW du 2026-12-24, sha256:95110a6d…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/ti/brake-disks/
+      Passages retenus : tambour intégré au disque arrière pour le frein à main, selon le véhicule.
+      Portée : disques de frein arrière.
+      Ne fonde PAS : la méthode de remplacement des mâchoires logées dans le disque.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

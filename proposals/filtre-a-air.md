@@ -461,7 +461,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès est difficile si une consigne n'est pas claire ou en cas de doute.
+        Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès est difficile, si une consigne n'est pas claire ou en cas de doute.
       source_ids:
       - oem:kia_bd2023_remplacement_filtre_air_20261223
       - oem:ryco_ford_ranger_raptor_filtre_air_20261223
@@ -775,7 +775,7 @@ Selon Nissan, ne jamais verser de carburant dans l'entrée d'air : risque de ble
 
 ## Quand confier l'intervention à un professionnel
 
-Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès est difficile si une consigne n'est pas claire ou en cas de doute.
+Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès est difficile, si une consigne n'est pas claire ou en cas de doute.
 
 ## Dépose de la pièce
 

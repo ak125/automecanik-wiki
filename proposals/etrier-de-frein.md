@@ -444,7 +444,7 @@ entity_data:
         7. Débrancher le témoin d'usure, s'il y en a un.
         8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
         9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
-        10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
+        10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
         11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide.
         12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
         13. Contrôler le flexible et le remplacer s'il est abîmé.
@@ -466,6 +466,7 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:brembo_notice_maitre_cylindre_20261222
       - oem:kia_liquide_frein_20261224
+      - oem:delphi_bruit_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -482,7 +483,7 @@ entity_data:
         11. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
         12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
         13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-        14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
         16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
@@ -502,6 +503,7 @@ entity_data:
       - oem:delphi_bruit_freins_20261224
       - oem:brembo_notice_remplacement_disque_20261222
       - oem:hella_montage_disque_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -720,7 +722,7 @@ Confier le travail à un professionnel dans ces cas :
 7. Débrancher le témoin d'usure, s'il y en a un.
 8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
 9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
-10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
+10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide.
 12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
 13. Contrôler le flexible et le remplacer s'il est abîmé.
@@ -740,7 +742,7 @@ Confier le travail à un professionnel dans ces cas :
 11. Garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
 12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
 13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
 16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
@@ -796,6 +798,8 @@ Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux édi
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
 Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

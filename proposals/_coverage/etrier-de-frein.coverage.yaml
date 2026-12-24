@@ -588,7 +588,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-maintenance-interval-074
   section: '## Entretien & bonnes pratiques'
-  text_anchor: leur pose demande une personne qualifiée
+  text_anchor: leur montage demande une personne qualifiée
   source_slug: brembo_kit_reparation_etriers_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -596,7 +596,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-maintenance-interval-075
   section: '## Entretien & bonnes pratiques'
-  text_anchor: leur pose demande une personne qualifiée
+  text_anchor: leur montage demande une personne qualifiée
   source_slug: hella_colonnettes_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1036,7 +1036,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-professional-help-130
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Du liquide fuit après la pose
+  text_anchor: Du liquide fuit après le remontage
   source_slug: ate_etriers_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -1044,7 +1044,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-professional-help-131
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Du liquide fuit après la pose
+  text_anchor: Du liquide fuit après le remontage
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
@@ -1116,7 +1116,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-removal-procedure-140
   section: '## Dépose de la pièce'
-  text_anchor: déposer la roue
+  text_anchor: démonter la roue
   source_slug: ate_etriers_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -1844,7 +1844,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-common-mistakes-231
   section: '## Erreurs à éviter'
-  text_anchor: Purger après la pose
+  text_anchor: Purger après le remontage
   source_slug: ate_flexibles_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -1852,7 +1852,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-common-mistakes-232
   section: '## Erreurs à éviter'
-  text_anchor: Purger après la pose
+  text_anchor: Purger après le remontage
   source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -2075,7 +2075,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-faq-260
-  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: De l'air est peut-être resté
   source_slug: ate_etriers_frein_20261222
   evidence_type: brochure_marketing
@@ -2083,7 +2083,7 @@ coverage_entries:
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: etrier-faq-261
-  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: De l'air est peut-être resté
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
@@ -2137,4 +2137,44 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-268
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-removal-procedure-269
+  section: '## Dépose de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-270
+  section: '## Pose de la pièce'
+  text_anchor: la voiture peut mal freiner
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-271
+  section: '## Pose de la pièce'
+  text_anchor: la voiture peut mal freiner
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-post-install-checks-272
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture

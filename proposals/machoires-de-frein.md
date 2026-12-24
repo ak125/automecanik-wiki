@@ -221,7 +221,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -394,14 +394,11 @@ entity_data:
         Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
         Garnitures et tambour : ni graisse ni liquide de frein dessus.
-
-        Fuite ou pédale anormale : ne pas rouler, appeler un professionnel.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
       - oem:nissan_juke2024_cric_levage
       - oem:ate_freins_tambour_20261222
-      - oem:brembo_notice_freins_tambour_20261222
       - oem:brembo_notice_machoires_kit_20261222
       - oem:hella_montage_disque_20261224
       - oem:bremboparts_remplacement_kit
@@ -446,12 +443,11 @@ entity_data:
         3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
         4. Relâcher le frein à main et déposer le tambour sans forcer.
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-        6. Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
-        7. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
-        8. Contrôler le câble du frein à main et le remplacer s'il est usé.
-        9. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
-        10. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant, sans air comprimé : la poussière ne doit pas voler.
-        11. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
+        6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+        7. Contrôler le câble du frein à main et le remplacer s'il est usé.
+        8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+        9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
+        10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
@@ -531,33 +527,33 @@ entity_data:
       truth_level: sourced
     faq:
       content_md: |-
-        ### Faut-il changer les mâchoires des deux côtés ?
+        ## Faut-il changer les mâchoires des deux côtés ?
 
         Oui. Les mâchoires se remplacent sur les deux roues, gauche et droite. Sinon, la voiture peut tirer d'un côté au freinage.
 
-        ### Faut-il changer le tambour en même temps que les mâchoires ?
+        ## Faut-il changer le tambour en même temps que les mâchoires ?
 
         Cela dépend de son état. Un tambour abîmé ou arrivé à sa limite d'usure se remplace. Pour les autres cas, suivre la notice du véhicule ou du fabricant de la pièce.
 
-        ### Comment savoir si les mâchoires de frein sont usées ?
+        ## Comment savoir si les mâchoires de frein sont usées ?
 
         Un bruit au freinage ou une pédale qui descend plus bas doivent alerter. Seul un contrôle de la garniture confirme l'usure.
 
-        ### Que faire si le tambour ne sort pas ?
+        ## Que faire si le tambour ne sort pas ?
 
         Ne pas forcer. Le système qui rattrape l'usure peut retenir les mâchoires. Il faut le ramener en position de départ avec la méthode du constructeur, ou confier la voiture à un professionnel.
 
-        ### Mâchoires seules ou kit complet ?
+        ## Mâchoires seules ou kit complet ?
 
         Un kit réunit plusieurs pièces du frein, mais son contenu change : le vérifier avant l'achat. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.
 
-        ### Peut-il y avoir des mâchoires avec des freins à disque ?
+        ## Peut-il y avoir des mâchoires avec des freins à disque ?
 
         Cela dépend de la voiture : le constructeur précise quel système est monté pour le frein à main.
 
-        ### Peut-on changer les mâchoires de frein soi-même ?
+        ## Peut-on changer les mâchoires de frein soi-même ?
 
-        Les fabricants réservent ce travail à un atelier ou à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+        Les fabricants réservent ce travail à un atelier ou à une personne qualifiée.
       source_ids:
       - oem:zf_tambour_bloque_20261222
       - oem:brembo_notice_freins_tambour_20261222
@@ -571,7 +567,47 @@ entity_data:
       - oem:hella_disques_types_20261224
       - oem:hella_notes_garnitures_20261224
       truth_level: sourced
-content_hash: sha256:43fa687cd5f371bb5e40b204d29db0be1cfbf6f135e39f3fea63b743a1bd7d0c
+      qa:
+      - question: Faut-il changer les mâchoires des deux côtés ?
+        answer_md: Oui. Les mâchoires se remplacent sur les deux roues, gauche et droite. Sinon, la voiture peut tirer d'un côté au freinage.
+        source_ids:
+        - oem:ate_machoires_frein_20261222
+        - oem:brembo_notice_machoires_20261222
+        - oem:brembo_notice_machoires_kit_20261222
+        - oem:hella_kits_machoires_20261224
+        - oem:zf_frein_tambour_produits_20261222
+      - question: Faut-il changer le tambour en même temps que les mâchoires ?
+        answer_md: Cela dépend de son état. Un tambour abîmé ou arrivé à sa limite d'usure se remplace. Pour les autres cas, suivre la notice du véhicule ou du fabricant de la pièce.
+        source_ids:
+        - oem:ate_freins_tambour_20261222
+        - oem:brembo_notice_cylindres_roue_20261222
+        - oem:zf_frein_tambour_produits_20261222
+      - question: Comment savoir si les mâchoires de frein sont usées ?
+        answer_md: Un bruit au freinage ou une pédale qui descend plus bas doivent alerter. Seul un contrôle de la garniture confirme l'usure.
+        source_ids:
+        - oem:ate_freins_tambour_20261222
+        - oem:zf_frein_tambour_produits_20261222
+      - question: Que faire si le tambour ne sort pas ?
+        answer_md: Ne pas forcer. Le système qui rattrape l'usure peut retenir les mâchoires. Il faut le ramener en position de départ avec la méthode du constructeur, ou confier la voiture à un professionnel.
+        source_ids:
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:brembo_notice_machoires_kit_20261222
+        - oem:zf_tambour_bloque_20261222
+      - question: Mâchoires seules ou kit complet ?
+        answer_md: 'Un kit réunit plusieurs pièces du frein, mais son contenu change : le vérifier avant l''achat. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.'
+        source_ids:
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:zf_frein_tambour_produits_20261222
+      - question: Peut-il y avoir des mâchoires avec des freins à disque ?
+        answer_md: 'Cela dépend de la voiture : le constructeur précise quel système est monté pour le frein à main.'
+        source_ids:
+        - oem:hella_disques_types_20261224
+      - question: Peut-on changer les mâchoires de frein soi-même ?
+        answer_md: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée.
+        source_ids:
+        - oem:brembo_notice_machoires_20261222
+        - oem:hella_notes_garnitures_20261224
+content_hash: sha256:e151229d08c55bf6395b3da3c8bdab514b129ebc534ea4c2814a91606b3f2bfc
 ---
 
 ## Définition
@@ -647,8 +683,6 @@ Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
 Garnitures et tambour : ni graisse ni liquide de frein dessus.
 
-Fuite ou pédale anormale : ne pas rouler, appeler un professionnel.
-
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Vérifier la pièce avant la pose
@@ -677,12 +711,11 @@ Confier le travail à un professionnel dans ces cas :
 3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
 4. Relâcher le frein à main et déposer le tambour sans forcer.
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-6. Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
-7. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
-8. Contrôler le câble du frein à main et le remplacer s'il est usé.
-9. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
-10. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant, sans air comprimé : la poussière ne doit pas voler.
-11. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
+6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+7. Contrôler le câble du frein à main et le remplacer s'il est usé.
+8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
+10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
 
 ## Pose de la pièce
 
@@ -745,7 +778,7 @@ Cela dépend de la voiture : le constructeur précise quel système est monté p
 
 ### Peut-on changer les mâchoires de frein soi-même ?
 
-Les fabricants réservent ce travail à un atelier ou à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+Les fabricants réservent ce travail à un atelier ou à une personne qualifiée.
 
 ## Provenance & qualité
 
@@ -774,9 +807,9 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- roue arrière qui se bloque : la voiture peut déraper, ne plus rouler (ZF) ;
-- pas d'appui sur la pédale quand un tambour est déposé (Brembo), dans l'encadré et dans la dépose ;
-- pas de tambour remonté s'il est proche du diamètre maximal (ZF).
+- Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein ;
+- Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
+- Selon Brembo, vérifier que le frein à main fonctionne correctement.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 
@@ -784,4 +817,8 @@ Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattra
 
 ### Faits à un seul éditeur, hors du texte
 
-Autre côté gardé comme modèle, frein à main actionné avant la pose du tambour, caoutchoucs contrôlés à la fin (Brembo) ; ouverture de contrôle, garniture décollée, diamètre inscrit sur le tambour (ZF) ; tambour ovalisé, usure selon la charge, mâchoires grippées (ATE) ; autoréglage à lubrifier (Delphi) ; petit tambour au centre du disque (HELLA).
+L'autre côté sert de modèle pendant le montage (Brembo) ; Ouverture au dos du frein pour voir la garniture (ZF) ; Graisse haute température sur les points d'appui du support (Brembo (HELLA parle de graisse pour freins, sans la température ni l'endroit)) ; Garniture décollée, cause d'une roue bloquée (ZF) ; Tambour ovalisé, pédale qui tremble (ATE) ; Diamètre maximal inscrit sur le tambour (ZF) ; Dates de montage du kit, image du catalogue (Brembo, ZF (chacun un des deux faits)) ; Usure selon la charge et la conduite (ATE) ; Frein à main actionné légèrement avant la pose du tambour (Brembo) ; Petit tambour logé au centre du disque (HELLA) ; Autoréglage à garder libre et lubrifié (Delphi) ; Mâchoires grippées (ATE) ; Pièces en caoutchouc contrôlées à la fin (Brembo) ; Travailler une roue à la fois (Brembo) ; Tambour trop proche du diamètre maximal (ZF) ; Serrage des roues « en croix » (ATE).
+
+### FAQ
+
+La FAQ est écrite en paires question et réponse (champ `qa`) ; `content_md` en est tiré par script.

@@ -152,7 +152,7 @@ reviewed_by: null
 reviewed_at: null
 review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #172 (277f2ce5), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Trois captures nouvelles (branche RAW du mandat MP, non fusionnée) : HELLA (témoin d''usure ; BMW F10 et F11), Brembo (capteurs). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
-confidence_score: 0.91
+confidence_score: 0.905
 exportable:
   rag: false
   seo: false

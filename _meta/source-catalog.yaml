@@ -996,6 +996,49 @@ sources:
       chiffré, ni la cause d'un voyant de frein allumé (relève de l'outil de
       diagnostic).
 
+  # ─── Poulie d'alternateur, blocs R3 (mandat MX, 2026-12-24) ───
+  - slug: mahle_montage_alternateur_20261224
+    title: 'MAHLE — Montage de l''alternateur et de sa poulie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-0e724c0612bc17eaa81694bd5719ab50ebb7be1b4f10d3b085e8ddf581e04627
+      expected_sha256: 'sha256:1c1669109f889d5f4c587d40226705f1569a6f076664051d84013440759ebc57'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/workshop-heroes-mahle-com-wl-mx-mahle-alternateur-20261224-0e724c06.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le montage d'un alternateur (capture RAW du 2026-12-24, sha256:1c166910…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/tips-for-short-circuit-2
+      Passages retenus : pas de clé à chocs sur l'écrou de poulie ; outil de blocage et clé dynamométrique ; ancienne poulie à contrôler, alignement.
+      Portée : alternateurs de type MG, atelier.
+      Ne fonde PAS : un couple général, un symptôme de la poulie à roue libre ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: wikipedia_fr_roue_libre_20261224
+    title: 'Wikipedia FR — Roue libre'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-c9c043caecc2869f08a04906baa522dd9708d536651efdb9ac27dd883a8cba4e
+      expected_sha256: 'sha256:3e2fc53b5f171d1198437ecbff7c1a4e8a0e1bb51c81a8a32bcadc60824696f5'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/fr-wikipedia-org-wl-mx-wikipedia-roue-libre-20261224-c9c043ca.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la roue libre (capture RAW du 2026-12-24, sha256:3e2fc53b…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Roue_libre
+      Passages retenus : principe de la roue libre : l'organe entraîné peut continuer de tourner librement.
+      Portée : générique, tous mécanismes.
+      Ne fonde PAS : un fait propre à l'alternateur, un symptôme ni une méthode de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_techworld_egr_20261021
     title: Recirculation des gaz d’échappement — structure et diagnostic
     publisher: HELLA TECH WORLD

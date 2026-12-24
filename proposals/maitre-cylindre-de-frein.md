@@ -462,7 +462,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale reste ferme et ne descend pas peu à peu.
-        - Vérifier le niveau du liquide et l'absence de fuite autour des raccords.
+        - Vérifier le niveau du liquide et l'absence de fuite autour des raccords. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier que le voyant de frein est éteint.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
       source_ids:
@@ -685,7 +685,7 @@ Lui confier la voiture dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale reste ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite autour des raccords.
+- Vérifier le niveau du liquide et l'absence de fuite autour des raccords. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le voyant de frein est éteint.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -728,6 +728,8 @@ Des fabricants le réservent à un professionnel. Il faut ouvrir puis purger le 
 Révision **proposée le 2026-12-24 (mandat MT)**, sans promotion. Elle remplacera la proposition #166 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : dix dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
+
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi.
 
 ### Écarts entre sources
 

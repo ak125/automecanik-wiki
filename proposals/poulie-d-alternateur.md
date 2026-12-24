@@ -138,6 +138,11 @@ source_refs:
   cid: sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6
   captured_at: '2026-12-24'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md
+  cid: sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c
+  captured_at: '2026-12-24'
+  confidence: medium
 - kind: external_url
   url: https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/starting-and-charging-system/checking-the-alternator/
   captured_at: '2026-12-23'
@@ -375,6 +380,8 @@ entity_data:
       - oem:hella_controle_alternateur_20261223
       - oem:nissan_juke2024_cric_levage
       - oem:kia_sorento2024_cric_outils
+      - oem:kia_ventilateur_moteur
+      - oem:hella_poulie_alternateur_20261021
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -532,7 +539,7 @@ entity_data:
         - oem:hella_poulie_alternateur_20261021
         - oem:nissan_xtrail2024_courroie_20261223
         - oem:mahle_montage_alternateur_20261224
-content_hash: sha256:4099a818f32a6828819b07d4dc83bd09d5351325abd23fc99e1b4c5ffba99e04
+content_hash: sha256:b2b9adde4b716f6461698757e7ed282489781a80d5b2f693764bcce6be600f03
 ---
 
 ## Définition
@@ -683,6 +690,8 @@ Gardez le type prévu à l'origine. En cas de doute, demandez à un atelier de v
 Les fabricants réservent ce travail à un atelier qualifié. Il faut un outil pour bloquer la poulie et une clé dynamométrique. Une clé à chocs peut casser l'arbre de l'alternateur.
 
 ## Provenance & qualité
+
+Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MX)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

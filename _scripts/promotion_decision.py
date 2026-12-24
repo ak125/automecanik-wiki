@@ -2011,6 +2011,85 @@ def _encodable(text: str) -> str:
     return text.encode("utf-8", "backslashreplace").decode("utf-8")
 
 
+# Champs qui ne portent que l'identité d'une source : liste d'identifiants, ou chemin de capture.
+_SOURCE_ID_FIELD = re.compile(r"\.(?:source_ids|sources)\[\d+\](?:\.(?:slug|catalog_slug))?$")
+_SOURCE_PATH_FIELD = re.compile(r"\.source_refs\[\d+\]\.path$")
+_CAPTURE_DATE = re.compile(r"(?<=[_-])20\d\d(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])(?=$|-)")
+_CAPTURE_HASH = re.compile(r"(?<=-)[0-9a-f]{8}(?=\.\w+$)")
+# Étape de liste : la phrase d'avant est finie (point, balisage fermé), sans abréviation de mesure
+# (« max. », « env. »), et l'étape s'ouvre par une majuscule. Sinon le numéro peut être la valeur
+# que la phrase annonce : « Serrer au couple de » / « 2. Puis contrôler ».
+_SENTENCE_END = re.compile(r"[.!?][*_)»\" ]*\Z")
+_MEASURE_ABBREVIATION = re.compile(r"(?:\b(?:env|approx|max|maxi|min|mini|moy|nom|diam|[ée]p|ca|r[ée]f|n)|°)\.[*_)»\" ]*\Z", re.I)
+_STEP = re.compile(r"(\d+)([.)])( {1,3})(?=[*_«\" ]*([^\W\d_]))")
+
+
+def _catalog_identities(wiki_root: Path) -> tuple[frozenset, frozenset]:
+    """(slugs, chemins de capture) du catalogue de sources ; vides si le catalogue est absent :
+    rien n'est alors neutralisé."""
+    path = Path(wiki_root) / "_meta" / "source-catalog.yaml"
+    if not path.is_file():
+        return frozenset(), frozenset()
+    entries = [e for e in ((yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("sources") or [])
+               if isinstance(e, dict)]
+    return (frozenset(e["slug"] for e in entries if isinstance(e.get("slug"), str)),
+            frozenset(e["archived_at"].removeprefix("automecanik-raw/")
+                      for e in entries if isinstance(e.get("archived_at"), str)))
+
+
+def _without_reference_numbers(where: str, text: str, ccm, slugs: frozenset, paths: frozenset) -> str:
+    """`text` où ne se lisent plus comme des valeurs les seuls chiffres qui n'en sont pas, remplacés
+    sans changer le reste :
+    - la date et l'empreinte de capture d'un identifiant de source, dans un champ d'identité, si la
+      chaîne ENTIÈRE est un slug ou un chemin du catalogue : autant de lettres `n` ;
+    - le numéro d'un item de liste ordonnée, tel que l'analyseur Markdown le reconnaît, si la liste
+      est de premier niveau, a deux items au moins, commence à 1 et se suit sans trou, si chaque
+      numéro suit une phrase finie (ou ouvre la chaîne) et si chaque item s'ouvre par une majuscule :
+      une puce de même largeur, pour que la liste reste une liste et que son contenu se lise pareil.
+      Un seul item qui ne remplit pas ces conditions, et toute la liste reste lue.
+    Tout autre chiffre de la chaîne reste lu, avec ou sans unité. L'appelant ne neutralise rien
+    dans une chaîne où `_unmodelled_constructs` trouve quoi que ce soit : un numéro suivi d'une
+    unité ou d'un chiffre y reste lu et refusé."""
+    def neutral(m):
+        return "n" * len(m.group(0))
+
+    if _SOURCE_ID_FIELD.search(where) and text.split(":", 1)[-1] in slugs:
+        return _CAPTURE_DATE.sub(neutral, text)
+    if _SOURCE_PATH_FIELD.search(where) and text in paths:
+        return _CAPTURE_HASH.sub(neutral, _CAPTURE_DATE.sub(neutral, text))
+    # Fins de ligne : seules celles que l'analyseur et la coupe ci-dessous lisent pareil
+    if not re.search(r"(?m)^1[.)] ", text) or re.search(r"\r(?!\n)", text):
+        return text
+    source = text.split("\n")
+    lines = list(source)
+    tokens = ccm.MarkdownIt("commonmark").enable("table").parse(text)
+    for i, t in enumerate(tokens):
+        if t.type != "ordered_list_open" or t.level != 0:
+            continue
+        items = []
+        for u in tokens[i + 1:]:
+            if u.type == "ordered_list_close" and u.level == 0:
+                break
+            if u.type == "list_item_open" and u.level == 1:
+                items.append((u.info, u.map[0]))
+        if len(items) < 2 or [n for n, _ in items] != [str(k) for k in range(1, len(items) + 1)]:
+            continue
+        bullets = {}
+        for n, line in items:
+            before = next((q for q in reversed(source[:line]) if q.strip()), None)
+            step = _STEP.match(source[line])
+            if (step is None or step.group(1) != n or not step.group(4).isupper()
+                    or len(n) + len(step.group(3)) > 4
+                    or before is not None and (not _SENTENCE_END.search(before.rstrip())
+                                               or _MEASURE_ABBREVIATION.search(before.rstrip()))):
+                break
+            bullets[line] = "-" + " " * (len(step.group(0)) - 1) + source[line][step.end():]
+        else:
+            for line, bullet in bullets.items():
+                lines[line] = bullet
+    return "\n".join(lines)
+
+
 def _published_strings(node, path: str = "$"):
     """(chemin, chaîne) pour chaque chaîne d'un document publié (frontmatter de la fiche,
     document exporté), valeurs ET clés, quel que soit le champ : ni liste de champs, ni typage
@@ -2350,6 +2429,7 @@ def _safety_numeric_exactitude(fm: dict, body: str, target: Path, wiki_root: Pat
                    for kind, marker in _unmodelled_constructs(body, ccm, body=True,
                                                               leading=leading_value)]
     strings_read = {"fiche": 0, "seo": 0, "diagnostic": 0}
+    identities = _catalog_identities(wiki_root)
     unavailable: list[str] = []
     relation_strings: dict[int, dict] = {}
     with _promoted_fiche(fm, body, target, wiki_root, evaluation,
@@ -2371,7 +2451,10 @@ def _safety_numeric_exactitude(fm: dict, body: str, target: Path, wiki_root: Pat
             continue
         for where, text in _published_strings(doc):
             strings_read[origin] += 1
-            readings = _string_readings(text, ccm)
+            unmodelled = _unmodelled_constructs(text, ccm, body=False, leading=leading_value)
+            # Un numéro d'étape que l'affichage colle à une unité ou à un chiffre reste lu
+            readings = _string_readings(
+                text if unmodelled else _without_reference_numbers(where, text, ccm, *identities), ccm)
             plain = set()
             found_here: list[str] = []
             for form, reading_text in readings:
@@ -2381,9 +2464,7 @@ def _safety_numeric_exactitude(fm: dict, body: str, target: Path, wiki_root: Pat
             found_here += skeleton_violations(readings, plain, f"{origin} {where}")
             if (unit := leading_unit(readings)) is not None:
                 found_here.append(f"{origin} {where} unmodelled_leading_unit: {unit!r}")
-            found_here += [f"{origin} {where} unmodelled_{kind}: {marker!r}"
-                           for kind, marker in _unmodelled_constructs(text, ccm, body=False,
-                                                                      leading=leading_value)]
+            found_here += [f"{origin} {where} unmodelled_{kind}: {marker!r}" for kind, marker in unmodelled]
             violations += found_here
             if (index := _published_relation_index(origin, where, doc)) is not None:
                 read = relation_strings.setdefault(index, {"strings_read": 0, "violations": []})

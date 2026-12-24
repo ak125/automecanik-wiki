@@ -98,6 +98,11 @@ source_refs:
   cid: sha256:e4d097a90294e5096157e0ea16b05893b2031f274c20a3fb95933759ad73659e
   captured_at: '2026-12-22'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md
+  cid: sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c
+  captured_at: '2026-12-24'
+  confidence: medium
 - kind: external_url
   url: https://www.hella.com/techworld/sg/ti/toothed-belt-coolant-pump-kits/
   captured_at: '2026-12-23'
@@ -297,6 +302,8 @@ entity_data:
       - oem:febi_distribution_courroies_chaines_20261223
       - oem:hella_kits_distribution_pompe_20261223
       - oem:renault_entretien_distribution_20261223
+      - oem:kia_ventilateur_moteur
+      - oem:hella_poulie_alternateur_20261021
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -454,7 +461,7 @@ entity_data:
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_soupapes_abimees_distribution_20261224
         - oem:febi_distribution_courroies_chaines_20261223
-content_hash: sha256:980696e26af8235a8b38d3933896dcb451eb56a55c618a0de890a85b6fa25877
+content_hash: sha256:0846450cbf001cb1bacc91cfd17ec595a266d600db9305056c89b1bee500e857
 ---
 
 ## Définition
@@ -614,6 +621,8 @@ C'est un risque pour le moteur, car la courroie peut casser à tout moment. Fait
 C'est déconseillé sans la méthode de calage et les outils du constructeur. Une erreur de calage peut abîmer le moteur. Un atelier formé reste le choix sûr.
 
 ## Provenance & qualité
+
+Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MW)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

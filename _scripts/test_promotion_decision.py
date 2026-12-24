@@ -5788,3 +5788,120 @@ def test_p54_revision_git_authors_reexamines_commit_when_older_name_found_later(
     found = dec._revision_git_authors(tmp_path, proposal, proposal.read_bytes())
     assert "error" not in found, found
     assert "claude-sonnet-5-6" in found["authors"], found
+
+
+# Numéros d'étape, dates et empreintes de capture : des repères, pas des valeurs (mandat NF).
+_FREIN_FM = {**SAFETY_FM, "slug": "disque-de-frein"}
+_FREIN_RANGES = {"schema_version": "1.0.0", "families": {"freinage": {
+    "lateral_runout": {"unit": "mm", "min": 0.0, "max": 0.15, "status": "validated"},
+    "torque": {"unit": "Nm", "min": 5.0, "max": 200.0, "status": "validated"}}}}
+_VOILE = {"slug": "ate_disque_voile_20261222", "type": "oem_workshop", "publisher": "ATE",
+          "archived_at": "automecanik-raw/sources/auto-captures/disque-de-frein/ate-voile-20261222-e6e75dc5.md"}
+_VOILE_PATH = _VOILE["archived_at"].removeprefix("automecanik-raw/")
+
+
+def _frein(tmp_path, **fields):
+    dec = _load_decision()
+    target = _safety_wiki(tmp_path, sources=(*SAFETY_PROOF_SOURCES, _VOILE), ranges=_FREIN_RANGES)
+    return dec._safety_numeric_exactitude({**_FREIN_FM, **fields}, SAFETY_BODY, target, tmp_path)
+
+
+def _steps(content_md, **extra):
+    return {"entity_data": {"editorial": {"installation_procedure": {
+        "content_md": content_md, **_EDITORIAL_SOURCED, **extra}}}}
+
+
+def test_safety_numeric_ignores_step_numbers_next_to_a_quantity(tmp_path):
+    result = _frein(tmp_path, **_steps(
+        "1. Remplacer les vis par des vis neuves.\n2. Serrer au couple donné par le constructeur."))
+    assert result["family"] == "freinage" and result["verified"] is True, result
+
+
+def test_safety_numeric_ignores_capture_date_and_hash_of_a_catalogued_source(tmp_path):
+    result = _frein(tmp_path, source_refs=[{"kind": "raw", "path": _VOILE_PATH}],
+                    diagnostic_notes={"source_ids": ["oem:ate_disque_voile_20261222"]})
+    assert result["verified"] is True, result
+
+
+@pytest.mark.parametrize("content_md, value", [
+    ("1. Poser le disque.\n2. Serrer au couple de 25 Nm.", "25 Nm"),        # une seule source, ou aucune
+    ("1. Poser le disque.\n2. Serrer au couple de 120.", "120"),            # valeur sans unité
+    ("1. Poser le disque.\n2. Serrer au couple de 2.", "2"),                # même chiffre que l'étape
+    ("1. Serrer au couple de\n25. Puis contrôler.", "25"),                  # numérotation à trou
+    ("Serrer au couple de\n25. Puis contrôler.", "25"),                     # pas une liste
+    ("3. Serrer au couple donné.\n4. Contrôler.", "3"),                     # liste qui ne commence pas à 1
+    ("1. Voile maximal de 0,10 mm.\n2. Contrôler.", "0,10 mm"),
+    # Phrase non finie : le numéro peut être la valeur qu'elle annonce
+    ("1. Poser le disque, puis serrer au couple de\n2. Puis contrôler.", "2"),
+    ("1. Voile maximal,\n2. Contrôler au comparateur.", "1"),
+    ("1. Voile max.\n2. Contrôler au comparateur.", "2"),
+    ("Serrer au couple de\n1. Puis contrôler.\n2. Rouler.", "1"),
+    ("Serrer le disque.\n1. Au couple donné.", "1"),                       # un seul item
+    ("1. Serrer la vis au couple.\n2. tours de clé ensuite.", "2"),         # suite de phrase
+    ("1. Serrer.\r2. Serrer au couple de\r3. Fin.", "3"),                   # retour chariot seul
+])
+def test_safety_numeric_step_list_never_hides_a_real_value(tmp_path, content_md, value):
+    result = _frein(tmp_path, **_steps(content_md))
+    assert result["verified"] is False, result
+    assert any(v.startswith("fiche $.entity_data.editorial.installation_procedure.content_md (littérale)")
+               and v.endswith(f"numeric_source_not_captured: {value!r}") for v in result["sample"]), result
+
+
+@pytest.mark.parametrize("content_md", [
+    "\n".join(f"{k}. **Vis** : serrer la vis au couple donné." for k in range(1, 12)),
+    "1. Serrer les vis.\n   - Contrôler le couple.\n\n2. Contrôler le voile.",
+    "1. Serrer les vis au couple donné.\r\n2. Contrôler le voile.",
+    "Serrer dans cet ordre.\n\n1. Vis du haut, au couple donné.\n2. Vis du bas.",
+])
+def test_safety_numeric_step_list_shapes_that_are_only_steps(tmp_path, content_md):
+    result = _frein(tmp_path, **_steps(content_md))
+    assert result["verified"] is True, result
+
+
+def test_safety_numeric_step_content_keeps_its_markdown_structure():
+    """Numéro neutralisé : la liste reste une liste, le contenu des étapes se lit comme avant."""
+    dec = _load_decision()
+    ccm = dec._load_module("_coverage_string_readings", "check-coverage-map.py")
+    text = "1. Serrer.\n\n    Couple **donné** &amp; relu.\n   - Vis du haut.\n\n2. Contrôler."
+    neutral = dec._without_reference_numbers("$.x", text, ccm, frozenset(), frozenset())
+    assert neutral.startswith("-  Serrer.") and "\n-  Contrôler." in neutral, neutral
+    rendered = [dict(dec._string_readings(t, ccm))["rendue"] for t in (text, neutral)]
+    assert rendered[0] == rendered[1], rendered
+
+
+def test_safety_numeric_step_number_followed_by_a_unit_is_still_refused(tmp_path):
+    result = _frein(tmp_path, **_steps("1. Nm au couple de serrage.\n2. Contrôler."))
+    assert result["verified"] is False, result
+    assert any("unmodelled_ordered_list_number" in v for v in result["sample"]), result
+
+
+@pytest.mark.parametrize("fields", [
+    {"source_refs": [{"kind": "raw", "path": "sources/disque-voile-20261222-e6e75dc5.md"}]},  # hors catalogue
+    {"diagnostic_notes": {"source_ids": ["oem:autre_disque_voile_20261222"]}},                # hors catalogue
+    {"review_notes": "ate_disque_voile_20261222"},                                            # pas un champ d'identité
+    {"diagnostic_notes": {"source_ids": ["oem:ate_disque_voile_20261222 0,10 mm"]}},          # texte ajouté
+])
+def test_safety_numeric_identity_is_neutral_only_when_catalogued_and_whole(tmp_path, fields):
+    assert _frein(tmp_path, **fields)["verified"] is False
+
+
+def test_safety_numeric_value_inside_a_catalogued_slug_is_still_read(tmp_path):
+    dec = _load_decision()
+    source = {**_VOILE, "slug": "disque_voile_45bar_20261222"}
+    target = _safety_wiki(tmp_path, sources=(*SAFETY_PROOF_SOURCES, source), ranges=_FREIN_RANGES)
+    result = dec._safety_numeric_exactitude(
+        {**_FREIN_FM, "diagnostic_notes": {"source_ids": ["oem:disque_voile_45bar_20261222"]}},
+        SAFETY_BODY, target, tmp_path)
+    assert result["verified"] is False and any("'45bar'" in v for v in result["sample"]), result
+
+
+def test_safety_numeric_value_with_a_single_source_is_refused_even_in_a_step(tmp_path):
+    """Une vraie valeur ancrée sur UNE source captée reste refusée ; deux sources la prouvent."""
+    dec = _load_decision()
+    anchor = "Serrer les vis du disque au couple de 25 Nm"
+    body = f"## Remontage\n\n1. Poser le disque.\n2. {anchor}.\n"
+    one = [{**_captured_anchor("## Remontage", anchor), "source_slug": "preuve_atelier"}]
+    target = _safety_wiki(tmp_path, entries=one, body=body,
+                          sources=(*SAFETY_PROOF_SOURCES, _VOILE), ranges=_FREIN_RANGES)
+    result = dec._safety_numeric_exactitude(_FREIN_FM, body, target, tmp_path)
+    assert result["verified"] is False and any("numeric_ambiguous: '25 Nm'" in v for v in result["sample"]), result

@@ -1362,3 +1362,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: cable-de-frein-a-main-ng-001
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer les vis des roues arrière
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cable-de-frein-a-main-ng-002
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer les vis des roues arrière
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

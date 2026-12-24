@@ -143,6 +143,11 @@ source_refs:
   cid: sha256:8d544736dddc013745eed26d88d32ffd31dc6431562dc909ffe0e3b1a3f09436
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md
+  cid: sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c
+  captured_at: '2026-12-24'
+  confidence: medium
 - kind: external_url
   url: https://fr.wikipedia.org/wiki/Courroie
   captured_at: '2026-12-24'
@@ -395,6 +400,8 @@ entity_data:
       - oem:kia_dl3kh_2024_surchauffe_courroie_20261223
       - oem:nissan_juke2024_cric_levage
       - oem:kia_sorento2024_cric_outils
+      - oem:kia_ventilateur_moteur
+      - oem:hella_poulie_alternateur_20261021
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -572,7 +579,7 @@ entity_data:
         source_ids:
         - oem:hella_poulie_alternateur_20261021
         - oem:nissan_xtrail2024_courroie_20261223
-content_hash: sha256:1dcdf8601d0e30b4c9d53eeb2b8ca9bcbf968132dd142f21b07e6eecc0044bfa
+content_hash: sha256:6ccfa1ad2cf30d6191c16d0be9572a53c4191c3b0656ae25c54085721a5a2118
 ---
 
 ## Définition
@@ -735,6 +742,8 @@ Le galet tendeur met la courroie en tension. Le galet enrouleur la guide sur son
 Les fabricants conseillent un atelier qualifié. La tension et la façon de relâcher la courroie changent d'un moteur à l'autre. Sans la méthode du constructeur, ne commencez pas.
 
 ## Provenance & qualité
+
+Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MX)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/ak125/automecanik-wiki/_meta/schema/entity-data/gamme.schema.json",
-  "title": "entity_data v2.5.0 — gamme (R1/R3/R4/R6)",
-  "description": "Données spécifiques aux gammes de pièces auto. Chargé par frontmatter.schema.json quand entity_type == 'gamme'. v2.0.0 ajoute le bloc maintenance (canon ADR-032 §D1). v2.1.0 (additive, 2026-05-27 Task 8a) ajoute le bloc optionnel `dimensions` pour les compatibility_factors + motorisation_profiles produits par scripts/wiki-generators/promote-raw-gammes-to-wiki.py (canon B5 compatibility_proven_by_runtime_url_and_db). v2.2.0 (additive, 2026-05-28) ajoute le bloc optionnel `decision_brief` — facettes décisionnelles sourcées (function_oneliner + selection_criteria_top + compatibility_summary) projetées déterministiquement depuis dimensions. Aucun texte généré stocké. Capte les signaux Google AI Mode Decide/Summarize sans toucher R2/R8 runtime. v2.3.0 (additive, ADR-086 §2bis) ajoute `editorial` (sections éditoriales gamme curées+sourcées, cluster R1/R3/R4/R6, prose humaine-validée projetée en blocks[] role-aware — distinct du decision_brief déterministe ; niveau GAMME, 1/gamme, zéro risque duplicate) + `media` (couture image-ready, chantier image gouverné SÉPARÉ). diagnostic_relations[] reste top-level frontmatter (canon ADR-033 §D1). v2.4.0 (additive, ADR-088) ajoute `related_gammes` + `commerce_intent` (optionnels, défaut []) — parité avec vehicle.schema.json v1.2.0 ; alimentent la dimension D (mapping commerce) du score shadow, validés contre le manifest commité (reality-check 0-DB). Report-only : n'enclenche aucun cutover, n'impose rien aux fiches existantes. v2.5.0 (additive, 2026-12-23, mandat LU) ajoute à `editorial` des sections optionnelles pour la page conseil R3 : before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes, post_install_checks. `replacement_guidance` reste accepté.",
+  "title": "entity_data v2.7.0 — gamme (R1/R3/R4/R6)",
+  "description": "Données spécifiques aux gammes de pièces auto. Chargé par frontmatter.schema.json quand entity_type == 'gamme'. v2.0.0 ajoute le bloc maintenance (canon ADR-032 §D1). v2.1.0 (additive, 2026-05-27 Task 8a) ajoute le bloc optionnel `dimensions` pour les compatibility_factors + motorisation_profiles produits par scripts/wiki-generators/promote-raw-gammes-to-wiki.py (canon B5 compatibility_proven_by_runtime_url_and_db). v2.2.0 (additive, 2026-05-28) ajoute le bloc optionnel `decision_brief` — facettes décisionnelles sourcées (function_oneliner + selection_criteria_top + compatibility_summary) projetées déterministiquement depuis dimensions. Aucun texte généré stocké. Capte les signaux Google AI Mode Decide/Summarize sans toucher R2/R8 runtime. v2.3.0 (additive, ADR-086 §2bis) ajoute `editorial` (sections éditoriales gamme curées+sourcées, cluster R1/R3/R4/R6, prose humaine-validée projetée en blocks[] role-aware — distinct du decision_brief déterministe ; niveau GAMME, 1/gamme, zéro risque duplicate) + `media` (couture image-ready, chantier image gouverné SÉPARÉ). diagnostic_relations[] reste top-level frontmatter (canon ADR-033 §D1). v2.4.0 (additive, ADR-088) ajoute `related_gammes` + `commerce_intent` (optionnels, défaut []) — parité avec vehicle.schema.json v1.2.0 ; alimentent la dimension D (mapping commerce) du score shadow, validés contre le manifest commité (reality-check 0-DB). Report-only : n'enclenche aucun cutover, n'impose rien aux fiches existantes. v2.5.0 (additive, 2026-12-23, mandat LU) ajoute à `editorial` des sections optionnelles pour la page conseil R3 : before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes, post_install_checks. `replacement_guidance` reste accepté. v2.6.0 (additive, 2026-12-23, mandat ML) : removal_procedure, installation_procedure et post_install_checks acceptent des étapes séparées par montage (`mountings`), une consigne commune (`warning_md`) et une liste finale (`checklist_md`). v2.7.0 (additive, mandat MO-7) : `faq` accepte `qa`, une FAQ en paires question et réponse, chacune avec ses sources.",
   "type": "object",
   "required": ["pg_id", "family"],
   "additionalProperties": false,
@@ -37,6 +37,58 @@
         "asset": { "type": ["string", "null"] },
         "license": { "type": ["string", "null"] },
         "status": { "enum": ["AVAILABLE", "DEFERRED"] }
+      }
+    },
+    "mountedBlock": {
+      "description": "editorialBlock dont les étapes peuvent être séparées par montage (« Filtre vissé », « Cartouche »). Avec mountings, content_md est exactement le texte fabriqué à partir des montages (_scripts/editorial_sections.py, render_mountings_content_md). Règles entre montages et entre blocs : _scripts/quality-gates.py.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["content_md", "source_ids", "truth_level"],
+      "dependentRequired": { "warning_md": ["mountings"], "checklist_md": ["mountings"] },
+      "properties": {
+        "content_md": { "$ref": "#/$defs/editorialBlock/properties/content_md" },
+        "source_ids": { "$ref": "#/$defs/editorialBlock/properties/source_ids" },
+        "truth_level": { "$ref": "#/$defs/editorialBlock/properties/truth_level" },
+        "usefulness_target": { "$ref": "#/$defs/editorialBlock/properties/usefulness_target" },
+        "mountings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/mounting" } },
+        "warning_md": { "type": "string", "pattern": "\\S" },
+        "checklist_md": { "type": "string", "pattern": "\\S" }
+      }
+    },
+    "faqBlock": {
+      "description": "editorialBlock de la FAQ. Avec qa, content_md est exactement le texte fabriqué à partir des paires (_scripts/editorial_sections.py, render_qa_content_md) et source_ids l'ensemble de leurs sources. Règles entre paires : _scripts/quality-gates.py.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["content_md", "source_ids", "truth_level"],
+      "properties": {
+        "content_md": { "$ref": "#/$defs/editorialBlock/properties/content_md" },
+        "source_ids": { "$ref": "#/$defs/editorialBlock/properties/source_ids" },
+        "truth_level": { "$ref": "#/$defs/editorialBlock/properties/truth_level" },
+        "usefulness_target": { "$ref": "#/$defs/editorialBlock/properties/usefulness_target" },
+        "qa": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/qaPair" } }
+      }
+    },
+    "qaPair": {
+      "description": "Une question d'internaute, sa réponse et les sources de cette réponse.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question", "answer_md", "source_ids"],
+      "properties": {
+        "question": { "type": "string", "pattern": "^\\S.*\\?$" },
+        "answer_md": { "type": "string", "pattern": "\\S" },
+        "source_ids": { "$ref": "#/$defs/editorialBlock/properties/source_ids" }
+      }
+    },
+    "mounting": {
+      "description": "Étapes d'un montage nommé, avec les sources qui les portent (incluses dans celles du bloc).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "content_md", "source_ids"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^\\S(.*\\S)?$", "maxLength": 60 },
+        "hint": { "type": "string", "pattern": "^\\S(.*\\S)?$", "maxLength": 200 },
+        "content_md": { "type": "string", "pattern": "\\S" },
+        "source_ids": { "$ref": "#/$defs/editorialBlock/properties/source_ids" }
       }
     }
   },
@@ -254,11 +306,11 @@
         "safety_warnings": { "$ref": "#/$defs/editorialBlock" },
         "pre_install_checks": { "$ref": "#/$defs/editorialBlock" },
         "professional_help": { "$ref": "#/$defs/editorialBlock" },
-        "removal_procedure": { "$ref": "#/$defs/editorialBlock" },
-        "installation_procedure": { "$ref": "#/$defs/editorialBlock" },
+        "removal_procedure": { "$ref": "#/$defs/mountedBlock" },
+        "installation_procedure": { "$ref": "#/$defs/mountedBlock" },
         "common_mistakes": { "$ref": "#/$defs/editorialBlock" },
-        "post_install_checks": { "$ref": "#/$defs/editorialBlock" },
-        "faq": { "$ref": "#/$defs/editorialBlock" }
+        "post_install_checks": { "$ref": "#/$defs/mountedBlock" },
+        "faq": { "$ref": "#/$defs/faqBlock" }
       }
     },
     "media": {

@@ -298,7 +298,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
 no_disputed_claims: true
 confidence_score: 0.91
 exportable:
@@ -469,11 +469,9 @@ entity_data:
 
         Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec.
 
-        Frein de stationnement électrique : ne pas toucher à l'étrier arrière sans l'outil de diagnostic.
-
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Ne jamais laisser l'étrier pendre à son flexible.
+        Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
         Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
       source_ids:
@@ -483,9 +481,7 @@ entity_data:
       - oem:hella_epaisseur_minimale_20261207
       - oem:ate_montage_disque_20261222
       - oem:brembo_indications_rodage_20261207
-      - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_disque_20261224
-      - oem:hella_disques_frein_20261021
       - oem:kia_cric_20261224
       - oem:ate_duree_vie_disque_20261222
       truth_level: sourced
@@ -528,8 +524,8 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic.
-        2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+        1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic. Sans cet outil, ne pas toucher à l'étrier arrière.
+        2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles.
         3. Mettre des gants et un masque, puis démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
         4. Débrancher le témoin d'usure, s'il y en a un.
         5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
@@ -560,7 +556,7 @@ entity_data:
         4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
         5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
         6. Remonter le support d'étrier et vérifier que les guides coulissent.
-        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
         8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
         10. Rebrancher le témoin d'usure, s'il y en a un.
@@ -588,16 +584,13 @@ entity_data:
         - **Roues serrées trop fort ou de travers** : le disque peut se déformer. → Serrer au couple, avec une clé dynamométrique.
         - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins. → Finir à la clé dynamométrique.
         - **Un seul disque remplacé** : le freinage devient inégal. → Remplacer la paire.
-        - **Anciennes plaquettes gardées** : Selon ATE, elles freinent moins bien et abîment le disque neuf. → Monter des plaquettes neuves.
       source_ids:
       - oem:ate_montage_disque_20261222
       - oem:delphi_disques_voiles_20261207
       - oem:ate_disque_voile_20261222
       - oem:oem_zf_trw_brake_judder
       - oem:ate_duree_vie_disque_20261222
-      - oem:ate_changer_disque_20261224
       - oem:jurid_defauts_disques_20261224
-      - oem:delphi_remplacer_disques_plaquettes_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
@@ -642,7 +635,7 @@ entity_data:
 
         ## Peut-on changer ses disques soi-même ?
 
-        Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+        Les fabricants réservent ce travail à une personne qualifiée.
       source_ids:
       - oem:ate_montage_disque_20261222
       - oem:hella_montage_disque_20261224
@@ -659,7 +652,49 @@ entity_data:
       - oem:brembo_indications_rodage_20261207
       - oem:jurid_defauts_disques_20261224
       truth_level: sourced
-content_hash: sha256:87bc337076884e0dedcf4ade853ddf7e178bc6812ad15b42e3fef5b7d055b4b7
+      qa:
+      - question: Quand changer les disques de frein ?
+        answer_md: Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous. S'ils en sont proches, demander l'avis d'un garage. Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais.
+        source_ids:
+        - oem:ate_montage_disque_20261222
+        - oem:brembo_indications_rodage_20261207
+        - oem:hella_epaisseur_minimale_20261207
+        - oem:hella_montage_disque_20261224
+      - question: Comment savoir si un disque est voilé, et pourquoi ?
+        answer_md: Le volant ou la pédale vibre au freinage. Un moyeu sale ou un roulement usé peut donner le même signe. Un garage mesure le voile avec un comparateur. Un disque se voile surtout après une surchauffe ou un montage sur un moyeu sale.
+        source_ids:
+        - oem:ate_disque_voile_20261222
+        - oem:brembo_surchauffe_disque_20261222
+        - oem:delphi_disques_voiles_20261207
+        - oem:hella_montage_disque_20261224
+      - question: Faut-il changer les plaquettes avec les disques ?
+        answer_md: 'Oui, toujours. L''inverse n''est pas vrai : des plaquettes neuves peuvent aller sur un disque en bon état et assez épais.'
+        source_ids:
+        - oem:ate_duree_vie_disque_20261222
+        - oem:ate_montage_disque_20261222
+        - oem:brembo_notice_remplacement_disque_20261222
+        - oem:hella_disque_deux_parties_20261224
+        - oem:hella_epaisseur_minimale_20261207
+      - question: Comment enlever un disque de frein grippé ?
+        answer_md: 'Retirer d''abord sa vis de fixation. Si le disque reste collé, ne pas improviser : suivre la notice du véhicule ou du fabricant du disque, ou aller chez un professionnel.'
+        source_ids:
+        - oem:ate_changer_disque_20261224
+        - oem:hella_disques_frein_20261021
+      - question: Pourquoi les disques de frein chauffent-ils ?
+        answer_md: 'Freiner transforme l''énergie de la voiture en chaleur. Une longue descente ou des disques trop usés les font surchauffer. Un étrier resté serré aussi. Des taches bleues sur le disque en sont le signe : le faire contrôler.'
+        source_ids:
+        - oem:ate_changer_disque_20261224
+        - oem:ate_montage_disque_20261222
+        - oem:brembo_disques_ventiles_20261222
+        - oem:brembo_surchauffe_disque_20261222
+        - oem:hella_disque_deux_parties_20261224
+        - oem:jurid_defauts_disques_20261224
+      - question: Peut-on changer ses disques soi-même ?
+        answer_md: Les fabricants réservent ce travail à une personne qualifiée.
+        source_ids:
+        - oem:brembo_notice_remplacement_disque_20261222
+        - oem:hella_disques_frein_20261021
+content_hash: sha256:1c99e337c7110f6cb531d4dba1666b37ebbfa1d13603290f89524e8647e70338
 ---
 
 ## Définition
@@ -738,11 +773,9 @@ Un travail mal exécuté peut faire perdre tout le freinage : au moindre doute, 
 
 Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec.
 
-Frein de stationnement électrique : ne pas toucher à l'étrier arrière sans l'outil de diagnostic.
-
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Ne jamais laisser l'étrier pendre à son flexible.
+Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -769,8 +802,8 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 
 ## Dépose de la pièce
 
-1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic.
-2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic. Sans cet outil, ne pas toucher à l'étrier arrière.
+2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles.
 3. Mettre des gants et un masque, puis démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
 4. Débrancher le témoin d'usure, s'il y en a un.
 5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
@@ -787,7 +820,7 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
 5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
 6. Remonter le support d'étrier et vérifier que les guides coulissent.
-7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
 8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
@@ -801,7 +834,6 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 - **Roues serrées trop fort ou de travers** : le disque peut se déformer. → Serrer au couple, avec une clé dynamométrique.
 - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins. → Finir à la clé dynamométrique.
 - **Un seul disque remplacé** : le freinage devient inégal. → Remplacer la paire.
-- **Anciennes plaquettes gardées** : Selon ATE, elles freinent moins bien et abîment le disque neuf. → Monter des plaquettes neuves.
 
 ## Contrôles après la pose
 
@@ -842,7 +874,7 @@ Freiner transforme l'énergie de la voiture en chaleur. Une longue descente ou d
 
 ### Peut-on changer ses disques soi-même ?
 
-Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+Les fabricants réservent ce travail à une personne qualifiée.
 
 ## Provenance & qualité
 
@@ -875,17 +907,18 @@ Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- un disque trop mince peut casser (ATE) ; HELLA et Jurid demandent aussi de ne pas passer sous le minimum, sans parler de casse ;
-- ne pas toucher à la pédale ni au frein de stationnement pendant le travail (Brembo) ;
-- un piston qui recule peut en faire sortir un autre (Brembo) ;
-- un mauvais montage abîme le roulement porté par le disque (HELLA) ;
-- anneau ABS contrôlé avant le montage (HELLA) ;
-- feux stop contrôlés, ne pas rouler s'ils restent éteints (Brembo).
+- Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec ;
+- Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
+- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
-### Précautions propres à un système, hors du texte
+### Précautions propres à un véhicule ou à un système, hors du texte
 
-Frein de stationnement électrique TRW (notice ZF) : mettre l'étrier en position de montage avant de lever le véhicule. À remettre au département 11.
+Aucune.
 
-### Absents, faute de source suffisante
+### Faits à un seul éditeur, hors du texte
 
-À un seul éditeur, à confirmer : équilibrage de la roue après la pose (Brembo) ; contrôle au banc de freinage (HELLA) ; purge si la pédale reste molle (ATE). Câble du frein à main ; tôle de protection qui frotte ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; usinage d'un disque. Aucun fait ne vient d'une vidéo.
+Faire équilibrer la roue après la pose (Brembo) ; Passer au banc de freinage (HELLA) ; Purger si la pédale reste molle (ATE) ; Remplacer dès que l'épaisseur approche du minimum (ATE) ; Graisse entre le disque et le moyeu (interdite par ATE, Brembo, ZF et une page HELLA) ; Décoller un disque grippé au maillet ou au marteau (HELLA, ATE, Delphi) ; Rodage de 200 ou 300 kilomètres (ATE, Brembo, HELLA, Jurid, Delphi) ; Contrôler l'anneau ABS du disque avant le montage (HELLA) ; Un mauvais montage ou un marteau abîme le roulement intégré (HELLA) ; Étrier à plusieurs pistons : quand un piston recule, un autre peut sortir (Brembo) ; Garder les anciennes plaquettes avec un disque neuf : elles freinent moins bien (ATE).
+
+### FAQ
+
+La FAQ est écrite en paires question et réponse (champ `qa`) ; `content_md` en est tiré par script.

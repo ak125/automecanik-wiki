@@ -1030,6 +1030,26 @@ sources:
       Portée : nettoyage du moyeu, dépôt du disque, comparaison du neuf et de l'ancien. Ne fonde PAS la graisse sur le moyeu, contredite ailleurs.
       Licence unknown ; examen interne WIKI uniquement.
 
+  - slug: jurid_bruit_freinage_20261224
+    title: 'Jurid — Bruits et vibrations de freinage : causes et montage correct'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-cd5a1a5e6588fa0607097e9fc73a071263e598bc445631a106c04b1587102b51
+      expected_sha256: 'sha256:1a1f9a80bf2ebef9d5ddee786bb0cbd025fdc28602edcd407d59ebec6f462e79'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp8-jurid-pose-plaquettes-20261224-cd5a1a5e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:1a1f9a80…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/fr-fr/technical-support/light-vehicles/technical-tips/brake-noise.html
+      Passages retenus : « Remplacez les vis enduites de frein-filet par des neuves. »
+      Portée : montage de l'étrier et des plaquettes. Ne fonde PAS la graisse au cuivre ni la course de pédale chiffrée.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: kia_programme_entretien_huile_filtre
     title: 'Kia — notice : programme d’entretien, huile moteur et filtre à huile'
     type: oem_manual                            # → max confidence: high

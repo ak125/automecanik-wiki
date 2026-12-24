@@ -1015,6 +1015,49 @@ sources:
       de choix et les symptômes contextualisés restent à qualifier. Aucune relation
       diagnostic DB ni compatibilité précise ajoutée.
 
+  # ─── Courroie de distribution, blocs R3 (mandat MW, 2026-12-24) ───
+  - slug: mahle_soupapes_abimees_distribution_20261224
+    title: 'MAHLE — Soupape cassée, piston contre soupape'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-30605c685b7b8500159ded7d625f9793b54e09a2d66da604634fe2a2d4b36950
+      expected_sha256: 'sha256:e63a600370532eef29392199fbb7f12c7a19618cabb6276b5bbeebc82df00790'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-soupape-cassee-distrib-30605c68.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur la soupape cassée (capture RAW du 2026-12-24, sha256:e63a6003…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/sheared-off-valves
+      Passages retenus : courroie de distribution qui saute ou casse ; piston qui heurte une soupape ; soupapes tordues, piston et culasse abîmés ; contrôle des pièces voisines.
+      Portée : générique, moteurs à quatre temps.
+      Ne fonde PAS : un intervalle, une méthode de calage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: febi_circuit_refroidissement_20261224
+    title: 'febi — Circuit de refroidissement, pompe à eau et courroie de distribution'
+    type: brochure                     # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-864595ad2607e165231d518a4b30becc3c7ee1cfbd540906d85b5b449f1f647f
+      expected_sha256: 'sha256:200d910f71968dd4d65da192d76dc885770f8195f2402a7fee9a6673b803aa0e'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-mw-febi-circuit-refroidissement-20261224-864595ad.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page febi sur le refroidissement du moteur (capture RAW du 2026-12-24, sha256:200d910f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/car/engine-thermal-management
+      Passages retenus : rôle de la pompe à eau ; fuite et surchauffe ; courroie de distribution qui entraîne la pompe, se déforme et durcit avec l'âge ; contenu des kits complets.
+      Portée : générique, voitures européennes.
+      Ne fonde PAS : un intervalle, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_techworld_refroidissement_20261021
     title: Refroidissement moteur — structure et fonctionnement
     publisher: HELLA TECH WORLD

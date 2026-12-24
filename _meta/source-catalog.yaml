@@ -1083,6 +1083,70 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Tambour de frein, blocs R3 (mandat MR, 2026-12-24) ───
+  - slug: delphi_tambours_produits_20261224
+    title: 'Delphi — Brake drums and shoes'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-4be23731e74afed389ea9dc1c7d54626663dc19b407c1a7a33177979d5824224
+      expected_sha256: 'sha256:26e7ecd890e0f69070e1da9b966efef1bd4726d3998148d96442d7a012216e7a'
+    archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/delphiautoparts-com-wl-mr-delphi-tambours-produits-20261224-4be23731.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Brake Drums & Shoes » (en anglais) (capture RAW du 2026-12-24, sha256:26e7ecd8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/products-and-technologies/braking-steering-suspension/braking/brake-drums
+      Passages retenus : le tambour s'use, son diamètre augmente ; diamètre maximal marqué sur le tambour ; kits tambours et mâchoires.
+      Portée : tambours et mâchoires de rechange Delphi.
+      Ne fonde PAS : une valeur de diamètre ni une règle de remplacement par paire.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_retour_tambour_20261224
+    title: 'HELLA — The comeback of the drum brake'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-cf17c5e4d9d814f73b5cf86881f1f77895d77a5c8a4c0a93f7077d57a4e92849
+      expected_sha256: 'sha256:d12228bb2d39d7dcdf38b4aa164bc3e26b87c833cef5de36f35a6fc92ed37794'
+    archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/hella-com-wl-mr-hella-retour-tambour-20261224-cf17c5e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « The comeback of the drum brake » (en anglais) (capture RAW du 2026-12-24, sha256:d12228bb…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/ae/lounge/the-comeback-of-the-drum-brake/
+      Passages retenus : remplacement des deux côtés de l'essieu ; tambour rouillé, cylindre qui fuit ou piston bloqué ; tambours avec roulement intégré.
+      Portée : freins à tambour des voitures particulières.
+      Ne fonde PAS : une durée de vie ni une valeur de mesure.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_stockage_freins_20261224
+    title: 'HELLA — Storage of brake wear parts'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-be9092d43ac6798f6275c27351c3ad1ce8e058b9efcb2e01958793cb069d509b
+      expected_sha256: 'sha256:057615b4c5bbd91d984d5d2edd51dc8f2f3e092fa57ae5b68cfe1c2beb92ffc7'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/hella-com-wl-mr-hella-pieces-usure-roue-20261224-be9092d4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA sur les pièces d'usure des freins (en anglais) (capture RAW du 2026-12-24, sha256:057615b4…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/wearing-parts-on-the-wheel-brake/
+      Passages retenus : film d'huile sur les tambours neufs non revêtus ; rouille sur les faces en contact avec le moyeu.
+      Portée : stockage et pose des disques et tambours neufs.
+      Ne fonde PAS : la façon d'enlever le film d'huile.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

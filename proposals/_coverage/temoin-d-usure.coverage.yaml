@@ -90,39 +90,63 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-variants-012
-  section: '### Formes et types'
-  text_anchor: une languette en métal qui crie au contact du disque
+- claim_id: temoin-function-012
+  section: '## Rôle technique'
+  text_anchor: Il peut être mécanique ou électrique
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-function-013
+  section: '## Rôle technique'
+  text_anchor: une petite languette en métal
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-variants-013
-  section: '### Formes et types'
-  text_anchor: une languette en métal qui crie au contact du disque
+- claim_id: temoin-function-014
+  section: '## Rôle technique'
+  text_anchor: une petite languette en métal
   source_slug: hella_temoin_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-variants-014
-  section: '### Formes et types'
-  text_anchor: un capteur qui allume un voyant au tableau de bord
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: temoin-variants-015
   section: '### Formes et types'
+  text_anchor: une languette en métal qui crie au contact du disque
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-variants-016
+  section: '### Formes et types'
+  text_anchor: une languette en métal qui crie au contact du disque
+  source_slug: hella_temoin_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-variants-017
+  section: '### Formes et types'
+  text_anchor: un capteur qui allume un voyant au tableau de bord
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-variants-018
+  section: '### Formes et types'
   text_anchor: un capteur qui allume un voyant au tableau de bord
   source_slug: hella_temoin_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-variants-016
+- claim_id: temoin-variants-019
   section: '### Formes et types'
   text_anchor: le système calcule aussi l'usure restante
   source_slug: delphi_temoins_usure
@@ -130,7 +154,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-variants-017
+- claim_id: temoin-variants-020
   section: '### Formes et types'
   text_anchor: le système calcule aussi l'usure restante
   source_slug: brembo_capteurs_usure_20261224
@@ -138,15 +162,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-variants-018
-  section: '### Formes et types'
-  text_anchor: il est pris dans la garniture de la plaquette et ne se démonte pas
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-variants-019
+- claim_id: temoin-variants-021
   section: '### Formes et types'
   text_anchor: il est pris dans la garniture
   source_slug: hella_temoin_usure_20261224
@@ -154,7 +170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-variants-020
+- claim_id: temoin-variants-022
   section: '### Formes et types'
   text_anchor: il se fixe sur la plaquette
   source_slug: delphi_temoins_usure
@@ -162,7 +178,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-variants-021
+- claim_id: temoin-variants-023
   section: '### Formes et types'
   text_anchor: il se fixe sur la plaquette
   source_slug: hella_disques_frein_20261021
@@ -170,7 +186,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-variants-022
+- claim_id: temoin-variants-024
   section: '### Formes et types'
   text_anchor: peut être acheté seul
   source_slug: delphi_temoins_usure
@@ -178,7 +194,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-selection-criteria-023
+- claim_id: temoin-variants-025
+  section: '### Formes et types'
+  text_anchor: il est pris dans la garniture
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: la pièce doit convenir à la marque et au modèle
   source_slug: brembo_notice_plaquettes_20261222
@@ -186,7 +210,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-selection-criteria-024
+- claim_id: temoin-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: la pièce doit convenir à la marque et au modèle
   source_slug: hella_disques_frein_20261021
@@ -194,7 +218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-selection-criteria-025
+- claim_id: temoin-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: mécanique ou électrique, selon le système de freinage
   source_slug: hella_temoin_usure_20261224
@@ -202,7 +226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-selection-criteria-026
+- claim_id: temoin-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: mécanique ou électrique
   source_slug: zf_installation_plaquettes
@@ -210,33 +234,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-selection-criteria-027
-  section: '## Critères de choix selon le véhicule'
-  text_anchor: il change d'une voiture à l'autre
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-selection-criteria-028
-  section: '## Critères de choix selon le véhicule'
-  text_anchor: il change d'une voiture à l'autre
-  source_slug: hella_temoin_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-selection-criteria-029
-  section: '## Critères de choix selon le véhicule'
-  text_anchor: certaines BMW surveillent les plaquettes avant et arrière
-  source_slug: hella_temoin_bmw_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: temoin-selection-criteria-030
   section: '## Critères de choix selon le véhicule'
-  text_anchor: le témoin est vendu avec les plaquettes ou seul
+  text_anchor: il change d'une voiture à l'autre
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
@@ -244,13 +244,53 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
-  text_anchor: ils doivent correspondre à ceux d'origine
+  text_anchor: il change d'une voiture à l'autre
+  source_slug: hella_temoin_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-selection-criteria-032
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le témoin est vendu avec les plaquettes ou seul
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-selection-criteria-033
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le témoin est vendu avec les plaquettes ou seul
   source_slug: brembo_capteurs_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-failure-symptoms-032
+- claim_id: temoin-selection-criteria-034
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier avec la notice du fabricant de la pièce
+  source_slug: brembo_capteurs_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-selection-criteria-035
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Le constructeur le précise
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-selection-criteria-036
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Le constructeur le précise
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: les plaquettes sont à remplacer
   source_slug: delphi_temoins_usure
@@ -258,7 +298,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-failure-symptoms-033
+- claim_id: temoin-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: les plaquettes sont à remplacer
   source_slug: bremboparts_remplacement_kit
@@ -266,7 +306,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-failure-symptoms-034
+- claim_id: temoin-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: la languette du témoin mécanique touche le disque
   source_slug: zf_installation_plaquettes
@@ -274,7 +314,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-failure-symptoms-035
+- claim_id: temoin-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: la languette du témoin mécanique touche le disque
   source_slug: hella_temoin_usure_20261224
@@ -282,47 +322,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-failure-symptoms-036
-  section: '## Symptômes & diagnostic'
-  text_anchor: la chaleur des freins ou une réparation peut les endommager
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-failure-symptoms-037
-  section: '## Symptômes & diagnostic'
-  text_anchor: leur épaisseur dit si l'alerte est juste
-  source_slug: ate_plaquettes_frein_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: temoin-failure-symptoms-038
-  section: '## Symptômes & diagnostic'
-  text_anchor: Contrôler ensuite le câble et les attaches du témoin
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-failure-symptoms-039
-  section: '## Symptômes & diagnostic'
-  text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
-  source_slug: brembo_plaquettes_usees_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-failure-symptoms-040
-  section: '## Symptômes & diagnostic'
-  text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
-  source_slug: brembo_plaquettes_usees_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: temoin-failure-symptoms-041
+  section: '## Symptômes & diagnostic'
+  text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-failure-symptoms-042
+  section: '## Symptômes & diagnostic'
+  text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt
   source_slug: ate_plaquettes_frein_20261222
@@ -330,82 +346,66 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-quality-tiers-042
-  section: '## Marques & qualité'
-  text_anchor: Delphi les fournit avec les plaquettes ou seuls
+- claim_id: temoin-failure-symptoms-044
+  section: '## Symptômes & diagnostic'
+  text_anchor: faire contrôler le témoin par un professionnel
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-quality-tiers-043
-  section: '## Marques & qualité'
-  text_anchor: Brembo annonce des capteurs aux dimensions d'origine
-  source_slug: brembo_capteurs_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-quality-tiers-044
-  section: '## Marques & qualité'
-  text_anchor: un câble et une prise qui résistent à la chaleur
-  source_slug: brembo_capteurs_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-maintenance-interval-045
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Faire contrôler les plaquettes à chaque entretien
+- claim_id: temoin-failure-symptoms-045
+  section: '## Symptômes & diagnostic'
+  text_anchor: Contrôler d'abord l'épaisseur des plaquettes
   source_slug: ate_plaquettes_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-maintenance-interval-046
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Regarder aussi le câble et les attaches du témoin
-  source_slug: delphi_temoins_usure
+- claim_id: temoin-failure-symptoms-046
+  section: '## Symptômes & diagnostic'
+  text_anchor: Contrôler d'abord l'épaisseur des plaquettes
+  source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-maintenance-interval-047
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: la chaleur des freins les abîme avec le temps
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-maintenance-interval-048
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Les fabricants conseillent un témoin neuf à chaque changement de plaquettes
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-maintenance-interval-049
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Les fabricants conseillent un témoin neuf à chaque changement de plaquettes
-  source_slug: hella_temoin_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+- claim_id: temoin-failure-symptoms-047
+  section: '## Symptômes & diagnostic'
+  text_anchor: Quand l'alerte apparaît
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-maintenance-interval-050
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Les fabricants conseillent un témoin neuf à chaque changement de plaquettes
+- claim_id: temoin-quality-tiers-048
+  section: '## Marques & qualité'
+  text_anchor: avec les plaquettes ou seul
   source_slug: brembo_capteurs_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-maintenance-interval-051
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Un témoin abîmé se remplace toujours
-  source_slug: bremboparts_remplacement_kit
+- claim_id: temoin-quality-tiers-049
+  section: '## Marques & qualité'
+  text_anchor: avec les plaquettes ou seul
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-quality-tiers-050
+  section: '## Marques & qualité'
+  text_anchor: Certains sont annoncés de qualité d'origine
+  source_slug: brembo_capteurs_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-quality-tiers-051
+  section: '## Marques & qualité'
+  text_anchor: Certains sont annoncés de qualité d'origine
+  source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -413,30 +413,30 @@ coverage_entries:
 - claim_id: temoin-maintenance-interval-052
   section: '## Entretien & bonnes pratiques'
   text_anchor: Un témoin abîmé se remplace toujours
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-maintenance-interval-053
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Un témoin abîmé se remplace toujours
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-before-replacement-053
-  section: '## Avant de remplacer la pièce'
-  text_anchor: Le témoin est monté sur la plaquette de frein
+- claim_id: temoin-maintenance-interval-054
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire regarder aussi le câble et les attaches
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-before-replacement-054
-  section: '## Avant de remplacer la pièce'
-  text_anchor: Le témoin est monté sur la plaquette de frein
-  source_slug: hella_temoin_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: temoin-before-replacement-055
   section: '## Avant de remplacer la pièce'
-  text_anchor: changer les deux en même temps
+  text_anchor: Le témoin est monté sur la plaquette de frein
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
@@ -444,7 +444,7 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-before-replacement-056
   section: '## Avant de remplacer la pièce'
-  text_anchor: changer les deux en même temps
+  text_anchor: Le témoin est monté sur la plaquette de frein
   source_slug: hella_temoin_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -452,7 +452,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-057
   section: '## Avant de remplacer la pièce'
-  text_anchor: Prendre le bon nombre de témoins
+  text_anchor: Le bon nombre de témoins
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
@@ -460,7 +460,7 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-before-replacement-058
   section: '## Avant de remplacer la pièce'
-  text_anchor: Prendre le bon nombre de témoins
+  text_anchor: Le bon nombre de témoins
   source_slug: hella_temoin_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -468,7 +468,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-059
   section: '## Avant de remplacer la pièce'
-  text_anchor: des plaquettes neuves pour les deux roues du même essieu
+  text_anchor: Des plaquettes neuves si les anciennes sont usées
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -476,7 +476,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-060
   section: '## Avant de remplacer la pièce'
-  text_anchor: un cric, des chandelles et une clé dynamométrique
+  text_anchor: Un cric, des chandelles et une clé dynamométrique
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -484,7 +484,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-061
   section: '## Avant de remplacer la pièce'
-  text_anchor: se procurer d'abord un outil de diagnostic
+  text_anchor: Un outil de diagnostic si le frein à main est électrique
   source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -492,7 +492,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-062
   section: '## Avant de remplacer la pièce'
-  text_anchor: se procurer d'abord un outil de diagnostic
+  text_anchor: Un outil de diagnostic si le frein à main est électrique
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -500,13 +500,101 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-063
   section: '## Avant de remplacer la pièce'
-  text_anchor: si la voiture demande une remise à zéro après la pose
+  text_anchor: la méthode de remise à zéro
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-safety-warnings-064
+- claim_id: temoin-before-replacement-064
+  section: '## Avant de remplacer la pièce'
+  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  source_slug: hella_temoin_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-before-replacement-065
+  section: '## Avant de remplacer la pièce'
+  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-066
+  section: '## Avant de remplacer la pièce'
+  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-067
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des plaquettes neuves si les anciennes sont usées
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-068
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un cric, des chandelles et une clé dynamométrique
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-before-replacement-069
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des plaquettes neuves si les anciennes sont usées
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-070
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des plaquettes neuves si les anciennes sont usées
+  source_slug: brembo_capteurs_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-before-replacement-071
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des plaquettes neuves si les anciennes sont usées
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-before-replacement-072
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un cric, des chandelles et une clé dynamométrique
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-073
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De quoi accrocher l'étrier
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-before-replacement-074
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De quoi accrocher l'étrier
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-safety-warnings-075
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
   source_slug: ate_etriers_frein_20261222
@@ -514,7 +602,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-065
+- claim_id: temoin-safety-warnings-076
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
   source_slug: hella_disques_frein_20261021
@@ -522,7 +610,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-safety-warnings-066
+- claim_id: temoin-safety-warnings-077
   section: '## Précautions de sécurité'
   text_anchor: ne pas toucher aux plaquettes arrière sans l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
@@ -530,7 +618,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-067
+- claim_id: temoin-safety-warnings-078
   section: '## Précautions de sécurité'
   text_anchor: ne pas toucher aux plaquettes arrière sans l'outil de diagnostic
   source_slug: zf_epb_plaquettes_20261224
@@ -538,7 +626,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-068
+- claim_id: temoin-safety-warnings-079
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
   source_slug: ate_changer_plaquettes_20261224
@@ -546,7 +634,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-069
+- claim_id: temoin-safety-warnings-080
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
   source_slug: nissan_juke2024_cric_levage
@@ -554,7 +642,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-070
+- claim_id: temoin-safety-warnings-081
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais laisser l'étrier pendre au bout du flexible
   source_slug: hella_disques_frein_20261021
@@ -562,7 +650,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-safety-warnings-071
+- claim_id: temoin-safety-warnings-082
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais laisser l'étrier pendre au bout du flexible
   source_slug: brembo_notice_plaquettes_20261222
@@ -570,39 +658,47 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-072
+- claim_id: temoin-safety-warnings-083
   section: '## Précautions de sécurité'
-  text_anchor: Ne pas appuyer sur la pédale de frein pendant le travail
-  source_slug: brembo_notice_plaquettes_20261222
+  text_anchor: Pédale de frein pendant le travail
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-safety-warnings-073
+- claim_id: temoin-safety-warnings-084
   section: '## Précautions de sécurité'
-  text_anchor: faire contrôler les plaquettes sans attendre
+  text_anchor: Voyant allumé
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-safety-warnings-085
+  section: '## Précautions de sécurité'
+  text_anchor: Voyant allumé
+  source_slug: brembo_capteurs_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-safety-warnings-086
+  section: '## Précautions de sécurité'
+  text_anchor: Voyant allumé
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-safety-warnings-074
+- claim_id: temoin-safety-warnings-087
   section: '## Précautions de sécurité'
-  text_anchor: faire contrôler les plaquettes sans attendre
+  text_anchor: Voyant allumé
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-pre-install-checks-075
-  section: '## Vérifier la pièce avant la pose'
-  text_anchor: Comparer la marque et le modèle de la voiture
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-pre-install-checks-076
+- claim_id: temoin-pre-install-checks-088
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Vérifier que le nombre de témoins est le bon
   source_slug: delphi_temoins_usure
@@ -610,7 +706,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-pre-install-checks-077
+- claim_id: temoin-pre-install-checks-089
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Vérifier que le nombre de témoins est le bon
   source_slug: hella_temoin_usure_20261224
@@ -618,7 +714,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-pre-install-checks-078
+- claim_id: temoin-pre-install-checks-090
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Mesurer la garniture des plaquettes
   source_slug: ate_plaquettes_frein_20261222
@@ -626,15 +722,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-pre-install-checks-079
-  section: '## Vérifier la pièce avant la pose'
-  text_anchor: Si elles sont usées, changer le témoin seul ne suffit pas
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-pre-install-checks-080
+- claim_id: temoin-pre-install-checks-091
   section: '## Vérifier la pièce avant la pose'
   text_anchor: Contrôler le câble, la prise et les attaches
   source_slug: delphi_temoins_usure
@@ -642,7 +730,31 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-professional-help-081
+- claim_id: temoin-pre-install-checks-092
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: Mesurer la garniture
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-pre-install-checks-093
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: convient à la marque et au modèle
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-pre-install-checks-094
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: convient à la marque et au modèle
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-professional-help-095
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Une intervention sur les freins revient à une personne qualifiée
   source_slug: hella_disques_frein_20261021
@@ -650,7 +762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-professional-help-082
+- claim_id: temoin-professional-help-096
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Une intervention sur les freins revient à une personne qualifiée
   source_slug: brembo_notice_plaquettes_20261222
@@ -658,7 +770,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-professional-help-083
+- claim_id: temoin-professional-help-097
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
@@ -666,7 +778,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-professional-help-084
+- claim_id: temoin-professional-help-098
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
   source_slug: zf_epb_plaquettes_20261224
@@ -674,15 +786,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-professional-help-085
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La remise à zéro demande un appareil de diagnostic
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-professional-help-086
+- claim_id: temoin-professional-help-099
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale de frein ne retrouve pas sa course normale
   source_slug: bremboparts_remplacement_kit
@@ -690,63 +794,47 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-removal-procedure-087
+- claim_id: temoin-professional-help-100
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: pour la remise à zéro
+  source_slug: hella_temoin_bmw_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-professional-help-101
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale de frein ne retrouve
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-removal-procedure-102
   section: '## Dépose de la pièce'
-  text_anchor: mettre d'abord les étriers arrière en position d'atelier avec l'outil de diagnostic
+  text_anchor: mettre d'abord les étriers arrière en mode entretien
   source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-removal-procedure-088
+- claim_id: temoin-removal-procedure-103
   section: '## Dépose de la pièce'
-  text_anchor: mettre d'abord les étriers arrière en position d'atelier avec l'outil de diagnostic
+  text_anchor: mettre d'abord les étriers arrière en mode entretien
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-removal-procedure-089
+- claim_id: temoin-removal-procedure-104
   section: '## Dépose de la pièce'
-  text_anchor: Garer la voiture sur un sol stable
+  text_anchor: Garer la voiture sur un sol plat et stable
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-removal-procedure-090
-  section: '## Dépose de la pièce'
-  text_anchor: caler les roues qui restent au sol
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-removal-procedure-091
-  section: '## Dépose de la pièce'
-  text_anchor: Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: temoin-removal-procedure-092
-  section: '## Dépose de la pièce'
-  text_anchor: lever la voiture aux points de levage prévus
-  source_slug: nissan_juke2024_cric_levage
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-removal-procedure-093
-  section: '## Dépose de la pièce'
-  text_anchor: Poser tout de suite la voiture sur des chandelles
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: temoin-removal-procedure-094
+- claim_id: temoin-removal-procedure-105
   section: '## Dépose de la pièce'
   text_anchor: Débrancher la prise du témoin
   source_slug: brembo_notice_plaquettes_20261222
@@ -754,7 +842,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-removal-procedure-095
+- claim_id: temoin-removal-procedure-106
   section: '## Dépose de la pièce'
   text_anchor: Débrancher la prise du témoin
   source_slug: hella_disques_frein_20261021
@@ -762,15 +850,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-removal-procedure-096
-  section: '## Dépose de la pièce'
-  text_anchor: décrocher son câble des supports
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-removal-procedure-097
+- claim_id: temoin-removal-procedure-107
   section: '## Dépose de la pièce'
   text_anchor: l'accrocher, sans tirer sur le flexible
   source_slug: bremboparts_remplacement_kit
@@ -778,7 +858,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-removal-procedure-098
+- claim_id: temoin-removal-procedure-108
   section: '## Dépose de la pièce'
   text_anchor: l'accrocher, sans tirer sur le flexible
   source_slug: hella_disques_frein_20261021
@@ -786,7 +866,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-removal-procedure-099
+- claim_id: temoin-removal-procedure-109
   section: '## Dépose de la pièce'
   text_anchor: Noter la place du témoin
   source_slug: ate_changer_plaquettes_20261224
@@ -794,31 +874,135 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-removal-procedure-100
+- claim_id: temoin-removal-procedure-110
   section: '## Dépose de la pièce'
-  text_anchor: le sortir de la plaquette
+  text_anchor: Garer la voiture sur un sol plat et stable
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-111
+  section: '## Dépose de la pièce'
+  text_anchor: Poser tout de suite la voiture sur des chandelles
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-112
+  section: '## Dépose de la pièce'
+  text_anchor: Poser tout de suite la voiture sur des chandelles
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-113
+  section: '## Dépose de la pièce'
+  text_anchor: libérer son câble
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-removal-procedure-101
+- claim_id: temoin-removal-procedure-114
   section: '## Dépose de la pièce'
-  text_anchor: Contrôler le câble et les attaches
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-installation-procedure-102
-  section: '## Pose de la pièce'
-  text_anchor: Placer le témoin neuf dans la plaquette et vérifier qu'il est bien fixé
+  text_anchor: Noter la place du témoin
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-115
+  section: '## Dépose de la pièce'
+  text_anchor: Noter la place du témoin
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-103
+- claim_id: temoin-removal-procedure-116
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat et stable
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-117
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat et stable
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-118
+  section: '## Dépose de la pièce'
+  text_anchor: l'empêcher de rouler
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-119
+  section: '## Dépose de la pièce'
+  text_anchor: l'empêcher de rouler
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-120
+  section: '## Dépose de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-121
+  section: '## Dépose de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-122
+  section: '## Dépose de la pièce'
+  text_anchor: lever la voiture aux points de levage
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-123
+  section: '## Dépose de la pièce'
+  text_anchor: lever la voiture aux points de levage
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-124
+  section: '## Dépose de la pièce'
+  text_anchor: Poser tout de suite la voiture sur des chandelles
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-removal-procedure-125
+  section: '## Dépose de la pièce'
+  text_anchor: Poser tout de suite la voiture sur des chandelles
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-installation-procedure-126
   section: '## Pose de la pièce'
   text_anchor: Remonter les plaquettes et l'étrier
   source_slug: bremboparts_remplacement_kit
@@ -826,63 +1010,47 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-104
+- claim_id: temoin-installation-procedure-127
   section: '## Pose de la pièce'
-  text_anchor: Raccrocher le câble du témoin dans ses supports et l'enclipser
+  text_anchor: brancher sa prise
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-105
+- claim_id: temoin-installation-procedure-128
   section: '## Pose de la pièce'
-  text_anchor: Brancher la prise du témoin
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-installation-procedure-106
-  section: '## Pose de la pièce'
-  text_anchor: Brancher la prise du témoin
+  text_anchor: brancher sa prise
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-installation-procedure-107
+- claim_id: temoin-installation-procedure-129
   section: '## Pose de la pièce'
-  text_anchor: reposer la voiture au sol, puis serrer les écrous en croix
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: temoin-installation-procedure-108
-  section: '## Pose de la pièce'
-  text_anchor: au couple donné
+  text_anchor: serrer les vis de roue à la valeur donnée
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-109
+- claim_id: temoin-installation-procedure-130
   section: '## Pose de la pièce'
-  text_anchor: Appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale
+  text_anchor: appuyer plusieurs fois sur la pédale de frein
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-110
+- claim_id: temoin-installation-procedure-131
   section: '## Pose de la pièce'
-  text_anchor: Appuyer plusieurs fois sur la pédale de frein
+  text_anchor: appuyer plusieurs fois sur la pédale de frein
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-111
+- claim_id: temoin-installation-procedure-132
   section: '## Pose de la pièce'
   text_anchor: le remettre en service avec l'outil de diagnostic
   source_slug: zf_epb_plaquettes_20261224
@@ -890,23 +1058,95 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-installation-procedure-112
+- claim_id: temoin-installation-procedure-133
   section: '## Pose de la pièce'
-  text_anchor: remettre l'affichage d'entretien à zéro. Suivre la méthode du constructeur
+  text_anchor: Placer le témoin dans la plaquette
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-installation-procedure-113
+- claim_id: temoin-installation-procedure-134
   section: '## Pose de la pièce'
-  text_anchor: remettre l'affichage d'entretien à zéro
+  text_anchor: Remonter les plaquettes et l'étrier
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-installation-procedure-135
+  section: '## Pose de la pièce'
+  text_anchor: Remettre le câble du témoin dans ses supports
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-installation-procedure-136
+  section: '## Pose de la pièce'
+  text_anchor: serrer les vis de roue à la valeur donnée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-installation-procedure-137
+  section: '## Pose de la pièce'
+  text_anchor: serrer les vis de roue à la valeur donnée
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-installation-procedure-138
+  section: '## Pose de la pièce'
+  text_anchor: Si le constructeur demande une remise à zéro
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-installation-procedure-139
+  section: '## Pose de la pièce'
+  text_anchor: reposer la voiture au sol
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-installation-procedure-140
+  section: '## Pose de la pièce'
+  text_anchor: reposer la voiture au sol
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-installation-procedure-141
+  section: '## Pose de la pièce'
+  text_anchor: serrer les vis de roue à la valeur donnée
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-installation-procedure-142
+  section: '## Pose de la pièce'
+  text_anchor: serrer les vis de roue à la valeur donnée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-installation-procedure-143
+  section: '## Pose de la pièce'
+  text_anchor: Si le constructeur demande une remise à zéro
   source_slug: hella_temoin_bmw_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-114
+- claim_id: temoin-common-mistakes-144
   section: '## Erreurs à éviter'
   text_anchor: des plaquettes usées abîment les disques
   source_slug: brembo_plaquettes_usees_20261222
@@ -914,7 +1154,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-115
+- claim_id: temoin-common-mistakes-145
   section: '## Erreurs à éviter'
   text_anchor: mesurer la garniture d'abord
   source_slug: ate_plaquettes_frein_20261222
@@ -922,7 +1162,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-116
+- claim_id: temoin-common-mistakes-146
   section: '## Erreurs à éviter'
   text_anchor: Remettre un témoin abîmé
   source_slug: bremboparts_remplacement_kit
@@ -930,15 +1170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-common-mistakes-117
-  section: '## Erreurs à éviter'
-  text_anchor: il risque de ne plus donner l'alerte
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-common-mistakes-118
+- claim_id: temoin-common-mistakes-147
   section: '## Erreurs à éviter'
   text_anchor: poser un témoin neuf
   source_slug: hella_temoin_usure_20261224
@@ -946,15 +1178,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-119
-  section: '## Erreurs à éviter'
-  text_anchor: Mal fixer le témoin
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-common-mistakes-120
+- claim_id: temoin-common-mistakes-148
   section: '## Erreurs à éviter'
   text_anchor: Oublier de brancher la prise
   source_slug: brembo_notice_plaquettes_20261222
@@ -962,31 +1186,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-121
-  section: '## Erreurs à éviter'
-  text_anchor: l'alerte peut ne plus marcher
-  source_slug: brembo_notice_freins_tambour_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-common-mistakes-122
-  section: '## Erreurs à éviter'
-  text_anchor: la chaleur des freins peut l'abîmer
-  source_slug: delphi_temoins_usure
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-common-mistakes-123
-  section: '## Erreurs à éviter'
-  text_anchor: le raccrocher dans ses supports
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-common-mistakes-124
+- claim_id: temoin-common-mistakes-149
   section: '## Erreurs à éviter'
   text_anchor: la distance d'arrêt s'allonge
   source_slug: brembo_plaquettes_usees_20261222
@@ -994,7 +1194,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-common-mistakes-125
+- claim_id: temoin-common-mistakes-150
   section: '## Erreurs à éviter'
   text_anchor: la distance d'arrêt s'allonge
   source_slug: ate_plaquettes_frein_20261222
@@ -1002,7 +1202,55 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-post-install-checks-126
+- claim_id: temoin-common-mistakes-151
+  section: '## Erreurs à éviter'
+  text_anchor: il ne doit pas resservir
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-common-mistakes-152
+  section: '## Erreurs à éviter'
+  text_anchor: il ne doit pas resservir
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-common-mistakes-153
+  section: '## Erreurs à éviter'
+  text_anchor: la noter avant de le retirer
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: temoin-common-mistakes-154
+  section: '## Erreurs à éviter'
+  text_anchor: la noter avant de le retirer
+  source_slug: zf_installation_plaquettes
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-common-mistakes-155
+  section: '## Erreurs à éviter'
+  text_anchor: le témoin électrique a besoin de son circuit
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-common-mistakes-156
+  section: '## Erreurs à éviter'
+  text_anchor: le témoin électrique a besoin de son circuit
+  source_slug: hella_temoin_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-post-install-checks-157
   section: '## Contrôles après la pose'
   text_anchor: la pédale de frein a retrouvé une course normale
   source_slug: bremboparts_remplacement_kit
@@ -1010,7 +1258,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-post-install-checks-127
+- claim_id: temoin-post-install-checks-158
   section: '## Contrôles après la pose'
   text_anchor: la pédale de frein a retrouvé une course normale
   source_slug: hella_disques_frein_20261021
@@ -1018,7 +1266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-post-install-checks-128
+- claim_id: temoin-post-install-checks-159
   section: '## Contrôles après la pose'
   text_anchor: entre les repères minimum et maximum
   source_slug: brembo_notice_plaquettes_20261222
@@ -1026,31 +1274,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-post-install-checks-129
-  section: '## Contrôles après la pose'
-  text_anchor: le câble tient dans ses supports
-  source_slug: hella_disques_frein_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: temoin-post-install-checks-130
-  section: '## Contrôles après la pose'
-  text_anchor: la prise est branchée
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-post-install-checks-131
-  section: '## Contrôles après la pose'
-  text_anchor: vérifier au tableau de bord qu'elle a bien été acceptée
-  source_slug: hella_temoin_bmw_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-post-install-checks-132
+- claim_id: temoin-post-install-checks-160
   section: '## Contrôles après la pose'
   text_anchor: un premier essai à basse vitesse
   source_slug: brembo_notice_plaquettes_20261222
@@ -1058,7 +1282,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-post-install-checks-133
+- claim_id: temoin-post-install-checks-161
   section: '## Contrôles après la pose'
   text_anchor: un premier essai à basse vitesse
   source_slug: ate_changer_plaquettes_20261224
@@ -1066,31 +1290,39 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-faq-134
-  section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
-  text_anchor: C'est ce que conseillent les fabricants de témoins
-  source_slug: delphi_temoins_usure
+- claim_id: temoin-post-install-checks-162
+  section: '## Contrôles après la pose'
+  text_anchor: niveau du liquide
+  source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-135
-  section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
-  text_anchor: C'est ce que conseillent les fabricants de témoins
-  source_slug: brembo_capteurs_usure_20261224
+- claim_id: temoin-post-install-checks-163
+  section: '## Contrôles après la pose'
+  text_anchor: la prise du témoin est branchée
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-post-install-checks-164
+  section: '## Contrôles après la pose'
+  text_anchor: la prise du témoin est branchée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-post-install-checks-165
+  section: '## Contrôles après la pose'
+  text_anchor: Remise à zéro
+  source_slug: hella_temoin_bmw_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-faq-136
-  section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
-  text_anchor: C'est ce que conseillent les fabricants de témoins
-  source_slug: hella_temoin_usure_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-faq-137
+- claim_id: temoin-faq-166
   section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
   text_anchor: Un témoin abîmé se remplace toujours
   source_slug: bremboparts_remplacement_kit
@@ -1098,7 +1330,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-138
+- claim_id: temoin-faq-167
   section: '### Peut-on rouler avec le voyant d''usure allumé ?'
   text_anchor: Le voyant indique que les plaquettes sont à remplacer
   source_slug: delphi_temoins_usure
@@ -1106,7 +1338,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-139
+- claim_id: temoin-faq-168
   section: '### Peut-on rouler avec le voyant d''usure allumé ?'
   text_anchor: Le voyant indique que les plaquettes sont à remplacer
   source_slug: bremboparts_remplacement_kit
@@ -1114,7 +1346,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-140
+- claim_id: temoin-faq-169
   section: '### Peut-on rouler avec le voyant d''usure allumé ?'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
   source_slug: brembo_plaquettes_usees_20261222
@@ -1122,7 +1354,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-faq-141
+- claim_id: temoin-faq-170
   section: '### Peut-on rouler avec le voyant d''usure allumé ?'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt
   source_slug: ate_plaquettes_frein_20261222
@@ -1130,7 +1362,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-faq-142
+- claim_id: temoin-faq-171
   section: '### Quelle différence entre un témoin électrique et un témoin mécanique ?'
   text_anchor: Le témoin électrique allume un voyant au tableau de bord
   source_slug: delphi_temoins_usure
@@ -1138,7 +1370,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-143
+- claim_id: temoin-faq-172
   section: '### Quelle différence entre un témoin électrique et un témoin mécanique ?'
   text_anchor: Le témoin mécanique fait un bruit strident quand il touche le disque
   source_slug: delphi_temoins_usure
@@ -1146,7 +1378,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-144
+- claim_id: temoin-faq-173
   section: '### Quelle différence entre un témoin électrique et un témoin mécanique ?'
   text_anchor: Le témoin mécanique fait un bruit strident quand il touche le disque
   source_slug: hella_temoin_usure_20261224
@@ -1154,7 +1386,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-faq-145
+- claim_id: temoin-faq-174
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Cela dépend de la voiture
   source_slug: delphi_temoins_usure
@@ -1162,7 +1394,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-146
+- claim_id: temoin-faq-175
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Cela dépend de la voiture
   source_slug: hella_temoin_usure_20261224
@@ -1170,7 +1402,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: temoin-faq-147
+- claim_id: temoin-faq-176
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Toutes les plaquettes n'en ont pas forcément un
   source_slug: zf_installation_plaquettes
@@ -1178,7 +1410,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-148
+- claim_id: temoin-faq-177
   section: '### Comment savoir si le témoin est en panne ?'
   text_anchor: Mesurer d'abord la garniture des plaquettes
   source_slug: ate_plaquettes_frein_20261222
@@ -1186,34 +1418,66 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: temoin-faq-149
-  section: '### Comment savoir si le témoin est en panne ?'
-  text_anchor: contrôler le câble, la prise et les attaches du témoin
+- claim_id: temoin-faq-178
+  section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
+  text_anchor: Contrôler aussi que la prise est branchée
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-faq-179
+  section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
+  text_anchor: Un témoin abîmé se remplace toujours
   source_slug: delphi_temoins_usure
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-150
+- claim_id: temoin-faq-180
+  section: '### Quelle différence entre un témoin électrique et un témoin mécanique ?'
+  text_anchor: Le témoin électrique allume un voyant
+  source_slug: hella_temoin_usure_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: temoin-faq-181
+  section: '### Combien y a-t-il de témoins sur une voiture ?'
+  text_anchor: Toutes les plaquettes n'en ont pas
+  source_slug: delphi_temoins_usure
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-faq-182
+  section: '### Comment savoir si le témoin est en panne ?'
+  text_anchor: Mesurer d'abord la garniture
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: temoin-faq-183
   section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
-  text_anchor: une remise à zéro de l'affichage d'entretien, parfois avec un appareil de diagnostic
+  text_anchor: la prise est branchée
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: temoin-faq-151
+- claim_id: temoin-faq-184
   section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
-  text_anchor: une remise à zéro de l'affichage d'entretien
-  source_slug: hella_temoin_bmw_20261224
+  text_anchor: la prise est branchée
+  source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
-- claim_id: temoin-faq-152
+  source_status: captured
+- claim_id: temoin-faq-185
   section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
-  text_anchor: Contrôler aussi que la prise est branchée
-  source_slug: brembo_notice_plaquettes_20261222
+  text_anchor: Le constructeur demande parfois une remise à zéro
+  source_slug: hella_temoin_bmw_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

@@ -36,7 +36,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-bypass-colmatage-froid
   section: '## Fonctionnement'
-  text_anchor: il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse
+  text_anchor: il peut s'ouvrir quand le filtre est colmaté, ou quand l'huile est froide et épaisse
   source_slug: filtron_oem_clapets_filtre_huile
   evidence_type: oem_technical_page
   confidence: high
@@ -180,7 +180,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-function-006
   section: '## Fonctionnement'
-  text_anchor: il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse
+  text_anchor: il peut s'ouvrir quand le filtre est colmaté, ou quand l'huile est froide et épaisse
   source_slug: ryco_clapets_filtre_huile
   evidence_type: oem_technical_page
   confidence: high
@@ -626,17 +626,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: filtre-huile-safety-warnings-006
-  section: '## Précautions de sécurité'
-  text_anchor: il peut être chaud et son ventilateur peut démarrer même moteur arrêté
-  source_slug: renault_captur2_niveau_vidange_huile
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: filtre-huile-safety-warnings-007
   section: '## Précautions de sécurité'
-  text_anchor: son ventilateur peut démarrer même moteur arrêté
+  text_anchor: le ventilateur peut démarrer même moteur arrêté
   source_slug: kia_ventilateur_moteur
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -756,7 +748,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-professional-help-006
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: selon Renault, un professionnel doit intervenir avant tout démarrage
+  text_anchor: selon Renault, ne pas démarrer et faire appel à un professionnel
   source_slug: renault_captur2_niveau_vidange_huile
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -764,7 +756,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-professional-help-007
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: selon Renault, un professionnel doit intervenir avant tout démarrage
+  text_anchor: selon Renault, ne pas démarrer et faire appel à un professionnel
   source_slug: renault_talisman_niveau_huile
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -847,30 +839,6 @@ coverage_entries:
   text_anchor: dévisser le ou les bouchons
   source_slug: filtron_oem_remplacement_filtre_huile
   evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: filtre-huile-removal-procedure-011
-  section: '## Démontage de la pièce'
-  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
-  source_slug: ryco_entretien_voiture_quatre_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: filtre-huile-removal-procedure-012
-  section: '## Démontage de la pièce'
-  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
-  source_slug: kia_ceed2021_huile_filtre_remplacement
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: filtre-huile-removal-procedure-013
-  section: '## Démontage de la pièce'
-  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
-  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
-  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: captured
@@ -1164,7 +1132,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-installation-procedure-016
   section: '## Remontage de la pièce'
-  text_anchor: aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
+  text_anchor: Aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
   source_slug: filtron_oem_remplacement_filtre_huile
   evidence_type: oem_technical_page
   confidence: high
@@ -1172,7 +1140,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-installation-procedure-017
   section: '## Remontage de la pièce'
-  text_anchor: aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
+  text_anchor: Aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
   source_slug: kia_niveau_huile_moteur
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1306,17 +1274,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: filtre-huile-common-mistakes-004
-  section: '## Erreurs à éviter'
-  text_anchor: il ne s'allume que lorsque la pression d'huile est déjà trop basse
-  source_slug: kia_temoin_pression_huile
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: filtre-huile-common-mistakes-005
   section: '## Erreurs à éviter'
-  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule
+  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule, sans attendre le témoin
   source_slug: kia_niveau_huile_moteur
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1324,7 +1284,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-common-mistakes-006
   section: '## Erreurs à éviter'
-  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule
+  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule, sans attendre le témoin
   source_slug: renault_talisman_niveau_huile
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1562,22 +1522,6 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
-- claim_id: filtre-huile-faq-008
-  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
-  text_anchor: L'huile se vidange avant de démonter le filtre
-  source_slug: nissan_juke2024_remplacement_filtre_huile
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: filtre-huile-faq-009
-  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
-  text_anchor: L'huile se vidange avant de démonter le filtre
-  source_slug: ryco_entretien_voiture_quatre_filtres
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: filtre-huile-faq-010
   section: '### Faut-il changer le joint du filtre à huile ?'
   text_anchor: changer le filtre, c'est changer les joints
@@ -1609,14 +1553,6 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: captured
-- claim_id: filtre-huile-faq-014
-  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
-  text_anchor: OE désigne la qualité des pièces montées sur les voitures neuves
-  source_slug: mann_filter_qualite_origine
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
   source_status: captured
 - claim_id: filtre-huile-faq-015
   section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
@@ -1676,7 +1612,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-faq-022
   section: '### Que faire du filtre et de l''huile usagés ?'
-  text_anchor: les porter à la déchèterie
+  text_anchor: les porter à une déchèterie qui accepte les déchets dangereux
   source_slug: ademe_dechet_filtre_huile
   evidence_type: brochure_marketing
   confidence: medium
@@ -1684,7 +1620,7 @@ coverage_entries:
   source_status: captured
 - claim_id: filtre-huile-faq-023
   section: '### Que faire du filtre et de l''huile usagés ?'
-  text_anchor: les porter à la déchèterie
+  text_anchor: les porter à une déchèterie qui accepte les déchets dangereux
   source_slug: ademe_dechet_huile_vidange
   evidence_type: brochure_marketing
   confidence: medium
@@ -1705,6 +1641,222 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-001
+  section: '## Démontage de la pièce'
+  text_anchor: chaude, elle brûle
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-002
+  section: '## Démontage de la pièce'
+  text_anchor: chaude, elle brûle
+  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-003
+  section: '## Démontage de la pièce'
+  text_anchor: Attendre qu'elle soit tiède avant d'ouvrir un bouchon ou de vidanger
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-004
+  section: '## Démontage de la pièce'
+  text_anchor: Attendre qu'elle soit tiède avant d'ouvrir un bouchon ou de vidanger
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-005
+  section: '## Démontage de la pièce'
+  text_anchor: choisir une surface plane, serrer le frein de stationnement
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-006
+  section: '## Démontage de la pièce'
+  text_anchor: arrêter le moteur et couper le contact
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-007
+  section: '## Démontage de la pièce'
+  text_anchor: choisir une surface plane
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-008
+  section: '## Démontage de la pièce'
+  text_anchor: le poser sur des chandelles
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-009
+  section: '## Précautions de sécurité'
+  text_anchor: le poser d'abord sur des chandelles
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-010
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais se placer sous un véhicule tenu par un cric seul
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-011
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des chandelles, si le véhicule doit être levé
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-012
+  section: '## Précautions de sécurité'
+  text_anchor: Le moteur et son huile peuvent brûler la peau
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-013
+  section: '## Précautions de sécurité'
+  text_anchor: Le moteur et son huile peuvent brûler la peau
+  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-014
+  section: '## Précautions de sécurité'
+  text_anchor: Le moteur et son huile peuvent brûler la peau
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-015
+  section: '## Précautions de sécurité'
+  text_anchor: le ventilateur peut démarrer même moteur arrêté
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-016
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des chiffons propres, pour la surface de fixation
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-017
+  section: '## Avant de remplacer la pièce'
+  text_anchor: pour la jauge
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-018
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé adaptée au bouchon de vidange
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-019
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé adaptée au bouchon de vidange
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-020
+  section: '## Erreurs à éviter'
+  text_anchor: un manque d'huile peut abîmer le moteur
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-021
+  section: '## Erreurs à éviter'
+  text_anchor: un manque d'huile peut abîmer le moteur
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-022
+  section: '## Contrôles après le remontage'
+  text_anchor: S'il reste allumé alors que le niveau est bon, laisser le moteur coupé et appeler un garage
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-023
+  section: '## Contrôles après le remontage'
+  text_anchor: S'il reste allumé alors que le niveau est bon, laisser le moteur coupé et appeler un garage
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-024
+  section: '## Remontage de la pièce'
+  text_anchor: reposer d'abord le véhicule au sol, à plat
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-025
+  section: '## Remontage de la pièce'
+  text_anchor: reposer d'abord le véhicule au sol, à plat
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-a-huile-ng-026
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: OE signifie « équipement d'origine »
+  source_slug: febi_filtration_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-a-huile-ng-027
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: ce sont les pièces montées sur les voitures neuves
+  source_slug: mann_filter_qualite_origine
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: captured
 notes: |
   Couverture du filtre à huile : 17 lignes de 2026-09-30, puis une ligne par consigne et par source

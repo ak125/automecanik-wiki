@@ -866,3 +866,19 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
+- claim_id: poulie-d-arbre-a-came-ng-001
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le contact et retirez la clé
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-d-arbre-a-came-ng-002
+  section: '## Précautions de sécurité'
+  text_anchor: le ventilateur peut tourner tout seul
+  source_slug: kia_ventilateur_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

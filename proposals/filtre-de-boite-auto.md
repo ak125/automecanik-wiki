@@ -284,7 +284,7 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Placer un bac sous la boîte.
-        2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
+        2. Selon Ryco, l'huile ne doit pas être trop chaude au moment de la vidange. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
         3. Démonter le carter. Il contient encore un peu d'huile.
         4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
         5. Retirer l'ancien filtre et son joint.
@@ -432,7 +432,7 @@ entity_data:
         - oem:mahle_vidange_boite_automatique_atelier_20261222
 reviewed_by: null
 reviewed_at: null
-content_hash: sha256:3d33adbb81ab4ed9830c8211c8941165b1b32862079801b2077ed858fe6c757e
+content_hash: sha256:0ac2ad9f3496c68985f6968fe588ca2b3333720d23c8d808d1def060fd110bce
 ---
 
 ## Définition
@@ -521,7 +521,7 @@ Beaucoup de boîtes automatiques sont difficiles à entretenir.
 ## Démontage de la pièce
 
 1. Placer un bac sous la boîte.
-2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
+2. Selon Ryco, l'huile ne doit pas être trop chaude au moment de la vidange. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
 3. Démonter le carter. Il contient encore un peu d'huile.
 4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
 5. Retirer l'ancien filtre et son joint.
@@ -588,6 +588,8 @@ Suivre tout de suite la notice du véhicule.
 Laisser l'huile se salir, ou monter un filtre prévu pour une autre boîte. Avant l'achat, vérifier le véhicule et son type de boîte.
 
 ## Provenance & qualité
+
+Corrections de sens du 2026-12-24 (mandat NG), à relire : la vidange s'ouvrait sans rien dire de l'huile chaude. Consigne ajoutée à l'étape 2 avec son éditeur, car Ryco est le seul de RAW à la donner. À confirmer par le 11.
 
 **Historique.** Fiche nouvelle, proposée le **2026-12-22** (mandat KT, lot Filtres) : il n'existe pas de fiche promue pour cette gamme. Chaque affirmation est rattachée à une page archivée dans RAW : sept pages de cinq éditeurs (MANN-FILTER, ZF, MAHLE, febi pour deux pages, Renault pour deux notices), toutes sous `sources/auto-captures/filtre-de-boite-auto/`. Ces sept pages sont archivées par la PR RAW n° 95, captures citées présentes dans RAW main au 2026-12-24 ; leurs entrées au catalogue des sources sont actives au 2026-12-24.
 

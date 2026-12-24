@@ -1346,3 +1346,11 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
+- claim_id: filtre-de-boite-auto-ng-001
+  section: '## Démontage de la pièce'
+  text_anchor: Selon Ryco, l'huile ne doit pas être trop chaude au moment de la vidange
+  source_slug: ryco_vidange_boite_auto_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured

@@ -420,6 +420,7 @@ entity_data:
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:brembo_notice_machoires_20261222
       - oem:hella_cable_frein_main_20261224
+      - oem:ate_changer_plaquettes_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -553,7 +554,7 @@ entity_data:
         source_ids:
         - oem:hella_conduites_cables_20261224
         - oem:brembo_notice_machoires_20261222
-content_hash: sha256:95557fd42546b6fedb34064c42e8d67558bd2034162274ae73ce0c5528d3886d
+content_hash: sha256:c25ff55614869c1944b7756d23a79c40cd5fc763f351a3ae69d9fa6d062d0d30
 ---
 
 ## Définition
@@ -719,6 +720,8 @@ Pas toujours. Un moteur serre les freins. Chercher la pièce avec le numéro d'o
 Seulement avec une vraie expérience des freins et de quoi poser la voiture sur des chandelles. Sinon, confier le travail à un professionnel.
 
 ## Provenance & qualité
+
+Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. « Débloquer les vis des roues arrière » ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia et ATE sont ajoutés comme sources, passages vérifiés dans RAW.
 
 Fiche réécrite le **2026-12-24 (mandat MT)**, sans promotion. Elle remplacera la proposition de la PR #169, laissée ouverte. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

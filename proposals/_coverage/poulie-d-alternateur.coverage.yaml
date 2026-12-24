@@ -954,3 +954,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: poulie-d-alternateur-ng-001
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le moteur et retirez la clé
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-d-alternateur-ng-002
+  section: '## Précautions de sécurité'
+  text_anchor: un ventilateur peut se lancer sans prévenir
+  source_slug: kia_ventilateur_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

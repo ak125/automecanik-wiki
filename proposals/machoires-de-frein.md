@@ -115,6 +115,31 @@ source_refs:
   cid: sha256:1003c9f90edccbd8dba564e455e544bd4c097d923fdd045c6eafd3d0990d62c7
   captured_at: '2026-12-22'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-12-conseils-20261224-7708d256.md
+  cid: sha256:8cbe42d33c1c4431db1112e871e00ab74d42aaa663e8ff6bb455a10611f5015a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-instructions-20261222-6d5a1a3d.md
+  cid: sha256:a67b4ffbce927f16f65261270a4d7e9a2a0365b89f27ac5423728fa7855c158f
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md
+  cid: sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md
+  cid: sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/freins-a-tambour/machoires-de-frein-a-tambour/
   captured_at: '2026-12-22'
@@ -175,13 +200,28 @@ source_refs:
 - kind: external_url
   url: https://ate-freinage.fr/blog/duree-vie-disque-frein/
   captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.delphiautoparts.com/fr-fr/masters-of-motion/ce-que-vous-devez-savoir/article/12-conseils-essentiels-pour-l'entretien-des-freins
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+  captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -278,27 +318,27 @@ entity_data:
       content_md: |-
         - **Le véhicule et ses dates** : vérifier la marque, le modèle et la période de fabrication dans la notice du fabricant de la pièce.
         - **Le système de frein** : il change d'une voiture à l'autre.
-        - **Seules ou en kit** : le kit réunit toutes les pièces de la réparation.
+        - **Seules ou en kit** : le contenu d'un kit change, le vérifier avant l'achat.
         - **La quantité** : il faut des mâchoires pour les deux roues, gauche et droite.
       source_ids:
       - oem:brembo_notice_machoires_20261222
       - oem:brembo_notice_machoires_kit_20261222
       - oem:zf_tambour_bloque_20261222
-      - oem:ate_freins_tambour_20261222
-      - oem:hella_kits_machoires_20261224
       - oem:zf_frein_tambour_produits_20261222
+      - oem:hella_kits_machoires_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-
         - **Bruit au freinage** : une garniture ou un ressort peut être usé.
         - **Pédale qui descend plus bas** : l'écart entre la garniture et le tambour est devenu trop grand.
         - **Voiture qui tire d'un côté** : les roues ne freinent plus autant.
-        - **Frein à main moins ferme** : faire contrôler le frein arrière par un professionnel.
-        - **Roue arrière qui se bloque** : ne plus rouler et appeler un professionnel.
+        - **Frein à main moins ferme** ou levier qui monte plus haut : l'usure des mâchoires peut en être la cause.
+        - **Roue arrière qui se bloque**. Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein.
       source_ids:
       - oem:ate_machoires_frein_20261222
       - oem:zf_frein_tambour_produits_20261222
       - oem:ate_freins_tambour_20261222
+      - oem:delphi_douze_conseils_freins_20261224
       - oem:zf_tambour_bloque_20261222
       truth_level: sourced
     quality_tiers:
@@ -324,8 +364,8 @@ entity_data:
 
         - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes, les serrages et les produits à employer.
         - Des mâchoires seules, ou un kit avec les cylindres de roue.
-        - Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
-        - L'outil de dépose du tambour, la protection contre la poussière, le nettoyant et la graisse demandés par le fabricant.
+        - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
+        - L'outil de dépose du tambour, le nettoyant et la graisse demandés par le fabricant.
         - Kit avec cylindres : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
         - Un tambour neuf si l'ancien est abîmé ou trop usé.
       source_ids:
@@ -337,9 +377,11 @@ entity_data:
       - oem:hella_kits_machoires_20261224
       - oem:brembo_notice_freins_tambour_20261222
       - oem:zf_tambour_bloque_20261222
-      - oem:nissan_juke2024_cric_levage
-      - oem:hella_disques_frein_20261021
       - oem:brembo_notice_cylindres_roue_20261222
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:kia_cric_20261224
+      - oem:hella_montage_disque_20261224
+      - oem:nissan_juke2024_cric_levage
       truth_level: sourced
     safety_warnings:
       content_md: |-
@@ -347,9 +389,9 @@ entity_data:
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Tambour déposé : suivre la notice de la pièce avant de toucher à la pédale de frein.
+        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
 
-        Poussière de frein : porter la protection demandée par le fabricant.
+        Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
         Garnitures et tambour : ni graisse ni liquide de frein dessus.
 
@@ -358,15 +400,17 @@ entity_data:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
       - oem:nissan_juke2024_cric_levage
-      - oem:brembo_notice_machoires_kit_20261222
       - oem:ate_freins_tambour_20261222
       - oem:brembo_notice_freins_tambour_20261222
+      - oem:brembo_notice_machoires_kit_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:bremboparts_remplacement_kit
       truth_level: sourced
     pre_install_checks:
       content_md: |-
         - Vérifier que les [mâchoires de frein](/pieces/machoires-de-frein-70.html) conviennent à la marque, au modèle et à la date de la voiture, avec la notice de la pièce.
         - Contrôler les cylindres de roue : aucune fuite.
-        - Contrôler les ressorts et remplacer ceux qui sont abîmés.
+        - Contrôler les ressorts : ils perdent de leur force. Remplacer ceux qui sont détendus ou abîmés.
         - Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas.
         - Garder les pièces neuves propres, comme le demande le fabricant.
       source_ids:
@@ -376,6 +420,7 @@ entity_data:
       - oem:brembo_notice_freins_tambour_20261222
       - oem:zf_frein_tambour_produits_20261222
       - oem:brembo_notice_cylindres_roue_20261222
+      - oem:delphi_douze_conseils_freins_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -396,21 +441,21 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Mettre la protection contre la poussière demandée par la notice de la pièce.
-        2. Garer la voiture sur un sol plat et l'empêcher de rouler avec la méthode du constructeur : le frein à main devra être relâché.
+        1. Mettre des gants et un masque.
+        2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
         3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
         4. Relâcher le frein à main et déposer le tambour sans forcer.
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-        6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
-        7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-        8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
-        9. Nettoyer le tambour et le support des mâchoires sans soulever de poussière, avec le produit demandé par le fabricant.
-        10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
+        6. Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+        7. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+        8. Contrôler le câble du frein à main et le remplacer s'il est usé.
+        9. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+        10. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant, sans air comprimé : la poussière ne doit pas voler.
+        11. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
       - oem:brembo_notice_machoires_kit_20261222
-      - oem:renault_kangoo_changement_roue_cric
       - oem:nissan_juke2024_cric_levage
       - oem:brembo_notice_freins_tambour_20261222
       - oem:zf_tambour_bloque_20261222
@@ -419,6 +464,10 @@ entity_data:
       - oem:zf_frein_tambour_produits_20261222
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:ate_machoires_frein_20261222
+      - oem:renault_kangoo_changement_roue_cric
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -428,10 +477,11 @@ entity_data:
         4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur.
         5. Remonter le tambour en suivant les consignes de son fabricant.
         6. Refaire les mêmes gestes sur l'autre roue, de l'autre côté de la voiture.
-        7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur.
+        7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
         8. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
         9. Régler le frein à main avec la méthode du constructeur.
         10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        11. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
       source_ids:
       - oem:brembo_notice_machoires_kit_20261222
       - oem:brembo_notice_machoires_20261222
@@ -443,14 +493,16 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:zf_tambour_bloque_20261222
       - oem:renault_kangoo_changement_roue_cric
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:kia_liquide_frein_20261224
+      - oem:ate_freins_tambour_20261222
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Changer les mâchoires d'un seul côté** : la voiture peut tirer d'un côté au freinage → remplacer celles des deux roues.
-        - **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer → ramener d'abord en position de départ le système qui rattrape l'usure.
-        - **Garder des garnitures salies par du liquide de frein** : le freinage devient mauvais → trouver la fuite et changer les mâchoires.
-        - **Remettre des ressorts fatigués** : le frein peut faire du bruit et freiner de travers → remplacer les pièces abîmées.
-        - **Remettre un tambour trop usé** : il ne doit plus servir → le comparer au diamètre maximal prévu.
+        - **Changer les mâchoires d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Remplacer celles des deux roues.
+        - **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
+        - **Garder des garnitures salies par du liquide de frein** : le freinage devient mauvais. → Trouver la fuite et changer les mâchoires.
+        - **Remettre des ressorts fatigués** : ils perdent de leur force, le frein peut faire du bruit et freiner de travers. → Remplacer les pièces abîmées.
       source_ids:
       - oem:ate_machoires_frein_20261222
       - oem:brembo_notice_machoires_20261222
@@ -460,14 +512,13 @@ entity_data:
       - oem:brembo_notice_freins_tambour_20261222
       - oem:zf_tambour_bloque_20261222
       - oem:ate_freins_tambour_20261222
-      - oem:brembo_notice_cylindres_roue_20261222
+      - oem:delphi_douze_conseils_freins_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale de frein a une course normale.
         - Vérifier le niveau du liquide de frein et l'absence de fuite.
-        - Contrôler le frein à main comme le demande la notice du véhicule.
-        - Si un de ces contrôles n'est pas bon, ne pas rouler et appeler un professionnel.
+        - Selon Brembo, vérifier que le frein à main fonctionne correctement.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
         - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
       source_ids:
@@ -498,11 +549,15 @@ entity_data:
 
         ### Mâchoires seules ou kit complet ?
 
-        Le kit réunit les mâchoires, les cylindres de roue et les accessoires. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.
+        Un kit réunit plusieurs pièces du frein, mais son contenu change : le vérifier avant l'achat. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.
 
         ### Peut-il y avoir des mâchoires avec des freins à disque ?
 
         Cela dépend de la voiture : le constructeur précise quel système est monté pour le frein à main.
+
+        ### Peut-on changer les mâchoires de frein soi-même ?
+
+        Les fabricants réservent ce travail à un atelier ou à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
       source_ids:
       - oem:zf_tambour_bloque_20261222
       - oem:brembo_notice_freins_tambour_20261222
@@ -514,8 +569,9 @@ entity_data:
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:ate_freins_tambour_20261222
       - oem:hella_disques_types_20261224
+      - oem:hella_notes_garnitures_20261224
       truth_level: sourced
-content_hash: sha256:6cd8a10762973553ac0660d10d31f3ca19db398c08e250fb842fdb43bae0f84a
+content_hash: sha256:d5533c425452cc2496ec83a43ed23c4a2db15f195b41e5d8851fa4b23e873e4f
 ---
 
 ## Définition
@@ -546,8 +602,8 @@ Le cylindre de roue écarte les mâchoires. Leur garniture frotte contre le tamb
 - **Bruit au freinage** : une garniture ou un ressort peut être usé.
 - **Pédale qui descend plus bas** : l'écart entre la garniture et le tambour est devenu trop grand.
 - **Voiture qui tire d'un côté** : les roues ne freinent plus autant.
-- **Frein à main moins ferme** : faire contrôler le frein arrière par un professionnel.
-- **Roue arrière qui se bloque** : ne plus rouler et appeler un professionnel.
+- **Frein à main moins ferme** ou levier qui monte plus haut : l'usure des mâchoires peut en être la cause.
+- **Roue arrière qui se bloque**. Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -555,7 +611,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 - **Le véhicule et ses dates** : vérifier la marque, le modèle et la période de fabrication dans la notice du fabricant de la pièce.
 - **Le système de frein** : il change d'une voiture à l'autre.
-- **Seules ou en kit** : le kit réunit toutes les pièces de la réparation.
+- **Seules ou en kit** : le contenu d'un kit change, le vérifier avant l'achat.
 - **La quantité** : il faut des mâchoires pour les deux roues, gauche et droite.
 
 ### Formes et types
@@ -574,8 +630,8 @@ Les mâchoires se remplacent sur les deux roues, gauche et droite. La méthode c
 
 - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes, les serrages et les produits à employer.
 - Des mâchoires seules, ou un kit avec les cylindres de roue.
-- Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
-- L'outil de dépose du tambour, la protection contre la poussière, le nettoyant et la graisse demandés par le fabricant.
+- Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
+- L'outil de dépose du tambour, le nettoyant et la graisse demandés par le fabricant.
 - Kit avec cylindres : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
 - Un tambour neuf si l'ancien est abîmé ou trop usé.
 
@@ -585,9 +641,9 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Tambour déposé : suivre la notice de la pièce avant de toucher à la pédale de frein.
+Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
 
-Poussière de frein : porter la protection demandée par le fabricant.
+Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
 Garnitures et tambour : ni graisse ni liquide de frein dessus.
 
@@ -599,7 +655,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 - Vérifier que les [mâchoires de frein](/pieces/machoires-de-frein-70.html) conviennent à la marque, au modèle et à la date de la voiture, avec la notice de la pièce.
 - Contrôler les cylindres de roue : aucune fuite.
-- Contrôler les ressorts et remplacer ceux qui sont abîmés.
+- Contrôler les ressorts : ils perdent de leur force. Remplacer ceux qui sont détendus ou abîmés.
 - Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas.
 - Garder les pièces neuves propres, comme le demande le fabricant.
 
@@ -616,16 +672,17 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Dépose de la pièce
 
-1. Mettre la protection contre la poussière demandée par la notice de la pièce.
-2. Garer la voiture sur un sol plat et l'empêcher de rouler avec la méthode du constructeur : le frein à main devra être relâché.
+1. Mettre des gants et un masque.
+2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
 3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
 4. Relâcher le frein à main et déposer le tambour sans forcer.
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
-7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
-9. Nettoyer le tambour et le support des mâchoires sans soulever de poussière, avec le produit demandé par le fabricant.
-10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
+6. Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+7. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+8. Contrôler le câble du frein à main et le remplacer s'il est usé.
+9. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+10. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant, sans air comprimé : la poussière ne doit pas voler.
+11. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
 
 ## Pose de la pièce
 
@@ -635,25 +692,24 @@ Confier le travail à un professionnel dans ces cas :
 4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur.
 5. Remonter le tambour en suivant les consignes de son fabricant.
 6. Refaire les mêmes gestes sur l'autre roue, de l'autre côté de la voiture.
-7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur.
+7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
 8. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
 9. Régler le frein à main avec la méthode du constructeur.
 10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+11. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
 
 ## Erreurs à éviter
 
-- **Changer les mâchoires d'un seul côté** : la voiture peut tirer d'un côté au freinage → remplacer celles des deux roues.
-- **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer → ramener d'abord en position de départ le système qui rattrape l'usure.
-- **Garder des garnitures salies par du liquide de frein** : le freinage devient mauvais → trouver la fuite et changer les mâchoires.
-- **Remettre des ressorts fatigués** : le frein peut faire du bruit et freiner de travers → remplacer les pièces abîmées.
-- **Remettre un tambour trop usé** : il ne doit plus servir → le comparer au diamètre maximal prévu.
+- **Changer les mâchoires d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Remplacer celles des deux roues.
+- **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
+- **Garder des garnitures salies par du liquide de frein** : le freinage devient mauvais. → Trouver la fuite et changer les mâchoires.
+- **Remettre des ressorts fatigués** : ils perdent de leur force, le frein peut faire du bruit et freiner de travers. → Remplacer les pièces abîmées.
 
 ## Contrôles après la pose
 
 - Vérifier que la pédale de frein a une course normale.
 - Vérifier le niveau du liquide de frein et l'absence de fuite.
-- Contrôler le frein à main comme le demande la notice du véhicule.
-- Si un de ces contrôles n'est pas bon, ne pas rouler et appeler un professionnel.
+- Selon Brembo, vérifier que le frein à main fonctionne correctement.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
 
@@ -681,17 +737,21 @@ Ne pas forcer. Le système qui rattrape l'usure peut retenir les mâchoires. Il 
 
 ### Mâchoires seules ou kit complet ?
 
-Le kit réunit les mâchoires, les cylindres de roue et les accessoires. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.
+Un kit réunit plusieurs pièces du frein, mais son contenu change : le vérifier avant l'achat. Avec des mâchoires seules, il faut contrôler chaque ancienne pièce avant de la remonter.
 
 ### Peut-il y avoir des mâchoires avec des freins à disque ?
 
 Cela dépend de la voiture : le constructeur précise quel système est monté pour le frein à main.
 
+### Peut-on changer les mâchoires de frein soi-même ?
+
+Les fabricants réservent ce travail à un atelier ou à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+
 ## Provenance & qualité
 
 Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sans promotion. Elle remplacera la proposition #161 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Compléments MP-2 et MP-3 (24 décembre 2026) : aucun nom de source ne figure dans les champs exportés, niveaux de qualité compris. Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur, au fabricant de la pièce ou à un professionnel. Le mot « notice » figure une fois par bloc au plus.
+Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Les trois notices Brembo comptent pour un éditeur, les pages ATE aussi.
 
@@ -699,13 +759,29 @@ Règle de comptage : TRW est une marque de ZF et compte avec elle pour un édite
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice du véhicule ou du fabricant de la pièce. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Nettoyage du plateau et du tambour** : la notice Brembo des mâchoires demande un chiffon et un détergent sans huile minérale ; sa notice des kits demande un nettoyage à sec, au pinceau. **Non repris dans le texte affiché**, qui dit de ne pas soulever de poussière.
+- **Nettoyage du plateau et du tambour** : la notice Brembo des mâchoires demande un chiffon et un détergent sans huile minérale ; sa notice des kits demande un nettoyage à sec, au pinceau. **Non repris dans le texte affiché**, qui dit de ne pas souffler les freins.
 - **Réglage du rattrapage avant la pose du tambour** : la notice Brembo des tambours demande de le mettre à zéro avec des mâchoires neuves ; sa notice des mâchoires demande de ne pas toucher au réglage automatique. **Non repris dans le texte affiché.**
 - **Câble du frein à main** : décroché avant ou après la dépose des mâchoires, selon la notice Brembo. **Non repris dans le texte affiché.**
-- **Tambour changé avec les mâchoires** : ATE ne le demande pas à chaque fois ; ZF conseille de changer l'ensemble quand le frein est défectueux. **Non repris dans le texte affiché**, qui dit seulement qu'un tambour ovalisé ou usé se remplace.
+- **Tambour changé avec les mâchoires** : ATE ne le demande pas à chaque fois ; ZF conseille de changer l'ensemble quand le frein est défectueux. **Non repris dans le texte affiché**, qui dit seulement qu'un tambour abîmé ou trop usé se remplace.
 - **Ressorts** : Brembo admet de remonter un ressort contrôlé et en bon état ; ZF conseille de changer toutes les pièces ensemble. **Non repris dans le texte affiché**, qui demande de changer les ressorts abîmés ou détendus.
 - **Rodage** : ATE annonce une efficacité immédiate ; Brembo demande un rodage. **Non repris dans le texte affiché.**
 
 ### Une seule source, non repris
 
 - Épaisseur minimale chiffrée de la garniture et perte de tension des ressorts (ZF), durée de vie et rythme de contrôle en kilomètres (ATE), distance de rodage (Brembo).
+
+### Précautions à un seul éditeur, à confirmer
+
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- roue arrière qui se bloque : la voiture peut déraper, ne plus rouler (ZF) ;
+- pas d'appui sur la pédale quand un tambour est déposé (Brembo), dans l'encadré et dans la dépose ;
+- pas de tambour remonté s'il est proche du diamètre maximal (ZF).
+
+### Précautions propres à un véhicule ou à un système, hors du texte
+
+Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattrapage de l'usure, sinon le freinage devient faible (ZF).
+
+### Faits à un seul éditeur, hors du texte
+
+Autre côté gardé comme modèle, frein à main actionné avant la pose du tambour, caoutchoucs contrôlés à la fin (Brembo) ; ouverture de contrôle, garniture décollée, diamètre inscrit sur le tambour (ZF) ; tambour ovalisé, usure selon la charge, mâchoires grippées (ATE) ; autoréglage à lubrifier (Delphi) ; petit tambour au centre du disque (HELLA).

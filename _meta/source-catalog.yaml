@@ -267,6 +267,44 @@ sources:
       capture RAW porte license: null, license_status: unknown. Valeur alignée
       sur les autres captures (revue interne).
 
+  - slug: nissan_precautions_entretien_20261224
+    title: 'Nissan Qashqai e-POWER 2024 — précautions d’entretien, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
+      expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+      Portée : précautions générales sous le capot ; les consignes haute tension valent pour le système e-POWER seulement.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_cd2023_ventilateur_moteur_20261224
+    title: 'Kia 2023 (code CD) — niveau du liquide de refroidissement et ventilateur, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bd8f9e2ea92c4124c4bdd008b2dbf1e37998138467a3b553926203174a9cddbe
+      expected_sha256: 'sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+      Portée : ventilateur qui peut tourner moteur arrêté ; attendre que le moteur refroidisse.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: wikipedia_fr_dacia
     title: 'Wikipedia FR — Dacia (constructeur)'
     type: wiki_externe
@@ -299,6 +337,63 @@ sources:
       capture RAW porte license: null, license_status: unknown. Valeur alignée
       sur les autres captures (revue interne).
 
+  - slug: mahle_filtres_air_types_20261224
+    title: 'MAHLE Aftermarket — filtres à air, formes, matières et joints'
+    type: marketing
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b5ce369dc25112a4f9f122b258e0328109cde168f9c8ae4b18ad46b29a6633aa
+      expected_sha256: 'sha256:c89316c22d440df76f9fa0bae25e54dcdb4b6609468c82b6d1c88548b6b7799e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/mahle-aftermarket-com-wl-mq-mahle-air-types-20261224-b5ce369d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mahle-aftermarket.com/na/en/products-and-services/filters/air-filters/
+      Portée : formes ronde et plate, préfiltre en mousse, papier, effet d’un joint non étanche.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_debitmetre_signes_20261224
+    title: 'HELLA — débitmètre d’air, signes de panne et rôle du filtre'
+    type: brochure
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7f34e1d11bba4e89b92847ecb60d1e13e252306782609bc281854120ea25300a
+      expected_sha256: 'sha256:7e25a89bf0c5ab611564b6b3cff4f6e6b4a97f90ac0349eb27b87ecbda2a04fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/hella-com-wl-mq-hella-debitmetre-signes-20261224-7f34e1d1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/partnerworld/cz/Support-materials/Brief-Product-Information/BRIEF-INFORMATION-Air-Mass-Sensor-54516/
+      Portée : signes d’un débitmètre défaillant ; le filtre à air le protège.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ryco_idees_recues_filtre_air_20261224
+    title: 'Ryco — idées reçues sur le filtre à air'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2c3e30f5256681142d86c63d793a93d413a61fb6e28c6cc1af3eb17d79647810
+      expected_sha256: 'sha256:f398d29cc5497159121106c5611d9dd148b850076918c16d03d68355ffb23c18'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-mq-ryco-air-idees-recues-20261224-2c3e30f5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/busting-air-filter-myths
+      Portée : matières, qualité, nettoyage d’un filtre jetable, intervalle.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: wikipedia_fr_citroen_c3
     title: "Wikipedia FR — Citroën C3"
     type: wiki_externe
@@ -330,6 +425,24 @@ sources:
     notes: |
       URL canonique : https://fr.wikipedia.org/wiki/Ford_Focus
       Capture via preset wikipedia-vehicle. Action humaine Phase 3.
+
+  - slug: web_carglass_types_filtre_habitacle_20261224
+    title: 'Carglass — quel type de filtre d’habitacle'
+    type: blog_pro
+    publisher: 'Carglass'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bedc31b54ec13d421b845fa1462bcb5d57e2be71dde786fe4b2d87cedd9e79a1
+      expected_sha256: 'sha256:a15fa3e023311f334f3f16f2d4c66f8ae23d80a853f1b49150728717abf1b05f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/carglass-fr-wl-mq-carglass-type-habitacle-20261224-bedc31b5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.carglass.fr/faq/answers/6218/quel-type-de-filtre-d-habitacle-pour-ma-voiture
+      Portée : types de filtres d’habitacle ; différence avec le filtre à air, qui fait de la fumée noire quand il est encrassé.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
 
   - slug: wikipedia_fr_peugeot_206
     title: 'Wikipedia FR — Peugeot 206'

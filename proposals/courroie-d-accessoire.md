@@ -227,7 +227,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: Fiche réécrite le 2026-12-24 (mandat MW) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ; trois phrases « Selon … » sont remises au département 11. Sources nouvelles en to_capture. Aucune promotion demandée.
+review_notes: Fiche réécrite le 2026-12-24 (mandat MW) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ; trois phrases « Selon … » sont remises au département 11. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.
 no_disputed_claims: true
 exportable:
   rag: false

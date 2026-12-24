@@ -115,7 +115,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MZ). Le démontage, le remontage, le couple, le contrôle et l''extraction d''une bougie cassée n''ont aucune source : la fiche renvoie au constructeur ou à un atelier. Sources nouvelles en to_capture. Aucune promotion demandée.'
+review_notes: 'Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MZ). Le démontage, le remontage, le couple, le contrôle et l''extraction d''une bougie cassée n''ont aucune source : la fiche renvoie au constructeur ou à un atelier. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:

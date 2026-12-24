@@ -251,7 +251,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MX) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Aucun signe propre à la pièce n'a deux éditeurs. Sources nouvelles en to_capture. Aucune promotion demandée.
+review_notes: Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MX) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Aucun signe propre à la pièce n'a deux éditeurs. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:

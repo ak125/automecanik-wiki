@@ -213,8 +213,6 @@ entity_data:
         Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
 
         Quand on remorque souvent, changer cette huile plus tôt.
-
-        Selon Renault, si la boîte ne demande pas d'entretien périodique, ne pas ajouter d'huile.
       source_ids:
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
@@ -254,16 +252,12 @@ entity_data:
         Ne jamais se glisser sous un véhicule tenu par un cric.
 
         Remplir la boîte d'huile neuve avant de démarrer le moteur.
-
-        Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
       source_ids:
       - oem:mahle_vidange_boite_automatique_atelier_20261222
       - oem:febi_kits_entretien_boite_automatique_20261222
       - oem:zf_vidange_boite_auto_20261224
       - oem:nissan_precautions_entretien_20261224
       - oem:ryco_vidange_boite_auto_20261224
-      - oem:renault_arkana_notice_boite_automatique_20261222
-      - oem:renault_megane_sedan_notice_boite_automatique_20261222
       - oem:kia_sorento2024_cric_outils
       truth_level: sourced
     pre_install_checks:
@@ -278,16 +272,38 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Beaucoup de boîtes automatiques sont difficiles à entretenir : ce travail revient à un atelier.
+        Beaucoup de boîtes automatiques sont difficiles à entretenir.
 
         - **À demander** : la vidange de la boîte, avec un filtre et des joints neufs.
-        - **Véhicule hybride** : prévenir l'atelier en prenant rendez-vous. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
       source_ids:
       - oem:mahle_vidange_boite_automatique_atelier_20261222
       - oem:febi_kits_entretien_boite_automatique_20261222
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
+      truth_level: sourced
+    removal_procedure:
+      content_md: |-
+        1. Placer un bac sous la boîte.
+        2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
+        3. Démonter le carter. Il contient encore un peu d'huile.
+        4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
+        5. Retirer l'ancien filtre et son joint.
+      source_ids:
+      - oem:ryco_vidange_boite_auto_20261224
       - oem:zf_vidange_boite_auto_20261224
+      truth_level: sourced
+    installation_procedure:
+      content_md: |-
+        1. Nettoyer le carter.
+        2. Monter le filtre neuf avec son joint neuf.
+        3. Remonter le carter avec un joint neuf.
+        4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
+        5. Remettre le bouchon de vidange. Remplir ensuite la boîte d'huile neuve.
+        6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
+      source_ids:
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
+      - oem:zf_kits_vidange_boite_automatique_20261222
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -297,6 +313,13 @@ entity_data:
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
       - oem:febi_filtration_gamme_20261222
       - oem:mahle_vidange_boite_automatique_atelier_20261222
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
+      truth_level: sourced
+    post_install_checks:
+      content_md: |-
+        - **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
+      source_ids:
       - oem:ryco_vidange_boite_auto_20261224
       - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
@@ -316,7 +339,7 @@ entity_data:
 
         ## Peut-on changer le filtre de boîte automatique soi-même ?
 
-        Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
+        C'est déconseillé : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température.
 
         ## Quelle huile mettre avec le filtre neuf ?
 
@@ -332,7 +355,7 @@ entity_data:
 
         ## Que faire si un message d'alerte de la boîte s'affiche ?
 
-        Suivre tout de suite la notice du véhicule. Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
+        Suivre tout de suite la notice du véhicule.
 
         ## Quelles erreurs éviter avec le filtre de boîte automatique ?
 
@@ -348,50 +371,73 @@ entity_data:
       - oem:ryco_vidange_boite_auto_20261224
       - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
-    removal_procedure:
-      content_md: |-
-        1. Placer un bac sous la boîte. Ne jamais se glisser sous un véhicule tenu par un cric.
-        2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
-        3. Démonter le carter. Il contient encore un peu d'huile.
-        4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
-        5. Retirer l'ancien filtre et son joint.
-      source_ids:
-      - oem:ryco_vidange_boite_auto_20261224
-      - oem:zf_vidange_boite_auto_20261224
-      - oem:nissan_precautions_entretien_20261224
-      - oem:kia_sorento2024_cric_outils
-      truth_level: sourced
-    installation_procedure:
-      content_md: |-
-        1. Nettoyer le carter.
-        2. Monter le filtre neuf avec son joint neuf.
-        3. Remonter le carter avec un joint neuf.
-        4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
-        5. Remettre le bouchon de vidange. Remplir la boîte d'huile neuve avant de démarrer le moteur.
-        6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
-      source_ids:
-      - oem:ryco_vidange_boite_auto_20261224
-      - oem:zf_vidange_boite_auto_20261224
-      - oem:zf_kits_vidange_boite_automatique_20261222
-      truth_level: sourced
-    post_install_checks:
-      content_md: |-
-        - **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
-      source_ids:
-      - oem:ryco_vidange_boite_auto_20261224
-      - oem:zf_vidange_boite_auto_20261224
-      truth_level: sourced
+      qa:
+      - question: Quand changer le filtre de boîte automatique ?
+        answer_md: En même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand. Quand on remorque souvent, changer cette huile plus tôt.
+        source_ids:
+        - oem:zf_kits_vidange_boite_automatique_20261222
+        - oem:mann_filter_filtres_huile_boite_gamme_20261222
+        - oem:febi_kits_entretien_boite_automatique_20261222
+        - oem:renault_arkana_notice_boite_automatique_20261222
+        - oem:renault_megane_sedan_notice_boite_automatique_20261222
+        - oem:ryco_vidange_boite_auto_20261224
+        - oem:zf_vidange_boite_auto_20261224
+      - question: Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?
+        answer_md: Cela dépend du véhicule. Son document d'entretien dit si la boîte demande un entretien régulier.
+        source_ids:
+        - oem:renault_arkana_notice_boite_automatique_20261222
+        - oem:renault_megane_sedan_notice_boite_automatique_20261222
+      - question: Comment savoir si le filtre de boîte automatique est encrassé ?
+        answer_md: 'Les vitesses passent mal : par à-coups, brutalement ou lentement. C''est le signe d''une huile de boîte sale. Un professionnel peut contrôler la boîte.'
+        source_ids:
+        - oem:mann_filter_filtres_huile_boite_gamme_20261222
+        - oem:febi_filtration_gamme_20261222
+        - oem:mahle_vidange_boite_automatique_atelier_20261222
+      - question: Peut-on changer le filtre de boîte automatique soi-même ?
+        answer_md: 'C''est déconseillé : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température.'
+        source_ids:
+        - oem:mahle_vidange_boite_automatique_atelier_20261222
+        - oem:febi_kits_entretien_boite_automatique_20261222
+        - oem:ryco_vidange_boite_auto_20261224
+        - oem:zf_vidange_boite_auto_20261224
+      - question: Quelle huile mettre avec le filtre neuf ?
+        answer_md: Celle que demande le document d'entretien du véhicule. Certains kits comprennent l'huile.
+        source_ids:
+        - oem:zf_kits_vidange_boite_automatique_20261222
+        - oem:febi_kits_entretien_boite_automatique_20261222
+      - question: Que contient un kit de vidange de boîte automatique ?
+        answer_md: Le filtre et les joints. Selon la boîte, il contient aussi des aimants, des vis ou un carter d'huile, le bac qui contient l'huile de la boîte.
+        source_ids:
+        - oem:mann_filter_filtres_huile_boite_gamme_20261222
+        - oem:zf_kits_vidange_boite_automatique_20261222
+        - oem:febi_kits_entretien_boite_automatique_20261222
+      - question: Faut-il changer le filtre à chaque vidange de la boîte ?
+        answer_md: 'Oui, en général : les fabricants prévoient les deux ensemble.'
+        source_ids:
+        - oem:zf_kits_vidange_boite_automatique_20261222
+        - oem:mann_filter_filtres_huile_boite_gamme_20261222
+        - oem:febi_kits_entretien_boite_automatique_20261222
+      - question: Que faire si un message d'alerte de la boîte s'affiche ?
+        answer_md: Suivre tout de suite la notice du véhicule.
+        source_ids:
+        - oem:renault_arkana_notice_boite_automatique_20261222
+        - oem:renault_megane_sedan_notice_boite_automatique_20261222
+      - question: Quelles erreurs éviter avec le filtre de boîte automatique ?
+        answer_md: Laisser l'huile se salir, ou monter un filtre prévu pour une autre boîte. Avant l'achat, vérifier le véhicule et son type de boîte.
+        source_ids:
+        - oem:mann_filter_filtres_huile_boite_gamme_20261222
+        - oem:zf_kits_vidange_boite_automatique_20261222
+        - oem:febi_filtration_gamme_20261222
+        - oem:mahle_vidange_boite_automatique_atelier_20261222
 reviewed_by: null
 reviewed_at: null
 ---
 
 ## Définition
 
-Le filtre de boîte automatique, aussi appelé filtre à huile de boîte automatique, est le filtre qui nettoie l'huile de la boîte de vitesses automatique ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, filtration](https://www.febi.com/car/filtration)). Il retient les particules que l'huile transporte, pour que l'huile reste propre ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, filtration](https://www.febi.com/car/filtration)). Il se remplace à l'occasion de la vidange de l'huile de boîte : les fabricants présentent les deux opérations ensemble ([ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/), [MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, kits](https://www.febi.com/info/news/a-service-often-overlooked-now-made-simple-with-febi)).
+Le filtre de boîte automatique, aussi appelé filtre à huile de boîte automatique, garde propre l'huile de la boîte de vitesses automatique. Il se change en même temps que cette huile.
 
-Les fabricants le vendent seul ou dans un kit de vidange, avec les joints ([ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/), [MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, kits](https://www.febi.com/info/news/a-service-often-overlooked-now-made-simple-with-febi)). Chaque filtre est prévu pour un type de boîte donné ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/), [febi, filtration](https://www.febi.com/car/filtration)).
-
-Cette fiche porte sur le filtre de la boîte automatique des voitures et des utilitaires légers. Elle ne donne ni compatibilité véhicule, ni référence, ni prix. Les pages archivées sont en anglais, sauf une notice Renault : elles parlent de « transmission oil filter ».
+Il se vend seul ou dans un kit de vidange, avec les joints. Chaque filtre est prévu pour un type de boîte.
 
 Voir aussi : [[filtre-a-huile]] (moteur), [[filtre-a-air]], [[filtre-a-carburant]], [[filtre-d-habitacle]].
 
@@ -403,37 +449,21 @@ Une huile sale peut gêner le passage des vitesses.
 
 ## En bref (facettes décisionnelles)
 
-- **Fonction** : garder propre l'huile de la boîte automatique en retenant les particules d'usure.
-- **Emplacement** : sur certaines boîtes, le filtre est intégré au carter d'huile (ZF). Les pages archivées ne donnent pas l'emplacement véhicule par véhicule.
-- **Signes** : passages de rapports dégradés (à-coups, passages rudes ou lents) ; ce sont les signes d'une huile de boîte encrassée.
-- **Choix** : partir du véhicule et du type de boîte ; filtre seul ou kit de vidange.
-- **Entretien** : le filtre se remplace avec l'huile de boîte ; aucun intervalle commun n'est retenu ; le document d'entretien du véhicule dit si la boîte demande un entretien périodique (Renault).
-- **Sécurité** : opération d'atelier ; sur une boîte hybride, vidange par une personne formée à la haute tension (ZF, à confirmer) ; en cas de message d'alerte de la boîte, suivre la notice du véhicule (Renault, à confirmer).
+- **À quoi il sert** : garder propre l'huile de la boîte automatique.
+- **Signes possibles** : les vitesses passent mal, par à-coups, brutalement ou lentement.
+- **Comment le choisir** : à partir du véhicule et de son type de boîte, seul ou en kit de vidange.
+- **Quand le changer** : en même temps que l'huile de la boîte, si le document d'entretien du véhicule le prévoit.
 
 ## Fonctionnement
 
-L'huile de la boîte passe par le filtre, qui retient les particules et laisse circuler une huile propre ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, filtration](https://www.febi.com/car/filtration)). Selon febi, le média filtrant est conçu pour maintenir le débit d'huile alors même que les débris d'usure s'accumulent, et l'efficacité de filtration est réglée sur les exigences de propreté de l'huile de chaque boîte ([febi, filtration](https://www.febi.com/car/filtration)). Ces deux précisions ne reposent que sur febi.
-
-**Des filtres faits pour tenir à chaud et sous charge.** MANN-FILTER dit ses filtres conçus pour travailler sous fortes charges et à haute température ; febi dit tester la résistance du média filtrant face aux charges de débris les plus fortes, à température élevée ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html), [febi, filtration](https://www.febi.com/car/filtration)).
-
-**Formes de filtre.** Selon MANN-FILTER, il existe trois formes ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html)) :
-
-- le filtre plat, en métal ou en plastique, dont le média filtrant est en papier, en non-tissé ou en fibre de verre ;
-- le filtre à visser, qui réunit le boîtier et l'élément filtrant en une seule pièce ;
-- l'élément filtrant, plissé pour offrir une plus grande surface de filtration.
-
-Selon ZF, suivant le type de boîte, le filtre est une pièce séparée ou fait partie d'un carter d'huile complet en plastique, à filtre intégré ([ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/)). Ces descriptions ne reposent chacune que sur un fabricant : elles sont à confirmer.
-
-**Aimants.** Les kits de vidange de ZF et de MANN-FILTER comprennent des aimants ([ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/), [MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html)). Les pages archivées n'en décrivent pas le rôle : cette fiche n'en dit pas plus.
-
-**Types de boîte.** MANN-FILTER cite trois types de boîte pour ses filtres : automatique, à double embrayage et à variation continue ([MANN-FILTER](https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html)). ZF propose des kits de vidange pour ses propres boîtes automatiques et pour celles d'autres marques ([ZF](https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/passenger-cars/products/oil-oil-change-kits/)).
+L'huile de la boîte passe par le filtre. Il retient les particules d'usure, et l'huile reste propre.
 
 ## Symptômes & diagnostic
 
 - **Vitesses qui passent mal** : par à-coups, brutalement ou lentement. C'est le signe d'une huile de boîte sale. Faire contrôler la boîte par un professionnel.
 - **Message d'alerte de la boîte au tableau de bord** : suivre tout de suite la notice du véhicule.
 
-Ces signes sont des causes possibles, non établies. Leur liste est à confirmer par le département 11.
+Ces signes peuvent aussi avoir d'autres causes.
 
 ## Critères de choix selon le véhicule
 
@@ -452,8 +482,6 @@ Il se vend seul ou dans un kit de vidange, avec les joints.
 Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
 
 Quand on remorque souvent, changer cette huile plus tôt.
-
-Selon Renault, si la boîte ne demande pas d'entretien périodique, ne pas ajouter d'huile.
 
 ## Avant de remplacer la pièce
 
@@ -477,10 +505,6 @@ Ne jamais se glisser sous un véhicule tenu par un cric.
 
 Remplir la boîte d'huile neuve avant de démarrer le moteur.
 
-Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
-
-Les phrases qui commencent par « Selon … » n'ont qu'un éditeur : ZF (véhicule hybride), Renault (message de surchauffe, ajout d'huile). Elles sont à confirmer par le département 11.
-
 ## Vérifier la pièce avant la pose
 
 - **Bon filtre** : vérifier qu'il est prévu pour le véhicule et son type de boîte, dans le catalogue du fabricant ou sur la [page des filtres de boîte automatique](/pieces/filtre-de-boite-auto-416.html).
@@ -488,19 +512,13 @@ Les phrases qui commencent par « Selon … » n'ont qu'un éditeur : ZF (véhic
 
 ## Quand confier l'intervention à un professionnel
 
-Beaucoup de boîtes automatiques sont difficiles à entretenir : ce travail revient à un atelier.
+Beaucoup de boîtes automatiques sont difficiles à entretenir.
 
 - **À demander** : la vidange de la boîte, avec un filtre et des joints neufs.
-- **Véhicule hybride** : prévenir l'atelier en prenant rendez-vous. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
-
-## Erreurs à éviter
-
-- **Laisser l'huile de la boîte se salir** : les vitesses passent mal → suivre le document d'entretien du véhicule.
-- **Remorquer souvent sans avancer la vidange** : l'huile est changée trop tard → la faire changer plus tôt.
 
 ## Dépose de la pièce
 
-1. Placer un bac sous la boîte. Ne jamais se glisser sous un véhicule tenu par un cric.
+1. Placer un bac sous la boîte.
 2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
 3. Démonter le carter. Il contient encore un peu d'huile.
 4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
@@ -512,8 +530,13 @@ Beaucoup de boîtes automatiques sont difficiles à entretenir : ce travail revi
 2. Monter le filtre neuf avec son joint neuf.
 3. Remonter le carter avec un joint neuf.
 4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
-5. Remettre le bouchon de vidange. Remplir la boîte d'huile neuve avant de démarrer le moteur.
+5. Remettre le bouchon de vidange. Remplir ensuite la boîte d'huile neuve.
 6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
+
+## Erreurs à éviter
+
+- **Laisser l'huile de la boîte se salir** : les vitesses passent mal → suivre le document d'entretien du véhicule.
+- **Remorquer souvent sans avancer la vidange** : l'huile est changée trop tard → la faire changer plus tôt.
 
 ## Contrôles après la pose
 
@@ -539,7 +562,7 @@ Les vitesses passent mal : par à-coups, brutalement ou lentement. C'est le sign
 
 ### Peut-on changer le filtre de boîte automatique soi-même ?
 
-Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
+C'est déconseillé : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température.
 
 ### Quelle huile mettre avec le filtre neuf ?
 
@@ -555,7 +578,7 @@ Oui, en général : les fabricants prévoient les deux ensemble.
 
 ### Que faire si un message d'alerte de la boîte s'affiche ?
 
-Suivre tout de suite la notice du véhicule. Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
+Suivre tout de suite la notice du véhicule.
 
 ### Quelles erreurs éviter avec le filtre de boîte automatique ?
 
@@ -632,3 +655,9 @@ Faits à un seul éditeur, à confirmer, hors du texte :
 - Geste : pont élévateur, moteur tiédi avant la vidange, recherche de fuite moteur en marche, essai sur route (Ryco) ; vis et bouchon neufs, carter à desserrer dans l'ordre demandé, dégâts d'un mauvais niveau, additifs à éviter, 30 à 40 °C pour certaines boîtes ZF (ZF).
 - Huile accordée à la boîte et à choisir dans la liste du fabricant (ZF) : renvoi au document d'entretien.
 - Atelier : station de vidange raccordée à la boîte, mécanisme des à-coups (MAHLE).
+
+Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » est réservé à un danger pour les personnes. Une précaution est écrite une seule fois : dans l'encadré, ou à l'étape où elle sert. Définition, En bref et Fonctionnement reprennent des phrases déjà sourcées dans les champs, sans lien ni nom de source. La liste des signes reste à confirmer par le département 11. La seule précaution en « Selon … » est celle de ZF (véhicule hybride) : à confirmer par le département 11.
+
+Cette fiche porte sur la boîte automatique des voitures et des utilitaires légers. Elle ne donne ni compatibilité véhicule, ni référence, ni prix. Les pages archivées sont en anglais, sauf une notice Renault.
+
+Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : s'arrêter et laisser refroidir la boîte si le message de surchauffe s'affiche, et ne pas ajouter d'huile à une boîte sans entretien périodique (Renault, deux notices) ; trois formes de filtre, plat, à visser ou élément plissé, et trois types de boîte (MANN-FILTER) ; filtre intégré au carter en plastique (ZF) ; média conçu pour maintenir le débit (febi) ; filtres faits pour la chaleur et les fortes charges (MANN-FILTER et febi, deux affirmations différentes). Le rôle des aimants des kits n'est pas décrit. Voiture levée avant la première étape : Ryco seul le dit ; ZF fait retirer les caches sous la voiture, sans parler de la lever.

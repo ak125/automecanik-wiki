@@ -47,6 +47,8 @@ from typing import Any
 import click
 import yaml
 
+from editorial_sections import MOUNTING_FIELDS, mounting_issues, qa_issues, render_mountings_content_md
+
 
 SCHEMA_VERSION = "1.1.0"
 PROJECTION_CONTRACT_VERSION = "1.0.0"
@@ -269,16 +271,25 @@ _GAMME_EDITORIAL_ROLES: dict[str, str] = {
 def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
     """gamme `entity_data.editorial.<section>` → blocks[] role-aware (ADR-086 §2bis).
     Prose curée+sourcée niveau GAMME (1/gamme, pas de duplicate). Ordre déterministe (taxonomie).
-    ZÉRO filler : section absente/invalide (sans content_md ou sans source_ids) → ignorée."""
+    ZÉRO filler : section absente/invalide (sans content_md ou sans source_ids) → ignorée.
+    Étapes par montage (source-policy.md §9.4) : recopiées, content_md fabriqué à partir d'elles ;
+    une forme fautive arrête l'export, elle n'est jamais écartée en silence.
+    FAQ en paires (`qa`) : même règle, chaque paire est recopiée à côté de content_md."""
     editorial = ed.get("editorial")
     if not isinstance(editorial, dict):
         return []
+    issues = mounting_issues(editorial)
+    if issues:
+        raise click.ClickException("montages refusés : " + " | ".join(issues))
+    issues = qa_issues(editorial)
+    if issues:
+        raise click.ClickException("FAQ refusée : " + " | ".join(issues))
     blocks: list[dict] = []
     for section, role in _GAMME_EDITORIAL_ROLES.items():  # itère la taxonomie = ordre stable
         entry = editorial.get(section)
         if not isinstance(entry, dict):
             continue
-        content = entry.get("content_md")
+        content = render_mountings_content_md(entry) if "mountings" in entry else entry.get("content_md")
         sources = entry.get("source_ids")
         if not content or not isinstance(sources, list) or not sources:
             continue  # bloc invalide → non émis, jamais inventé
@@ -289,6 +300,7 @@ def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
             "source_ids": list(sources),
             "truth_level": entry.get("truth_level") or "editorial",
             "usefulness_target": entry.get("usefulness_target") or section,
+            **{field: entry[field] for field in (*MOUNTING_FIELDS, "qa") if field in entry},
         })
     return blocks
 
@@ -531,6 +543,28 @@ def _compute_consumers_allowed(fm: dict, entity_type: str) -> list[str]:
     return list(CONSUMERS_BY_ENTITY_TYPE_DEFAULT.get(entity_type, ["seo", "rag"]))
 
 
+# Dates de la fiche, recopiées telles quelles dans l'export quand elles existent.
+FICHE_DATE_FIELDS = ("updated_at", "reviewed_at")
+
+
+def _fiche_dates(fm: dict, source_path: Path) -> dict[str, str]:
+    """`updated_at` (dernière modification) et `reviewed_at` (relecture faite) de la fiche.
+
+    Une date absente ou nulle reste absente : ni date du jour, ni date de commit, ni l'une pour
+    l'autre. Une date sans guillemets n'est plus le texte écrit (YAML la convertit) : refusée,
+    comme dans `validate-frontmatter.py`.
+    """
+    dates: dict[str, str] = {}
+    for field in FICHE_DATE_FIELDS:
+        value = fm.get(field)
+        if value is None:
+            continue
+        if not isinstance(value, str):
+            raise click.ClickException(f"{field} doit être un texte entre guillemets: {source_path}")
+        dates[field] = value
+    return dates
+
+
 def build_export(
     source_path: Path,
     wiki_root: Path,
@@ -584,6 +618,7 @@ def build_export(
         # (pas d'horloge murale, pas le HEAD bruité) — voir _wiki_file_commit_meta.
         # Deux runs sur le même canon = byte-identiques.
         "generated_at": commit_date,
+        **_fiche_dates(fm, source_path),
         "builder_version": BUILDER_VERSION,
         "facts": facts,
         "sources": sources,

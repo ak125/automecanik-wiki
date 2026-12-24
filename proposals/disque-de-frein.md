@@ -530,7 +530,7 @@ entity_data:
         4. Débrancher le témoin d'usure, s'il y en a un.
         5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
         6. Suspendre aussitôt l'étrier au châssis avec un crochet, sans plier, tordre ni tendre le flexible.
-        7. Déposer le support d'étrier s'il empêche de sortir le disque.
+        7. Démonter le support d'étrier s'il empêche de sortir le disque.
         8. Retirer la vis de fixation du disque, puis le disque.
         9. Si la rouille colle le disque, ne pas improviser : suivre la notice du véhicule ou du fabricant du disque, ou s'adresser à un professionnel.
       source_ids:
@@ -553,15 +553,15 @@ entity_data:
         1. Nettoyer la face d'appui du moyeu jusqu'au métal : ni rouille, ni saleté.
         2. Vérifier que cette face est plane et sans dommage. N'y mettre ni graisse ni produit, sauf si la notice du véhicule ou du disque le demande.
         3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Prendre le produit indiqué pour ce disque.
-        4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
+        4. Monter le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
         5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
         6. Remonter le support d'étrier et vérifier que les guides coulissent.
         7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
-        8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
+        8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, sinon la voiture peut mal freiner. Remplacer des plaquettes souillées.
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
         10. Rebrancher le témoin d'usure, s'il y en a un.
         11. Remettre la roue et serrer au couple du constructeur.
-        12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
+        12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement : selon ATE, sans cela, le premier freinage ne marche pas. Si elle reste molle, ne pas rouler.
         13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
       - oem:ate_changer_disque_20261224
@@ -595,7 +595,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
-        - Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
+        - Vérifier le niveau du liquide de frein, entre le minimum et le maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier qu'il n'y a pas de fuite.
         - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
         - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
@@ -808,7 +808,7 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 4. Débrancher le témoin d'usure, s'il y en a un.
 5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
 6. Suspendre aussitôt l'étrier au châssis avec un crochet, sans plier, tordre ni tendre le flexible.
-7. Déposer le support d'étrier s'il empêche de sortir le disque.
+7. Démonter le support d'étrier s'il empêche de sortir le disque.
 8. Retirer la vis de fixation du disque, puis le disque.
 9. Si la rouille colle le disque, ne pas improviser : suivre la notice du véhicule ou du fabricant du disque, ou s'adresser à un professionnel.
 
@@ -817,15 +817,15 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 1. Nettoyer la face d'appui du moyeu jusqu'au métal : ni rouille, ni saleté.
 2. Vérifier que cette face est plane et sans dommage. N'y mettre ni graisse ni produit, sauf si la notice du véhicule ou du disque le demande.
 3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Prendre le produit indiqué pour ce disque.
-4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
+4. Monter le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
 5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
 6. Remonter le support d'étrier et vérifier que les guides coulissent.
 7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
-8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
+8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, sinon la voiture peut mal freiner. Remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
 11. Remettre la roue et serrer au couple du constructeur.
-12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
+12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement : selon ATE, sans cela, le premier freinage ne marche pas. Si elle reste molle, ne pas rouler.
 13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
@@ -838,7 +838,7 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 ## Contrôles après la pose
 
 - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
-- Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
+- Vérifier le niveau du liquide de frein, entre le minimum et le maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier qu'il n'y a pas de fuite.
 - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
 - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
@@ -881,6 +881,8 @@ Les fabricants réservent ce travail à une personne qualifiée.
 Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, complément MP-4)**, sans promotion. Elle remplacera la proposition #157 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
+
+Dangers complétés (mandat MV, 2026-12-24) : la graisse ou l'huile sur les plaquettes et le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

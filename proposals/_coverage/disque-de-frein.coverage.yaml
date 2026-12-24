@@ -1212,7 +1212,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: disque-removal-procedure-152
   section: '## Dépose de la pièce'
-  text_anchor: Déposer le support d'étrier
+  text_anchor: Démonter le support d'étrier
   source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1220,7 +1220,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: disque-removal-procedure-153
   section: '## Dépose de la pièce'
-  text_anchor: Déposer le support d'étrier
+  text_anchor: Démonter le support d'étrier
   source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high

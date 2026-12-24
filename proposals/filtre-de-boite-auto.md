@@ -49,6 +49,21 @@ source_refs:
   cid: sha256:f32bc4600e74ec1ea9eae0c6d4c1078dbe650fc7c74ce62b4e3a201e349bf1a7
   captured_at: '2026-12-22'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-de-boite-auto/rycofilters-com-au-wl-mq-ryco-vidange-boite-auto-20261224-b37cb1d9.md
+  cid: sha256:934931efe5de3861d565dc2a4a72e5d1c129ff76338ecca85e1c3316ca28c852
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-mq-zf-vidange-boite-auto-20261224-0ed49b26.md
+  cid: sha256:7529a5cb312e1eecc995ed8540d70df126a8764911f1a0feb14d19aab4852a72
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md
+  cid: sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.mann-filter.com/en/parts/special-applications/transmission-oil-filters.html
   captured_at: '2026-12-22'
@@ -70,11 +85,20 @@ source_refs:
 - kind: external_url
   url: https://www.user-manual.renault.com/en/gear-control/automatic-gearbox-1
   captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.rycofilters.com.au/articles/how-to-4wd-automatic-transmission-service
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://aftermarket.zf.com/sg/aftermarket-portal/for-workshops/useful-tips/transmission-oil-change-pc/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+  captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
-review_notes: 'Révisée le 2026-12-24 (mandat MQ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#171, 4a5bf49b), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en huit questions séparées. Aucune source nouvelle : les sept pages de cinq éditeurs (MANN-FILTER, ZF, MAHLE, febi pour deux pages, Renault pour deux notices) sont au catalogue de main depuis #193, en to_capture. Champs laissés vides, sans source : removal_procedure, installation_procedure, post_install_checks. Chaque phrase affichée tient à deux éditeurs indépendants, ou renvoie à la notice, au document d''entretien ou au professionnel ; aucun nom de source hors de la liste des marques. Précautions à un seul éditeur, changées en renvoi, à confirmer par le département 11 : boîte hybride (ZF), ajout d''huile et messages d''alerte (Renault). exportable.seo reste à false : le schéma l''exige tant que la fiche nouvelle n''est pas approuvée. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MQ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#171, 4a5bf49b), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en neuf questions séparées. Les sept premières pages de cinq éditeurs (MANN-FILTER, ZF, MAHLE, febi pour deux pages, Renault pour deux notices) sont au catalogue de main depuis #193, en to_capture. Chaque phrase affichée tient à deux éditeurs indépendants, renvoie au document d''entretien ou au professionnel, ou commence par « Selon … ». À confirmer par le département 11 : véhicule hybride (ZF), message de surchauffe et ajout d''huile (Renault), véhicule tenu par un cric (Nissan). exportable.seo reste à false : le schéma l''exige tant que la fiche nouvelle n''est pas approuvée. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Compléments MQ-3 à MQ-5 (2026-12-24) : dépose, pose et contrôle du niveau ajoutés avec deux éditeurs (Ryco, ZF ; PR RAW 108, non fusionnée) ; précautions à un seul éditeur affichées avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
 no_disputed_claims: true
 confidence_score: 0.86
 exportable:
@@ -165,6 +189,7 @@ entity_data:
       - oem:mahle_vidange_boite_automatique_atelier_20261222
       - oem:renault_arkana_notice_boite_automatique_20261222
       - oem:renault_megane_sedan_notice_boite_automatique_20261222
+      - oem:ryco_vidange_boite_auto_20261224
       truth_level: sourced
     quality_tiers:
       content_md: |-
@@ -179,15 +204,17 @@ entity_data:
       content_md: |-
         Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
 
-        Ne pas ajouter d'huile dans la boîte sans l'avis d'un professionnel.
+        Quand on remorque souvent, changer cette huile plus tôt.
 
-        Sur un véhicule hybride, confier la vidange de la boîte à un professionnel formé à la haute tension.
+        Selon Renault, si la boîte ne demande pas d'entretien périodique, ne pas ajouter d'huile.
       source_ids:
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
       - oem:febi_kits_entretien_boite_automatique_20261222
       - oem:renault_arkana_notice_boite_automatique_20261222
       - oem:renault_megane_sedan_notice_boite_automatique_20261222
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -197,6 +224,9 @@ entity_data:
 
         - Le document d'entretien du véhicule.
         - Le type de boîte du véhicule, pour choisir le filtre ou le kit.
+        - Le filtre et les joints neufs.
+        - L'huile neuve prévue pour cette boîte.
+        - Pour l'atelier : un bac pour l'huile usée et une clé dynamométrique, qui serre à la force demandée.
       source_ids:
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
@@ -204,20 +234,26 @@ entity_data:
       - oem:renault_arkana_notice_boite_automatique_20261222
       - oem:renault_megane_sedan_notice_boite_automatique_20261222
       - oem:febi_filtration_gamme_20261222
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
     safety_warnings:
       content_md: |-
         Confier ce remplacement à un professionnel.
 
-        Sur un véhicule hybride, il doit être formé à la haute tension.
+        Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
 
-        Ne pas ajouter d'huile dans la boîte sans son avis.
+        Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric.
 
-        Si un message d'alerte de la boîte s'affiche, suivre tout de suite la notice du véhicule.
+        Remplir la boîte d'huile neuve avant de démarrer le moteur.
+
+        Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
       source_ids:
       - oem:mahle_vidange_boite_automatique_atelier_20261222
       - oem:febi_kits_entretien_boite_automatique_20261222
-      - oem:zf_kits_vidange_boite_automatique_20261222
+      - oem:zf_vidange_boite_auto_20261224
+      - oem:nissan_precautions_entretien_20261224
+      - oem:ryco_vidange_boite_auto_20261224
       - oem:renault_arkana_notice_boite_automatique_20261222
       - oem:renault_megane_sedan_notice_boite_automatique_20261222
       truth_level: sourced
@@ -236,26 +272,30 @@ entity_data:
         Beaucoup de boîtes automatiques sont difficiles à entretenir : ce travail revient à un atelier.
 
         - **À demander** : la vidange de la boîte, avec un filtre et des joints neufs.
-        - **Véhicule hybride** : demander un professionnel formé à la haute tension.
+        - **Véhicule hybride** : prévenir l'atelier en prenant rendez-vous. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
       source_ids:
       - oem:mahle_vidange_boite_automatique_atelier_20261222
       - oem:febi_kits_entretien_boite_automatique_20261222
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
+      - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
         - **Laisser l'huile de la boîte se salir** : les vitesses passent mal → suivre le document d'entretien du véhicule.
+        - **Remorquer souvent sans avancer la vidange** : l'huile est changée trop tard → la faire changer plus tôt.
       source_ids:
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
       - oem:febi_filtration_gamme_20261222
       - oem:mahle_vidange_boite_automatique_atelier_20261222
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
     faq:
       content_md: |-
         ## Quand changer le filtre de boîte automatique ?
 
-        En même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
+        En même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand. Quand on remorque souvent, changer cette huile plus tôt.
 
         ## Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?
 
@@ -267,7 +307,7 @@ entity_data:
 
         ## Peut-on changer le filtre de boîte automatique soi-même ?
 
-        Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Sur un véhicule hybride, le professionnel doit être formé à la haute tension.
+        Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
 
         ## Quelle huile mettre avec le filtre neuf ?
 
@@ -283,7 +323,11 @@ entity_data:
 
         ## Que faire si un message d'alerte de la boîte s'affiche ?
 
-        Suivre tout de suite la notice du véhicule. Elle indique s'il faut s'arrêter ou faire contrôler la boîte.
+        Suivre tout de suite la notice du véhicule. Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
+
+        ## Quelles erreurs éviter avec le filtre de boîte automatique ?
+
+        Laisser l'huile se salir, ou monter un filtre prévu pour une autre boîte. Avant l'achat, vérifier le véhicule et son type de boîte.
       source_ids:
       - oem:zf_kits_vidange_boite_automatique_20261222
       - oem:mann_filter_filtres_huile_boite_gamme_20261222
@@ -292,6 +336,40 @@ entity_data:
       - oem:renault_megane_sedan_notice_boite_automatique_20261222
       - oem:febi_filtration_gamme_20261222
       - oem:mahle_vidange_boite_automatique_atelier_20261222
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
+      truth_level: sourced
+    removal_procedure:
+      content_md: |-
+        1. Placer un bac sous la boîte. Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric.
+        2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
+        3. Démonter le carter. Il contient encore un peu d'huile.
+        4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
+        5. Retirer l'ancien filtre et son joint.
+      source_ids:
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
+      - oem:nissan_precautions_entretien_20261224
+      truth_level: sourced
+    installation_procedure:
+      content_md: |-
+        1. Nettoyer le carter.
+        2. Monter le filtre neuf avec son joint neuf.
+        3. Remonter le carter avec un joint neuf.
+        4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
+        5. Remettre le bouchon de vidange. Remplir la boîte d'huile neuve avant de démarrer le moteur.
+        6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
+      source_ids:
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
+      - oem:zf_kits_vidange_boite_automatique_20261222
+      truth_level: sourced
+    post_install_checks:
+      content_md: |-
+        - **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
+      source_ids:
+      - oem:ryco_vidange_boite_auto_20261224
+      - oem:zf_vidange_boite_auto_20261224
       truth_level: sourced
 reviewed_by: null
 reviewed_at: null
@@ -363,9 +441,9 @@ Il se vend seul ou dans un kit de vidange, avec les joints.
 
 Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
 
-Ne pas ajouter d'huile dans la boîte sans l'avis d'un professionnel.
+Quand on remorque souvent, changer cette huile plus tôt.
 
-Sur un véhicule hybride, confier la vidange de la boîte à un professionnel formé à la haute tension.
+Selon Renault, si la boîte ne demande pas d'entretien périodique, ne pas ajouter d'huile.
 
 ## Avant de remplacer la pièce
 
@@ -375,18 +453,23 @@ Ce remplacement se fait en atelier, avec la vidange de la boîte.
 
 - Le document d'entretien du véhicule.
 - Le type de boîte du véhicule, pour choisir le filtre ou le kit.
+- Le filtre et les joints neufs.
+- L'huile neuve prévue pour cette boîte.
+- Pour l'atelier : un bac pour l'huile usée et une clé dynamométrique, qui serre à la force demandée.
 
 ## Précautions de sécurité
 
 Confier ce remplacement à un professionnel.
 
-Sur un véhicule hybride, il doit être formé à la haute tension.
+Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
 
-Ne pas ajouter d'huile dans la boîte sans son avis.
+Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric.
 
-Si un message d'alerte de la boîte s'affiche, suivre tout de suite la notice du véhicule.
+Remplir la boîte d'huile neuve avant de démarrer le moteur.
 
-Ces consignes n'ont chacune qu'un éditeur, sauf la première : ZF pour la vidange des boîtes hybrides, Renault (Arkana, Megane Sedan) pour l'ajout d'huile et les messages d'alerte. Le texte affiché renvoie donc à la notice ou au professionnel. À confirmer par le département 11. La fiche n'a ni dépose ni pose : ces consignes figurent aussi dans l'entretien et les signes, qui sont affichés.
+Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
+
+Les phrases qui commencent par « Selon … » n'ont qu'un éditeur : ZF (véhicule hybride), Renault (message de surchauffe, ajout d'huile), Nissan (véhicule tenu par un cric). Elles sont à confirmer par le département 11.
 
 ## Vérifier la pièce avant la pose
 
@@ -398,11 +481,33 @@ Ces consignes n'ont chacune qu'un éditeur, sauf la première : ZF pour la vidan
 Beaucoup de boîtes automatiques sont difficiles à entretenir : ce travail revient à un atelier.
 
 - **À demander** : la vidange de la boîte, avec un filtre et des joints neufs.
-- **Véhicule hybride** : demander un professionnel formé à la haute tension.
+- **Véhicule hybride** : prévenir l'atelier en prenant rendez-vous. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
 
 ## Erreurs à éviter
 
 - **Laisser l'huile de la boîte se salir** : les vitesses passent mal → suivre le document d'entretien du véhicule.
+- **Remorquer souvent sans avancer la vidange** : l'huile est changée trop tard → la faire changer plus tôt.
+
+## Dépose de la pièce
+
+1. Placer un bac sous la boîte. Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric.
+2. Dévisser le bouchon de vidange, sous le carter d'huile : c'est le bac fixé sous la boîte. Laisser couler l'huile.
+3. Démonter le carter. Il contient encore un peu d'huile.
+4. Regarder l'huile et le carter. Des morceaux de métal montrent que la boîte est abîmée : la faire contrôler.
+5. Retirer l'ancien filtre et son joint.
+
+## Pose de la pièce
+
+1. Nettoyer le carter.
+2. Monter le filtre neuf avec son joint neuf.
+3. Remonter le carter avec un joint neuf.
+4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
+5. Remettre le bouchon de vidange. Remplir la boîte d'huile neuve avant de démarrer le moteur.
+6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
+
+## Contrôles après la pose
+
+- **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
 
 ## Marques & qualité
 
@@ -412,7 +517,7 @@ Parmi les marques de filtres de boîte automatique : MANN-FILTER, ZF, febi et MA
 
 ### Quand changer le filtre de boîte automatique ?
 
-En même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
+En même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand. Quand on remorque souvent, changer cette huile plus tôt.
 
 ### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?
 
@@ -424,7 +529,7 @@ Les vitesses passent mal : par à-coups, brutalement ou lentement. C'est le sign
 
 ### Peut-on changer le filtre de boîte automatique soi-même ?
 
-Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Sur un véhicule hybride, le professionnel doit être formé à la haute tension.
+Mieux vaut le confier à un atelier : beaucoup de boîtes automatiques sont difficiles à entretenir. Il faut vider la boîte, démonter le carter, puis régler le niveau à la bonne température. Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride.
 
 ### Quelle huile mettre avec le filtre neuf ?
 
@@ -440,7 +545,11 @@ Oui, en général : les fabricants prévoient les deux ensemble.
 
 ### Que faire si un message d'alerte de la boîte s'affiche ?
 
-Suivre tout de suite la notice du véhicule. Elle indique s'il faut s'arrêter ou faire contrôler la boîte.
+Suivre tout de suite la notice du véhicule. Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte.
+
+### Quelles erreurs éviter avec le filtre de boîte automatique ?
+
+Laisser l'huile se salir, ou monter un filtre prévu pour une autre boîte. Avant l'achat, vérifier le véhicule et son type de boîte.
 
 ## Provenance & qualité
 
@@ -497,16 +606,19 @@ Suivre tout de suite la notice du véhicule. Elle indique s'il faut s'arrêter o
 - Les conditionnements d'huile de ZF.
 - Le fichier recyclé de l'ancienne base de connaissances : il n'est pas une source.
 
-**Révision du 2026-12-24 (mandat MQ).** Le contenu de #171 est réparti dans les champs de `_meta/source-policy.md` §9.4, sans source nouvelle. Les emplacements cités dans le tableau ci-dessus sont ceux de la version du 2026-12-22. Le texte affiché ne garde que ce que deux éditeurs indépendants disent, ou un renvoi à la notice, au document d'entretien ou au professionnel. Le bloc des marques est une simple liste.
+**Révision du 2026-12-24 (mandat MQ).** Le contenu de #171 est réparti dans les champs de `_meta/source-policy.md` §9.4. La première version de ce jour n'ajoutait aucune source ; les compléments ci-dessous en ajoutent trois. Les emplacements cités dans le tableau ci-dessus sont ceux de la version du 2026-12-22. Le texte affiché ne garde que ce que deux éditeurs indépendants disent, ou un renvoi à la notice, au document d'entretien ou au professionnel. Le bloc des marques est une simple liste.
 
-Champs sans source, laissés vides : dépose, pose, contrôles après la pose.
+Compléments MQ-3 à MQ-5 (2026-12-24), règle P52 : un fait à deux éditeurs indépendants entre dans le texte sans nom de source ; un fait à un seul éditeur reste ici, « à confirmer » ; une précaution de sécurité à un seul éditeur reste dans le texte, avec « Selon … ». Captures nouvelles : PR RAW #108, brouillon.
 
-Affirmations à un seul éditeur, retirées ou renvoyées :
+Ajoutés avec deux éditeurs (Ryco et ZF) : dépose, pose, contrôle du niveau, morceaux de métal dans l'huile, vidange plus tôt quand on remorque souvent.
 
-- Sécurité, renvoi au professionnel ou à la notice : vidange d'une boîte hybride par une personne formée à la haute tension (ZF) ; pas d'ajout d'huile si la boîte ne demande pas d'entretien, consultation au plus tôt ou arrêt dès que possible selon le message d'alerte (Renault).
-- Types : filtre plat, à visser, élément plissé (MANN-FILTER) ; filtre intégré au carter d'huile (ZF).
-- Entretien : contrôle à un kilométrage donné, pièce souvent traitée comme une pièce à vie, panne coûteuse (MANN-FILTER).
+Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : véhicule hybride (ZF) ; message de surchauffe et ajout d'huile (Renault, deux notices) ; véhicule tenu par un cric (Nissan, consigne générale d'entretien).
+
+Faits à un seul éditeur, à confirmer, hors du texte :
+
+- Types : filtre plat, à visser, élément plissé (MANN-FILTER) ; carter en plastique avec filtre intégré, à changer d'un bloc (ZF).
+- Entretien : contrôle vers 80 000 km, pièce souvent traitée comme une pièce à vie, panne coûteuse (MANN-FILTER) ; remplacement vers 190 000 km en usage normal (Ryco). Les deux repères ne concordent pas : la fiche renvoie au document d'entretien.
+- Signes : patinage, bruits inhabituels (Ryco) ; huile qui sent le brûlé (ZF).
+- Geste : pont élévateur, moteur tiédi avant la vidange, recherche de fuite moteur en marche, essai sur route (Ryco) ; vis et bouchon neufs, carter à desserrer dans l'ordre demandé, dégâts d'un mauvais niveau, additifs à éviter, 30 à 40 °C pour certaines boîtes ZF (ZF).
 - Huile accordée à la boîte et à choisir dans la liste du fabricant (ZF) : renvoi au document d'entretien.
 - Atelier : station de vidange raccordée à la boîte, mécanisme des à-coups (MAHLE).
-
-Aucun écart entre éditeurs dans le texte affiché.

@@ -267,6 +267,25 @@ sources:
       capture RAW porte license: null, license_status: unknown. Valeur alignée
       sur les autres captures (revue interne).
 
+  - slug: nissan_precautions_entretien_20261224
+    title: 'Nissan Qashqai e-POWER 2024 — précautions d’entretien, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
+      expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+      Portée : précautions générales sous le capot ; les consignes haute tension valent pour le système e-POWER seulement.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: wikipedia_fr_dacia
     title: 'Wikipedia FR — Dacia (constructeur)'
     type: wiki_externe
@@ -314,6 +333,44 @@ sources:
     notes: |
       URL canonique : https://fr.wikipedia.org/wiki/Citroën_C3
       Capture via preset wikipedia-vehicle (PR2 livré). Action humaine Phase 3.
+
+  - slug: ryco_vidange_boite_auto_20261224
+    title: 'Ryco — entretien d’une boîte automatique, étapes'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b37cb1d9afe054aef82b642b0dae81a1df7aeb9fe070541288ac8f90c6296495
+      expected_sha256: 'sha256:934931efe5de3861d565dc2a4a72e5d1c129ff76338ecca85e1c3316ca28c852'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/rycofilters-com-au-wl-mq-ryco-vidange-boite-auto-20261224-b37cb1d9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-4wd-automatic-transmission-service
+      Portée : guide d'atelier sur une boîte Mitsubishi, présenté comme base générale ; dépose, pose, niveau.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: zf_vidange_boite_auto_20261224
+    title: 'ZF Aftermarket — vidange d’une boîte automatique, étapes'
+    type: oem_workshop
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0ed49b26c35be5fa10817f822780ffd17daf55a533401e2644494eb40c30fcaa
+      expected_sha256: 'sha256:7529a5cb312e1eecc995ed8540d70df126a8764911f1a0feb14d19aab4852a72'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-mq-zf-vidange-boite-auto-20261224-0ed49b26.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://aftermarket.zf.com/sg/aftermarket-portal/for-workshops/useful-tips/transmission-oil-change-pc/
+      Portée : guide d'atelier pour boîtes automatiques ZF ; dépose, pose, niveau, véhicule hybride.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
 
   - slug: wikipedia_fr_ford_focus
     title: 'Wikipedia FR — Ford Focus'

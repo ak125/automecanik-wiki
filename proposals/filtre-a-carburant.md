@@ -225,7 +225,7 @@ entity_data:
     selection_criteria_top:
     - Chercher le filtre à partir du véhicule
     - Consulter la notice pour prendre le bon filtre
-    - 'Moteur Common Rail : prendre le filtre prévu pour le véhicule'
+    - 'Injection Common Rail : prendre le filtre prévu pour le véhicule'
     compatibility_summary: Le filtre se cherche à partir du véhicule, dans le catalogue du fabricant. Cette fiche n'affirme aucune compatibilité véhicule.
     source_kind: web_research_oe
     cross_check_status: SOURCED_OE
@@ -244,11 +244,11 @@ entity_data:
       truth_level: sourced
     variants:
       content_md: |-
-        Il existe des filtres vissés, des filtres en ligne et des éléments filtrants, aussi appelés cartouches.
+        Il existe des filtres vissés, des filtres en ligne et des cartouches.
 
         - **Filtre en ligne** : il se monte sur la conduite de carburant.
-        - **Élément filtrant, ou cartouche** : il se place dans un boîtier.
-        - **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un décanteur.
+        - **Cartouche** : elle se place dans un boîtier.
+        - **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé.
 
         Le type dépend du véhicule : suivre sa notice.
       source_ids:
@@ -263,7 +263,7 @@ entity_data:
       content_md: |-
         - **Le véhicule** : le filtre se cherche à partir du véhicule, dans le catalogue du fabricant.
         - **La notice** : la consulter pour être sûr de prendre le bon filtre.
-        - **Moteur Common Rail** : ce système supporte très mal l'air et la saleté dans le carburant. Prendre le filtre prévu pour le véhicule.
+        - **Injection Common Rail** : elle supporte très mal l'air et la saleté dans le carburant. Prendre le filtre prévu pour le véhicule.
       source_ids:
       - oem:hella_techworld_filtres_carburant_gamme_20261222
       - oem:ryco_faq_filtres
@@ -299,7 +299,7 @@ entity_data:
       content_md: |-
         Suivre le programme d'entretien du constructeur. La notice du véhicule indique si le filtre se remplace, et quand.
 
-        Sur un diesel, l'eau recueillie par le filtre doit être vidangée. Suivre la notice du véhicule.
+        Sur un diesel, l'eau recueillie par le filtre doit être vidangée. La fréquence dépend du véhicule.
       source_ids:
       - oem:hella_techworld_filtres_carburant_gamme_20261222
       - oem:delphi_remplacer_filtre_carburant_20261115
@@ -310,28 +310,35 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Du carburant peut couler pendant ce remplacement. Les gestes changent avec le véhicule et le type de filtre : suivre la notice.
+        Du carburant peut couler pendant ce remplacement. Les gestes changent avec le véhicule et le type de filtre. Travailler proprement, pour que la saleté n'entre pas dans le circuit.
 
-        - Chercher dans la notice l'emplacement du filtre, et vérifier qu'il se remplace.
-        - Travailler proprement, pour que la saleté n'entre pas dans le circuit.
-        - Préparer des lunettes, des gants, un chiffon et un récipient pour le carburant.
+        À réunir avant de commencer :
+
+        - La notice du véhicule : elle montre où est le filtre et comment le sortir.
+        - Les outils nécessaires pour ce véhicule.
+        - Le filtre neuf, avec un joint neuf.
+        - Des lunettes de protection et des gants.
+        - Un récipient pour le carburant et des chiffons propres.
+        - Des chandelles, si le véhicule doit être levé.
+        - Une pince pour conduite de carburant, si le véhicule en demande une.
+        - Un peu de carburant propre, pour enduire le joint.
       source_ids:
       - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
       - oem:renault_kangoo2p2_reservoir_carburant_20261115
-      - oem:ryco_faq_filtres
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:delphi_pompe_carburant_securite_20261223
+      - oem:ryco_faq_filtres
+      - oem:ryco_cartouche_carburant_r2619p_20261223
+      - oem:ryco_entretien_voiture_quatre_filtres
       truth_level: sourced
     safety_warnings:
       content_md: |-
         Porter des lunettes de protection et des gants.
 
-        Le carburant peut prendre feu : suivre la notice pour les flammes, les étincelles, la cigarette, l'aération et l'extincteur.
+        Le carburant peut prendre feu : lire d'abord les consignes de la notice du véhicule sur les flammes, les étincelles, la cigarette, l'aération, l'extincteur, le moteur chaud et le ventilateur.
 
         Retirer la pression du circuit avant de l'ouvrir.
-
-        Moteur chaud et ventilateur : suivre les consignes de la notice.
 
         En cas de doute, confier ce remplacement à un professionnel.
       source_ids:
@@ -344,9 +351,9 @@ entity_data:
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - **Bon filtre** : consulter la notice pour en être sûr. Les critères de choix sont sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
+        - **Bon filtre** : vérifier dans la notice du véhicule ou le catalogue du fabricant qu'il est prévu pour ce véhicule. Il se cherche aussi sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
         - **Joint neuf** : en prévoir un pour chaque remplacement.
-        - **Pose du filtre** : lire la notice du fabricant du filtre, pour le sens de passage, la taille du joint et les bouchons de transport.
+        - **Instructions du fabricant du filtre** : les lire pour le sens de passage, la taille du joint et les bouchons de transport.
       source_ids:
       - oem:mann_filter_filtre_carburant_gamme_20261222
       - oem:ryco_faq_filtres
@@ -359,7 +366,7 @@ entity_data:
         Un professionnel peut aussi s'en charger.
 
         - **Voyant ou message d'eau dans le filtre** : faire vidanger l'eau en atelier, dès que possible.
-        - **Consigne de la notice mal comprise** : s'arrêter et demander à un professionnel.
+        - **Une consigne n'est pas claire** : s'arrêter et demander à un professionnel.
       source_ids:
       - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:ryco_entretien_voiture_quatre_filtres
@@ -368,19 +375,21 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Retirer la pression du circuit, comme l'indique la notice du véhicule.
-        2. Si le véhicule est levé, le poser sur des chandelles.
-        3. Placer un récipient sous le filtre pour recueillir le carburant. Suivre la notice pour les pièces à protéger des projections.
-        4. Pincer la conduite de carburant avant de la débrancher, si la notice le prévoit.
-        5. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-        6. Filtre à cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
-        7. Retirer l'ancien joint.
+        1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit, quelles pièces protéger des projections de carburant et comment sortir le filtre.
+        2. Retirer la pression du circuit.
+        3. Si le véhicule est levé, le poser sur des chandelles.
+        4. Placer un récipient sous le filtre pour recueillir le carburant. Protéger les pièces indiquées. Essuyer tout de suite le carburant répandu.
+        5. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
+        6. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
+        7. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+        8. Filtre vissé : le dévisser comme prévu pour ce véhicule.
+        9. Retirer l'ancien joint.
       source_ids:
+      - oem:renault_kangoo2p2_reservoir_carburant_20261115
+      - oem:ryco_entretien_4x4_filtre_carburant_20261223
       - oem:delphi_pompe_carburant_securite_20261223
       - oem:mahle_changer_filtre_carburant_proprete_20261115
-      - oem:ryco_entretien_4x4_filtre_carburant_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
-      - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_joints_toriques_couvercle_filtre
       truth_level: sourced
@@ -388,15 +397,14 @@ entity_data:
       content_md: |-
         1. Mettre un joint neuf à chaque remplacement et l'enduire de carburant propre.
         2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
-        3. Filtre vissé : pour savoir s'il faut le remplir de carburant avant la pose, suivre la notice du véhicule ou du fabricant du filtre.
-        4. Filtre en ligne ou cartouche : suivre la notice du fabricant pour le sens de pose et la fermeture du boîtier.
-        5. Rebrancher les conduites comme avant. Pour toute autre modification du circuit, suivre la notice du véhicule.
-        6. Purger l'air du circuit selon la méthode prévue pour le véhicule.
+        3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
+        4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
+        5. Rebrancher les conduites comme avant. Toute autre modification du circuit relève d'un professionnel.
+        6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
       source_ids:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:ryco_joints_toriques_couvercle_filtre
       - oem:ryco_cartouche_carburant_r2619p_20261223
-      - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
@@ -413,15 +421,14 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Amorçage** : vérifier que le circuit est amorcé avant de démarrer.
-        - **Fuites** : démarrer le moteur et chercher toute fuite de carburant.
-        - **Odeur de carburant qui persiste** : suivre la notice du véhicule et appeler un professionnel.
+        - **Avant de démarrer** : vérifier que le carburant répandu est essuyé, que les conduites sont rebranchées et que l'air du circuit est purgé.
+        - **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant.
+        - **Fuite, ou odeur de carburant qui persiste** : arrêter le moteur, ne pas rouler et appeler un professionnel.
       source_ids:
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:renault_kangoo2p2_reservoir_carburant_20261115
-      - oem:ryco_entretien_4x4_filtre_carburant_20261223
-      - oem:ryco_entretien_voiture_quatre_filtres
       - oem:delphi_pompe_carburant_securite_20261223
+      - oem:ryco_entretien_voiture_quatre_filtres
       truth_level: sourced
     faq:
       content_md: |-
@@ -439,7 +446,7 @@ entity_data:
 
         ## Comment changer un filtre à carburant ?
 
-        La méthode dépend du véhicule et de l'emplacement du filtre : suivre la notice. Lire d'abord les précautions de sécurité, car le carburant peut être sous pression. En cas de doute, confier ce travail à un professionnel.
+        La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Porter des lunettes et des gants, et retirer la pression du circuit avant de l'ouvrir. En cas de doute, confier ce travail à un professionnel.
 
         ## Peut-on nettoyer un filtre à carburant ?
 
@@ -515,15 +522,15 @@ Ces signes sont des causes possibles, non établies. Leur liste est à confirmer
 
 - **Le véhicule** : le filtre se cherche à partir du véhicule, dans le catalogue du fabricant.
 - **La notice** : la consulter pour être sûr de prendre le bon filtre.
-- **Moteur Common Rail** : ce système supporte très mal l'air et la saleté dans le carburant. Prendre le filtre prévu pour le véhicule.
+- **Injection Common Rail** : elle supporte très mal l'air et la saleté dans le carburant. Prendre le filtre prévu pour le véhicule.
 
 ### Formes et types
 
-Il existe des filtres vissés, des filtres en ligne et des éléments filtrants, aussi appelés cartouches.
+Il existe des filtres vissés, des filtres en ligne et des cartouches.
 
 - **Filtre en ligne** : il se monte sur la conduite de carburant.
-- **Élément filtrant, ou cartouche** : il se place dans un boîtier.
-- **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un décanteur.
+- **Cartouche** : elle se place dans un boîtier.
+- **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé.
 
 Le type dépend du véhicule : suivre sa notice.
 
@@ -531,25 +538,30 @@ Le type dépend du véhicule : suivre sa notice.
 
 Suivre le programme d'entretien du constructeur. La notice du véhicule indique si le filtre se remplace, et quand.
 
-Sur un diesel, l'eau recueillie par le filtre doit être vidangée. Suivre la notice du véhicule.
+Sur un diesel, l'eau recueillie par le filtre doit être vidangée. La fréquence dépend du véhicule.
 
 ## Avant de remplacer la pièce
 
-Du carburant peut couler pendant ce remplacement. Les gestes changent avec le véhicule et le type de filtre : suivre la notice.
+Du carburant peut couler pendant ce remplacement. Les gestes changent avec le véhicule et le type de filtre. Travailler proprement, pour que la saleté n'entre pas dans le circuit.
 
-- Chercher dans la notice l'emplacement du filtre, et vérifier qu'il se remplace.
-- Travailler proprement, pour que la saleté n'entre pas dans le circuit.
-- Préparer des lunettes, des gants, un chiffon et un récipient pour le carburant.
+À réunir avant de commencer :
+
+- La notice du véhicule : elle montre où est le filtre et comment le sortir.
+- Les outils nécessaires pour ce véhicule.
+- Le filtre neuf, avec un joint neuf.
+- Des lunettes de protection et des gants.
+- Un récipient pour le carburant et des chiffons propres.
+- Des chandelles, si le véhicule doit être levé.
+- Une pince pour conduite de carburant, si le véhicule en demande une.
+- Un peu de carburant propre, pour enduire le joint.
 
 ## Précautions de sécurité
 
 Porter des lunettes de protection et des gants.
 
-Le carburant peut prendre feu : suivre la notice pour les flammes, les étincelles, la cigarette, l'aération et l'extincteur.
+Le carburant peut prendre feu : lire d'abord les consignes de la notice du véhicule sur les flammes, les étincelles, la cigarette, l'aération, l'extincteur, le moteur chaud et le ventilateur.
 
 Retirer la pression du circuit avant de l'ouvrir.
-
-Moteur chaud et ventilateur : suivre les consignes de la notice.
 
 En cas de doute, confier ce remplacement à un professionnel.
 
@@ -557,35 +569,37 @@ Précautions portées par deux éditeurs indépendants : lunettes et gants (MAHL
 
 ## Vérifier la pièce avant la pose
 
-- **Bon filtre** : consulter la notice pour en être sûr. Les critères de choix sont sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
+- **Bon filtre** : vérifier dans la notice du véhicule ou le catalogue du fabricant qu'il est prévu pour ce véhicule. Il se cherche aussi sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
 - **Joint neuf** : en prévoir un pour chaque remplacement.
-- **Pose du filtre** : lire la notice du fabricant du filtre, pour le sens de passage, la taille du joint et les bouchons de transport.
+- **Instructions du fabricant du filtre** : les lire pour le sens de passage, la taille du joint et les bouchons de transport.
 
 ## Quand confier l'intervention à un professionnel
 
 Un professionnel peut aussi s'en charger.
 
 - **Voyant ou message d'eau dans le filtre** : faire vidanger l'eau en atelier, dès que possible.
-- **Consigne de la notice mal comprise** : s'arrêter et demander à un professionnel.
+- **Une consigne n'est pas claire** : s'arrêter et demander à un professionnel.
 
 ## Dépose de la pièce
 
-1. Retirer la pression du circuit, comme l'indique la notice du véhicule.
-2. Si le véhicule est levé, le poser sur des chandelles.
-3. Placer un récipient sous le filtre pour recueillir le carburant. Suivre la notice pour les pièces à protéger des projections.
-4. Pincer la conduite de carburant avant de la débrancher, si la notice le prévoit.
-5. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-6. Filtre à cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
-7. Retirer l'ancien joint.
+1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit, quelles pièces protéger des projections de carburant et comment sortir le filtre.
+2. Retirer la pression du circuit.
+3. Si le véhicule est levé, le poser sur des chandelles.
+4. Placer un récipient sous le filtre pour recueillir le carburant. Protéger les pièces indiquées. Essuyer tout de suite le carburant répandu.
+5. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
+6. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
+7. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+8. Filtre vissé : le dévisser comme prévu pour ce véhicule.
+9. Retirer l'ancien joint.
 
 ## Pose de la pièce
 
 1. Mettre un joint neuf à chaque remplacement et l'enduire de carburant propre.
 2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
-3. Filtre vissé : pour savoir s'il faut le remplir de carburant avant la pose, suivre la notice du véhicule ou du fabricant du filtre.
-4. Filtre en ligne ou cartouche : suivre la notice du fabricant pour le sens de pose et la fermeture du boîtier.
-5. Rebrancher les conduites comme avant. Pour toute autre modification du circuit, suivre la notice du véhicule.
-6. Purger l'air du circuit selon la méthode prévue pour le véhicule.
+3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
+4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
+5. Rebrancher les conduites comme avant. Toute autre modification du circuit relève d'un professionnel.
+6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
 
 ## Erreurs à éviter
 
@@ -594,9 +608,9 @@ Un professionnel peut aussi s'en charger.
 
 ## Contrôles après la pose
 
-- **Amorçage** : vérifier que le circuit est amorcé avant de démarrer.
-- **Fuites** : démarrer le moteur et chercher toute fuite de carburant.
-- **Odeur de carburant qui persiste** : suivre la notice du véhicule et appeler un professionnel.
+- **Avant de démarrer** : vérifier que le carburant répandu est essuyé, que les conduites sont rebranchées et que l'air du circuit est purgé.
+- **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant.
+- **Fuite, ou odeur de carburant qui persiste** : arrêter le moteur, ne pas rouler et appeler un professionnel.
 
 ## Marques & qualité
 
@@ -618,7 +632,7 @@ Avec le temps, il se bouche. Il réduit alors le débit de carburant, et le mote
 
 ### Comment changer un filtre à carburant ?
 
-La méthode dépend du véhicule et de l'emplacement du filtre : suivre la notice. Lire d'abord les précautions de sécurité, car le carburant peut être sous pression. En cas de doute, confier ce travail à un professionnel.
+La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Porter des lunettes et des gants, et retirer la pression du circuit avant de l'ouvrir. En cas de doute, confier ce travail à un professionnel.
 
 ### Peut-on nettoyer un filtre à carburant ?
 
@@ -663,3 +677,5 @@ Complément MQ-1 (2026-12-24) : le texte affiché, résumé, types, critères et
 - Vérifications et gestes : comparer l'ancien et le neuf, bouchons de transport, conduites à boucher, à ne pas vriller ni plier (MAHLE) ; taille du joint, sens marqué sur le filtre, fermeture de la cartouche, boîtier fissuré (Ryco).
 - Démarreur sur lequel ne pas insister (MAHLE) ; diagnostic d'un défaut de pression Common Rail et filtre d'origine (Delphi) ; matériaux pour l'essence E10 (Filtron).
 - Gardée avec un seul éditeur, un organisme public : porter le filtre usagé à la déchèterie (ADEME).
+
+Complément MQ-2 (2026-12-24) : étapes et contrôles remis dans l'ordre du geste, « À réunir » complété avec ce que les étapes demandent, renvois à un autre endroit de la page remplacés par la réponse, mots techniques expliqués ou remplacés. Les sources ne changent pas. Le carburant répandu, l'odeur ou la fuite qui persiste et l'arrêt du moteur n'ont qu'un éditeur (Delphi, Renault) : le texte renvoie au professionnel.

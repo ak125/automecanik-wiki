@@ -510,7 +510,7 @@ entity_data:
         2. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
         3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
         4. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-        5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+        5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
         6. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
         7. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
 
@@ -521,7 +521,7 @@ entity_data:
         3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
         4. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
         5. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-        6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+        6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
         7. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
         8. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
         9. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
@@ -534,7 +534,7 @@ entity_data:
           2. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
           3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
           4. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-          5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+          5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
           6. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
           7. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
         source_ids:
@@ -561,7 +561,7 @@ entity_data:
           3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
           4. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
           5. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-          6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+          6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
           7. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
           8. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
           9. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
@@ -615,7 +615,7 @@ entity_data:
 
         1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
         2. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-        3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+        3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser : selon MAHLE, trop serrer peut faire fuir le filtre.
         4. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
         5. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir.
         6. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
@@ -624,7 +624,7 @@ entity_data:
 
         1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
         2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-        3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé.
+        3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
         4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
         5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
         6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -642,7 +642,7 @@ entity_data:
         content_md: |-
           1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
           2. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-          3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+          3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser : selon MAHLE, trop serrer peut faire fuir le filtre.
           4. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
           5. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir.
           6. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
@@ -665,7 +665,7 @@ entity_data:
         content_md: |-
           1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
           2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-          3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé.
+          3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
           4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
           5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
           6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -1058,7 +1058,7 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 2. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
 3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
 4. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+5. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
 6. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
 7. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
 
@@ -1069,7 +1069,7 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 3. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
 4. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
 5. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
-6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle.
+6. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
 7. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
 8. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
 9. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
@@ -1083,7 +1083,7 @@ Suivre la notice du véhicule pour le serrage et la quantité d'huile.
 
 1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
 2. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+3. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser : selon MAHLE, trop serrer peut faire fuir le filtre.
 4. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
 5. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir.
 6. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
@@ -1092,7 +1092,7 @@ Suivre la notice du véhicule pour le serrage et la quantité d'huile.
 
 1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
 2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé.
+3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
 4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
 5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
 6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -1196,13 +1196,14 @@ Passe unique du 2026-12-24 (complément MO-10), à relire. « Selon … » est r
 - Renault : bouchon de remplissage mal fermé, projection d'huile sur le moteur chaud, risque d'incendie (notice du Captur 2).
 - Renault : niveau d'huile au-dessus du maximum, ne pas démarrer et faire appel à un professionnel (notices du Captur 2 et de la Talisman). C'est une interdiction de démarrer : elle revient dans le texte affiché le 2026-12-24 (mandat MS). Le risque pour le moteur, lui, est aussi dit par Kia.
 
+Revenus le 2026-12-24 (mandat MS, une fuite compte comme un danger), un seul éditeur chacun : trop serrer fait fuir le filtre (MAHLE) ; joint du couvercle hors du dernier filet (Ryco) ; bouchon de vidange abîmé à remplacer (Filtron).
+
 **À confirmer, retirés du texte affiché** (un seul éditeur, une pièce en cause) :
 
 - Renault : contrôle du niveau avant chaque grand voyage ; baisse anormale ou répétée, consulter un garage.
 - Renault : huile sur une pièce chaude ou électrique, risque d'incendie. Le texte dit, d'après Renault et Kia, que l'huile renversée sur le moteur peut prendre feu.
-- MAHLE : un serrage excessif abîme la surface et fait fuir le filtre ; un outil inadapté abîme le boîtier de la cartouche ; un bon filtre doit être monté correctement.
-- Filtron : date de péremption dépassée et témoin qui reste allumé ; bouchon de vidange abîmé à remplacer ; filtre à remplir avant la pose sur certains moteurs turbocompressés.
-- Ryco : joint du couvercle jamais dans le dernier filet.
+- MAHLE : un outil inadapté abîme le boîtier de la cartouche ; un bon filtre doit être monté correctement.
+- Filtron : date de péremption dépassée et témoin qui reste allumé ; filtre à remplir avant la pose sur certains moteurs turbocompressés.
 
 Ryco et MAHLE disent tous deux qu'un joint de couvercle abîmé ou mal posé fait fuir l'huile : c'est la troisième ligne de `common_mistakes` (mandat MS). « Trop serrer le filtre » n'y revient pas : Ryco et Filtron disent de ne pas forcer, mais seul MAHLE donne le risque.
 

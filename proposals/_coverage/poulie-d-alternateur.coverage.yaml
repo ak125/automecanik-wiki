@@ -1,0 +1,956 @@
+fiche: poulie-d-alternateur
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: poulie-alt-function-001
+  section: '## Rôle technique'
+  text_anchor: la roue fixée au bout de l'arbre de l'alternateur
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-002
+  section: '## Rôle technique'
+  text_anchor: la roue fixée au bout de l'arbre de l'alternateur
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-003
+  section: '## Rôle technique'
+  text_anchor: La courroie d'accessoire la fait tourner
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-004
+  section: '## Rôle technique'
+  text_anchor: La courroie d'accessoire la fait tourner
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-005
+  section: '## Rôle technique'
+  text_anchor: fournir le courant et recharger la batterie
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-006
+  section: '## Rôle technique'
+  text_anchor: fournir le courant et recharger la batterie
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-007
+  section: '## Rôle technique'
+  text_anchor: l'alternateur peut continuer de tourner sur sa lancée
+  source_slug: wikipedia_fr_roue_libre_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-function-008
+  section: '## Rôle technique'
+  text_anchor: l'alternateur peut continuer de tourner sur sa lancée
+  source_slug: hella_fonction_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-variants-009
+  section: '### Formes et types'
+  text_anchor: Poulie fixe
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-variants-010
+  section: '### Formes et types'
+  text_anchor: Poulie fixe
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-variants-011
+  section: '### Formes et types'
+  text_anchor: elle entraîne l'alternateur dans un sens et le laisse tourner librement dans l'autre
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-variants-012
+  section: '### Formes et types'
+  text_anchor: elle entraîne l'alternateur dans un sens et le laisse tourner librement dans l'autre
+  source_slug: wikipedia_fr_roue_libre_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-selection-criteria-013
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: fixe ou à roue libre, le même que celui d'origine
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-selection-criteria-014
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le numéro d'origine de la poulie ou de l'alternateur
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-selection-criteria-015
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: La poulie se vend seule
+  source_slug: hella_remplacement_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-selection-criteria-016
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: La poulie se vend seule
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: Faire contrôler l'ensemble avant de commander
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-018
+  section: '## Symptômes & diagnostic'
+  text_anchor: Faire contrôler l'ensemble avant de commander
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-019
+  section: '## Symptômes & diagnostic'
+  text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
+  source_slug: hella_seicento_sifflement_tendeur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-020
+  section: '## Symptômes & diagnostic'
+  text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-021
+  section: '## Symptômes & diagnostic'
+  text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-022
+  section: '## Symptômes & diagnostic'
+  text_anchor: Elle peut abîmer l'arbre de l'alternateur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-023
+  section: '## Symptômes & diagnostic'
+  text_anchor: Elle peut abîmer l'arbre de l'alternateur
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-024
+  section: '## Symptômes & diagnostic'
+  text_anchor: la batterie se recharge mal
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-025
+  section: '## Symptômes & diagnostic'
+  text_anchor: la batterie se recharge mal
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-026
+  section: '## Symptômes & diagnostic'
+  text_anchor: S'arrêter dans un endroit sûr, couper le moteur
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: S'arrêter dans un endroit sûr, couper le moteur
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-028
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faites-la contrôler avec la courroie, son tendeur et ses galets
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-029
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faites-la contrôler avec la courroie, son tendeur et ses galets
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-030
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: aux dates du carnet d'entretien
+  source_slug: nissan_qashqai2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-031
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: aux dates du carnet d'entretien
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-032
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: une ancienne poulie ne se remonte que si elle n'est ni usée ni abîmée
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-maintenance-interval-033
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: une ancienne poulie ne se remonte que si elle n'est ni usée ni abîmée
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-034
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le démontage demande de bloquer la poulie pendant qu'on la desserre
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-035
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le démontage demande de bloquer la poulie pendant qu'on la desserre
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-036
+  section: '## Avant de remplacer la pièce'
+  text_anchor: l'outil de blocage et de montage
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-037
+  section: '## Avant de remplacer la pièce'
+  text_anchor: l'outil de blocage et de montage
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-038
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-039
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-040
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une courroie neuve, si l'ancienne est usée
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-before-replacement-041
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une courroie neuve, si l'ancienne est usée
+  source_slug: kia_sp2_2024_courroies_entrainement_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-042
+  section: '## Précautions de sécurité'
+  text_anchor: un ventilateur peut se lancer sans prévenir
+  source_slug: nissan_qashqai2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-043
+  section: '## Précautions de sécurité'
+  text_anchor: un ventilateur peut se lancer sans prévenir
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-044
+  section: '## Précautions de sécurité'
+  text_anchor: Laissez le moteur refroidir, car il peut brûler
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-045
+  section: '## Précautions de sécurité'
+  text_anchor: Laissez le moteur refroidir, car il peut brûler
+  source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-046
+  section: '## Précautions de sécurité'
+  text_anchor: débranchez la batterie avant tout travail sur l'alternateur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-047
+  section: '## Précautions de sécurité'
+  text_anchor: débranchez la batterie avant tout travail sur l'alternateur
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-048
+  section: '## Précautions de sécurité'
+  text_anchor: un court-circuit peut détruire des pièces par la chaleur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-049
+  section: '## Précautions de sécurité'
+  text_anchor: éloignez mains, cheveux et vêtements des courroies
+  source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-050
+  section: '## Précautions de sécurité'
+  text_anchor: N'allez pas sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-safety-warnings-051
+  section: '## Précautions de sécurité'
+  text_anchor: N'allez pas sous une voiture tenue par un cric seul
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-pre-install-checks-052
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: il correspond à votre alternateur
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-pre-install-checks-053
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: ni coupée, ni fissurée, ni effilochée
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-pre-install-checks-054
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: ni coupée, ni fissurée, ni effilochée
+  source_slug: kia_sp2_2024_courroies_entrainement_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-professional-help-055
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail à un atelier qualifié
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-professional-help-056
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail à un atelier qualifié
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-professional-help-057
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: l'alternateur de certains diesels porte la pompe à vide qui aide le freinage
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-058
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-059
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-060
+  section: '## Démontage de la pièce'
+  text_anchor: couper le moteur et retirer la clé
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-061
+  section: '## Démontage de la pièce'
+  text_anchor: couper le moteur et retirer la clé
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-062
+  section: '## Démontage de la pièce'
+  text_anchor: Laisser refroidir le moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-063
+  section: '## Démontage de la pièce'
+  text_anchor: Laisser refroidir le moteur
+  source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-064
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-065
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-066
+  section: '## Démontage de la pièce'
+  text_anchor: Lever la voiture aux points prévus
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-067
+  section: '## Démontage de la pièce'
+  text_anchor: Lever la voiture aux points prévus
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-068
+  section: '## Démontage de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-069
+  section: '## Démontage de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-070
+  section: '## Démontage de la pièce'
+  text_anchor: Détendre la courroie avec la méthode du constructeur, puis la retirer
+  source_slug: wikipedia_fr_courroie_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-071
+  section: '## Démontage de la pièce'
+  text_anchor: Détendre la courroie avec la méthode du constructeur, puis la retirer
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-072
+  section: '## Démontage de la pièce'
+  text_anchor: Bloquer la poulie avec l'outil prévu, la desserrer et la retirer
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-removal-procedure-073
+  section: '## Démontage de la pièce'
+  text_anchor: Bloquer la poulie avec l'outil prévu, la desserrer et la retirer
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-074
+  section: '## Remontage de la pièce'
+  text_anchor: Mettre en place la poulie neuve et vérifier sa position
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-075
+  section: '## Remontage de la pièce'
+  text_anchor: Mettre en place la poulie neuve et vérifier sa position
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-076
+  section: '## Remontage de la pièce'
+  text_anchor: La bloquer avec l'outil prévu
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-077
+  section: '## Remontage de la pièce'
+  text_anchor: La bloquer avec l'outil prévu
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-078
+  section: '## Remontage de la pièce'
+  text_anchor: La serrer à la clé dynamométrique, au couple du constructeur
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-079
+  section: '## Remontage de la pièce'
+  text_anchor: La serrer à la clé dynamométrique, au couple du constructeur
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-080
+  section: '## Remontage de la pièce'
+  text_anchor: la tendre selon la méthode du constructeur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-081
+  section: '## Remontage de la pièce'
+  text_anchor: la tendre selon la méthode du constructeur
+  source_slug: kia_sp2_2024_courroies_entrainement_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-082
+  section: '## Remontage de la pièce'
+  text_anchor: Vérifier que la courroie est droite sur chaque poulie
+  source_slug: hella_seicento_sifflement_tendeur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-installation-procedure-083
+  section: '## Remontage de la pièce'
+  text_anchor: Vérifier que la courroie est droite sur chaque poulie
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-084
+  section: '## Erreurs à éviter'
+  text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-085
+  section: '## Erreurs à éviter'
+  text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-086
+  section: '## Erreurs à éviter'
+  text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-087
+  section: '## Erreurs à éviter'
+  text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-088
+  section: '## Erreurs à éviter'
+  text_anchor: la poulie peut se desserrer et abîmer l'alternateur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-089
+  section: '## Erreurs à éviter'
+  text_anchor: la poulie peut se desserrer et abîmer l'alternateur
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-090
+  section: '## Erreurs à éviter'
+  text_anchor: la contrôler d'abord, la remplacer au moindre défaut
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-common-mistakes-091
+  section: '## Erreurs à éviter'
+  text_anchor: la contrôler d'abord, la remplacer au moindre défaut
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-post-install-checks-092
+  section: '## Contrôles après le remontage'
+  text_anchor: il s'éteint quelques secondes après le démarrage
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-post-install-checks-093
+  section: '## Contrôles après le remontage'
+  text_anchor: il s'éteint quelques secondes après le démarrage
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-post-install-checks-094
+  section: '## Contrôles après le remontage'
+  text_anchor: elle tourne droit, sans bruit anormal
+  source_slug: hella_seicento_sifflement_tendeur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-post-install-checks-095
+  section: '## Contrôles après le remontage'
+  text_anchor: elle tourne droit, sans bruit anormal
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-post-install-checks-096
+  section: '## Contrôles après le remontage'
+  text_anchor: porter des lunettes de protection pour la regarder tourner
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-097
+  section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
+  text_anchor: Le numéro d'origine de la pièce le dit
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-098
+  section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
+  text_anchor: laisse l'alternateur tourner librement dans un seul sens
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-099
+  section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
+  text_anchor: laisse l'alternateur tourner librement dans un seul sens
+  source_slug: wikipedia_fr_roue_libre_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-100
+  section: '### À quoi sert une poulie d''alternateur à roue libre ?'
+  text_anchor: Elle laisse l'alternateur tourner sur sa lancée
+  source_slug: wikipedia_fr_roue_libre_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-101
+  section: '### À quoi sert une poulie d''alternateur à roue libre ?'
+  text_anchor: Elle laisse l'alternateur tourner sur sa lancée
+  source_slug: hella_fonction_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-102
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: faites contrôler l'ensemble
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-103
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: faites contrôler l'ensemble
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-104
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: une poulie de travers
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-105
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: une poulie de travers
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-106
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: un voyant de charge allumé
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-107
+  section: '### Comment savoir si la poulie d''alternateur est à changer ?'
+  text_anchor: un voyant de charge allumé
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-108
+  section: '### Quand faut-il changer une poulie d''alternateur ?'
+  text_anchor: Quand elle est usée, abîmée ou desserrée
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-109
+  section: '### Quand faut-il changer une poulie d''alternateur ?'
+  text_anchor: Quand elle est usée, abîmée ou desserrée
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-110
+  section: '### Quand faut-il changer une poulie d''alternateur ?'
+  text_anchor: faites-la contrôler avec la courroie
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-111
+  section: '### Quand faut-il changer une poulie d''alternateur ?'
+  text_anchor: faites-la contrôler avec la courroie
+  source_slug: hella_controle_roue_libre_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-112
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à un atelier qualifié
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-113
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à un atelier qualifié
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-114
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-115
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-116
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-117
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-118
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Une clé à chocs peut casser l'arbre de l'alternateur
+  source_slug: mahle_montage_alternateur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: poulie-alt-faq-119
+  section: '### Peut-on changer une poulie d''alternateur soi-même ?'
+  text_anchor: Une clé à chocs peut casser l'arbre de l'alternateur
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

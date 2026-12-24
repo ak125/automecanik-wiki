@@ -1,0 +1,956 @@
+fiche: pompe-a-vide-de-freinage
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: pompe-function-001
+  section: '## Rôle technique'
+  text_anchor: La pompe à vide aspire de l'air
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-002
+  section: '## Rôle technique'
+  text_anchor: La pompe à vide aspire de l'air
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-003
+  section: '## Rôle technique'
+  text_anchor: sert au servofrein, la pièce qui vous aide à appuyer sur la pédale de frein
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-004
+  section: '## Rôle technique'
+  text_anchor: sert au servofrein, la pièce qui vous aide à appuyer sur la pédale de frein
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-005
+  section: '## Rôle technique'
+  text_anchor: sert au servofrein, la pièce qui vous aide à appuyer sur la pédale de frein
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-006
+  section: '## Rôle technique'
+  text_anchor: l'aide au freinage baisse
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-007
+  section: '## Rôle technique'
+  text_anchor: l'aide au freinage baisse
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-008
+  section: '## Rôle technique'
+  text_anchor: l'aide au freinage baisse
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-009
+  section: '## Rôle technique'
+  text_anchor: La voiture freine encore, mais il faut appuyer plus fort
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-010
+  section: '## Rôle technique'
+  text_anchor: La voiture freine encore, mais il faut appuyer plus fort
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-011
+  section: '## Rôle technique'
+  text_anchor: La voiture freine encore, mais il faut appuyer plus fort
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-function-012
+  section: '## Rôle technique'
+  text_anchor: La voiture freine encore, mais il faut appuyer plus fort
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-013
+  section: '### Formes et types'
+  text_anchor: le moteur crée seul la dépression
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-014
+  section: '### Formes et types'
+  text_anchor: le moteur crée seul la dépression
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-015
+  section: '### Formes et types'
+  text_anchor: le moteur crée seul la dépression
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-016
+  section: '### Formes et types'
+  text_anchor: la pompe crée la dépression, ou complète celle du moteur
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-017
+  section: '### Formes et types'
+  text_anchor: la pompe crée la dépression, ou complète celle du moteur
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-018
+  section: '### Formes et types'
+  text_anchor: Elle peut être entraînée par le moteur
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-019
+  section: '### Formes et types'
+  text_anchor: Elle peut être entraînée par le moteur
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-variants-020
+  section: '### Formes et types'
+  text_anchor: Elle peut être entraînée par le moteur
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-selection-criteria-021
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: toutes n'ont pas cette pompe
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-selection-criteria-022
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: toutes n'ont pas cette pompe
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-selection-criteria-023
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: toutes n'ont pas cette pompe
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-selection-criteria-024
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Chercher la pièce avec les papiers de la voiture ou le numéro d'origine
+  source_slug: hella_maitres_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-025
+  section: '## Symptômes & diagnostic'
+  text_anchor: il faut appuyer plus fort que d'habitude pour freiner
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-026
+  section: '## Symptômes & diagnostic'
+  text_anchor: il faut appuyer plus fort que d'habitude pour freiner
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: il faut appuyer plus fort que d'habitude pour freiner
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: Distance d'arrêt plus longue
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: Distance d'arrêt plus longue
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: Freinage qui faiblit
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: Freinage qui faiblit
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: une panne de l'aide au freinage peut causer un accident
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-033
+  section: '## Symptômes & diagnostic'
+  text_anchor: Un tuyau de dépression abîmé peut donner les mêmes
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-034
+  section: '## Symptômes & diagnostic'
+  text_anchor: Un tuyau de dépression abîmé peut donner les mêmes
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-failure-symptoms-035
+  section: '## Symptômes & diagnostic'
+  text_anchor: Un tuyau de dépression abîmé peut donner les mêmes
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-maintenance-interval-036
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: dès que la pédale demande plus d'effort
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-maintenance-interval-037
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: dès que la pédale demande plus d'effort
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-038
+  section: '## Avant de remplacer la pièce'
+  text_anchor: reliée au servofrein par un tuyau
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-039
+  section: '## Avant de remplacer la pièce'
+  text_anchor: reliée au servofrein par un tuyau
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-040
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-041
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-042
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-before-replacement-043
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-044
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-045
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-046
+  section: '## Précautions de sécurité'
+  text_anchor: un moteur chaud peut brûler
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-047
+  section: '## Précautions de sécurité'
+  text_anchor: un moteur chaud peut brûler
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-048
+  section: '## Précautions de sécurité'
+  text_anchor: caler les roues restées au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-049
+  section: '## Précautions de sécurité'
+  text_anchor: caler les roues restées au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-050
+  section: '## Précautions de sécurité'
+  text_anchor: la poser sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-051
+  section: '## Précautions de sécurité'
+  text_anchor: la poser sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-052
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-053
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-054
+  section: '## Précautions de sécurité'
+  text_anchor: ne pas rouler si la pédale reste dure
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-055
+  section: '## Précautions de sécurité'
+  text_anchor: ne pas rouler si la pédale reste dure
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-056
+  section: '## Précautions de sécurité'
+  text_anchor: ne pas rouler si la pédale reste dure
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-safety-warnings-057
+  section: '## Précautions de sécurité'
+  text_anchor: ne pas rouler si la pédale reste dure
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-058
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une fuite ou un tuyau abîmé fait baisser l'aide au freinage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-059
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une fuite ou un tuyau abîmé fait baisser l'aide au freinage
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-060
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une fuite ou un tuyau abîmé fait baisser l'aide au freinage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-061
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une fuite ou un tuyau abîmé fait baisser l'aide au freinage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-062
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: s'il reste bloqué, l'aide au freinage peut disparaître
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-063
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: s'il reste bloqué, l'aide au freinage peut disparaître
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-064
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: des vapeurs d'huile ou de carburant peuvent détruire sa membrane
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-065
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une pompe mal graissée peut se bloquer et réduire l'aide au freinage
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-pre-install-checks-066
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une pompe mal graissée peut se bloquer et réduire l'aide au freinage
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-professional-help-067
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Vous ne savez pas si la panne vient de la pompe, d'un tuyau ou du servofrein
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-professional-help-068
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Vous ne savez pas si la panne vient de la pompe, d'un tuyau ou du servofrein
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-professional-help-069
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste dure après le remontage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-professional-help-070
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste dure après le remontage
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-071
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat, serrer le frein à main
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-072
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat, serrer le frein à main
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-073
+  section: '## Démontage de la pièce'
+  text_anchor: Attendre qu'il refroidisse
+  source_slug: renault_kangoo2p2_reservoir_carburant_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-074
+  section: '## Démontage de la pièce'
+  text_anchor: Attendre qu'il refroidisse
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-075
+  section: '## Démontage de la pièce'
+  text_anchor: mettre des gants
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-removal-procedure-076
+  section: '## Démontage de la pièce'
+  text_anchor: mettre des gants
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-installation-procedure-077
+  section: '## Remontage de la pièce'
+  text_anchor: serrer ses fixations à la valeur donnée par le constructeur
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-installation-procedure-078
+  section: '## Remontage de la pièce'
+  text_anchor: serrer ses fixations à la valeur donnée par le constructeur
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-installation-procedure-079
+  section: '## Remontage de la pièce'
+  text_anchor: L'effort doit redevenir normal
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-installation-procedure-080
+  section: '## Remontage de la pièce'
+  text_anchor: L'effort doit redevenir normal
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-081
+  section: '## Erreurs à éviter'
+  text_anchor: si le tuyau fuit, l'aide au freinage reste faible
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-082
+  section: '## Erreurs à éviter'
+  text_anchor: si le tuyau fuit, l'aide au freinage reste faible
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-083
+  section: '## Erreurs à éviter'
+  text_anchor: si le tuyau fuit, l'aide au freinage reste faible
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-084
+  section: '## Erreurs à éviter'
+  text_anchor: si le tuyau fuit, l'aide au freinage reste faible
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-085
+  section: '## Erreurs à éviter'
+  text_anchor: Changer la pompe alors que le servofrein est en panne
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-common-mistakes-086
+  section: '## Erreurs à éviter'
+  text_anchor: Changer la pompe alors que le servofrein est en panne
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-087
+  section: '## Contrôles après le remontage'
+  text_anchor: Vérifier que la pédale n'est plus dure
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-088
+  section: '## Contrôles après le remontage'
+  text_anchor: Vérifier que la pédale n'est plus dure
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-089
+  section: '## Contrôles après le remontage'
+  text_anchor: les tuyaux de dépression sont bien branchés et ne fuient pas
+  source_slug: hella_dommages_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-090
+  section: '## Contrôles après le remontage'
+  text_anchor: les tuyaux de dépression sont bien branchés et ne fuient pas
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-091
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-post-install-checks-092
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: ate_duree_vie_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-093
+  section: '### À quoi sert la pompe à vide de freinage ?'
+  text_anchor: Elle crée l'aspiration d'air dont le servofrein a besoin
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-094
+  section: '### À quoi sert la pompe à vide de freinage ?'
+  text_anchor: Elle crée l'aspiration d'air dont le servofrein a besoin
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-095
+  section: '### À quoi sert la pompe à vide de freinage ?'
+  text_anchor: Elle crée l'aspiration d'air dont le servofrein a besoin
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-096
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: La pédale de frein devient dure et la voiture met plus de distance à s'arrêter
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-097
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: La pédale de frein devient dure et la voiture met plus de distance à s'arrêter
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-098
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: La pédale de frein devient dure et la voiture met plus de distance à s'arrêter
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-099
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: La pédale de frein devient dure et la voiture met plus de distance à s'arrêter
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-100
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: La pédale de frein devient dure et la voiture met plus de distance à s'arrêter
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-101
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: Un tuyau abîmé peut donner les mêmes signes
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-102
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: Un tuyau abîmé peut donner les mêmes signes
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-103
+  section: '### Quels sont les signes d''une pompe à vide en panne ?'
+  text_anchor: Un tuyau abîmé peut donner les mêmes signes
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-104
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-105
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-106
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-107
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-108
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-109
+  section: '### Peut-on rouler avec une pompe à vide en panne ?'
+  text_anchor: La voiture peut encore s'arrêter, mais il faut appuyer plus fort et la distance d'arrêt est plus longue
+  source_slug: kia_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-110
+  section: '### Quelle différence entre pompe à vide et servofrein ?'
+  text_anchor: Une panne de l'un ou de l'autre peut réduire l'aide au freinage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-111
+  section: '### Quelle différence entre pompe à vide et servofrein ?'
+  text_anchor: Une panne de l'un ou de l'autre peut réduire l'aide au freinage
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-112
+  section: '### Quelle différence entre pompe à vide et servofrein ?'
+  text_anchor: Une panne de l'un ou de l'autre peut réduire l'aide au freinage
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-113
+  section: '### Toutes les voitures ont-elles une pompe à vide ?'
+  text_anchor: Sur certaines voitures, le moteur crée seul la dépression
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-114
+  section: '### Toutes les voitures ont-elles une pompe à vide ?'
+  text_anchor: Sur certaines voitures, le moteur crée seul la dépression
+  source_slug: nissan_juke2024_freins_assistes_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-115
+  section: '### Toutes les voitures ont-elles une pompe à vide ?'
+  text_anchor: Sur certaines voitures, le moteur crée seul la dépression
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-116
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: S'il l'a été, de l'air y est entré et il faut purger
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-117
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: S'il l'a été, de l'air y est entré et il faut purger
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-118
+  section: '### Peut-on changer une pompe à vide soi-même ?'
+  text_anchor: Seulement avec une vraie expérience de la mécanique
+  source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: pompe-faq-119
+  section: '### Peut-on changer une pompe à vide soi-même ?'
+  text_anchor: Seulement avec une vraie expérience de la mécanique
+  source_slug: zf_panne_servofrein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

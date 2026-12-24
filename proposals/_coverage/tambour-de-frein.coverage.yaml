@@ -1,0 +1,1660 @@
+fiche: tambour-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: tambour-function-001
+  section: '## Rôle technique'
+  text_anchor: les mâchoires frottent contre l'intérieur du tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-002
+  section: '## Rôle technique'
+  text_anchor: les mâchoires frottent contre l'intérieur du tambour
+  source_slug: delphi_tambours_produits_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-003
+  section: '## Rôle technique'
+  text_anchor: pièce ronde et creuse, fixée avec la roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-004
+  section: '## Rôle technique'
+  text_anchor: pièce ronde et creuse, fixée avec la roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-005
+  section: '## Rôle technique'
+  text_anchor: se trouve souvent à l'arrière
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-006
+  section: '## Rôle technique'
+  text_anchor: se trouve souvent à l'arrière
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-007
+  section: '## Rôle technique'
+  text_anchor: Il sert aussi au frein à main
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-function-008
+  section: '## Rôle technique'
+  text_anchor: Il sert aussi au frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-009
+  section: '### Formes et types'
+  text_anchor: le roulement de roue est une pièce à part
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-010
+  section: '### Formes et types'
+  text_anchor: le roulement de roue est une pièce à part
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-011
+  section: '### Formes et types'
+  text_anchor: le roulement de roue est déjà monté dans la pièce
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-012
+  section: '### Formes et types'
+  text_anchor: le roulement de roue est déjà monté dans la pièce
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-013
+  section: '### Formes et types'
+  text_anchor: le roulement de roue est déjà monté dans la pièce
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-014
+  section: '### Formes et types'
+  text_anchor: les tambours et les mâchoires sont prévus pour aller ensemble
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-variants-015
+  section: '### Formes et types'
+  text_anchor: les tambours et les mâchoires sont prévus pour aller ensemble
+  source_slug: delphi_tambours_produits_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-016
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier la marque et le modèle
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-017
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier la marque et le modèle
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-018
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: intégré au tambour ou séparé
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-019
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: intégré au tambour ou séparé
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-020
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: intégré au tambour ou séparé
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-021
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il faut deux tambours
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-022
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il faut deux tambours
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-023
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il faut deux tambours
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-024
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les changer en même temps est conseillé
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-selection-criteria-025
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: les changer en même temps est conseillé
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-026
+  section: '## Symptômes & diagnostic'
+  text_anchor: les garnitures ou les ressorts des mâchoires
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: les garnitures ou les ressorts des mâchoires
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: les deux roues ne freinent plus autant
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: les deux roues ne freinent plus autant
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'écart entre les mâchoires et le tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'écart entre les mâchoires et le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: Frein à main moins ferme
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-033
+  section: '## Symptômes & diagnostic'
+  text_anchor: Frein à main moins ferme
+  source_slug: delphi_douze_conseils_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-034
+  section: '## Symptômes & diagnostic'
+  text_anchor: un cylindre de roue peut fuir
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-035
+  section: '## Symptômes & diagnostic'
+  text_anchor: un cylindre de roue peut fuir
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-036
+  section: '## Symptômes & diagnostic'
+  text_anchor: Roue arrière qui se bloque
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-037
+  section: '## Symptômes & diagnostic'
+  text_anchor: Roue arrière qui se bloque
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-quality-tiers-038
+  section: '## Marques & qualité'
+  text_anchor: Des fabricants marquent le diamètre maximal
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-quality-tiers-039
+  section: '## Marques & qualité'
+  text_anchor: Des fabricants marquent le diamètre maximal
+  source_slug: delphi_tambours_produits_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-quality-tiers-040
+  section: '## Marques & qualité'
+  text_anchor: si le roulement de roue est monté dans le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-quality-tiers-041
+  section: '## Marques & qualité'
+  text_anchor: si le roulement de roue est monté dans le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-quality-tiers-042
+  section: '## Marques & qualité'
+  text_anchor: si le roulement de roue est monté dans le tambour
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-043
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le tambour s'use
+  source_slug: delphi_tambours_produits_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-044
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le tambour s'use
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-045
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le faire contrôler régulièrement
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-046
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le faire contrôler régulièrement
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-047
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: à chaque changement des mâchoires
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-048
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: à chaque changement des mâchoires
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-049
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: S'il est marqué, rouillé ou trop usé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-050
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: S'il est marqué, rouillé ou trop usé
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-051
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: S'il est marqué, rouillé ou trop usé
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-052
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: S'il est marqué, rouillé ou trop usé
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-maintenance-interval-053
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: S'il est marqué, rouillé ou trop usé
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-054
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Les deux tambours du même essieu se remplacent ensemble
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-055
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Les deux tambours du même essieu se remplacent ensemble
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-056
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Les deux tambours du même essieu se remplacent ensemble
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-057
+  section: '## Avant de remplacer la pièce'
+  text_anchor: La méthode change d'un frein à l'autre
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-058
+  section: '## Avant de remplacer la pièce'
+  text_anchor: La méthode change d'un frein à l'autre
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-059
+  section: '## Avant de remplacer la pièce'
+  text_anchor: les changer avec les tambours est conseillé
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-060
+  section: '## Avant de remplacer la pièce'
+  text_anchor: les changer avec les tambours est conseillé
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-061
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-062
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-063
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-064
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-065
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-066
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-067
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-068
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-069
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'outil pour démonter le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-070
+  section: '## Avant de remplacer la pièce'
+  text_anchor: du liquide de frein et du matériel de purge
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-before-replacement-071
+  section: '## Avant de remplacer la pièce'
+  text_anchor: du liquide de frein et du matériel de purge
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-072
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-073
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-074
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-075
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-076
+  section: '## Précautions de sécurité'
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-077
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas souffler les freins à l'air comprimé
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-078
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas souffler les freins à l'air comprimé
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-079
+  section: '## Précautions de sécurité'
+  text_anchor: leur poussière est nocive
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-080
+  section: '## Précautions de sécurité'
+  text_anchor: leur poussière est nocive
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-081
+  section: '## Précautions de sécurité'
+  text_anchor: ni graisse ni liquide de frein dessus
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-safety-warnings-082
+  section: '## Précautions de sécurité'
+  text_anchor: ni graisse ni liquide de frein dessus
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-083
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: conviennent à la marque et au modèle de la voiture
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-084
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: conviennent à la marque et au modèle de la voiture
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-085
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une protection contre la rouille
+  source_slug: hella_stockage_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-086
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: une protection contre la rouille
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-087
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: l'enlever là où frottent les mâchoires
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-088
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: elle doit être sans rouille
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-089
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: elle doit être sans rouille
+  source_slug: hella_stockage_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-090
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les cylindres de roue
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-091
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les cylindres de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-092
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les mâchoires et leurs ressorts
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-pre-install-checks-093
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les mâchoires et leurs ressorts
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-094
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-095
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail
+  source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-096
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-097
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-098
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Une roue arrière s'est bloquée en roulant
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-099
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Une roue arrière s'est bloquée en roulant
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-100
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Un cylindre de roue fuit
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-101
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Un cylindre de roue fuit
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-102
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: vous ne pouvez pas purger le circuit
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-103
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: vous ne pouvez pas purger le circuit
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-104
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le roulement de roue est intégré au tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-105
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le roulement de roue est intégré au tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-106
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale ne retrouve pas une course normale
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-professional-help-107
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale ne retrouve pas une course normale
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-108
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-109
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-110
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-111
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-112
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-113
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-114
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-115
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-116
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-117
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-118
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-119
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-120
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-121
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-122
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher complètement le frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-123
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher complètement le frein à main
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-124
+  section: '## Démontage de la pièce'
+  text_anchor: démonter le tambour sans forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-125
+  section: '## Démontage de la pièce'
+  text_anchor: démonter le tambour sans forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-126
+  section: '## Démontage de la pièce'
+  text_anchor: le système qui rattrape l'usure peut retenir les mâchoires
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-127
+  section: '## Démontage de la pièce'
+  text_anchor: le système qui rattrape l'usure peut retenir les mâchoires
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-128
+  section: '## Démontage de la pièce'
+  text_anchor: des marques, de la rouille ou un diamètre au-delà du maximum
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-129
+  section: '## Démontage de la pièce'
+  text_anchor: des marques, de la rouille ou un diamètre au-delà du maximum
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-130
+  section: '## Démontage de la pièce'
+  text_anchor: des marques, de la rouille ou un diamètre au-delà du maximum
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-131
+  section: '## Démontage de la pièce'
+  text_anchor: des marques, de la rouille ou un diamètre au-delà du maximum
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-132
+  section: '## Démontage de la pièce'
+  text_anchor: des marques, de la rouille ou un diamètre au-delà du maximum
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-removal-procedure-133
+  section: '## Démontage de la pièce'
+  text_anchor: Nettoyer le support des mâchoires
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-134
+  section: '## Remontage de la pièce'
+  text_anchor: Nettoyer le moyeu là où le tambour s'appuie
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-135
+  section: '## Remontage de la pièce'
+  text_anchor: le fixer et le serrer comme le demande sa notice
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-136
+  section: '## Remontage de la pièce'
+  text_anchor: Roulement intégré
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-137
+  section: '## Remontage de la pièce'
+  text_anchor: Roulement intégré
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-138
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart entre les mâchoires et le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-139
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart entre les mâchoires et le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-140
+  section: '## Remontage de la pièce'
+  text_anchor: Refaire les mêmes gestes sur l'autre roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-141
+  section: '## Remontage de la pièce'
+  text_anchor: Refaire les mêmes gestes sur l'autre roue
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-142
+  section: '## Remontage de la pièce'
+  text_anchor: Circuit de freinage ouvert
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-143
+  section: '## Remontage de la pièce'
+  text_anchor: Circuit de freinage ouvert
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-144
+  section: '## Remontage de la pièce'
+  text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-145
+  section: '## Remontage de la pièce'
+  text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-146
+  section: '## Remontage de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-147
+  section: '## Remontage de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-148
+  section: '## Remontage de la pièce'
+  text_anchor: Régler le frein à main
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-149
+  section: '## Remontage de la pièce'
+  text_anchor: Régler le frein à main
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-150
+  section: '## Remontage de la pièce'
+  text_anchor: reposer la voiture au sol, puis serrer les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-151
+  section: '## Remontage de la pièce'
+  text_anchor: reposer la voiture au sol, puis serrer les vis de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-152
+  section: '## Remontage de la pièce'
+  text_anchor: ne pas rouler et appeler un professionnel
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-153
+  section: '## Remontage de la pièce'
+  text_anchor: ne pas rouler et appeler un professionnel
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-154
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut tirer d'un côté au freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-155
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut tirer d'un côté au freinage
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-156
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les deux tambours du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-157
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les deux tambours du même essieu
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-158
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les deux tambours du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-159
+  section: '## Erreurs à éviter'
+  text_anchor: d'autres pièces peuvent s'abîmer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-160
+  section: '## Erreurs à éviter'
+  text_anchor: d'autres pièces peuvent s'abîmer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-161
+  section: '## Erreurs à éviter'
+  text_anchor: Ramener d'abord en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-162
+  section: '## Erreurs à éviter'
+  text_anchor: Ramener d'abord en position de départ
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-163
+  section: '## Erreurs à éviter'
+  text_anchor: le liquide salit les garnitures et la roue freine mal
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-164
+  section: '## Erreurs à éviter'
+  text_anchor: le liquide salit les garnitures et la roue freine mal
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-165
+  section: '## Erreurs à éviter'
+  text_anchor: le liquide salit les garnitures et la roue freine mal
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-166
+  section: '## Erreurs à éviter'
+  text_anchor: Le relâcher complètement avant de démonter le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-common-mistakes-167
+  section: '## Erreurs à éviter'
+  text_anchor: Le relâcher complètement avant de démonter le tambour
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-168
+  section: '## Contrôles après le remontage'
+  text_anchor: la pédale de frein a une course normale
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-169
+  section: '## Contrôles après le remontage'
+  text_anchor: la pédale de frein a une course normale
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-170
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-171
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-172
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-173
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-174
+  section: '## Contrôles après le remontage'
+  text_anchor: vérifier que le frein à main fonctionne correctement
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-175
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-176
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: ate_duree_vie_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-177
+  section: '### Faut-il changer les deux tambours en même temps ?'
+  text_anchor: Les tambours se remplacent sur les deux roues du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-178
+  section: '### Faut-il changer les deux tambours en même temps ?'
+  text_anchor: Les tambours se remplacent sur les deux roues du même essieu
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-179
+  section: '### Faut-il changer les deux tambours en même temps ?'
+  text_anchor: Les tambours se remplacent sur les deux roues du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-180
+  section: '### Faut-il changer les deux tambours en même temps ?'
+  text_anchor: la voiture peut tirer d'un côté au freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-181
+  section: '### Faut-il changer les deux tambours en même temps ?'
+  text_anchor: la voiture peut tirer d'un côté au freinage
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-182
+  section: '### Faut-il changer les mâchoires avec les tambours ?'
+  text_anchor: C'est conseillé par des fabricants
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-183
+  section: '### Faut-il changer les mâchoires avec les tambours ?'
+  text_anchor: C'est conseillé par des fabricants
+  source_slug: zf_remplacer_frein_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-184
+  section: '### Faut-il changer les mâchoires avec les tambours ?'
+  text_anchor: un tambour en bon état peut rester en place
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-185
+  section: '### Faut-il changer les mâchoires avec les tambours ?'
+  text_anchor: un tambour en bon état peut rester en place
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-186
+  section: '### Comment savoir si un tambour est trop usé ?'
+  text_anchor: Son diamètre maximal est souvent marqué sur la pièce
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-187
+  section: '### Comment savoir si un tambour est trop usé ?'
+  text_anchor: Son diamètre maximal est souvent marqué sur la pièce
+  source_slug: delphi_tambours_produits_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-188
+  section: '### Comment savoir si un tambour est trop usé ?'
+  text_anchor: Au-delà de cette valeur, le tambour se remplace
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-189
+  section: '### Comment savoir si un tambour est trop usé ?'
+  text_anchor: Au-delà de cette valeur, le tambour se remplace
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-190
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Ne pas forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-191
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Ne pas forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-192
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Vérifier que le frein à main est bien relâché
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-193
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Vérifier que le frein à main est bien relâché
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-194
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: il faut le ramener en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-195
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: il faut le ramener en position de départ
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-196
+  section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
+  text_anchor: L'huile le protège de la rouille avant le montage
+  source_slug: hella_stockage_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-197
+  section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
+  text_anchor: L'huile le protège de la rouille avant le montage
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-198
+  section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
+  text_anchor: D'autres tambours ont un revêtement
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-199
+  section: '### Pourquoi un tambour neuf est-il parfois huilé ?'
+  text_anchor: D'autres tambours ont un revêtement
+  source_slug: hella_stockage_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-200
+  section: '### Le roulement de roue est-il fourni avec le tambour ?'
+  text_anchor: Certains tambours ont un roulement déjà monté
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-201
+  section: '### Le roulement de roue est-il fourni avec le tambour ?'
+  text_anchor: Certains tambours ont un roulement déjà monté
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-202
+  section: '### Le roulement de roue est-il fourni avec le tambour ?'
+  text_anchor: Certains tambours ont un roulement déjà monté
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-203
+  section: '### Peut-on changer les tambours soi-même ?'
+  text_anchor: Les fabricants réservent ce travail
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-faq-204
+  section: '### Peut-on changer les tambours soi-même ?'
+  text_anchor: Les fabricants réservent ce travail
+  source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-installation-procedure-205
+  section: '## Remontage de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-post-install-checks-206
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: tambour-failure-symptoms-207
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon ZF, la voiture peut déraper
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

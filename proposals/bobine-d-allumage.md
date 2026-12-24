@@ -1,0 +1,572 @@
+---
+schema_version: 2.0.0
+id: gamme:bobine-d-allumage
+entity_type: gamme
+slug: bobine-d-allumage
+title: Bobine d'allumage
+aliases:
+- bobine allumage
+- bobine crayon
+- bobine moteur
+lang: fr
+created_at: '2026-12-24'
+updated_at: '2026-12-24'
+truth_level: L2
+source_refs:
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-entretien-20261223-9c209061.md
+  cid: sha256:7d505e5c0288c58f07fb2958516b7d5db158d1759824fdedda1d27894ada1ecd
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-controle-20261223-39d3ecce.md
+  cid: sha256:87284945afa682cb3f3dec8c2c3b563a6fbe42690a109ff6c42d2b887961aa42
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-diagnostic-20261223-201037eb.md
+  cid: sha256:d527d751164f3c60311484c635412e6882c48453d61f606fbba98db75bbe5157
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/faisceau-d-allumage/hella-com-wl-li-faisceau-hella-corsa-20261223-49c50cfd.md
+  cid: sha256:bab84fa74be4f5d9249862b45442e5b9f95ff774ca1f6dda54cb1ce7f22e91c9
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-audi-20261223-b5f4bdf5.md
+  cid: sha256:15198c9449a391ee9c1f23d2a363db70e2b0f228df1857b9c25e2e2deb833027
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/faisceau-d-allumage/nissan-fr-wl-mz-allumage-nissan-catalyseur-dommage-20261224-6b0c0429.md
+  cid: sha256:5fd96e3fbd4bb32f222d3d9a76ffd5110452a43792ede76c7296f950b48ddf7e
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-catalyseur-20261224-91f7d3ae.md
+  cid: sha256:c587db67d67272de38a0229a3079513629f1dd83d7cbf1cd81ce91dcbfb61335
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/hella-com-wl-mz-allumage-hella-aygo-20261224-135d6848.md
+  cid: sha256:3d2a9a8b7332cee8239817d71bce2bad00f5a5927051c827b14e7b639cc2afbc
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-haute-tension-202612-702687df.md
+  cid: sha256:d63de6ebbc10885d82ec64baa038bd3a26fa5a4540b1fe4d49cf66dd77a915de
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-li-bougie-allumage-kia-20261223-8d02f20a.md
+  cid: sha256:17e470c0c7e4d354321e5a519593f6b44d075b32569a47a18c1a61cf95313e19
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-filtre-a-huile-niveau-captur2-ren-a1fff257.md
+  cid: sha256:e49866bfd1729d3ccc2139853834cf69d84c10153780335f82fb632bc08f42c2
+  captured_at: '2026-11-17'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-conseils-20261223-0f7d2b93.md
+  cid: sha256:7192be062f62d336b29f1dd942d6b75f96a99e9b119527e85a20b01ffdc8e50d
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-remplacement-2026122-73d834db.md
+  cid: sha256:d13be68d5595c6d68819d8406857cc261fa2ac9f69b627d9e6fc86c1fceb871a
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: external_url
+  url: https://www.delphiautoparts.com/fr-ca/resource-center/article/comment-entretenir-les-bobines-d-allumage
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/check-ignition-coil/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.delphiautoparts.com/resource-center/article/defective-ignition.-diagnosis.-cause.-knowledge
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/bi/opel-corsa-poor-engine-starting/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/bi/audi-faulty-ignition-coil/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/pour-viter-tout-risque-dendommagement-1.shtml
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/en_GB/topics/chapter8_22.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/uk/bi/toyota-aygo-misfire-engine-starts-poorly/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DEE/2024/fr_FR/topics/chapter8_4_1.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CD/2022/en_US/topics/chapter8_5_10.html
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change
+  captured_at: '2026-11-17'
+- kind: external_url
+  url: https://www.delphiautoparts.com/en-us/resource-center/article/quick-tips-for-better-ignition-coil-repairs
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/how-to-replace-an-ignition-coil
+  captured_at: '2026-12-23'
+provenance:
+  ingested_by: skill:wiki-proposal-writer
+  promoted_from: null
+review_status: proposed
+reviewed_by: null
+reviewed_at: null
+review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Une précaution à une seule source, écrite « Selon HELLA » (contact mortel avec la haute tension), remise au département 11. Aucune promotion demandée.
+no_disputed_claims: true
+confidence_score: 0.72
+exportable:
+  rag: false
+  seo: false
+  support: false
+target_classes:
+- KB_Knowledge
+- KB_Catalog
+diagnostic_relations:
+- symptom_slug: demarrage_difficile_injection
+  system_slug: injection
+  relation_to_part: possible_cause
+  part_role: 'hypothèse — bobine en panne : tension trop faible, démarrage difficile ou impossible, voyant moteur possible'
+  evidence:
+    confidence: medium
+    source_policy: 2_medium_concordant
+    reviewed: false
+    diagnostic_safe: false
+  sources:
+  - hella_controle_bobine_allumage_20261223
+  - delphi_entretien_bobines_allumage_20261223
+- symptom_slug: perte_puissance_injection
+  system_slug: injection
+  relation_to_part: possible_cause
+  part_role: 'hypothèse — bobine en panne : un cylindre ne travaille plus, perte de puissance, voyant moteur possible'
+  evidence:
+    confidence: medium
+    source_policy: 2_medium_concordant
+    reviewed: false
+    diagnostic_safe: false
+  sources:
+  - hella_controle_bobine_allumage_20261223
+  - delphi_diagnostic_allumage_20261223
+entity_data:
+  pg_id: 689
+  family: allumage
+  related_parts:
+  - bougie-d-allumage
+  - faisceau-d-allumage
+  intents:
+  - diagnostic
+  - achat
+  - entretien
+  - remplacement
+  kw_top: []
+  references: []
+  maintenance:
+    educational_advice: 'Remplacer la bobine quand la panne est confirmée, et traiter la cause : huile, eau, bougie usée ou fil abîmé.'
+    related_pages:
+    - bougie-d-allumage
+    - faisceau-d-allumage
+  editorial:
+    function:
+      content_md: |-
+        La bobine d'allumage transforme le courant de la batterie en haute tension. Cette tension permet à la bougie de faire son étincelle, sur un moteur à essence.
+
+        Selon la voiture, une bobine sert un seul cylindre, deux cylindres ou tout le moteur.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      truth_level: sourced
+    variants:
+      content_md: |-
+        - **Bobine crayon** : une par cylindre, posée directement sur la bougie.
+        - **Bobine double** : une pour deux bougies.
+        - **Bobine unique** : sur les voitures plus anciennes, avec un distributeur d'allumage.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      truth_level: sourced
+    selection_criteria:
+      content_md: |-
+        Partez de la voiture et de l'ancienne bobine. À vérifier :
+
+        - la voiture exacte et son moteur ;
+        - la référence inscrite sur l'ancienne bobine ;
+        - le montage : crayon, double ou unique ;
+        - la forme du connecteur électrique ;
+        - l'embout côté bougie, qui doit correspondre à la bougie ou au fil.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      truth_level: sourced
+    failure_symptoms:
+      content_md: |-
+        Une bougie usée ou un fil abîmé donne presque les mêmes signes. Le code défaut aide à trouver le cylindre en cause.
+
+        - **Moteur qui a des ratés, surtout à l'accélération** : un cylindre ne travaille plus. Arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
+        - **Perte de puissance** : l'étincelle est trop faible, ou le moteur passe en mode dégradé.
+        - **Démarrage difficile ou impossible** : la bougie ne reçoit plus assez de tension.
+        - **Voyant moteur allumé** : un défaut est enregistré, à lire avec un outil de diagnostic.
+      source_ids:
+      - oem:hella_corsa_bougies_demarrage_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:hella_audi_bobine_defectueuse_20261223
+      - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
+      - oem:kia_cd_proceed2021_catalyseur_20261224
+      - oem:delphi_diagnostic_allumage_20261223
+      truth_level: sourced
+    maintenance_interval:
+      content_md: |-
+        On change une bobine quand la panne est confirmée. Suivez aussi le carnet d'entretien, si le constructeur y parle des bobines.
+
+        Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau dans le puits de la bougie, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      truth_level: sourced
+    before_replacement:
+      content_md: |-
+        Faites d'abord confirmer la panne. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
+
+        À réunir :
+
+        - la bobine neuve, à la bonne référence ;
+        - la notice, avec le couple des vis ;
+        - l'outil adapté aux vis de la bobine ;
+        - un outil de diagnostic, pour lire et effacer les codes.
+      source_ids:
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_aygo_rates_bougies_20261224
+      truth_level: sourced
+    safety_warnings:
+      content_md: |-
+        Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, un contact avec ces pièces sous tension peut être mortel. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:kia_dee2024_haute_tension_20261224
+      - oem:kia_cd2022_bougies_allumage_20261223
+      - oem:renault_captur2_niveau_vidange_huile
+      - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
+      - oem:kia_cd_proceed2021_catalyseur_20261224
+      truth_level: sourced
+    pre_install_checks:
+      content_md: |-
+        - **Boîtier** : sans fissure, connecteur entier.
+        - **Référence, connecteur et embout** : identiques à ceux de l'ancienne bobine.
+        - **Puits de la bougie** : sec, sans huile ni eau. Sinon, trouver d'où vient la fuite.
+        - **Bougie** : la sortir et regarder son état avant de monter la bobine neuve.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:delphi_conseils_reparation_bobines_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      truth_level: sourced
+    professional_help:
+      content_md: |-
+        Passez par un atelier si :
+
+        - vous n'avez pas d'outil de diagnostic pour trouver le cylindre en cause ;
+        - la bobine reste collée dans le puits ;
+        - il y a de l'huile ou de l'eau autour de la bougie ;
+        - la bobine neuve ne règle pas le problème : l'alimentation ou la commande peut être en cause.
+      source_ids:
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      truth_level: sourced
+    removal_procedure:
+      content_md: |-
+        1. Couper le contact et laisser refroidir le moteur.
+        2. Retirer le cache du moteur, s'il y en a un.
+        3. Repérer la bobine à changer.
+        4. Déverrouiller le connecteur électrique et le débrancher. Débrancher aussi le fil de la seconde bougie, si la bobine en a un.
+        5. Retirer les vis de fixation.
+        6. Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher.
+      source_ids:
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:kia_cd2022_bougies_allumage_20261223
+      - oem:renault_captur2_niveau_vidange_huile
+      - oem:delphi_remplacement_bobine_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      truth_level: sourced
+    installation_procedure:
+      content_md: |-
+        1. Présenter la bobine neuve droite, dans l'axe de la bougie.
+        2. L'enfoncer jusqu'au bout : l'embout doit coiffer complètement la bougie.
+        3. Remettre les vis et les serrer au couple du constructeur.
+        4. Remettre le fil de la seconde bougie, s'il existe.
+        5. Rebrancher le connecteur à fond et vérifier son verrou.
+        6. Remettre le cache du moteur.
+      source_ids:
+      - oem:delphi_remplacement_bobine_allumage_20261223
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_conseils_reparation_bobines_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      truth_level: sourced
+    common_mistakes:
+      content_md: |-
+        - **Changer la bobine sans contrôler la bougie** : une bougie usée donne les mêmes ratés, et la panne reste → regarder les deux.
+        - **Faire levier ou tourner pour la sortir** : la bobine ou son embout peut casser dans le puits → tirer droit, avec l'outil prévu si besoin.
+        - **Mal enfoncer l'embout** : le contact est mauvais et les ratés continuent → pousser jusqu'au bout.
+        - **Laisser l'huile ou l'eau dans le puits** : la bobine neuve s'abîme à son tour → réparer la fuite d'abord.
+      source_ids:
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_corsa_bougies_demarrage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      - oem:delphi_remplacement_bobine_allumage_20261223
+      - oem:delphi_conseils_reparation_bobines_20261223
+      truth_level: sourced
+    post_install_checks:
+      content_md: |-
+        - **Codes défaut** : les effacer avec l'outil de diagnostic, puis vérifier qu'ils ne reviennent pas.
+        - **Ralenti et accélération** : le moteur tourne rond, sans ratés.
+        - **Essai sur route** : court, puis nouveau contrôle du voyant moteur.
+      source_ids:
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:hella_aygo_rates_bougies_20261224
+      - oem:hella_controle_bobine_allumage_20261223
+      truth_level: sourced
+    faq:
+      content_md: |-
+        ## Quels sont les symptômes d'une bobine d'allumage défectueuse ?
+
+        Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume. Un outil de diagnostic aide à trouver le cylindre concerné.
+
+        ## Peut-on rouler avec une bobine d'allumage HS ?
+
+        Non. Le cylindre concerné envoie de l'essence non brûlée vers le catalyseur, qui peut surchauffer. Arrêtez-vous dans un endroit sûr et faites contrôler la voiture.
+
+        ## Pourquoi une bobine d'allumage tombe-t-elle en panne à chaud ?
+
+        La chaleur du moteur fatigue la bobine. Si les ratés n'apparaissent que moteur chaud, dites-le à l'atelier : la panne peut être absente au contrôle à froid.
+
+        ## Comment tester une bobine d'allumage ?
+
+        On lit les codes défaut, on regarde la bobine, puis on mesure sa résistance au multimètre. La bonne valeur est celle du constructeur : elle change d'une bobine à l'autre.
+
+        ## Faut-il changer toutes les bobines en même temps ?
+
+        Changez d'abord celle dont la panne est confirmée. Contrôlez aussi les bougies. Pour les autres bobines, demandez l'avis de l'atelier.
+
+        ## Quelle est la durée de vie d'une bobine d'allumage ?
+
+        Il n'y a pas de durée valable pour toutes les voitures. La chaleur, l'huile, l'eau ou des fils abîmés la raccourcissent.
+      source_ids:
+      - oem:hella_controle_bobine_allumage_20261223
+      - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
+      - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
+      - oem:kia_cd_proceed2021_catalyseur_20261224
+      truth_level: sourced
+      qa:
+      - question: Quels sont les symptômes d'une bobine d'allumage défectueuse ?
+        answer_md: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume. Un outil de diagnostic aide à trouver le cylindre concerné.
+        source_ids:
+        - oem:hella_controle_bobine_allumage_20261223
+        - oem:delphi_entretien_bobines_allumage_20261223
+        - oem:delphi_diagnostic_allumage_20261223
+      - question: Peut-on rouler avec une bobine d'allumage HS ?
+        answer_md: Non. Le cylindre concerné envoie de l'essence non brûlée vers le catalyseur, qui peut surchauffer. Arrêtez-vous dans un endroit sûr et faites contrôler la voiture.
+        source_ids:
+        - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
+        - oem:kia_cd_proceed2021_catalyseur_20261224
+      - question: Pourquoi une bobine d'allumage tombe-t-elle en panne à chaud ?
+        answer_md: 'La chaleur du moteur fatigue la bobine. Si les ratés n''apparaissent que moteur chaud, dites-le à l''atelier : la panne peut être absente au contrôle à froid.'
+        source_ids:
+        - oem:hella_controle_bobine_allumage_20261223
+        - oem:delphi_entretien_bobines_allumage_20261223
+        - oem:delphi_diagnostic_allumage_20261223
+      - question: Comment tester une bobine d'allumage ?
+        answer_md: 'On lit les codes défaut, on regarde la bobine, puis on mesure sa résistance au multimètre. La bonne valeur est celle du constructeur : elle change d''une bobine à l''autre.'
+        source_ids:
+        - oem:hella_controle_bobine_allumage_20261223
+        - oem:delphi_entretien_bobines_allumage_20261223
+      - question: Faut-il changer toutes les bobines en même temps ?
+        answer_md: Changez d'abord celle dont la panne est confirmée. Contrôlez aussi les bougies. Pour les autres bobines, demandez l'avis de l'atelier.
+        source_ids:
+        - oem:hella_controle_bobine_allumage_20261223
+        - oem:delphi_entretien_bobines_allumage_20261223
+      - question: Quelle est la durée de vie d'une bobine d'allumage ?
+        answer_md: Il n'y a pas de durée valable pour toutes les voitures. La chaleur, l'huile, l'eau ou des fils abîmés la raccourcissent.
+        source_ids:
+        - oem:hella_controle_bobine_allumage_20261223
+        - oem:delphi_entretien_bobines_allumage_20261223
+        - oem:delphi_diagnostic_allumage_20261223
+content_hash: sha256:772c4c605f2855aa21d32ea0a00910764334bec151f609cb7a0678f988a64fbb
+---
+
+## Définition
+
+La bobine d'allumage est un petit transformateur électrique. Elle donne à la bougie la haute tension nécessaire à l'étincelle.
+
+Pour la pièce qui fait l'étincelle : voir [[bougie-d-allumage]]. Pour les fils haute tension : voir [[faisceau-d-allumage]].
+
+## Rôle technique
+
+La bobine d'allumage transforme le courant de la batterie en haute tension. Cette tension permet à la bougie de faire son étincelle, sur un moteur à essence.
+
+Selon la voiture, une bobine sert un seul cylindre, deux cylindres ou tout le moteur.
+
+## En bref (facettes décisionnelles)
+
+- **À quoi elle sert** : fournir la haute tension à une ou plusieurs bougies.
+- **Le contrôle à faire d'abord** : code défaut, état de la bougie, huile ou eau dans le puits.
+- **Le geste qui compte** : la sortir droite, puis l'enfoncer jusqu'au bout.
+- **Quand la changer** : quand la panne est confirmée.
+
+## Fonctionnement
+
+La bobine contient deux enroulements de fil autour d'un noyau de fer. Le courant de la batterie passe dans le premier. Quand il est coupé, une haute tension naît dans le second et part vers la bougie.
+
+## Symptômes & diagnostic
+
+Une bougie usée ou un fil abîmé donne presque les mêmes signes. Le code défaut aide à trouver le cylindre en cause.
+
+- **Moteur qui a des ratés, surtout à l'accélération** : un cylindre ne travaille plus. Arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
+- **Perte de puissance** : l'étincelle est trop faible, ou le moteur passe en mode dégradé.
+- **Démarrage difficile ou impossible** : la bougie ne reçoit plus assez de tension.
+- **Voyant moteur allumé** : un défaut est enregistré, à lire avec un outil de diagnostic.
+
+Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
+
+## Critères de choix selon le véhicule
+
+Partez de la voiture et de l'ancienne bobine. À vérifier :
+
+- la voiture exacte et son moteur ;
+- la référence inscrite sur l'ancienne bobine ;
+- le montage : crayon, double ou unique ;
+- la forme du connecteur électrique ;
+- l'embout côté bougie, qui doit correspondre à la bougie ou au fil.
+
+### Formes et types
+
+- **Bobine crayon** : une par cylindre, posée directement sur la bougie.
+- **Bobine double** : une pour deux bougies.
+- **Bobine unique** : sur les voitures plus anciennes, avec un distributeur d'allumage.
+
+## Entretien & bonnes pratiques
+
+On change une bobine quand la panne est confirmée. Suivez aussi le carnet d'entretien, si le constructeur y parle des bobines.
+
+Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau dans le puits de la bougie, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
+
+## Avant de remplacer la pièce
+
+Faites d'abord confirmer la panne. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
+
+À réunir :
+
+- la bobine neuve, à la bonne référence ;
+- la notice, avec le couple des vis ;
+- l'outil adapté aux vis de la bobine ;
+- un outil de diagnostic, pour lire et effacer les codes.
+
+## Précautions de sécurité
+
+Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, un contact avec ces pièces sous tension peut être mortel. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
+
+Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
+
+## Vérifier la pièce avant le remontage
+
+- **Boîtier** : sans fissure, connecteur entier.
+- **Référence, connecteur et embout** : identiques à ceux de l'ancienne bobine.
+- **Puits de la bougie** : sec, sans huile ni eau. Sinon, trouver d'où vient la fuite.
+- **Bougie** : la sortir et regarder son état avant de monter la bobine neuve.
+
+## Quand confier l'intervention à un professionnel
+
+Passez par un atelier si :
+
+- vous n'avez pas d'outil de diagnostic pour trouver le cylindre en cause ;
+- la bobine reste collée dans le puits ;
+- il y a de l'huile ou de l'eau autour de la bougie ;
+- la bobine neuve ne règle pas le problème : l'alimentation ou la commande peut être en cause.
+
+## Démontage de la pièce
+
+1. Couper le contact et laisser refroidir le moteur.
+2. Retirer le cache du moteur, s'il y en a un.
+3. Repérer la bobine à changer.
+4. Déverrouiller le connecteur électrique et le débrancher. Débrancher aussi le fil de la seconde bougie, si la bobine en a un.
+5. Retirer les vis de fixation.
+6. Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher.
+
+## Remontage de la pièce
+
+1. Présenter la bobine neuve droite, dans l'axe de la bougie.
+2. L'enfoncer jusqu'au bout : l'embout doit coiffer complètement la bougie.
+3. Remettre les vis et les serrer au couple du constructeur.
+4. Remettre le fil de la seconde bougie, s'il existe.
+5. Rebrancher le connecteur à fond et vérifier son verrou.
+6. Remettre le cache du moteur.
+
+## Erreurs à éviter
+
+- **Changer la bobine sans contrôler la bougie** : une bougie usée donne les mêmes ratés, et la panne reste → regarder les deux.
+- **Faire levier ou tourner pour la sortir** : la bobine ou son embout peut casser dans le puits → tirer droit, avec l'outil prévu si besoin.
+- **Mal enfoncer l'embout** : le contact est mauvais et les ratés continuent → pousser jusqu'au bout.
+- **Laisser l'huile ou l'eau dans le puits** : la bobine neuve s'abîme à son tour → réparer la fuite d'abord.
+
+## Contrôles après le remontage
+
+- **Codes défaut** : les effacer avec l'outil de diagnostic, puis vérifier qu'ils ne reviennent pas.
+- **Ralenti et accélération** : le moteur tourne rond, sans ratés.
+- **Essai sur route** : court, puis nouveau contrôle du voyant moteur.
+
+## FAQ
+
+### Quels sont les symptômes d'une bobine d'allumage défectueuse ?
+
+Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume. Un outil de diagnostic aide à trouver le cylindre concerné.
+
+### Peut-on rouler avec une bobine d'allumage HS ?
+
+Non. Le cylindre concerné envoie de l'essence non brûlée vers le catalyseur, qui peut surchauffer. Arrêtez-vous dans un endroit sûr et faites contrôler la voiture.
+
+### Pourquoi une bobine d'allumage tombe-t-elle en panne à chaud ?
+
+La chaleur du moteur fatigue la bobine. Si les ratés n'apparaissent que moteur chaud, dites-le à l'atelier : la panne peut être absente au contrôle à froid.
+
+### Comment tester une bobine d'allumage ?
+
+On lit les codes défaut, on regarde la bobine, puis on mesure sa résistance au multimètre. La bonne valeur est celle du constructeur : elle change d'une bobine à l'autre.
+
+### Faut-il changer toutes les bobines en même temps ?
+
+Changez d'abord celle dont la panne est confirmée. Contrôlez aussi les bougies. Pour les autres bobines, demandez l'avis de l'atelier.
+
+### Quelle est la durée de vie d'une bobine d'allumage ?
+
+Il n'y a pas de durée valable pour toutes les voitures. La chaleur, l'huile, l'eau ou des fils abîmés la raccourcissent.
+
+## Provenance & qualité
+
+Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. HELLA et Delphi fabriquent des bobines et portent l'essentiel des gestes. Une précaution à une seule source reste dans le texte : le contact mortel avec la haute tension (HELLA). Elle attend le département 11.
+
+### Limites
+
+L'arrêt de la voiture en cas de ratés vient de deux notices, Nissan et Kia ; elles parlent des ratés, pas de la bobine.
+
+Désaccord : HELLA et Delphi donnent des résistances différentes. Aucun chiffre n'est écrit, le texte renvoie à la valeur du constructeur.
+
+Restent hors du texte, faute d'un second éditeur : la durée de vie en kilomètres, l'effet d'une bougie usée sur la bobine, la graisse sur l'embout, le changement des bougies en même temps que la bobine et les retours de flamme (Delphi), l'échange de deux bobines pour trouver la panne (HELLA, pour une voiture). Aucune source ne décrit une panne qui n'apparaît qu'à chaud : la réponse de la FAQ ne parle que de l'effet de la chaleur.

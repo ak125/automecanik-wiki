@@ -1053,6 +1053,70 @@ sources:
       seulement, aucune preuve de diagnostic ou de compatibilité. Symptômes, choix,
       entretien, FAQ et preuves d’atelier indépendantes restent à obtenir.'
 
+  # ─── Courroie d'accessoire, blocs R3 (mandat MW, 2026-12-24) ───
+  - slug: delphi_compresseur_climatisation_20261224
+    title: 'Delphi — Compresseur de climatisation, courroie et bruits'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-9591d01eb4f188faf11935eff41ec1e6cb6a0efc638e35302a32363432c5bb38
+      expected_sha256: 'sha256:5d1b7cef5d16d3549ab56e890fb24c8b8f2c703814caa85a69434c83b878b675'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/delphiautoparts-com-wl-mw-delphi-compresseur-courroie-202612-9591d01e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur le compresseur de climatisation (capture RAW du 2026-12-24, sha256:5d1b7cef…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-change-a-car-ac-compressor-a-step-by-step-guide
+      Passages retenus : compresseur entraîné par courroie ; bruit dû à une courroie mal alignée ; clé dynamométrique pour serrer au bon couple.
+      Portée : générique, voitures avec climatisation.
+      Ne fonde PAS : le remplacement de la courroie d'accessoire, un couple, une tension ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_sp2_2024_voyants_20261224
+    title: 'Kia — Voyants du tableau de bord (notice SP2 2024)'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-f7caad207d86a64d4013d2bb36c41d8374d77be63bca848867348360a70522fb
+      expected_sha256: 'sha256:9019c3a130e0a0460fa0bea235c70a5946f6db44844c54caa741d919fdb127fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-voyant-charge-courroie-202612-f7caad20.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia SP2 2024, page des voyants (capture RAW du 2026-12-24, sha256:9019c3a1…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/SP2/2024/en_US/topics/chapter4_21_1.html
+      Passages retenus : voyant de charge : gagner un endroit sûr, s'arrêter, couper le moteur, regarder si la courroie de l'alternateur est détendue ou rompue, faire contrôler.
+      Portée : Kia SP2 2024.
+      Ne fonde PAS : une méthode de remplacement ni une valeur de tension.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_sp2_2024_courroies_entrainement_20261224
+    title: 'Kia — Points d''entretien, courroies d''entraînement (notice SP2 2024)'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-85e0db6391d11ff6906e9844dd973bef8209beb03f7a83457c7e53f28b1e21d3
+      expected_sha256: 'sha256:7410dc0bdb8bd162274780ff8b6640e946a509cda71c67ca907532cfd38899cb'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-courroies-entrainement-202612-85e0db63.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia SP2 2024, points d'entretien (capture RAW du 2026-12-24, sha256:7410dc0b…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/Kia/9f1f29ff-d831-418a-9964-8c1c4ad70708/topics/t00675.html
+      Passages retenus : coupures, fissures, usure excessive, huile sur la courroie ; tension à contrôler et à régler ; contact coupé pendant le contrôle.
+      Portée : Kia SP2 2024.
+      Ne fonde PAS : un intervalle valable pour d'autres véhicules ni une valeur de tension.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_poulie_alternateur_20261021
     title: Fonctionnement et pose de la poulie roue libre d’alternateur
     publisher: HELLA TECH WORLD

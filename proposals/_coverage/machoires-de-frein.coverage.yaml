@@ -340,7 +340,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-quality-tiers-043
   section: '## Marques & qualité'
-  text_anchor: l'homologation ECE R90
+  text_anchor: homologuées ECE R90
   source_slug: ate_machoires_frein_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -348,7 +348,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-quality-tiers-044
   section: '## Marques & qualité'
-  text_anchor: l'homologation ECE R90
+  text_anchor: homologuées ECE R90
   source_slug: zf_frein_tambour_produits_20261222
   evidence_type: oem_technical_page
   confidence: high

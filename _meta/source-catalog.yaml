@@ -996,6 +996,70 @@ sources:
       chiffré, ni la cause d'un voyant de frein allumé (relève de l'outil de
       diagnostic).
 
+  # ─── Kit de distribution, blocs R3 (mandat MW, 2026-12-24) ───
+  - slug: mahle_entretien_refroidissement_20261224
+    title: 'MAHLE — Entretien du circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-ec30623534c32e082d0d8f6351f8fbc278ee1cd1a90583235ee53ddbeaa43029
+      expected_sha256: 'sha256:bb7eb77ff4fe4fde0d8945ffafe29a4a46cded2ec7632ad0b15200ef518f4de0'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-entretien-refroidissem-ec306235.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le circuit de refroidissement (capture RAW du 2026-12-24, sha256:bb7eb77f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/maintenance-cooling-circuit
+      Passages retenus : rinçage du circuit ; joints à remplacer ; air dans le circuit et surchauffe ; liquide approuvé par le constructeur.
+      Portée : générique, voitures à moteur thermique.
+      Ne fonde PAS : un intervalle, une quantité ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: mahle_purge_refroidissement_20261224
+    title: 'MAHLE — Chasser l''air du circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-d5d7eee9cd03b1c8b8a956113d8a3a185a4000e8cf78a07f22129a1833accdcb
+      expected_sha256: 'sha256:7840dade0f393b7285669b48320d79190c04bd4cc1def7b730403d6063256eef'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-purge-refroidissement--d5d7eee9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur la purge du circuit (capture RAW du 2026-12-24, sha256:7840dade…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/relief-through-venting
+      Passages retenus : air qui entre quand le circuit est ouvert ; surchauffe locale ; purge après réparation.
+      Portée : générique, écrit à propos du thermostat.
+      Ne fonde PAS : une méthode propre à une pompe à eau ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: mahle_joints_thermostat_20261224
+    title: 'MAHLE — Pâte à joint et circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-5afb8fd587419a9d4a0a3e05367473654bee02b12b763c30361b1f00a8b3b084
+      expected_sha256: 'sha256:627dc3627e0061becaf72b7a076da2a6f02c8b39a5e454e748783969f74dcc64'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-joints-etancheite-2026-5afb8fd5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur les joints du thermostat (capture RAW du 2026-12-24, sha256:627dc362…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/completly-sealed
+      Passages retenus : excès de pâte à joint qui passe dans le circuit ; liquide qui circule mal ; purge soignée.
+      Portée : générique, écrit à propos du thermostat.
+      Ne fonde PAS : une règle propre au joint de la pompe à eau ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_techworld_egr_20261021
     title: Recirculation des gaz d’échappement — structure et diagnostic
     publisher: HELLA TECH WORLD

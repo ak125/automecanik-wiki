@@ -1780,7 +1780,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-223
   section: '## Pose de la pièce'
-  text_anchor: Poser les plaquettes, garniture contre le disque
+  text_anchor: Monter les plaquettes, garniture contre le disque
   source_slug: hella_plaquette_structure_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -2274,3 +2274,35 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: plaquette-installation-procedure-285
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-286
+  section: '## Pose de la pièce'
+  text_anchor: la voiture peut mal freiner
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-287
+  section: '## Pose de la pièce'
+  text_anchor: la voiture peut mal freiner
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-post-install-checks-288
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

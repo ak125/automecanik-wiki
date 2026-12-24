@@ -556,7 +556,7 @@ entity_data:
         11. Remonter l'étrier sans tordre ni tendre le flexible. Remplacer les vis autobloquantes par des vis neuves.
         12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
         13. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-        14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur.
+        14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur. Selon Kia, la roue doit être bien plaquée et ses écrous sans huile ni graisse, sinon elle peut se détacher.
         15. Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme : selon ATE, sans cela, le premier freinage ne marche pas. Pour la façon d'appuyer, suivre la consigne du constructeur.
         16. Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
         17. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
@@ -578,6 +578,7 @@ entity_data:
       - oem:ate_montage_disque_20261222
       - oem:brembo_notice_remplacement_disque_20261222
       - oem:jurid_bruit_freinage_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -828,7 +829,7 @@ Confier le travail à un professionnel dans ces cas :
 11. Remonter l'étrier sans tordre ni tendre le flexible. Remplacer les vis autobloquantes par des vis neuves.
 12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
 13. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur.
+14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur. Selon Kia, la roue doit être bien plaquée et ses écrous sans huile ni graisse, sinon elle peut se détacher.
 15. Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme : selon ATE, sans cela, le premier freinage ne marche pas. Pour la façon d'appuyer, suivre la consigne du constructeur.
 16. Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
 17. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
@@ -886,6 +887,8 @@ Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, co
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Jurid appartient à Tenneco, Delphi à PHINIA : deux éditeurs de plus. Kia parle pour ses voitures ; seules ses consignes générales sont retenues, comme seconde source.
 
 Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

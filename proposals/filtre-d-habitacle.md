@@ -313,7 +313,7 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser.
+        Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif.
 
         Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
@@ -508,7 +508,7 @@ Le filtre se trouve le plus souvent derrière la boîte à gants ou sous la plan
 
 ## Précautions de sécurité
 
-Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser.
+Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif.
 
 Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
@@ -628,6 +628,6 @@ Compléments MQ-3 à MQ-5 (2026-12-24), règle P52 : un fait à deux éditeurs i
 
 Remis avec deux éditeurs : « une fois par an ou tous les 15 000 km » (MANN-FILTER, Ryco, Valeo, MAHLE) ; jusqu'à deux ans (MAHLE, Renault) ; boîte à gants à abaisser (Ryco, Kia) ; voitures anciennes sans filtre (MAHLE, Valeo). Renault et Carglass donnent aussi 15 000 à 20 000 km.
 
-Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : circuit de climatisation sous haute pression, moteur arrêté et refroidi avant de travailler sous le capot (Renault et Nissan) ; essuie-vitres sur arrêt (Renault).
+Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : circuit de climatisation (haute pression, gaz nocif), moteur arrêté et refroidi avant de travailler sous le capot (Renault et Nissan) ; essuie-vitres sur arrêt (Renault).
 
 Faits à un seul éditeur, à confirmer, hors du texte : nettoyage du logement, auvent et cadre du filtre sous le capot (Ryco) ; butées et sangle de la boîte à gants, autres pièces à ne pas abîmer, bruit d'un filtre mal posé (Kia) ; ajustement exact au logement, peu d'air avec le ventilateur au maximum, boîtier à ajouter sur certaines voitures anciennes, charbon actif à la place d'un filtre simple (MAHLE) ; numéro d'origine inscrit sur la pièce, pose du couvercle sur la Smart 450 (HELLA) ; revêtement contre les moisissures (MANN-FILTER) ; filtre écrasé ou abîmé (Delphi).

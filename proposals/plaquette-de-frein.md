@@ -517,7 +517,7 @@ entity_data:
         2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
         3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
         4. Poser tout de suite la voiture sur des chandelles.
-        5. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, certaines pièces ont des bords coupants.
+        5. Mettre des gants et un masque, puis démonter la roue. Selon Brembo, certaines pièces ont des bords coupants.
         6. Travailler un côté à la fois : l'autre côté sert de modèle.
         7. Débrancher le témoin d'usure avant de sortir l'étrier.
         8. Noter la place et le sens des plaquettes, des ressorts et des clips.
@@ -550,9 +550,9 @@ entity_data:
         5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
         6. Repousser le piston lentement avec un repousse-piston. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
         7. Monter les ressorts et les clips neufs, à la même place que les anciens.
-        8. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
+        8. Monter les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
         9. Vérifier que les plaquettes bougent librement dans leur logement.
-        10. Ne jamais mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
+        10. Ne jamais mettre de graisse sur la garniture ni sur le disque : la voiture peut mal freiner. Remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
         11. Remonter l'étrier sans tordre ni tendre le flexible. Remplacer les vis autobloquantes par des vis neuves.
         12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
         13. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
@@ -595,7 +595,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier qu'il n'y a aucune fuite.
-        - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
+        - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage. Compléter seulement avec du liquide neuf prévu pour la voiture.
         - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
         - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
         - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
@@ -803,7 +803,7 @@ Confier le travail à un professionnel dans ces cas :
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
 3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
 4. Poser tout de suite la voiture sur des chandelles.
-5. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, certaines pièces ont des bords coupants.
+5. Mettre des gants et un masque, puis démonter la roue. Selon Brembo, certaines pièces ont des bords coupants.
 6. Travailler un côté à la fois : l'autre côté sert de modèle.
 7. Débrancher le témoin d'usure avant de sortir l'étrier.
 8. Noter la place et le sens des plaquettes, des ressorts et des clips.
@@ -822,9 +822,9 @@ Confier le travail à un professionnel dans ces cas :
 5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
 6. Repousser le piston lentement avec un repousse-piston. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
 7. Monter les ressorts et les clips neufs, à la même place que les anciens.
-8. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
+8. Monter les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
 9. Vérifier que les plaquettes bougent librement dans leur logement.
-10. Ne jamais mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
+10. Ne jamais mettre de graisse sur la garniture ni sur le disque : la voiture peut mal freiner. Remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
 11. Remonter l'étrier sans tordre ni tendre le flexible. Remplacer les vis autobloquantes par des vis neuves.
 12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
 13. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
@@ -842,7 +842,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier qu'il n'y a aucune fuite.
-- Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
+- Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage. Compléter seulement avec du liquide neuf prévu pour la voiture.
 - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
 - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
 - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
@@ -884,6 +884,8 @@ Les fabricants réservent ce travail à une personne qualifiée.
 Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, complément MP-4)**, sans promotion. Elle remplacera la proposition #159 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Jurid appartient à Tenneco, Delphi à PHINIA : deux éditeurs de plus. Kia parle pour ses voitures ; seules ses consignes générales sont retenues, comme seconde source.
+
+Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

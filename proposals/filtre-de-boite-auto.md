@@ -106,7 +106,7 @@ provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
-review_notes: 'Révisée le 2026-12-24 (mandat MQ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#171, 4a5bf49b), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en neuf questions séparées. Les sept premières pages de cinq éditeurs (MANN-FILTER, ZF, MAHLE, febi pour deux pages, Renault pour deux notices) sont au catalogue de main depuis #193, en to_capture. Chaque phrase affichée tient à deux éditeurs indépendants, renvoie au document d''entretien ou au professionnel, ou commence par « Selon … ». À confirmer par le département 11 : véhicule hybride (ZF), message de surchauffe et ajout d''huile (Renault). exportable.seo reste à false : le schéma l''exige tant que la fiche nouvelle n''est pas approuvée. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Compléments MQ-3 à MQ-5 (2026-12-24) : dépose, pose et contrôle du niveau ajoutés avec deux éditeurs (Ryco, ZF ; PR RAW 108, non fusionnée) ; précautions à un seul éditeur affichées avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
+review_notes: 'Révisée le 2026-12-24 (mandat MQ, session Claude Code autrice, pour le département 06), à partir de la proposition du mandat KT (#171, 4a5bf49b), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en neuf questions séparées. Les sept premières pages de cinq éditeurs (MANN-FILTER, ZF, MAHLE, febi pour deux pages, Renault pour deux notices) sont au catalogue de main depuis #193, en to_capture. Chaque phrase affichée tient à deux éditeurs indépendants, renvoie au document d''entretien ou au professionnel, ou commence par « Selon … ». À confirmer par le département 11 : véhicule hybride (ZF), message de surchauffe et ajout d''huile (Renault). exportable.seo reste à false : le schéma l''exige tant que la fiche nouvelle n''est pas approuvée. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Compléments MQ-3 à MQ-5 (2026-12-24) : dépose, pose et contrôle du niveau ajoutés avec deux éditeurs (Ryco, ZF ; PR RAW 108, non fusionnée) ; précautions à un seul éditeur affichées avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export. Mandat MS : reviennent dans le texte l''interdiction d''ajouter de l''huile à une boîte sans entretien prévu (Renault), le bouchon et le joint neufs (ZF) et la recherche de fuites moteur en marche (Ryco).'
 no_disputed_claims: true
 confidence_score: 0.87
 exportable:
@@ -210,7 +210,7 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
+        Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand. S'il n'est pas prévu, selon Renault, il ne faut pas ajouter d'huile.
 
         Quand on remorque souvent, changer cette huile plus tôt.
       source_ids:
@@ -298,7 +298,7 @@ entity_data:
         2. Monter le filtre neuf avec son joint neuf.
         3. Remonter le carter avec un joint neuf.
         4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
-        5. Remettre le bouchon de vidange. Remplir ensuite la boîte d'huile neuve.
+        5. Remettre le bouchon de vidange. Selon ZF, monter un bouchon et un joint neufs. Remplir ensuite la boîte d'huile neuve.
         6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
       source_ids:
       - oem:ryco_vidange_boite_auto_20261224
@@ -319,6 +319,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
+        - **Fuites** : selon Ryco, les chercher moteur en marche.
       source_ids:
       - oem:ryco_vidange_boite_auto_20261224
       - oem:zf_vidange_boite_auto_20261224
@@ -479,7 +480,7 @@ Il se vend seul ou dans un kit de vidange, avec les joints.
 
 ## Entretien & bonnes pratiques
 
-Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand.
+Le filtre se change en même temps que l'huile de la boîte. Le document d'entretien du véhicule indique si cet entretien est prévu, et quand. S'il n'est pas prévu, selon Renault, il ne faut pas ajouter d'huile.
 
 Quand on remorque souvent, changer cette huile plus tôt.
 
@@ -530,7 +531,7 @@ Beaucoup de boîtes automatiques sont difficiles à entretenir.
 2. Monter le filtre neuf avec son joint neuf.
 3. Remonter le carter avec un joint neuf.
 4. Mettre d'abord toutes les vis à la main. Les serrer ensuite en partant du centre, à la force demandée par le constructeur.
-5. Remettre le bouchon de vidange. Remplir ensuite la boîte d'huile neuve.
+5. Remettre le bouchon de vidange. Selon ZF, monter un bouchon et un joint neufs. Remplir ensuite la boîte d'huile neuve.
 6. Démarrer, puis passer les vitesses l'une après l'autre, pour faire circuler l'huile.
 
 ## Erreurs à éviter
@@ -541,6 +542,7 @@ Beaucoup de boîtes automatiques sont difficiles à entretenir.
 ## Contrôles après la pose
 
 - **Niveau d'huile** : le contrôler à la température demandée par le constructeur. Compléter s'il en manque, laisser couler le surplus.
+- **Fuites** : selon Ryco, les chercher moteur en marche.
 
 ## Marques & qualité
 
@@ -645,14 +647,14 @@ Compléments MQ-3 à MQ-5 (2026-12-24), règle P52 : un fait à deux éditeurs i
 
 Ajoutés avec deux éditeurs (Ryco et ZF) : dépose, pose, contrôle du niveau, morceaux de métal dans l'huile, vidange plus tôt quand on remorque souvent. Véhicule tenu par un cric : Nissan et Kia.
 
-Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : véhicule hybride (ZF) ; message de surchauffe et ajout d'huile (Renault, deux notices).
+Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : véhicule hybride (ZF) ; ajout d'huile (Renault, deux notices) ; bouchon de vidange et joint neufs (ZF) ; fuites à chercher moteur en marche (Ryco).
 
 Faits à un seul éditeur, à confirmer, hors du texte :
 
 - Types : filtre plat, à visser, élément plissé (MANN-FILTER) ; carter en plastique avec filtre intégré, à changer d'un bloc (ZF).
 - Entretien : contrôle vers 80 000 km, pièce souvent traitée comme une pièce à vie, panne coûteuse (MANN-FILTER) ; remplacement vers 190 000 km en usage normal (Ryco). Les deux repères ne concordent pas : la fiche renvoie au document d'entretien.
 - Signes : patinage, bruits inhabituels (Ryco) ; huile qui sent le brûlé (ZF).
-- Geste : pont élévateur, moteur tiédi avant la vidange, recherche de fuite moteur en marche, essai sur route (Ryco) ; vis et bouchon neufs, carter à desserrer dans l'ordre demandé, dégâts d'un mauvais niveau, additifs à éviter, 30 à 40 °C pour certaines boîtes ZF (ZF).
+- Geste : pont élévateur, moteur tiédi avant la vidange, essai sur route (Ryco) ; vis neuves, carter à desserrer dans l'ordre demandé, dégâts d'un mauvais niveau, additifs à éviter, 30 à 40 °C pour certaines boîtes ZF (ZF).
 - Huile accordée à la boîte et à choisir dans la liste du fabricant (ZF) : renvoi au document d'entretien.
 - Atelier : station de vidange raccordée à la boîte, mécanisme des à-coups (MAHLE).
 
@@ -660,4 +662,4 @@ Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » es
 
 Cette fiche porte sur la boîte automatique des voitures et des utilitaires légers. Elle ne donne ni compatibilité véhicule, ni référence, ni prix. Les pages archivées sont en anglais, sauf une notice Renault.
 
-Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : s'arrêter et laisser refroidir la boîte si le message de surchauffe s'affiche, et ne pas ajouter d'huile à une boîte sans entretien périodique (Renault, deux notices) ; trois formes de filtre, plat, à visser ou élément plissé, et trois types de boîte (MANN-FILTER) ; filtre intégré au carter en plastique (ZF) ; média conçu pour maintenir le débit (febi) ; filtres faits pour la chaleur et les fortes charges (MANN-FILTER et febi, deux affirmations différentes). Le rôle des aimants des kits n'est pas décrit. Voiture levée avant la première étape : Ryco seul le dit ; ZF fait retirer les caches sous la voiture, sans parler de la lever.
+Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : s'arrêter et laisser refroidir la boîte si le message de surchauffe s'affiche (Renault, deux notices) ; trois formes de filtre, plat, à visser ou élément plissé, et trois types de boîte (MANN-FILTER) ; filtre intégré au carter en plastique (ZF) ; média conçu pour maintenir le débit (febi) ; filtres faits pour la chaleur et les fortes charges (MANN-FILTER et febi, deux affirmations différentes). Le rôle des aimants des kits n'est pas décrit. Voiture levée avant la première étape : Ryco seul le dit ; ZF fait retirer les caches sous la voiture, sans parler de la lever.

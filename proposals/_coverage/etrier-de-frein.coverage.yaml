@@ -1092,16 +1092,16 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-professional-help-137
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Un étrier mal monté peut provoquer un accident
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  text_anchor: Les fabricants recommandent un technicien qualifié
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: etrier-professional-help-138
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Un étrier mal monté peut provoquer un accident
-  source_slug: hella_montage_disque_20261224
+  text_anchor: Les fabricants recommandent un technicien qualifié
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1109,28 +1109,20 @@ coverage_entries:
 - claim_id: etrier-professional-help-139
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants recommandent un technicien qualifié
-  source_slug: ate_etriers_frein_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: etrier-professional-help-140
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Les fabricants recommandent un technicien qualifié
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-professional-help-141
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Les fabricants recommandent un technicien qualifié
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-142
+- claim_id: etrier-professional-help-140
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: un étrier mal monté peut provoquer un accident
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-removal-procedure-141
   section: '## Dépose de la pièce'
   text_anchor: mettre d'abord l'étrier arrière en mode entretien
   source_slug: zf_epb_plaquettes_20261224
@@ -1138,7 +1130,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-143
+- claim_id: etrier-removal-procedure-142
   section: '## Dépose de la pièce'
   text_anchor: mettre d'abord l'étrier arrière en mode entretien
   source_slug: ate_changer_plaquettes_20261224
@@ -1146,7 +1138,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-144
+- claim_id: etrier-removal-procedure-143
   section: '## Dépose de la pièce'
   text_anchor: mettre d'abord l'étrier arrière en mode entretien
   source_slug: hella_frein_electrique_20261224
@@ -1154,7 +1146,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-145
+- claim_id: etrier-removal-procedure-144
   section: '## Dépose de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
   source_slug: ate_changer_plaquettes_20261224
@@ -1162,7 +1154,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-146
+- claim_id: etrier-removal-procedure-145
   section: '## Dépose de la pièce'
   text_anchor: déposer la roue
   source_slug: ate_etriers_frein_20261222
@@ -1170,39 +1162,39 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
+- claim_id: etrier-removal-procedure-146
+  section: '## Dépose de la pièce'
+  text_anchor: Débrancher le témoin d'usure
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: etrier-removal-procedure-147
   section: '## Dépose de la pièce'
   text_anchor: Débrancher le témoin d'usure
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-removal-procedure-148
-  section: '## Dépose de la pièce'
-  text_anchor: Débrancher le témoin d'usure
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: etrier-removal-procedure-148
+  section: '## Dépose de la pièce'
+  text_anchor: 'contrôler le niveau du liquide dans le bocal : il monte et peut déborder'
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: etrier-removal-procedure-149
   section: '## Dépose de la pièce'
   text_anchor: 'contrôler le niveau du liquide dans le bocal : il monte et peut déborder'
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-removal-procedure-150
-  section: '## Dépose de la pièce'
-  text_anchor: 'contrôler le niveau du liquide dans le bocal : il monte et peut déborder'
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-151
+- claim_id: etrier-removal-procedure-150
   section: '## Dépose de la pièce'
   text_anchor: Fermer le circuit avec la méthode du constructeur
   source_slug: ate_etriers_frein_20261222
@@ -1210,7 +1202,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-152
+- claim_id: etrier-removal-procedure-151
   section: '## Dépose de la pièce'
   text_anchor: Fermer le circuit avec la méthode du constructeur
   source_slug: brembo_notice_etrier_20261224
@@ -1218,7 +1210,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-153
+- claim_id: etrier-removal-procedure-152
   section: '## Dépose de la pièce'
   text_anchor: son poids ne doit pas tirer sur le flexible
   source_slug: hella_disques_frein_20261021
@@ -1226,7 +1218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-154
+- claim_id: etrier-removal-procedure-153
   section: '## Dépose de la pièce'
   text_anchor: son poids ne doit pas tirer sur le flexible
   source_slug: bremboparts_remplacement_kit
@@ -1234,7 +1226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-155
+- claim_id: etrier-removal-procedure-154
   section: '## Dépose de la pièce'
   text_anchor: Contrôler le flexible et le remplacer s'il est abîmé
   source_slug: hella_disques_frein_20261021
@@ -1242,7 +1234,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-156
+- claim_id: etrier-removal-procedure-155
   section: '## Dépose de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
   source_slug: brembo_notice_remplacement_disque_20261222
@@ -1250,7 +1242,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-157
+- claim_id: etrier-removal-procedure-156
   section: '## Dépose de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
   source_slug: ate_changer_plaquettes_20261224
@@ -1258,7 +1250,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-158
+- claim_id: etrier-removal-procedure-157
   section: '## Dépose de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
   source_slug: nissan_juke2024_cric_levage
@@ -1266,7 +1258,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-159
+- claim_id: etrier-removal-procedure-158
   section: '## Dépose de la pièce'
   text_anchor: Noter la place des plaquettes et des ressorts
   source_slug: brembo_notice_etrier_20261224
@@ -1274,7 +1266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-160
+- claim_id: etrier-removal-procedure-159
   section: '## Dépose de la pièce'
   text_anchor: Noter la place des plaquettes et des ressorts
   source_slug: ate_changer_plaquettes_20261224
@@ -1282,7 +1274,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-161
+- claim_id: etrier-removal-procedure-160
   section: '## Dépose de la pièce'
   text_anchor: Tenir le ressort de maintien
   source_slug: brembo_notice_etrier_20261224
@@ -1290,7 +1282,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-162
+- claim_id: etrier-removal-procedure-161
   section: '## Dépose de la pièce'
   text_anchor: Tenir le ressort de maintien
   source_slug: hella_disques_frein_20261021
@@ -1298,7 +1290,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-163
+- claim_id: etrier-removal-procedure-162
   section: '## Dépose de la pièce'
   text_anchor: Essuyer aussitôt le liquide qui coule
   source_slug: brembo_notice_etrier_20261224
@@ -1306,7 +1298,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-164
+- claim_id: etrier-removal-procedure-163
   section: '## Dépose de la pièce'
   text_anchor: Essuyer aussitôt le liquide qui coule
   source_slug: hella_liquide_frein_20261224
@@ -1314,7 +1306,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-165
+- claim_id: etrier-removal-procedure-164
   section: '## Dépose de la pièce'
   text_anchor: Contrôler le flexible
   source_slug: ate_flexibles_frein_20261222
@@ -1322,7 +1314,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-166
+- claim_id: etrier-removal-procedure-165
   section: '## Dépose de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
   source_slug: nissan_juke2024_cric_levage
@@ -1330,9 +1322,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-167
+- claim_id: etrier-removal-procedure-166
   section: '## Dépose de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: etrier-removal-procedure-167
+  section: '## Dépose de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1341,20 +1341,12 @@ coverage_entries:
 - claim_id: etrier-removal-procedure-168
   section: '## Dépose de la pièce'
   text_anchor: Débloquer un peu les vis de roue
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: etrier-removal-procedure-169
-  section: '## Dépose de la pièce'
-  text_anchor: Débloquer un peu les vis de roue
   source_slug: renault_kangoo_changement_roue_cric
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-170
+- claim_id: etrier-removal-procedure-169
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points de levage
   source_slug: ate_changer_plaquettes_20261224
@@ -1362,7 +1354,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-171
+- claim_id: etrier-removal-procedure-170
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points de levage
   source_slug: nissan_juke2024_cric_levage
@@ -1370,7 +1362,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-172
+- claim_id: etrier-removal-procedure-171
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
   source_slug: brembo_notice_plaquettes_20261222
@@ -1378,7 +1370,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-173
+- claim_id: etrier-removal-procedure-172
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
   source_slug: hella_montage_disque_20261224
@@ -1386,7 +1378,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-174
+- claim_id: etrier-removal-procedure-173
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
   source_slug: nissan_juke2024_cric_levage
@@ -1394,7 +1386,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-175
+- claim_id: etrier-removal-procedure-174
   section: '## Dépose de la pièce'
   text_anchor: caler les roues qui restent au sol
   source_slug: brembo_notice_plaquettes_20261222
@@ -1402,7 +1394,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-176
+- claim_id: etrier-removal-procedure-175
   section: '## Dépose de la pièce'
   text_anchor: caler les roues qui restent au sol
   source_slug: kia_cric_20261224
@@ -1410,7 +1402,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-177
+- claim_id: etrier-removal-procedure-176
   section: '## Dépose de la pièce'
   text_anchor: il est tendu et peut blesser
   source_slug: hella_disques_frein_20261021
@@ -1418,7 +1410,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-178
+- claim_id: etrier-removal-procedure-177
   section: '## Dépose de la pièce'
   text_anchor: il est tendu et peut blesser
   source_slug: bremboparts_remplacement_kit
@@ -1426,7 +1418,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-removal-procedure-179
+- claim_id: etrier-removal-procedure-178
   section: '## Dépose de la pièce'
   text_anchor: 'puis laver à l''eau : il abîme la peinture'
   source_slug: brembo_notice_maitre_cylindre_20261222
@@ -1434,7 +1426,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-180
+- claim_id: etrier-removal-procedure-179
   section: '## Dépose de la pièce'
   text_anchor: 'puis laver à l''eau : il abîme la peinture'
   source_slug: kia_liquide_frein_20261224
@@ -1442,7 +1434,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-181
+- claim_id: etrier-removal-procedure-180
   section: '## Dépose de la pièce'
   text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
   source_slug: kia_liquide_frein_20261224
@@ -1450,9 +1442,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-removal-procedure-182
+- claim_id: etrier-removal-procedure-181
   section: '## Dépose de la pièce'
   text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-removal-procedure-182
+  section: '## Dépose de la pièce'
+  text_anchor: Desserrer le raccord du flexible avant de retirer les vis
   source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1461,15 +1461,15 @@ coverage_entries:
 - claim_id: etrier-removal-procedure-183
   section: '## Dépose de la pièce'
   text_anchor: Desserrer le raccord du flexible avant de retirer les vis
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: etrier-removal-procedure-184
   section: '## Dépose de la pièce'
-  text_anchor: Desserrer le raccord du flexible avant de retirer les vis
-  source_slug: ate_etriers_frein_20261222
+  text_anchor: certains pistons se poussent et d'autres se vissent
+  source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1477,20 +1477,12 @@ coverage_entries:
 - claim_id: etrier-removal-procedure-185
   section: '## Dépose de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: etrier-removal-procedure-186
-  section: '## Dépose de la pièce'
-  text_anchor: certains pistons se poussent et d'autres se vissent
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-187
+- claim_id: etrier-installation-procedure-186
   section: '## Pose de la pièce'
   text_anchor: Nettoyer le support de l'étrier
   source_slug: hella_disques_frein_20261021
@@ -1498,10 +1490,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-installation-procedure-188
+- claim_id: etrier-installation-procedure-187
   section: '## Pose de la pièce'
   text_anchor: Nettoyer le support de l'étrier
   source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-188
+  section: '## Pose de la pièce'
+  text_anchor: Vérifier que les guides bougent librement
+  source_slug: hella_colonnettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1509,15 +1509,15 @@ coverage_entries:
 - claim_id: etrier-installation-procedure-189
   section: '## Pose de la pièce'
   text_anchor: Vérifier que les guides bougent librement
-  source_slug: hella_colonnettes_20261224
+  source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-190
   section: '## Pose de la pièce'
-  text_anchor: Vérifier que les guides bougent librement
-  source_slug: zf_epb_plaquettes_20261224
+  text_anchor: Ne pas mettre de graisse sur la garniture ni sur le disque
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1525,20 +1525,12 @@ coverage_entries:
 - claim_id: etrier-installation-procedure-191
   section: '## Pose de la pièce'
   text_anchor: Ne pas mettre de graisse sur la garniture ni sur le disque
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-installation-procedure-192
-  section: '## Pose de la pièce'
-  text_anchor: Ne pas mettre de graisse sur la garniture ni sur le disque
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-installation-procedure-193
+- claim_id: etrier-installation-procedure-192
   section: '## Pose de la pièce'
   text_anchor: serrer les vis avec une clé dynamométrique
   source_slug: brembo_notice_etrier_20261224
@@ -1546,7 +1538,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-194
+- claim_id: etrier-installation-procedure-193
   section: '## Pose de la pièce'
   text_anchor: serrer les vis avec une clé dynamométrique
   source_slug: ate_etriers_frein_20261222
@@ -1554,7 +1546,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-195
+- claim_id: etrier-installation-procedure-194
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le flexible
   source_slug: brembo_notice_etrier_20261224
@@ -1562,7 +1554,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-196
+- claim_id: etrier-installation-procedure-195
   section: '## Pose de la pièce'
   text_anchor: vérifier qu'il n'est pas tordu
   source_slug: ate_flexibles_frein_20261222
@@ -1570,7 +1562,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-197
+- claim_id: etrier-installation-procedure-196
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: brembo_notice_etrier_20261224
@@ -1578,7 +1570,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-198
+- claim_id: etrier-installation-procedure-197
   section: '## Pose de la pièce'
   text_anchor: Rebrancher le témoin d'usure
   source_slug: hella_disques_frein_20261021
@@ -1586,7 +1578,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-installation-procedure-199
+- claim_id: etrier-installation-procedure-198
   section: '## Pose de la pièce'
   text_anchor: Rouvrir le circuit
   source_slug: brembo_notice_etrier_20261224
@@ -1594,7 +1586,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-200
+- claim_id: etrier-installation-procedure-199
   section: '## Pose de la pièce'
   text_anchor: Étrier livré déjà rempli de liquide
   source_slug: ate_etriers_frein_20261222
@@ -1602,7 +1594,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-201
+- claim_id: etrier-installation-procedure-200
   section: '## Pose de la pièce'
   text_anchor: fermer le bocal
   source_slug: brembo_notice_etrier_20261224
@@ -1610,7 +1602,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-202
+- claim_id: etrier-installation-procedure-201
   section: '## Pose de la pièce'
   text_anchor: le remettre en service avec l'outil de diagnostic
   source_slug: zf_epb_plaquettes_20261224
@@ -1618,7 +1610,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-203
+- claim_id: etrier-installation-procedure-202
   section: '## Pose de la pièce'
   text_anchor: le remettre en service avec l'outil de diagnostic
   source_slug: hella_frein_electrique_20261224
@@ -1626,7 +1618,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-204
+- claim_id: etrier-installation-procedure-203
   section: '## Pose de la pièce'
   text_anchor: avec les produits demandés par la notice
   source_slug: hella_colonnettes_20261224
@@ -1634,7 +1626,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-205
+- claim_id: etrier-installation-procedure-204
   section: '## Pose de la pièce'
   text_anchor: avec les produits demandés par la notice
   source_slug: bremboparts_remplacement_kit
@@ -1642,7 +1634,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-installation-procedure-206
+- claim_id: etrier-installation-procedure-205
   section: '## Pose de la pièce'
   text_anchor: Remettre les ressorts et les plaquettes à la place notée
   source_slug: brembo_notice_etrier_20261224
@@ -1650,7 +1642,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-207
+- claim_id: etrier-installation-procedure-206
   section: '## Pose de la pièce'
   text_anchor: Remettre les ressorts et les plaquettes à la place notée
   source_slug: ate_changer_plaquettes_20261224
@@ -1658,7 +1650,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-208
+- claim_id: etrier-installation-procedure-207
   section: '## Pose de la pièce'
   text_anchor: Purger le circuit
   source_slug: ate_etriers_frein_20261222
@@ -1666,7 +1658,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-209
+- claim_id: etrier-installation-procedure-208
   section: '## Pose de la pièce'
   text_anchor: Purger le circuit
   source_slug: brembo_notice_etrier_20261224
@@ -1674,10 +1666,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-210
+- claim_id: etrier-installation-procedure-209
   section: '## Pose de la pièce'
   text_anchor: Purger le circuit
   source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-210
+  section: '## Pose de la pièce'
+  text_anchor: Ouvrir la vis de purge
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1693,7 +1693,7 @@ coverage_entries:
 - claim_id: etrier-installation-procedure-212
   section: '## Pose de la pièce'
   text_anchor: Ouvrir la vis de purge
-  source_slug: brembo_notice_etrier_20261224
+  source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1708,7 +1708,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-214
   section: '## Pose de la pièce'
-  text_anchor: Ouvrir la vis de purge
+  text_anchor: Compléter le liquide
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1716,21 +1716,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-215
   section: '## Pose de la pièce'
-  text_anchor: Compléter le liquide
-  source_slug: hella_liquide_frein_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-installation-procedure-216
-  section: '## Pose de la pièce'
   text_anchor: reposer la voiture au sol
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-217
+- claim_id: etrier-installation-procedure-216
   section: '## Pose de la pièce'
   text_anchor: reposer la voiture au sol
   source_slug: renault_kangoo_changement_roue_cric
@@ -1738,7 +1730,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-218
+- claim_id: etrier-installation-procedure-217
   section: '## Pose de la pièce'
   text_anchor: Avec l'ABS ou l'ESP
   source_slug: ate_changer_plaquettes_20261224
@@ -1746,7 +1738,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-219
+- claim_id: etrier-installation-procedure-218
   section: '## Pose de la pièce'
   text_anchor: Avec l'ABS ou l'ESP
   source_slug: hella_liquide_frein_20261224
@@ -1754,7 +1746,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-220
+- claim_id: etrier-installation-procedure-219
   section: '## Pose de la pièce'
   text_anchor: Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs
   source_slug: hella_disques_frein_20261021
@@ -1762,10 +1754,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-installation-procedure-221
+- claim_id: etrier-installation-procedure-220
   section: '## Pose de la pièce'
   text_anchor: Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs
   source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-221
+  section: '## Pose de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1773,20 +1773,12 @@ coverage_entries:
 - claim_id: etrier-installation-procedure-222
   section: '## Pose de la pièce'
   text_anchor: appuyer plusieurs fois sur la pédale
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-installation-procedure-223
-  section: '## Pose de la pièce'
-  text_anchor: appuyer plusieurs fois sur la pédale
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-installation-procedure-224
+- claim_id: etrier-installation-procedure-223
   section: '## Pose de la pièce'
   text_anchor: garder la pédale enfoncée, fermer la vis, puis relâcher la pédale
   source_slug: brembo_notice_etrier_20261224
@@ -1794,39 +1786,63 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: etrier-installation-procedure-224
+  section: '## Pose de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: etrier-installation-procedure-225
   section: '## Pose de la pièce'
-  text_anchor: serrer les vis de roue en croix
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-226
   section: '## Pose de la pièce'
-  text_anchor: serrer les vis de roue en croix
-  source_slug: brembo_notice_freins_tambour_20261222
+  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
+  source_slug: brembo_notice_remplacement_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-installation-procedure-227
   section: '## Pose de la pièce'
-  text_anchor: serrer les vis de roue en croix à la valeur donnée
-  source_slug: hella_disques_frein_20261021
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
 - claim_id: etrier-installation-procedure-228
   section: '## Pose de la pièce'
-  text_anchor: serrer les vis de roue en croix à la valeur donnée
-  source_slug: ate_changer_plaquettes_20261224
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-installation-procedure-229
+  section: '## Pose de la pièce'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: ate_etriers_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-229
+- claim_id: etrier-installation-procedure-230
+  section: '## Pose de la pièce'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: etrier-common-mistakes-231
   section: '## Erreurs à éviter'
   text_anchor: Démonter un étrier électrique sans l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
@@ -1834,23 +1850,23 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-230
+- claim_id: etrier-common-mistakes-232
   section: '## Erreurs à éviter'
-  text_anchor: mettre d'abord le frein en mode entretien
+  text_anchor: Mettre d'abord le frein en mode entretien
   source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-231
+- claim_id: etrier-common-mistakes-233
   section: '## Erreurs à éviter'
-  text_anchor: mettre d'abord le frein en mode entretien
+  text_anchor: Mettre d'abord le frein en mode entretien
   source_slug: hella_frein_electrique_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-232
+- claim_id: etrier-common-mistakes-234
   section: '## Erreurs à éviter'
   text_anchor: l'air ramollit la pédale et allonge la distance d'arrêt
   source_slug: ate_etriers_frein_20261222
@@ -1858,7 +1874,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-233
+- claim_id: etrier-common-mistakes-235
   section: '## Erreurs à éviter'
   text_anchor: l'air ramollit la pédale et allonge la distance d'arrêt
   source_slug: hella_liquide_frein_20261224
@@ -1866,23 +1882,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-234
+- claim_id: etrier-common-mistakes-236
   section: '## Erreurs à éviter'
-  text_anchor: purger après la pose
+  text_anchor: Purger après la pose
   source_slug: ate_flexibles_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-235
+- claim_id: etrier-common-mistakes-237
   section: '## Erreurs à éviter'
-  text_anchor: purger après la pose
+  text_anchor: Purger après la pose
   source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-236
+- claim_id: etrier-common-mistakes-238
   section: '## Erreurs à éviter'
   text_anchor: Laisser l'étrier pendre au flexible
   source_slug: hella_disques_frein_20261021
@@ -1890,7 +1906,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-common-mistakes-237
+- claim_id: etrier-common-mistakes-239
   section: '## Erreurs à éviter'
   text_anchor: le flexible peut être abîmé
   source_slug: brembo_notice_plaquettes_20261222
@@ -1898,15 +1914,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-238
+- claim_id: etrier-common-mistakes-240
   section: '## Erreurs à éviter'
-  text_anchor: prendre celui que demande la notice
+  text_anchor: Prendre celui que demande la notice
   source_slug: brembo_kit_reparation_etriers_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-239
+- claim_id: etrier-common-mistakes-241
   section: '## Erreurs à éviter'
   text_anchor: Laisser du liquide de frein sur la peinture
   source_slug: hella_liquide_frein_20261224
@@ -1914,7 +1930,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-240
+- claim_id: etrier-common-mistakes-242
   section: '## Erreurs à éviter'
   text_anchor: Laisser du liquide de frein sur la peinture
   source_slug: brembo_notice_etrier_20261224
@@ -1922,31 +1938,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-241
-  section: '## Erreurs à éviter'
-  text_anchor: la valeur est fixée par le constructeur
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-common-mistakes-242
-  section: '## Erreurs à éviter'
-  text_anchor: la valeur est fixée par le constructeur
-  source_slug: ate_etriers_frein_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: etrier-common-mistakes-243
-  section: '## Erreurs à éviter'
-  text_anchor: la valeur est fixée par le constructeur
-  source_slug: bremboparts_remplacement_kit
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: etrier-common-mistakes-244
   section: '## Erreurs à éviter'
   text_anchor: les caoutchoucs peuvent gonfler
   source_slug: hella_colonnettes_20261224
@@ -1954,7 +1946,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-245
+- claim_id: etrier-common-mistakes-244
   section: '## Erreurs à éviter'
   text_anchor: les caoutchoucs peuvent gonfler
   source_slug: delphi_bruit_freins_20261224
@@ -1962,66 +1954,74 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-246
+- claim_id: etrier-common-mistakes-245
   section: '## Erreurs à éviter'
-  text_anchor: l'essuyer aussitôt et laver à l'eau
+  text_anchor: L'essuyer aussitôt et laver à l'eau
   source_slug: brembo_notice_maitre_cylindre_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-common-mistakes-247
+- claim_id: etrier-common-mistakes-246
   section: '## Erreurs à éviter'
-  text_anchor: l'essuyer aussitôt et laver à l'eau
+  text_anchor: L'essuyer aussitôt et laver à l'eau
   source_slug: kia_liquide_frein_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-post-install-checks-248
-  section: '## Contrôles après la pose'
-  text_anchor: appuyer plusieurs fois sur la pédale
-  source_slug: hella_liquide_frein_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-post-install-checks-249
-  section: '## Contrôles après la pose'
-  text_anchor: elle doit être ferme
-  source_slug: brembo_notice_etrier_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-post-install-checks-250
-  section: '## Contrôles après la pose'
-  text_anchor: Pédale molle ou fuite
+- claim_id: etrier-common-mistakes-247
+  section: '## Erreurs à éviter'
+  text_anchor: un mauvais serrage peut abîmer les freins
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-post-install-checks-251
-  section: '## Contrôles après la pose'
-  text_anchor: entre les repères minimum et maximum
-  source_slug: brembo_notice_etrier_20261224
+- claim_id: etrier-common-mistakes-248
+  section: '## Erreurs à éviter'
+  text_anchor: un mauvais serrage peut abîmer les freins
+  source_slug: jurid_defauts_disques_20261224
   evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-common-mistakes-249
+  section: '## Erreurs à éviter'
+  text_anchor: le flexible peut être abîmé
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-common-mistakes-250
+  section: '## Erreurs à éviter'
+  text_anchor: il l'attaque
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-common-mistakes-251
+  section: '## Erreurs à éviter'
+  text_anchor: il l'attaque
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-post-install-checks-252
   section: '## Contrôles après la pose'
   text_anchor: entre les repères minimum et maximum
-  source_slug: hella_liquide_frein_20261224
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: etrier-post-install-checks-253
   section: '## Contrôles après la pose'
-  text_anchor: un premier essai à basse vitesse
-  source_slug: brembo_notice_plaquettes_20261222
+  text_anchor: entre les repères minimum et maximum
+  source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2029,28 +2029,20 @@ coverage_entries:
 - claim_id: etrier-post-install-checks-254
   section: '## Contrôles après la pose'
   text_anchor: un premier essai à basse vitesse
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-post-install-checks-255
+  section: '## Contrôles après la pose'
+  text_anchor: un premier essai à basse vitesse
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-post-install-checks-255
-  section: '## Contrôles après la pose'
-  text_anchor: Pédale molle ou fuite
-  source_slug: ate_etriers_frein_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: etrier-post-install-checks-256
-  section: '## Contrôles après la pose'
-  text_anchor: Pédale molle ou fuite
-  source_slug: hella_liquide_frein_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-post-install-checks-257
   section: '## Contrôles après la pose'
   text_anchor: Vérifier que l'étrier ne fuit pas
   source_slug: bremboparts_remplacement_kit
@@ -2058,7 +2050,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: etrier-post-install-checks-258
+- claim_id: etrier-post-install-checks-257
   section: '## Contrôles après la pose'
   text_anchor: Vérifier que l'étrier ne fuit pas
   source_slug: ate_etriers_frein_20261222
@@ -2066,23 +2058,23 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
+- claim_id: etrier-post-install-checks-258
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier que la pédale est ferme
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: etrier-post-install-checks-259
   section: '## Contrôles après la pose'
-  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
-  source_slug: brembo_notice_etrier_20261224
+  text_anchor: Vérifier que la pédale est ferme
+  source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-post-install-checks-260
-  section: '## Contrôles après la pose'
-  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-faq-261
+  source_status: captured
+- claim_id: etrier-faq-260
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: l'air qui reste ramollit la pédale
   source_slug: ate_etriers_frein_20261222
@@ -2090,7 +2082,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-262
+- claim_id: etrier-faq-261
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: l'air qui reste ramollit la pédale
   source_slug: hella_liquide_frein_20261224
@@ -2098,7 +2090,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-263
+- claim_id: etrier-faq-262
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Oui. Le circuit a été ouvert
   source_slug: ate_flexibles_frein_20261222
@@ -2106,7 +2098,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-264
+- claim_id: etrier-faq-263
   section: '### Peut-on réparer un étrier au lieu de le changer ?'
   text_anchor: Des kits de réparation existent
   source_slug: brembo_kit_reparation_etriers_20261222
@@ -2114,7 +2106,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-265
+- claim_id: etrier-faq-264
   section: '### Peut-on réparer un étrier au lieu de le changer ?'
   text_anchor: Des kits de réparation existent
   source_slug: hella_colonnettes_20261224
@@ -2122,7 +2114,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-266
+- claim_id: etrier-faq-265
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Le circuit a été ouvert
   source_slug: ate_etriers_frein_20261222
@@ -2130,7 +2122,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-267
+- claim_id: etrier-faq-266
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Le circuit a été ouvert
   source_slug: brembo_notice_etrier_20261224
@@ -2138,7 +2130,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-268
+- claim_id: etrier-faq-267
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: un ancien étrier remis en état
   source_slug: ate_etriers_frein_20261222
@@ -2146,10 +2138,18 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-269
+- claim_id: etrier-faq-268
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: un ancien étrier remis en état
   source_slug: brembo_kit_reparation_etriers_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: etrier-faq-269
+  section: '### Le problème vient-il du piston ou des guides ?'
+  text_anchor: Les deux peuvent se bloquer
+  source_slug: zf_pannes_etrier_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2157,20 +2157,12 @@ coverage_entries:
 - claim_id: etrier-faq-270
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: Les deux peuvent se bloquer
-  source_slug: zf_pannes_etrier_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: etrier-faq-271
-  section: '### Le problème vient-il du piston ou des guides ?'
-  text_anchor: Les deux peuvent se bloquer
   source_slug: ate_etriers_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-272
+- claim_id: etrier-faq-271
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: Les deux peuvent se bloquer
   source_slug: hella_colonnettes_20261224
@@ -2178,7 +2170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-273
+- claim_id: etrier-faq-272
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: contrôler les guides, le piston et son soufflet
   source_slug: zf_pannes_etrier_20261222
@@ -2186,7 +2178,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-274
+- claim_id: etrier-faq-273
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: contrôler les guides, le piston et son soufflet
   source_slug: ate_montage_disque_20261222
@@ -2194,7 +2186,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-275
+- claim_id: etrier-faq-274
   section: '### Pourquoi la pédale est-elle molle après la pose ?'
   text_anchor: De l'air est peut-être resté
   source_slug: ate_etriers_frein_20261222
@@ -2202,7 +2194,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-276
+- claim_id: etrier-faq-275
   section: '### Pourquoi la pédale est-elle molle après la pose ?'
   text_anchor: De l'air est peut-être resté
   source_slug: hella_liquide_frein_20261224
@@ -2210,7 +2202,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-277
+- claim_id: etrier-faq-276
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: Les deux existent
   source_slug: ate_etriers_frein_20261222
@@ -2218,7 +2210,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-278
+- claim_id: etrier-faq-277
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: Les deux existent
   source_slug: zf_pannes_etrier_20261222
@@ -2226,7 +2218,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-279
+- claim_id: etrier-faq-278
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: convenir à la marque et au modèle
   source_slug: brembo_notice_etrier_20261224
@@ -2234,7 +2226,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-280
+- claim_id: etrier-faq-279
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: convenir à la marque et au modèle
   source_slug: ate_etriers_frein_20261222
@@ -2242,7 +2234,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-281
+- claim_id: etrier-faq-280
   section: '### Peut-on rouler avec un étrier grippé ?'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
   source_slug: brembo_kit_reparation_etriers_20261222
@@ -2250,7 +2242,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: etrier-faq-282
+- claim_id: etrier-faq-281
   section: '### Peut-on rouler avec un étrier grippé ?'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
   source_slug: ate_etriers_frein_20261222
@@ -2258,7 +2250,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: etrier-faq-283
+- claim_id: etrier-faq-282
   section: '### Peut-on rouler avec un étrier grippé ?'
   text_anchor: la voiture peut devenir difficile à maîtriser dans un freinage d'urgence
   source_slug: ate_etriers_frein_20261222

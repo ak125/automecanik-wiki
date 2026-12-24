@@ -135,11 +135,6 @@ source_refs:
   cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
   captured_at: '2026-12-24'
   confidence: high
-- kind: raw
-  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
-  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
-  captured_at: '2026-12-22'
-  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -212,9 +207,6 @@ source_refs:
 - kind: external_url
   url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/listen-up!-top-tips-for-solving-brake-noise
   captured_at: '2026-12-24'
-- kind: external_url
-  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
-  captured_at: '2026-12-22'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
@@ -431,7 +423,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
+        Selon Brembo, un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
 
         Confier le travail à un professionnel dans ces cas :
 
@@ -446,7 +438,6 @@ entity_data:
       - oem:ate_etriers_frein_20261222
       - oem:bremboparts_remplacement_kit
       - oem:brembo_notice_etrier_20261224
-      - oem:hella_montage_disque_20261224
       - oem:hella_disques_frein_20261021
       truth_level: sourced
     removal_procedure:
@@ -498,7 +489,9 @@ entity_data:
         11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
         12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
         13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-        14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
+        14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
+        16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_etrier_20261224
@@ -512,16 +505,16 @@ entity_data:
       - oem:hella_liquide_frein_20261224
       - oem:renault_kangoo_changement_roue_cric
       - oem:delphi_bruit_freins_20261224
-      - oem:brembo_notice_freins_tambour_20261222
+      - oem:brembo_notice_remplacement_disque_20261222
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
-        - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
-        - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-        - **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler → prendre celui que demande la notice.
-        - **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et laver à l'eau.
-        - **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
+        - **Démonter un étrier électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Mettre d'abord le frein en mode entretien.
+        - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après la pose.
+        - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé. → Tenir l'étrier ou l'accrocher.
+        - **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler. → Prendre celui que demande la notice.
+        - **Laisser du liquide de frein sur la peinture** : il l'attaque. → L'essuyer aussitôt et laver à l'eau.
+        - **Serrer au hasard** : un mauvais serrage peut abîmer les freins. → Suivre la valeur du constructeur, avec une clé dynamométrique.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
@@ -533,28 +526,27 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
       - oem:brembo_kit_reparation_etriers_20261222
-      - oem:bremboparts_remplacement_kit
       - oem:hella_colonnettes_20261224
       - oem:delphi_bruit_freins_20261224
       - oem:brembo_notice_maitre_cylindre_20261222
       - oem:kia_liquide_frein_20261224
+      - oem:bremboparts_remplacement_kit
+      - oem:jurid_defauts_disques_20261224
+      - oem:hella_montage_disque_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
+        - Vérifier que la pédale est ferme.
         - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
         - Vérifier que l'étrier ne fuit pas.
-        - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
-        - Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
-      - oem:hella_liquide_frein_20261224
       - oem:brembo_notice_etrier_20261224
-      - oem:bremboparts_remplacement_kit
+      - oem:hella_liquide_frein_20261224
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_changer_plaquettes_20261224
+      - oem:bremboparts_remplacement_kit
       - oem:ate_etriers_frein_20261222
-      - oem:brembo_notice_remplacement_disque_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -591,7 +583,7 @@ entity_data:
       - oem:zf_pannes_etrier_20261222
       - oem:ate_montage_disque_20261222
       truth_level: sourced
-content_hash: sha256:d458e1c84ada567975b471faaff5279acc874f5c070e2ba8c3052bd14d930acf
+content_hash: sha256:55cf2d0ecca9ff240b03c4aaae8ff279bc4975e70d59e09596460afc2a9dcbb2
 ---
 
 ## Définition
@@ -690,7 +682,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
+Selon Brembo, un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
 
 Confier le travail à un professionnel dans ces cas :
 
@@ -730,24 +722,24 @@ Confier le travail à un professionnel dans ces cas :
 11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
 12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
 13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
+14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
+16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
-- **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
-- **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
-- **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-- **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler → prendre celui que demande la notice.
-- **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et laver à l'eau.
-- **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
+- **Démonter un étrier électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Mettre d'abord le frein en mode entretien.
+- **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt. → Purger après la pose.
+- **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé. → Tenir l'étrier ou l'accrocher.
+- **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler. → Prendre celui que demande la notice.
+- **Laisser du liquide de frein sur la peinture** : il l'attaque. → L'essuyer aussitôt et laver à l'eau.
+- **Serrer au hasard** : un mauvais serrage peut abîmer les freins. → Suivre la valeur du constructeur, avec une clé dynamométrique.
 
 ## Contrôles après la pose
 
-- Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
+- Vérifier que la pédale est ferme.
 - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
 - Vérifier que l'étrier ne fuit pas.
-- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
-- Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
 ## Marques & qualité

@@ -98,6 +98,56 @@ source_refs:
   cid: sha256:2e1c47e88df169aebd780983d24f3fb9f1da13e28145aff3e2f9847a44e4c556
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-carburant/mahle-aftermarket-com-wl-mq-mahle-filtres-carburant-20261224-d5763d4e.md
+  cid: sha256:23c2962c862ad9c652090a5f3a39803316f7e055073649c14595988bb97b8910
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-purge-filtre-carburant-202612-94465e0d.md
+  cid: sha256:b98d68f951e61cb52c815fa7a5dd09d5a9b8745f547e9ae783b8f2e093ca3c86
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-filtre-a-huile-entretien-kia-2026111-40cc5209.md
+  cid: sha256:6b8396bcd55a180b5824023df8cd43c64290db245e7487d501a2161a4b7bab32
+  captured_at: '2026-11-17'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mq-ryco-mazda3-filtre-carburant-202612-3749be34.md
+  cid: sha256:397056d7cfbd7148bc32bd4af6b5363c582b35712ad42f5b6e98218135d66637
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-carburant/hella-com-wl-mq-hella-pompe-haute-pression-20261224-b7061352.md
+  cid: sha256:0ad65e1d7c33491d9a8ea74089f15239a608ba6123c54aa1ebf59ce57d06d8c4
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md
+  cid: sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-precautions-carburant-2026122-e44d2416.md
+  cid: sha256:fd0f8c9a584ea8d5a60716ca11d1cc7c27ce51e573b5dc1358a896f51ccec589
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md
+  cid: sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-bon-filtre-20261223-b390fd21.md
+  cid: sha256:ae410bb8119702c012ce9b0bd8912465061141c882382dd748a50b73616f514b
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml
+  cid: sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c
+  captured_at: '2026-12-02'
+  confidence: high
 - kind: external_url
   url: https://www.hella.com/techworld/en/car-parts/filters/fuel-filters/
   captured_at: '2026-12-22'
@@ -149,12 +199,42 @@ source_refs:
 - kind: external_url
   url: https://quefairedemesdechets.ademe.fr/dechet/enjoliveur-et-filtre-automobile/
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.mahle-aftermarket.com/na/en/products-and-services/filters/fuel-filters/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/PU/2023/en_RG/topics/chapter8_14_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html
+  captured_at: '2026-11-17'
+- kind: external_url
+  url: https://rycofilters.com.au/articles/how-to-change-the-fuel-filter-on-a-mazda3-2013-on
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/technical/sensors-and-actuators/checking-a-high-pressure-fuel-pump/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_RG/topics/chapter4_9_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://eur-lex.europa.eu/eli/dir/2014/45/oj
+  captured_at: '2026-12-02'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: proposals/filtre-a-carburant.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #158 (eb21c4b1), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en huit questions séparées. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco (cartouche R2619P, entretien d''un 4x4), Delphi (sécurité du circuit de carburant), ADEME (carburant, filtre). Trois captures Ryco reprises de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL). Précautions à deux éditeurs indépendants : lunettes et gants, pression à retirer avant ouverture (MAHLE, Delphi) ; joint neuf, position du joint, purge de l''air (MAHLE, Ryco) ; recherche des fuites (Ryco, Delphi, MAHLE). Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : endroit ventilé, flamme et étincelle, extincteur (Delphi, page sur la pompe) ; sens de passage (Ryco) ; projections, moteur chaud, odeur (Renault). La méthode pour retirer la pression n''a qu''un éditeur archivé (Ryco) : hors du texte, remise au 11. Aucune valeur chiffrée. Divergence dite sans être tranchée : pré-remplir le filtre vissé (MAHLE, Delphi). Aucune source n''est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; six consignes dans safety_warnings, les autres dans l''étape du geste ; consignes propres à la Kia Ceed 2021 et au Renault Kangoo 2 retirées, renvoyées à la notice, ou gardées sans nom quand elles rendent le geste plus prudent (à confirmer par le département 11). Trois écarts entre éditeurs notés en Provenance, non repris dans le texte affiché. À relire. Complément MQ-1 : phrases à un seul éditeur retirées ou renvoyées à la notice ; bloc des marques en simple liste.'
+review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #158 (eb21c4b1), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en huit questions séparées. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco (cartouche R2619P, entretien d''un 4x4), Delphi (sécurité du circuit de carburant), ADEME (carburant, filtre). Trois captures Ryco reprises de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL). Précautions à deux éditeurs indépendants : lunettes et gants, pression à retirer avant ouverture (MAHLE, Delphi) ; joint neuf, position du joint, purge de l''air (MAHLE, Ryco) ; recherche des fuites (Ryco, Delphi, MAHLE). Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : endroit ventilé, flamme et étincelle, extincteur (Delphi, page sur la pompe) ; sens de passage (Ryco) ; projections, moteur chaud, odeur (Renault). La méthode pour retirer la pression n''a qu''un éditeur archivé (Ryco) : hors du texte, remise au 11. Aucune valeur chiffrée. Divergence dite sans être tranchée : pré-remplir le filtre vissé (MAHLE, Delphi). Aucune source n''est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; six consignes dans safety_warnings, les autres dans l''étape du geste ; consignes propres à la Kia Ceed 2021 et au Renault Kangoo 2 retirées, renvoyées à la notice, ou gardées sans nom quand elles rendent le geste plus prudent (à confirmer par le département 11). Trois écarts entre éditeurs notés en Provenance, non repris dans le texte affiché. À relire. Complément MQ-1 : phrases à un seul éditeur retirées ou renvoyées à la notice ; bloc des marques en simple liste. Compléments MQ-3 à MQ-5 (2026-12-24) : faits et précautions retirés remis avec un deuxième éditeur (PR RAW 108, non fusionnée) ou, pour une précaution à un seul éditeur, avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
 no_disputed_claims: true
 confidence_score: 0.91
 exportable:
@@ -247,8 +327,8 @@ entity_data:
         Il existe des filtres vissés, des filtres en ligne et des cartouches.
 
         - **Filtre en ligne** : il se monte sur la conduite de carburant.
-        - **Cartouche** : elle se place dans un boîtier.
-        - **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé.
+        - **Cartouche** : elle se place dans un boîtier, qui reste sur la voiture. On ne change que la cartouche.
+        - **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé. Certains filtres ont un bouchon pour la vider.
 
         Le type dépend du véhicule : suivre sa notice.
       source_ids:
@@ -258,6 +338,8 @@ entity_data:
       - oem:kia_ceed2021_vidange_eau_filtre_carburant_20261222
       - oem:filtron_filtre_carburant_hiver_20261115
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
+      - oem:mahle_filtres_carburant_gamme_20261224
+      - oem:kia_pu2023_purge_filtre_carburant_20261224
       truth_level: sourced
     selection_criteria:
       content_md: |-
@@ -297,16 +379,22 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Suivre le programme d'entretien du constructeur. La notice du véhicule indique si le filtre se remplace, et quand.
+        Suivre le programme d'entretien du constructeur. Il indique si le filtre se remplace, et quand. Sur certaines voitures, aucun remplacement n'est prévu.
+
+        Le remplacer plus souvent si le carburant est de mauvaise qualité.
 
         Sur un diesel, l'eau recueillie par le filtre doit être vidangée. La fréquence dépend du véhicule.
+
+        Par grand froid, de la paraffine peut se former dans le gazole et boucher le filtre.
       source_ids:
       - oem:hella_techworld_filtres_carburant_gamme_20261222
       - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:mann_filter_filtre_carburant_gamme_20261222
-      - oem:ryco_faq_filtres
       - oem:filtron_filtre_carburant_hiver_20261115
       - oem:kia_ceed2021_vidange_eau_filtre_carburant_20261222
+      - oem:ryco_faq_filtres
+      - oem:kia_programme_entretien_huile_filtre
+      - oem:mahle_filtres_carburant_gamme_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -316,9 +404,11 @@ entity_data:
 
         - La notice du véhicule : elle montre où est le filtre et comment le sortir.
         - Les outils nécessaires pour ce véhicule.
-        - Le filtre neuf, avec un joint neuf.
+        - Le filtre neuf.
+        - Un joint neuf : vérifier s'il est vendu avec le filtre.
         - Des lunettes de protection et des gants.
-        - Un récipient pour le carburant et des chiffons propres.
+        - Un récipient pour le carburant et des chiffons propres, aussi pour couvrir les conduites ouvertes.
+        - Un extincteur.
         - Des chandelles, si le véhicule doit être levé.
         - Une pince pour conduite de carburant, si le véhicule en demande une.
         - Un peu de carburant propre, pour enduire le joint.
@@ -331,27 +421,38 @@ entity_data:
       - oem:ryco_faq_filtres
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:ryco_mazda3_filtre_carburant_20261224
       truth_level: sourced
     safety_warnings:
       content_md: |-
         Porter des lunettes de protection et des gants.
 
-        Le carburant peut prendre feu : lire d'abord les consignes de la notice du véhicule sur les flammes, les étincelles, la cigarette, l'aération, l'extincteur, le moteur chaud et le ventilateur.
+        Ne pas fumer et rester loin des flammes et des étincelles : le carburant peut prendre feu.
 
-        Retirer la pression du circuit avant de l'ouvrir.
+        Garder les mains loin du ventilateur du moteur : il peut démarrer seul.
+
+        Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
+
+        Selon Delphi, travailler dans un endroit bien ventilé, avec un extincteur à portée de main.
 
         En cas de doute, confier ce remplacement à un professionnel.
       source_ids:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:delphi_pompe_carburant_securite_20261223
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
-      - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:hella_pompe_haute_pression_20261224
+      - oem:kia_pu2023_purge_filtre_carburant_20261224
+      - oem:nissan_precautions_entretien_20261224
+      - oem:renault_kangoo2p2_reservoir_carburant_20261115
+      - oem:kia_nq52022_precautions_carburant_20261224
+      - oem:kia_cd2023_ventilateur_moteur_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
         - **Bon filtre** : vérifier dans la notice du véhicule ou le catalogue du fabricant qu'il est prévu pour ce véhicule. Il se cherche aussi sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
+        - **Ancien et neuf côte à côte** : les comparer. Deux filtres semblables à l'extérieur peuvent être différents à l'intérieur.
         - **Joint neuf** : en prévoir un pour chaque remplacement.
         - **Instructions du fabricant du filtre** : les lire pour le sens de passage, la taille du joint et les bouchons de transport.
       source_ids:
@@ -360,30 +461,41 @@ entity_data:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:filtron_choisir_bon_filtre
       truth_level: sourced
     professional_help:
       content_md: |-
         Un professionnel peut aussi s'en charger.
 
+        - **Fuite de carburant** : arrêter le moteur, ne pas rouler et appeler un professionnel. Il y a un risque d'incendie.
+        - Selon Renault, si une odeur de carburant persiste, arrêter le véhicule dès que la circulation le permet, couper le contact, allumer les feux de détresse, faire sortir les passagers et les éloigner de la circulation, puis appeler un réparateur agréé.
         - **Voyant ou message d'eau dans le filtre** : faire vidanger l'eau en atelier, dès que possible.
+        - **Injection à haute pression** : tout travail sur ce circuit est réservé à un professionnel formé.
         - **Une consigne n'est pas claire** : s'arrêter et demander à un professionnel.
       source_ids:
       - oem:delphi_remplacer_filtre_carburant_20261115
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:kia_ceed2021_vidange_eau_filtre_carburant_20261222
       - oem:renault_kangoo2024_messages_anomalie_20261115
+      - oem:hella_pompe_haute_pression_20261224
+      - oem:nissan_precautions_entretien_20261224
+      - oem:renault_kangoo2p2_reservoir_carburant_20261115
+      - oem:eu_dir_2014_45_controle_technique
+      - oem:delphi_pompe_carburant_securite_20261223
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit, quelles pièces protéger des projections de carburant et comment sortir le filtre.
-        2. Retirer la pression du circuit.
-        3. Si le véhicule est levé, le poser sur des chandelles.
-        4. Placer un récipient sous le filtre pour recueillir le carburant. Protéger les pièces indiquées. Essuyer tout de suite le carburant répandu.
-        5. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
-        6. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-        7. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
-        8. Filtre vissé : le dévisser comme prévu pour ce véhicule.
-        9. Retirer l'ancien joint.
+        1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit et comment sortir le filtre.
+        2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
+        3. Retirer la pression du circuit.
+        4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
+        5. Placer un récipient sous le filtre pour recueillir le carburant. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections de carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu.
+        6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
+        7. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
+        8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+        9. Filtre vissé : le dévisser comme prévu pour ce véhicule.
+        10. Couvrir les conduites et les ouvertures, pour que la saleté n'entre pas dans le circuit.
+        11. Retirer l'ancien joint.
       source_ids:
       - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
@@ -392,6 +504,10 @@ entity_data:
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_joints_toriques_couvercle_filtre
+      - oem:hella_pompe_haute_pression_20261224
+      - oem:nissan_precautions_entretien_20261224
+      - oem:kia_pu2023_purge_filtre_carburant_20261224
+      - oem:ryco_mazda3_filtre_carburant_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -399,42 +515,44 @@ entity_data:
         2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
         3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
         4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
-        5. Rebrancher les conduites comme avant. Toute autre modification du circuit relève d'un professionnel.
+        5. Rebrancher les conduites comme avant. Selon Renault, ne modifier aucune partie du circuit de carburant.
         6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
       source_ids:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:ryco_joints_toriques_couvercle_filtre
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
-      - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
+      - oem:renault_kangoo2p2_reservoir_carburant_20261115
       truth_level: sourced
     common_mistakes:
       content_md: |-
         - **Vriller le joint** : il peut s'écraser et fuir → contrôler sa position avant de refermer.
         - **Laisser entrer de l'air ou de la saleté** : le système d'injection peut être endommagé → travailler proprement et purger le circuit.
+        - **Choisir le filtre à son apparence** : deux filtres semblables peuvent être différents à l'intérieur → vérifier qu'il est prévu pour le véhicule.
       source_ids:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
       - oem:ryco_joints_toriques_couvercle_filtre
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
+      - oem:filtron_choisir_bon_filtre
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - **Avant de démarrer** : vérifier que le carburant répandu est essuyé, que les conduites sont rebranchées et que l'air du circuit est purgé.
-        - **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant.
-        - **Fuite, ou odeur de carburant qui persiste** : arrêter le moteur, ne pas rouler et appeler un professionnel.
+        - **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant. En cas de fuite, arrêter aussitôt le moteur.
       source_ids:
       - oem:ryco_cartouche_carburant_r2619p_20261223
       - oem:renault_kangoo2p2_reservoir_carburant_20261115
       - oem:delphi_pompe_carburant_securite_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:eu_dir_2014_45_controle_technique
       truth_level: sourced
     faq:
       content_md: |-
         ## Quand changer le filtre à carburant, essence ou diesel ?
 
-        Suivre le programme d'entretien du constructeur.
+        Suivre le programme d'entretien du constructeur. Le remplacer plus souvent si le carburant est de mauvaise qualité. Sur certaines voitures, aucun remplacement n'est prévu.
 
         ## Comment savoir si le filtre à carburant est bouché ou encrassé ?
 
@@ -454,7 +572,7 @@ entity_data:
 
         ## Que faire si le voyant d'eau dans le filtre à gazole s'allume ?
 
-        Faire vidanger l'eau en atelier, dès que possible. L'eau peut endommager le circuit de carburant.
+        Faire vidanger l'eau en atelier, dès que possible. L'eau peut endommager le circuit de carburant. Pendant cette vidange, ne pas fumer et rester loin des flammes.
 
         ## Comment réamorcer le circuit après une panne de gazole ?
 
@@ -463,6 +581,10 @@ entity_data:
         ## Que faire de l'ancien filtre et du carburant recueilli ?
 
         Ne pas les jeter dans la nature : les porter à la déchèterie. Le carburant va dans une déchèterie qui accepte les déchets dangereux.
+
+        ## Faut-il purger le circuit après le changement du filtre à gazole ?
+
+        Oui. L'air doit sortir du circuit avant de démarrer le moteur, selon la méthode prévue pour le véhicule.
       source_ids:
       - oem:hella_techworld_filtres_carburant_gamme_20261222
       - oem:delphi_remplacer_filtre_carburant_20261115
@@ -478,6 +600,9 @@ entity_data:
       - oem:renault_kangoo2024_messages_anomalie_20261115
       - web:ademe_dechet_filtre_automobile_20261223
       - web:ademe_dechet_carburants_20261223
+      - oem:kia_programme_entretien_huile_filtre
+      - oem:kia_pu2023_purge_filtre_carburant_20261224
+      - oem:ryco_cartouche_carburant_r2619p_20261223
       truth_level: sourced
 revision_of:
   path: wiki/gamme/filtre-a-carburant.md
@@ -529,16 +654,20 @@ Ces signes sont des causes possibles, non établies. Leur liste est à confirmer
 Il existe des filtres vissés, des filtres en ligne et des cartouches.
 
 - **Filtre en ligne** : il se monte sur la conduite de carburant.
-- **Cartouche** : elle se place dans un boîtier.
-- **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé.
+- **Cartouche** : elle se place dans un boîtier, qui reste sur la voiture. On ne change que la cartouche.
+- **Sur un diesel** : l'eau retenue s'accumule au fond du filtre ou dans un bac séparé. Certains filtres ont un bouchon pour la vider.
 
 Le type dépend du véhicule : suivre sa notice.
 
 ## Entretien & bonnes pratiques
 
-Suivre le programme d'entretien du constructeur. La notice du véhicule indique si le filtre se remplace, et quand.
+Suivre le programme d'entretien du constructeur. Il indique si le filtre se remplace, et quand. Sur certaines voitures, aucun remplacement n'est prévu.
+
+Le remplacer plus souvent si le carburant est de mauvaise qualité.
 
 Sur un diesel, l'eau recueillie par le filtre doit être vidangée. La fréquence dépend du véhicule.
+
+Par grand froid, de la paraffine peut se former dans le gazole et boucher le filtre.
 
 ## Avant de remplacer la pièce
 
@@ -548,9 +677,11 @@ Du carburant peut couler pendant ce remplacement. Les gestes changent avec le v�
 
 - La notice du véhicule : elle montre où est le filtre et comment le sortir.
 - Les outils nécessaires pour ce véhicule.
-- Le filtre neuf, avec un joint neuf.
+- Le filtre neuf.
+- Un joint neuf : vérifier s'il est vendu avec le filtre.
 - Des lunettes de protection et des gants.
-- Un récipient pour le carburant et des chiffons propres.
+- Un récipient pour le carburant et des chiffons propres, aussi pour couvrir les conduites ouvertes.
+- Un extincteur.
 - Des chandelles, si le véhicule doit être levé.
 - Une pince pour conduite de carburant, si le véhicule en demande une.
 - Un peu de carburant propre, pour enduire le joint.
@@ -559,17 +690,22 @@ Du carburant peut couler pendant ce remplacement. Les gestes changent avec le v�
 
 Porter des lunettes de protection et des gants.
 
-Le carburant peut prendre feu : lire d'abord les consignes de la notice du véhicule sur les flammes, les étincelles, la cigarette, l'aération, l'extincteur, le moteur chaud et le ventilateur.
+Ne pas fumer et rester loin des flammes et des étincelles : le carburant peut prendre feu.
 
-Retirer la pression du circuit avant de l'ouvrir.
+Garder les mains loin du ventilateur du moteur : il peut démarrer seul.
+
+Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
+
+Selon Delphi, travailler dans un endroit bien ventilé, avec un extincteur à portée de main.
 
 En cas de doute, confier ce remplacement à un professionnel.
 
-Précautions portées par deux éditeurs indépendants : lunettes et gants (MAHLE, Delphi, Ryco), pression à retirer avant d'ouvrir le circuit (MAHLE, Delphi, Ryco), risque d'incendie (Delphi, Renault), doute confié à un professionnel (Delphi, Ryco). Les autres n'ont qu'un éditeur : elles renvoient à la notice et sont à confirmer par le département 11. Les consignes de Delphi viennent de sa page sur la pompe à carburant : elles portent sur le même circuit.
+Précautions portées par deux éditeurs indépendants : lunettes et gants (MAHLE, Delphi, HELLA) ; pression à retirer avant d'ouvrir le circuit (MAHLE, Delphi, Ryco, HELLA) ; ne pas fumer, rester loin des flammes (Delphi, Kia, Nissan) ; ventilateur qui peut démarrer seul (Renault, Kia) ; carburant répandu à essuyer (Delphi, Kia) ; véhicule levé posé sur des chandelles (Nissan, Delphi, Ryco) ; fuite de carburant et incendie (directive 2014/45/UE, Delphi). Les phrases qui commencent par « Selon … » n'ont qu'un éditeur : à confirmer par le département 11. Les consignes de Delphi viennent de sa page sur la pompe à carburant : elles portent sur le même circuit.
 
 ## Vérifier la pièce avant la pose
 
 - **Bon filtre** : vérifier dans la notice du véhicule ou le catalogue du fabricant qu'il est prévu pour ce véhicule. Il se cherche aussi sur la [page des filtres à carburant](/pieces/filtre-a-carburant-9.html).
+- **Ancien et neuf côte à côte** : les comparer. Deux filtres semblables à l'extérieur peuvent être différents à l'intérieur.
 - **Joint neuf** : en prévoir un pour chaque remplacement.
 - **Instructions du fabricant du filtre** : les lire pour le sens de passage, la taille du joint et les bouchons de transport.
 
@@ -577,20 +713,25 @@ Précautions portées par deux éditeurs indépendants : lunettes et gants (MAHL
 
 Un professionnel peut aussi s'en charger.
 
+- **Fuite de carburant** : arrêter le moteur, ne pas rouler et appeler un professionnel. Il y a un risque d'incendie.
+- Selon Renault, si une odeur de carburant persiste, arrêter le véhicule dès que la circulation le permet, couper le contact, allumer les feux de détresse, faire sortir les passagers et les éloigner de la circulation, puis appeler un réparateur agréé.
 - **Voyant ou message d'eau dans le filtre** : faire vidanger l'eau en atelier, dès que possible.
+- **Injection à haute pression** : tout travail sur ce circuit est réservé à un professionnel formé.
 - **Une consigne n'est pas claire** : s'arrêter et demander à un professionnel.
 
 ## Dépose de la pièce
 
-1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit, quelles pièces protéger des projections de carburant et comment sortir le filtre.
-2. Retirer la pression du circuit.
-3. Si le véhicule est levé, le poser sur des chandelles.
-4. Placer un récipient sous le filtre pour recueillir le carburant. Protéger les pièces indiquées. Essuyer tout de suite le carburant répandu.
-5. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
-6. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-7. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
-8. Filtre vissé : le dévisser comme prévu pour ce véhicule.
-9. Retirer l'ancien joint.
+1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit et comment sortir le filtre.
+2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
+3. Retirer la pression du circuit.
+4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
+5. Placer un récipient sous le filtre pour recueillir le carburant. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections de carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu.
+6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
+7. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
+8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+9. Filtre vissé : le dévisser comme prévu pour ce véhicule.
+10. Couvrir les conduites et les ouvertures, pour que la saleté n'entre pas dans le circuit.
+11. Retirer l'ancien joint.
 
 ## Pose de la pièce
 
@@ -598,19 +739,19 @@ Un professionnel peut aussi s'en charger.
 2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
 3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
 4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
-5. Rebrancher les conduites comme avant. Toute autre modification du circuit relève d'un professionnel.
+5. Rebrancher les conduites comme avant. Selon Renault, ne modifier aucune partie du circuit de carburant.
 6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
 
 ## Erreurs à éviter
 
 - **Vriller le joint** : il peut s'écraser et fuir → contrôler sa position avant de refermer.
 - **Laisser entrer de l'air ou de la saleté** : le système d'injection peut être endommagé → travailler proprement et purger le circuit.
+- **Choisir le filtre à son apparence** : deux filtres semblables peuvent être différents à l'intérieur → vérifier qu'il est prévu pour le véhicule.
 
 ## Contrôles après la pose
 
 - **Avant de démarrer** : vérifier que le carburant répandu est essuyé, que les conduites sont rebranchées et que l'air du circuit est purgé.
-- **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant.
-- **Fuite, ou odeur de carburant qui persiste** : arrêter le moteur, ne pas rouler et appeler un professionnel.
+- **Moteur en marche, véhicule à l'arrêt** : chercher toute fuite de carburant. En cas de fuite, arrêter aussitôt le moteur.
 
 ## Marques & qualité
 
@@ -620,7 +761,7 @@ Parmi les marques de filtres à carburant : HELLA, MANN-FILTER, Filtron, MAHLE e
 
 ### Quand changer le filtre à carburant, essence ou diesel ?
 
-Suivre le programme d'entretien du constructeur.
+Suivre le programme d'entretien du constructeur. Le remplacer plus souvent si le carburant est de mauvaise qualité. Sur certaines voitures, aucun remplacement n'est prévu.
 
 ### Comment savoir si le filtre à carburant est bouché ou encrassé ?
 
@@ -640,7 +781,7 @@ Un filtre bouché se remplace. Pour tout autre cas, suivre la notice du véhicul
 
 ### Que faire si le voyant d'eau dans le filtre à gazole s'allume ?
 
-Faire vidanger l'eau en atelier, dès que possible. L'eau peut endommager le circuit de carburant.
+Faire vidanger l'eau en atelier, dès que possible. L'eau peut endommager le circuit de carburant. Pendant cette vidange, ne pas fumer et rester loin des flammes.
 
 ### Comment réamorcer le circuit après une panne de gazole ?
 
@@ -649,6 +790,10 @@ La méthode dépend du véhicule : suivre sa notice.
 ### Que faire de l'ancien filtre et du carburant recueilli ?
 
 Ne pas les jeter dans la nature : les porter à la déchèterie. Le carburant va dans une déchèterie qui accepte les déchets dangereux.
+
+### Faut-il purger le circuit après le changement du filtre à gazole ?
+
+Oui. L'air doit sortir du circuit avant de démarrer le moteur, selon la méthode prévue pour le véhicule.
 
 ## Provenance & qualité
 
@@ -679,3 +824,16 @@ Complément MQ-1 (2026-12-24) : le texte affiché, résumé, types, critères et
 - Gardée avec un seul éditeur, un organisme public : porter le filtre usagé à la déchèterie (ADEME).
 
 Complément MQ-2 (2026-12-24) : étapes et contrôles remis dans l'ordre du geste, « À réunir » complété avec ce que les étapes demandent, renvois à un autre endroit de la page remplacés par la réponse, mots techniques expliqués ou remplacés. Les sources ne changent pas. Le carburant répandu, l'odeur ou la fuite qui persiste et l'arrêt du moteur n'ont qu'un éditeur (Delphi, Renault) : le texte renvoie au professionnel.
+
+Compléments MQ-3 à MQ-5 (2026-12-24), règle P52 : un fait à deux éditeurs indépendants entre dans le texte sans nom de source ; un fait à un seul éditeur reste ici, « à confirmer » ; une précaution de sécurité à un seul éditeur reste dans le texte, avec « Selon … ». Cette liste remplace celle du complément MQ-1. Captures nouvelles : PR RAW #108, brouillon.
+
+Précautions à un seul éditeur, affichées, **à confirmer par le département 11** :
+
+- « Selon Renault et Nissan » (une seule alliance) : moteur arrêté et refroidi. La notice Kia ne le dit que pour le bouchon du radiateur : elle ne compte pas.
+- « Selon Delphi » : endroit ventilé, extincteur à portée de main.
+- « Selon Renault » : alternateur, démarreur et supports du moteur à protéger ; circuit à ne pas modifier ; odeur de carburant qui persiste.
+- Fuite, « ne pas rouler » : la directive 2014/45/UE cite la fuite de carburant et le risque d'incendie parmi les défauts du contrôle technique ; la consigne d'arrêt de Renault porte sur l'odeur de carburant. Rapprochement à confirmer.
+
+Remis avec deux éditeurs : cartouche seule remplacée et bouchon de vidange ; aucun remplacement prévu sur certaines voitures (Ryco, Kia) ; carburant de mauvaise qualité (Ryco, Kia) ; paraffine par grand froid (Filtron, MAHLE) ; ancien et neuf comparés (MAHLE, Filtron).
+
+Faits à un seul éditeur, à confirmer, hors du texte : consommation plus élevée, définition du filtre vissé en une pièce (MANN-FILTER) ; filtre dans le réservoir, boîtier sans fissure et filetages en bon état (Ryco) ; bac à vider ou filtre à changer avant l'hiver, essence E10 (Filtron) ; bouchons de transport, conduites ni vrillées ni pliées, démarreur sur lequel ne pas insister (MAHLE) ; diagnostic Common Rail (Delphi).

@@ -267,6 +267,44 @@ sources:
       capture RAW porte license: null, license_status: unknown. Valeur alignée
       sur les autres captures (revue interne).
 
+  - slug: nissan_precautions_entretien_20261224
+    title: 'Nissan Qashqai e-POWER 2024 — précautions d’entretien, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
+      expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+      Portée : précautions générales sous le capot ; les consignes haute tension valent pour le système e-POWER seulement.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_cd2023_ventilateur_moteur_20261224
+    title: 'Kia 2023 (code CD) — niveau du liquide de refroidissement et ventilateur, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bd8f9e2ea92c4124c4bdd008b2dbf1e37998138467a3b553926203174a9cddbe
+      expected_sha256: 'sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+      Portée : ventilateur qui peut tourner moteur arrêté ; attendre que le moteur refroidisse.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: wikipedia_fr_dacia
     title: 'Wikipedia FR — Dacia (constructeur)'
     type: wiki_externe
@@ -314,6 +352,101 @@ sources:
     notes: |
       URL canonique : https://fr.wikipedia.org/wiki/Citroën_C3
       Capture via preset wikipedia-vehicle (PR2 livré). Action humaine Phase 3.
+
+  - slug: kia_pu2023_purge_filtre_carburant_20261224
+    title: 'Kia 2023 (code PU) — purge de l’eau du filtre à carburant diesel, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-94465e0d3eb8a66c790fa3027d412c1cdd38acb6b2c6e2a83492795d9d528a22
+      expected_sha256: 'sha256:b98d68f951e61cb52c815fa7a5dd09d5a9b8745f547e9ae783b8f2e093ca3c86'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-purge-filtre-carburant-202612-94465e0d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/PU/2023/en_RG/topics/chapter8_14_2.html
+      Portée : cigarette, flamme, carburant essuyé, bouchon de vidange ; gestes propres aux moteurs 2.5 et 2.7 VGT.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_nq52022_precautions_carburant_20261224
+    title: 'Kia Sportage 2022 (code NQ5) — précautions avec le carburant, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e44d24166a44ba6dd83e83a35c10909369f90cd790db14675d4609e7132b6c52
+      expected_sha256: 'sha256:fd0f8c9a584ea8d5a60716ca11d1cc7c27ce51e573b5dc1358a896f51ccec589'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-precautions-carburant-2026122-e44d2416.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_RG/topics/chapter4_9_2.html
+      Portée : étincelles et vapeurs de carburant pendant le plein.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: hella_pompe_haute_pression_20261224
+    title: 'HELLA — pompe à carburant haute pression, contrôle et sécurité'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b706135280a4b79cbc0595c7765f55aa5686a41ca4a1f65158da734b3997a09d
+      expected_sha256: 'sha256:0ad65e1d7c33491d9a8ea74089f15239a608ba6123c54aa1ebf59ce57d06d8c4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-mq-hella-pompe-haute-pression-20261224-b7061352.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/us/technical/sensors-and-actuators/checking-a-high-pressure-fuel-pump/
+      Portée : pression du circuit, lunettes, travail réservé aux professionnels formés sur la haute pression.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: mahle_filtres_carburant_gamme_20261224
+    title: 'MAHLE Aftermarket — filtres à carburant, types, eau et paraffine'
+    type: marketing
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d5763d4eed1d73ad80224fa25a033a599b3b018aeb9eb16dc722a9b64d2b6314
+      expected_sha256: 'sha256:23c2962c862ad9c652090a5f3a39803316f7e055073649c14595988bb97b8910'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mahle-aftermarket-com-wl-mq-mahle-filtres-carburant-20261224-d5763d4e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mahle-aftermarket.com/na/en/products-and-services/filters/fuel-filters/
+      Portée : filtre vissé, en ligne, élément ; eau ; paraffine par temps froid.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: ryco_mazda3_filtre_carburant_20261224
+    title: 'Ryco — filtre à carburant dans le réservoir d’une Mazda3'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3749be34deb54632395ad1c7583e9db6b844b68896a4465127ec236e9d2ea006
+      expected_sha256: 'sha256:397056d7cfbd7148bc32bd4af6b5363c582b35712ad42f5b6e98218135d66637'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mq-ryco-mazda3-filtre-carburant-202612-3749be34.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/articles/how-to-change-the-fuel-filter-on-a-mazda3-2013-on
+      Portée : filtre en réservoir ; ouvertures couvertes ; recherche de fuites ; gestes propres à la Mazda3.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
 
   - slug: wikipedia_fr_ford_focus
     title: 'Wikipedia FR — Ford Focus'

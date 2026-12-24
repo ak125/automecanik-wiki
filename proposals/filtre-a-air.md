@@ -468,7 +468,7 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Selon Renault et Nissan, couper le contact et laisser refroidir le moteur. Selon Renault, mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
+        1. Selon Renault, couper le contact, laisser refroidir le moteur et mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
         2. Débrancher ce qui gêne l'ouverture du boîtier. Selon la voiture, c'est un conduit d'air ou la prise du débitmètre d'air.
         3. Ouvrir le couvercle : défaire ses attaches ou ses vis.
         4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage.
@@ -779,7 +779,7 @@ Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès
 
 ## Dépose de la pièce
 
-1. Selon Renault et Nissan, couper le contact et laisser refroidir le moteur. Selon Renault, mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
+1. Selon Renault, couper le contact, laisser refroidir le moteur et mettre les essuie-vitres sur arrêt avant de travailler sous le capot : risque de blessures.
 2. Débrancher ce qui gêne l'ouverture du boîtier. Selon la voiture, c'est un conduit d'air ou la prise du débitmètre d'air.
 3. Ouvrir le couvercle : défaire ses attaches ou ses vis.
 4. Retirer l'ancien filtre. Ne laisser entrer ni poussière ni saleté dans le conduit d'air du moteur, pour éviter tout dommage.
@@ -870,7 +870,7 @@ Complément MQ-3 (2026-12-24), règle P52 : un fait à deux éditeurs indépenda
 Précautions à un seul éditeur, affichées, **à confirmer par le département 11** :
 
 - « Selon Nissan » : ne pas démarrer sans filtre, ne jamais verser de carburant sur le corps de papillon ; rester prudent près du moteur tant que le filtre est retiré.
-- « Selon Renault et Nissan » (une seule alliance) : contact coupé et moteur refroidi. La notice Kia ne le dit que pour le bouchon du radiateur : elle ne compte pas.
+- « Selon Renault » (Nissan le dit aussi, mais c'est une seule alliance, donc un seul nom ; mandat MV, complément MV-2) : contact coupé et moteur refroidi. La notice Kia ne le dit que pour le bouchon du radiateur : elle ne compte pas.
 - « Selon Renault » : essuie-vitres sur arrêt.
 
 Propre à un véhicule, hors du texte : consignes haute tension du système e-POWER (Nissan Qashqai e-POWER 2024).

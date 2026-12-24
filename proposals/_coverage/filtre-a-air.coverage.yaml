@@ -996,7 +996,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-125
   section: '## Dépose de la pièce'
-  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  text_anchor: "Selon Renault, couper le contact, laisser refroidir le moteur"
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -1004,7 +1004,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-126
   section: '## Dépose de la pièce'
-  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  text_anchor: "Selon Renault, couper le contact, laisser refroidir le moteur"
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -1012,7 +1012,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-127
   section: '## Dépose de la pièce'
-  text_anchor: Selon Renault et Nissan, couper le contact et laisser refroidir le moteur
+  text_anchor: "Selon Renault, couper le contact, laisser refroidir le moteur"
   source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1020,7 +1020,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: air-removal-procedure-128
   section: '## Dépose de la pièce'
-  text_anchor: Selon Renault, mettre les essuie-vitres sur arrêt
+  text_anchor: "mettre les essuie-vitres sur arrêt"
   source_slug: renault_clio5p1_niveaux_filtres_20261115
   evidence_type: oem_technical_page
   confidence: high

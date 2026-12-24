@@ -367,7 +367,7 @@ entity_data:
   kw_top: []
   references: []
   maintenance:
-    educational_advice: Faire contrôler les mâchoires, les ressorts et les cylindres de roue au rythme du constructeur. Poser le kit sur les deux roues arrière. Suivre d'abord les consignes du constructeur.
+    educational_advice: Faire contrôler les mâchoires, les ressorts et les cylindres de roue au rythme du constructeur. Monter le kit sur les deux roues arrière. Suivre d'abord les consignes du constructeur.
     related_pages:
     - machoires-de-frein
     - cylindre-de-roue
@@ -386,7 +386,7 @@ entity_data:
       truth_level: sourced
     variants:
       content_md: |-
-        - **Kit prémonté** : les pièces sont déjà assemblées. La pose est plus rapide et le risque d'erreur est plus faible.
+        - **Kit prémonté** : les pièces sont déjà assemblées. Le montage est plus rapide et le risque d'erreur est plus faible.
         - **Kit à assembler** : les mêmes pièces sont livrées séparées. Il faut remettre chaque ressort à sa place.
         - **Le contenu** : il change d'un kit à l'autre. Vérifier que les cylindres de roue sont dans la boîte.
       source_ids:
@@ -456,7 +456,7 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Le kit se pose sur les deux roues arrière. S'il contient des cylindres de roue, il faut ouvrir le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
+        Le kit se monte sur les deux roues arrière. S'il contient des cylindres de roue, il faut ouvrir le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
 
         - La notice du véhicule et celle du kit : elles donnent l'ordre des gestes, les serrages et les produits à employer.
         - Le kit, avec les pièces des deux côtés.
@@ -493,7 +493,7 @@ entity_data:
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
         La poussière des freins peut être nocive : ne jamais la souffler à l'air comprimé.
 
@@ -512,7 +512,7 @@ entity_data:
         - Vérifier que le [kit de freins arrière](/pieces/kit-de-freins-arriere-3859.html) convient à la marque, au modèle et à l'année de la voiture, avec sa notice.
         - Comparer le contenu de la boîte avec les pièces en place : mâchoires, cylindres de roue, ressorts et fixations.
         - Contrôler les tambours : abîmés ou usés au-delà du diamètre maximal prévu, ils se remplacent. Selon ZF, ne pas garder non plus un tambour trop proche de ce maximum.
-        - Chercher une fuite aux cylindres de roue et aux tuyaux. La réparer avant la pose : le liquide salirait les mâchoires neuves.
+        - Chercher une fuite aux cylindres de roue et aux tuyaux. La réparer avant le montage : le liquide salirait les mâchoires neuves.
         - Contrôler le câble du frein à main : usé, il se remplace.
       source_ids:
       - oem:brembo_notice_machoires_kit_20261222
@@ -551,11 +551,11 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Mettre des gants et un masque. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-        3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+        3. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
         4. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
         5. Contrôler le tambour : abîmé ou trop usé, il se remplace.
-        6. Déposer les ressorts et les mâchoires, et décrocher le câble du frein à main, dans l'ordre donné par la notice.
+        6. Démonter les ressorts et les mâchoires, et décrocher le câble du frein à main, dans l'ordre donné par la notice.
         7. Kit avec cylindre : placer le récipient sous le raccord et fermer le circuit avec la méthode du constructeur. Dévisser le tuyau, puis retirer l'ancien cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau.
         8. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
         9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
@@ -613,10 +613,10 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Poser le kit d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Changer les pièces des deux roues arrière.
+        - **Monter le kit d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Changer les pièces des deux roues arrière.
         - **Oublier la purge après avoir changé les cylindres** : l'air rend la pédale molle et la voiture freine mal. → Purger jusqu'à une pédale ferme.
         - **Remettre de vieux ressorts** : ils perdent de leur force, le frein peut faire du bruit et freiner de travers. → Utiliser ceux du kit.
-        - **Poser le kit sans réparer une fuite** : le liquide salit les mâchoires neuves et la roue freine mal. → Trouver et réparer la fuite avant la pose.
+        - **Monter le kit sans réparer une fuite** : le liquide salit les mâchoires neuves et la roue freine mal. → Trouver et réparer la fuite avant le montage.
         - **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
       source_ids:
       - oem:ate_freins_tambour_20261222
@@ -661,21 +661,21 @@ entity_data:
 
         ## Kit prémonté ou à assembler ?
 
-        Le kit prémonté se pose plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
+        Le kit prémonté se monte plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
 
         ## Faut-il changer le kit des deux côtés ?
 
         Oui, sur les deux roues arrière. Sinon, la voiture peut tirer d'un côté quand vous freinez.
 
-        ## Faut-il purger les freins après la pose ?
+        ## Faut-il purger les freins après le remontage ?
 
         Oui, si les cylindres de roue ont été changés. De l'air entre dans le circuit quand on l'ouvre, et la pédale devient molle.
 
         ## Faut-il changer le tambour avec le kit ?
 
-        Pas toujours. Le contrôler à chaque pose : abîmé ou trop usé, il se remplace, des deux côtés.
+        Pas toujours. Le contrôler à chaque remontage : abîmé ou trop usé, il se remplace, des deux côtés.
 
-        ## Peut-on poser un kit de freins arrière soi-même ?
+        ## Peut-on monter un kit de freins arrière soi-même ?
 
         Seulement avec de l'expérience et le bon outillage, car il faut souvent ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.
       source_ids:
@@ -705,7 +705,7 @@ entity_data:
         - oem:ate_topkits_20261222
         - oem:brembo_notice_cylindres_roue_20261222
       - question: Kit prémonté ou à assembler ?
-        answer_md: Le kit prémonté se pose plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
+        answer_md: Le kit prémonté se monte plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
         source_ids:
         - oem:hella_kits_machoires_20261224
         - oem:ate_topkits_20261222
@@ -716,25 +716,25 @@ entity_data:
         - oem:brembo_notice_machoires_kit_20261222
         - oem:ate_freins_tambour_20261222
         - oem:hella_retour_tambour_20261224
-      - question: Faut-il purger les freins après la pose ?
+      - question: Faut-il purger les freins après le remontage ?
         answer_md: Oui, si les cylindres de roue ont été changés. De l'air entre dans le circuit quand on l'ouvre, et la pédale devient molle.
         source_ids:
         - oem:brembo_notice_machoires_kit_20261222
         - oem:ate_fuite_liquide_20261224
         - oem:hella_liquide_frein_20261224
       - question: Faut-il changer le tambour avec le kit ?
-        answer_md: 'Pas toujours. Le contrôler à chaque pose : abîmé ou trop usé, il se remplace, des deux côtés.'
+        answer_md: 'Pas toujours. Le contrôler à chaque remontage : abîmé ou trop usé, il se remplace, des deux côtés.'
         source_ids:
         - oem:ate_freins_tambour_20261222
         - oem:ate_machoires_frein_20261222
         - oem:zf_frein_tambour_produits_20261222
         - oem:brembo_notice_cylindres_roue_20261222
-      - question: Peut-on poser un kit de freins arrière soi-même ?
+      - question: Peut-on monter un kit de freins arrière soi-même ?
         answer_md: Seulement avec de l'expérience et le bon outillage, car il faut souvent ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.
         source_ids:
         - oem:brembo_notice_machoires_kit_20261222
         - oem:ate_fuite_liquide_20261224
-content_hash: sha256:a7bc895a2a92bc6333fb1c8030bc5cd25501196cc989a9b8ed5a27b7a9bd6c57
+content_hash: sha256:d1aa931ee81fe11a27c040e0d6512079872cbdfafedd635a9bad66653d451aa2
 ---
 
 ## Définition
@@ -752,7 +752,7 @@ Quand vous appuyez sur la pédale, le cylindre pousse les mâchoires contre le t
 ## En bref (facettes décisionnelles)
 
 - **À quoi il sert** : changer en une fois les pièces usées des freins à tambour arrière.
-- **Prémonté ou à assembler** : le prémonté se pose plus vite et limite les erreurs.
+- **Prémonté ou à assembler** : le prémonté se monte plus vite et limite les erreurs.
 - **Comment le choisir** : selon la voiture, son année et le frein monté, pour les deux roues.
 - **Le point à ne pas manquer** : purger si les cylindres sont changés, et retrouver une pédale ferme avant de rouler.
 
@@ -781,7 +781,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ### Formes et types
 
-- **Kit prémonté** : les pièces sont déjà assemblées. La pose est plus rapide et le risque d'erreur est plus faible.
+- **Kit prémonté** : les pièces sont déjà assemblées. Le montage est plus rapide et le risque d'erreur est plus faible.
 - **Kit à assembler** : les mêmes pièces sont livrées séparées. Il faut remettre chaque ressort à sa place.
 - **Le contenu** : il change d'un kit à l'autre. Vérifier que les cylindres de roue sont dans la boîte.
 
@@ -791,7 +791,7 @@ Les mâchoires sont cachées dans le tambour : leur usure se voit mal de l'exté
 
 ## Avant de remplacer la pièce
 
-Le kit se pose sur les deux roues arrière. S'il contient des cylindres de roue, il faut ouvrir le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
+Le kit se monte sur les deux roues arrière. S'il contient des cylindres de roue, il faut ouvrir le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
 
 - La notice du véhicule et celle du kit : elles donnent l'ordre des gestes, les serrages et les produits à employer.
 - Le kit, avec les pièces des deux côtés.
@@ -807,7 +807,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 La poussière des freins peut être nocive : ne jamais la souffler à l'air comprimé.
 
@@ -820,7 +820,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 - Vérifier que le [kit de freins arrière](/pieces/kit-de-freins-arriere-3859.html) convient à la marque, au modèle et à l'année de la voiture, avec sa notice.
 - Comparer le contenu de la boîte avec les pièces en place : mâchoires, cylindres de roue, ressorts et fixations.
 - Contrôler les tambours : abîmés ou usés au-delà du diamètre maximal prévu, ils se remplacent. Selon ZF, ne pas garder non plus un tambour trop proche de ce maximum.
-- Chercher une fuite aux cylindres de roue et aux tuyaux. La réparer avant la pose : le liquide salirait les mâchoires neuves.
+- Chercher une fuite aux cylindres de roue et aux tuyaux. La réparer avant le montage : le liquide salirait les mâchoires neuves.
 - Contrôler le câble du frein à main : usé, il se remplace.
 
 ## Quand confier l'intervention à un professionnel
@@ -838,11 +838,11 @@ Confier le travail à un professionnel dans ces cas :
 ## Dépose de la pièce
 
 1. Mettre des gants et un masque. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+3. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
 4. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
 5. Contrôler le tambour : abîmé ou trop usé, il se remplace.
-6. Déposer les ressorts et les mâchoires, et décrocher le câble du frein à main, dans l'ordre donné par la notice.
+6. Démonter les ressorts et les mâchoires, et décrocher le câble du frein à main, dans l'ordre donné par la notice.
 7. Kit avec cylindre : placer le récipient sous le raccord et fermer le circuit avec la méthode du constructeur. Dévisser le tuyau, puis retirer l'ancien cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau.
 8. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
@@ -863,10 +863,10 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Erreurs à éviter
 
-- **Poser le kit d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Changer les pièces des deux roues arrière.
+- **Monter le kit d'un seul côté** : la voiture peut tirer d'un côté au freinage. → Changer les pièces des deux roues arrière.
 - **Oublier la purge après avoir changé les cylindres** : l'air rend la pédale molle et la voiture freine mal. → Purger jusqu'à une pédale ferme.
 - **Remettre de vieux ressorts** : ils perdent de leur force, le frein peut faire du bruit et freiner de travers. → Utiliser ceux du kit.
-- **Poser le kit sans réparer une fuite** : le liquide salit les mâchoires neuves et la roue freine mal. → Trouver et réparer la fuite avant la pose.
+- **Monter le kit sans réparer une fuite** : le liquide salit les mâchoires neuves et la roue freine mal. → Trouver et réparer la fuite avant le montage.
 - **Forcer sur un tambour bloqué** : des pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
 
 ## Contrôles après la pose
@@ -893,21 +893,21 @@ Le kit évite de remonter des pièces usées ou rouillées. Les pièces existent
 
 ### Kit prémonté ou à assembler ?
 
-Le kit prémonté se pose plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
+Le kit prémonté se monte plus vite et limite les erreurs, car les pièces sont déjà assemblées. Avec un kit à assembler, il faut remettre chaque ressort à sa place.
 
 ### Faut-il changer le kit des deux côtés ?
 
 Oui, sur les deux roues arrière. Sinon, la voiture peut tirer d'un côté quand vous freinez.
 
-### Faut-il purger les freins après la pose ?
+### Faut-il purger les freins après le remontage ?
 
 Oui, si les cylindres de roue ont été changés. De l'air entre dans le circuit quand on l'ouvre, et la pédale devient molle.
 
 ### Faut-il changer le tambour avec le kit ?
 
-Pas toujours. Le contrôler à chaque pose : abîmé ou trop usé, il se remplace, des deux côtés.
+Pas toujours. Le contrôler à chaque remontage : abîmé ou trop usé, il se remplace, des deux côtés.
 
-### Peut-on poser un kit de freins arrière soi-même ?
+### Peut-on monter un kit de freins arrière soi-même ?
 
 Seulement avec de l'expérience et le bon outillage, car il faut souvent ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.
 
@@ -915,7 +915,7 @@ Seulement avec de l'expérience et le bon outillage, car il faut souvent ouvrir 
 
 Révision **proposée le 2026-12-24 (mandat MU)**, sans promotion. Elle remplacera la proposition #174 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Six précautions à un seul éditeur, qui touchent au freinage ou à une fuite, sont affichées « Selon … », à confirmer par le département 11 : pédale et tambour déposé (Brembo), tuyau à ne pas déformer (Brembo), fuite cachée dans le tambour (ATE), purge par dépression (ATE), dérapage quand une roue se bloque (ZF), tambour trop proche du diamètre maximal (ZF).
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Six précautions à un seul éditeur, qui touchent au freinage ou à une fuite, sont affichées « Selon … », à confirmer par le département 11 : pédale et tambour démonté (Brembo), tuyau à ne pas déformer (Brembo), fuite cachée dans le tambour (ATE), purge par dépression (ATE), dérapage quand une roue se bloque (ZF), tambour trop proche du diamètre maximal (ZF).
 
 La fiche décrit le kit du frein à tambour. Aucune source lue ne décrit un kit arrière pour frein à disque.
 

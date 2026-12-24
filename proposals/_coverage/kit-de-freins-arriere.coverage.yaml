@@ -100,7 +100,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-variants-013
   section: '### Formes et types'
-  text_anchor: La pose est plus rapide et le risque d'erreur est plus faible
+  text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
   source_slug: ate_topkits_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -108,7 +108,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-variants-014
   section: '### Formes et types'
-  text_anchor: La pose est plus rapide et le risque d'erreur est plus faible
+  text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
   source_slug: hella_retour_tambour_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -116,7 +116,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-variants-015
   section: '### Formes et types'
-  text_anchor: La pose est plus rapide et le risque d'erreur est plus faible
+  text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
   source_slug: hella_kits_machoires_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -612,7 +612,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-before-replacement-077
   section: '## Avant de remplacer la pièce'
-  text_anchor: Le kit se pose sur les deux roues arrière
+  text_anchor: Le kit se monte sur les deux roues arrière
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -620,7 +620,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-before-replacement-078
   section: '## Avant de remplacer la pièce'
-  text_anchor: Le kit se pose sur les deux roues arrière
+  text_anchor: Le kit se monte sur les deux roues arrière
   source_slug: ate_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -628,7 +628,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-before-replacement-079
   section: '## Avant de remplacer la pièce'
-  text_anchor: Le kit se pose sur les deux roues arrière
+  text_anchor: Le kit se monte sur les deux roues arrière
   source_slug: hella_retour_tambour_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -900,7 +900,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-safety-warnings-113
   section: '## Précautions de sécurité'
-  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est déposé
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -908,7 +908,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-safety-warnings-114
   section: '## Précautions de sécurité'
-  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est déposé
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1348,7 +1348,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-removal-procedure-169
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1356,7 +1356,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-removal-procedure-170
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1404,7 +1404,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-removal-procedure-176
   section: '## Dépose de la pièce'
-  text_anchor: Déposer les ressorts et les mâchoires
+  text_anchor: Démonter les ressorts et les mâchoires
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1412,7 +1412,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-removal-procedure-177
   section: '## Dépose de la pièce'
-  text_anchor: Déposer les ressorts et les mâchoires
+  text_anchor: Démonter les ressorts et les mâchoires
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1924,7 +1924,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-common-mistakes-241
   section: '## Erreurs à éviter'
-  text_anchor: Trouver et réparer la fuite avant la pose
+  text_anchor: Trouver et réparer la fuite avant le montage
   source_slug: ate_machoires_frein_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1932,7 +1932,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-common-mistakes-242
   section: '## Erreurs à éviter'
-  text_anchor: Trouver et réparer la fuite avant la pose
+  text_anchor: Trouver et réparer la fuite avant le montage
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -2156,7 +2156,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-faq-270
   section: '### Kit prémonté ou à assembler ?'
-  text_anchor: Le kit prémonté se pose plus vite et limite les erreurs
+  text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
   source_slug: ate_topkits_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -2164,7 +2164,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-faq-271
   section: '### Kit prémonté ou à assembler ?'
-  text_anchor: Le kit prémonté se pose plus vite et limite les erreurs
+  text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
   source_slug: hella_retour_tambour_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -2172,7 +2172,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-faq-272
   section: '### Kit prémonté ou à assembler ?'
-  text_anchor: Le kit prémonté se pose plus vite et limite les erreurs
+  text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
   source_slug: hella_kits_machoires_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -2219,7 +2219,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-278
-  section: '### Faut-il purger les freins après la pose ?'
+  section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
@@ -2227,7 +2227,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-279
-  section: '### Faut-il purger les freins après la pose ?'
+  section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
   source_slug: ate_fuite_liquide_20261224
   evidence_type: oem_technical_page
@@ -2235,7 +2235,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-280
-  section: '### Faut-il purger les freins après la pose ?'
+  section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
@@ -2243,7 +2243,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-281
-  section: '### Faut-il purger les freins après la pose ?'
+  section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
@@ -2283,7 +2283,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-286
-  section: '### Peut-on poser un kit de freins arrière soi-même ?'
+  section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
@@ -2291,7 +2291,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-287
-  section: '### Peut-on poser un kit de freins arrière soi-même ?'
+  section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
   source_slug: hella_kits_machoires_20261224
   evidence_type: oem_technical_page
@@ -2299,7 +2299,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-arriere-faq-288
-  section: '### Peut-on poser un kit de freins arrière soi-même ?'
+  section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
   source_slug: ate_fuite_liquide_20261224
   evidence_type: oem_technical_page

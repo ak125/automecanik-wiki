@@ -1083,6 +1083,70 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Câble de frein à main, blocs R3 (mandat MT, 2026-12-24) ───
+  - slug: hella_cable_frein_main_20261224
+    title: 'HELLA — Changing the handbrake cable using a Mazda as an example'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-bf761a8f7a454eec56e832e5fd05c5f32783d3ae82e73ea766f6daa1c42d3f2a
+      expected_sha256: 'sha256:b6e567bf785fe2c9eeb5ee399f74779edf9033feac276787f39546987d2b15cf'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/hella-com-wl-mt-hella-cable-remplacement-20261224-bf761a8f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Changing the handbrake cable » (en anglais) (capture RAW du 2026-12-24, sha256:b6e567bf…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/technical/brakes/replace-handbrake-cable/
+      Passages retenus : contrôle du frein à main ; dépose et pose du câble ; réglage des étriers avant celui du câble ; roues libres levier baissé.
+      Portée : Mazda 6 à étriers arrière avec frein à main intégré ; les faits repris sont confirmés par un second éditeur.
+      Ne fonde PAS : le nombre de crans d'une autre voiture.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_frein_stationnement_20261224
+    title: 'Kia — Checking the parking brake'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-0fd23562ee22c07997864567843adf49736be58c088604579c2e3ad0846155b4
+      expected_sha256: 'sha256:d61d1d273f73403e6d5058846f2441e07e9d552ab4908eb9042c4a547a998472'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ownersmanual-kia-com-wl-mt-kia-frein-stationnement-20261224-0fd23562.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Kia, « Checking the parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:d61d1d27…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/Kia/cb404555-2534-4f25-8006-b650cf1138a8/topics/t00544.html
+      Passages retenus : compter les crans ; le frein à main doit tenir seul la voiture en pente ; course hors valeur : le faire régler.
+      Portée : manuel du conducteur Kia.
+      Ne fonde PAS : le remplacement du câble.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: renault_captur_frein_a_main_20261224
+    title: 'Renault — Captur : frein à main'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-85fc7a3d6c775c9bf4bb5da2819f0b9f35f2cedf7d4604552d3c84409a26a6d5
+      expected_sha256: 'sha256:ef7a4271613d2c40cbce4bc48038ee4c7ceb777f472c0e598768d40b358c2a30'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/user-manual-renault-com-wl-mt-renault-frein-a-main-20261224-85fc7a3d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Renault Captur, « Frein à main » (capture RAW du 2026-12-24, sha256:ef7a4271…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/fr/content/renault-captur-4/la-conduite/frein-de-parking/frein-main
+      Passages retenus : desserrer complètement avant de rouler ; témoin du tableau de bord ; risque de surchauffe.
+      Portée : Renault Captur ; faits confirmés par ZF ou HELLA.
+      Ne fonde PAS : le remplacement ni le réglage du câble.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

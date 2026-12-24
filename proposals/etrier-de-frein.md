@@ -105,6 +105,41 @@ source_refs:
   cid: sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md
+  cid: sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md
+  cid: sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md
+  cid: sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
+  cid: sha256:2fa3ed4f707c1b6016c0e6cf051f6f4009b5efcf147e597bf9087b95a3583121
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
+  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
+  captured_at: '2026-12-22'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -159,13 +194,34 @@ source_refs:
 - kind: external_url
   url: https://www.user-manual.renault.com/fr/content/renault-kangoo-3/conseils-pratiques-0/pneumatiques/changement-de-roue
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/listen-up!-top-tips-for-solving-brake-noise
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
+  captured_at: '2026-12-22'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #160 (8ee496c9), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles (branche RAW du mandat MP, non fusionnée) : Brembo (remplacer l''étrier), HELLA (colonnettes, liquide de frein, frein électrique). Les remarques de la relecture #176 sont reprises. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
 confidence_score: 0.81
 exportable:
@@ -272,7 +328,7 @@ entity_data:
 
         Le piston ou les guides peuvent se bloquer : contrôler les deux.
 
-        Un étrier grippé peut faire surchauffer le frein. Faire contrôler la voiture par un professionnel sans attendre.
+        Un étrier grippé peut faire surchauffer le disque. Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:hella_disques_frein_20261021
@@ -280,6 +336,7 @@ entity_data:
       - oem:brembo_kit_reparation_etriers_20261222
       - oem:hella_liquide_frein_20261224
       - oem:zf_pannes_etrier_20261222
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
     quality_tiers:
       content_md: |-
@@ -312,23 +369,25 @@ entity_data:
       content_md: |-
         Remplacer un étrier oblige à ouvrir le circuit de freinage, puis à le purger, c'est-à-dire à en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
 
-        - Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+        - Un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
         - Un outil pour repousser le piston.
         - Un récipient pour le liquide, du papier absorbant et le matériel de purge demandé par le constructeur.
-        - Le liquide de frein demandé par le constructeur.
-        - Les gants, le masque, le produit de nettoyage et la graisse demandés par la notice de la pièce.
+        - Du liquide de frein neuf, du type demandé par le constructeur.
+        - Des gants, un masque, de l'eau, et le produit de nettoyage et la graisse demandés par la notice de la pièce.
         - Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la purge.
         - Les valeurs de serrage et l'ordre de purge donnés par le constructeur.
       source_ids:
       - oem:hella_frein_electrique_20261224
       - oem:zf_epb_plaquettes_20261224
-      - oem:ate_changer_plaquettes_20261224
       - oem:brembo_notice_etrier_20261224
+      - oem:ate_changer_plaquettes_20261224
       - oem:ate_etriers_frein_20261222
       - oem:hella_liquide_frein_20261224
-      - oem:bremboparts_remplacement_kit
-      - oem:nissan_juke2024_cric_levage
       - oem:brembo_notice_plaquettes_20261222
+      - oem:kia_cric_20261224
+      - oem:kia_liquide_frein_20261224
+      - oem:nissan_juke2024_cric_levage
+      - oem:bremboparts_remplacement_kit
       - oem:hella_colonnettes_20261224
       truth_level: sourced
     safety_warnings:
@@ -341,7 +400,7 @@ entity_data:
 
         Ne jamais laisser l'étrier pendre au bout du flexible.
 
-        Liquide de frein : suivre les consignes de sécurité de son fabricant.
+        Éviter tout contact du liquide de frein avec la peau et les yeux.
 
         Pédale molle ou fuite : ne pas rouler, appeler un professionnel.
       source_ids:
@@ -355,6 +414,7 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:bremboparts_remplacement_kit
       - oem:hella_liquide_frein_20261224
+      - oem:kia_liquide_frein_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -371,7 +431,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Les fabricants recommandent un technicien qualifié pour remplacer un étrier.
+        Un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
 
         Confier le travail à un professionnel dans ces cas :
 
@@ -380,28 +440,29 @@ entity_data:
         - La pédale reste molle après la purge.
         - Du liquide fuit après la pose.
       source_ids:
-      - oem:ate_etriers_frein_20261222
-      - oem:brembo_notice_etrier_20261224
-      - oem:hella_disques_frein_20261021
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_frein_electrique_20261224
       - oem:hella_liquide_frein_20261224
+      - oem:ate_etriers_frein_20261222
       - oem:bremboparts_remplacement_kit
+      - oem:brembo_notice_etrier_20261224
+      - oem:hella_montage_disque_20261224
+      - oem:hella_disques_frein_20261021
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Mettre les gants et le masque demandés par la notice de la pièce.
-        2. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+        1. Mettre des gants et un masque.
+        2. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
         3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic.
         4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
         5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
         6. Noter la place des plaquettes et des ressorts.
         7. Débrancher le témoin d'usure, s'il y en a un.
-        8. Tenir le ressort de maintien pendant qu'on le retire : il ne doit pas se détendre d'un coup.
-        9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
+        8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
+        9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
         10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
-        11. Débrancher le flexible et retirer les vis de l'étrier, dans l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
-        12. Essuyer aussitôt le liquide qui coule : il attaque la peinture.
+        11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
+        12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
         13. Contrôler le flexible et le remplacer s'il est abîmé.
       source_ids:
       - oem:zf_epb_plaquettes_20261224
@@ -417,11 +478,15 @@ entity_data:
       - oem:ate_flexibles_frein_20261222
       - oem:renault_kangoo_changement_roue_cric
       - oem:brembo_notice_plaquettes_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:kia_cric_20261224
+      - oem:brembo_notice_maitre_cylindre_20261222
+      - oem:kia_liquide_frein_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
         1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
-        2. Vérifier que les guides bougent librement.
+        2. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs : ils gonflent. Vérifier que les guides bougent librement.
         3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
         4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
         5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
@@ -429,10 +494,11 @@ entity_data:
         7. Rouvrir le circuit, comme le demande le constructeur.
         8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
         9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-        10. Ouvrir la vis de purge et recueillir le liquide dans un récipient, jusqu'à ce qu'il sorte sans bulle d'air.
-        11. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
-        12. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-        13. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        10. Ouvrir la vis de purge et appuyer plusieurs fois sur la pédale : le liquide sort, le recueillir dans un récipient.
+        11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
+        12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
+        13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
+        14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
       source_ids:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_etrier_20261224
@@ -445,14 +511,16 @@ entity_data:
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_liquide_frein_20261224
       - oem:renault_kangoo_changement_roue_cric
+      - oem:delphi_bruit_freins_20261224
+      - oem:brembo_notice_freins_tambour_20261222
       truth_level: sourced
     common_mistakes:
       content_md: |-
         - **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
         - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
         - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-        - **Prendre n'importe quel produit** : les caoutchoucs peuvent s'abîmer → prendre celui que demande la notice.
-        - **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt.
+        - **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler → prendre celui que demande la notice.
+        - **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et laver à l'eau.
         - **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
@@ -465,15 +533,18 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
       - oem:brembo_kit_reparation_etriers_20261222
-      - oem:hella_colonnettes_20261224
       - oem:bremboparts_remplacement_kit
+      - oem:hella_colonnettes_20261224
+      - oem:delphi_bruit_freins_20261224
+      - oem:brembo_notice_maitre_cylindre_20261222
+      - oem:kia_liquide_frein_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
         - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
         - Vérifier que l'étrier ne fuit pas.
-        - Faire les autres contrôles demandés par le constructeur et par le fabricant de la pièce.
+        - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
         - Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
@@ -483,12 +554,13 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_changer_plaquettes_20261224
       - oem:ate_etriers_frein_20261222
+      - oem:brembo_notice_remplacement_disque_20261222
       truth_level: sourced
     faq:
       content_md: |-
         ### Peut-on rouler avec un étrier grippé ?
 
-        Un étrier grippé peut faire surchauffer le frein et user les plaquettes trop vite. Faire contrôler la voiture par un professionnel sans attendre.
+        Non. Un étrier grippé peut faire surchauffer le disque et user les plaquettes trop vite. Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer.
 
         ### Faut-il purger les freins après avoir changé un étrier ?
 
@@ -519,7 +591,7 @@ entity_data:
       - oem:zf_pannes_etrier_20261222
       - oem:ate_montage_disque_20261222
       truth_level: sourced
-content_hash: sha256:4edb26cc6c0e0efe143e6c6d7d9b52ede11208286836503e5f39112042d73ce0
+content_hash: sha256:d458e1c84ada567975b471faaff5279acc874f5c070e2ba8c3052bd14d930acf
 ---
 
 ## Définition
@@ -554,7 +626,7 @@ La pédale met le liquide de frein sous pression. Le liquide pousse les pistons 
 
 Le piston ou les guides peuvent se bloquer : contrôler les deux.
 
-Un étrier grippé peut faire surchauffer le frein. Faire contrôler la voiture par un professionnel sans attendre.
+Un étrier grippé peut faire surchauffer le disque. Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -585,11 +657,11 @@ Le niveau du liquide de frein doit rester entre les repères minimum et maximum.
 
 Remplacer un étrier oblige à ouvrir le circuit de freinage, puis à le purger, c'est-à-dire à en chasser l'air. À l'arrière, l'étrier peut contenir le frein à main, parfois électrique : le travail change alors.
 
-- Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+- Un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
 - Un outil pour repousser le piston.
 - Un récipient pour le liquide, du papier absorbant et le matériel de purge demandé par le constructeur.
-- Le liquide de frein demandé par le constructeur.
-- Les gants, le masque, le produit de nettoyage et la graisse demandés par la notice de la pièce.
+- Du liquide de frein neuf, du type demandé par le constructeur.
+- Des gants, un masque, de l'eau, et le produit de nettoyage et la graisse demandés par la notice de la pièce.
 - Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la purge.
 - Les valeurs de serrage et l'ordre de purge donnés par le constructeur.
 
@@ -603,7 +675,7 @@ Ne jamais travailler sous une voiture tenue par un cric seul.
 
 Ne jamais laisser l'étrier pendre au bout du flexible.
 
-Liquide de frein : suivre les consignes de sécurité de son fabricant.
+Éviter tout contact du liquide de frein avec la peau et les yeux.
 
 Pédale molle ou fuite : ne pas rouler, appeler un professionnel.
 
@@ -618,7 +690,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Les fabricants recommandent un technicien qualifié pour remplacer un étrier.
+Un étrier mal monté peut provoquer un accident. Les fabricants recommandent un technicien qualifié.
 
 Confier le travail à un professionnel dans ces cas :
 
@@ -629,24 +701,24 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Dépose de la pièce
 
-1. Mettre les gants et le masque demandés par la notice de la pièce.
-2. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+1. Mettre des gants et un masque.
+2. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
 3. Frein à main électrique : mettre d'abord l'étrier arrière en mode entretien avec l'outil de diagnostic.
 4. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
 5. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
 6. Noter la place des plaquettes et des ressorts.
 7. Débrancher le témoin d'usure, s'il y en a un.
-8. Tenir le ressort de maintien pendant qu'on le retire : il ne doit pas se détendre d'un coup.
-9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder.
+8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
+9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
 10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas.
-11. Débrancher le flexible et retirer les vis de l'étrier, dans l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
-12. Essuyer aussitôt le liquide qui coule : il attaque la peinture.
+11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : son poids ne doit pas tirer sur le flexible.
+12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
 13. Contrôler le flexible et le remplacer s'il est abîmé.
 
 ## Pose de la pièce
 
 1. Nettoyer le support de l'étrier, et graisser les guides si besoin, avec les produits demandés par la notice de la pièce.
-2. Vérifier que les guides bougent librement.
+2. Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs : ils gonflent. Vérifier que les guides bougent librement.
 3. Remettre les ressorts et les plaquettes à la place notée. Ne pas mettre de graisse sur la garniture ni sur le disque.
 4. Poser l'étrier sur son support et serrer les vis avec une clé dynamométrique, à la valeur donnée par le constructeur.
 5. Rebrancher le flexible, puis vérifier qu'il n'est pas tordu.
@@ -654,18 +726,19 @@ Confier le travail à un professionnel dans ces cas :
 7. Rouvrir le circuit, comme le demande le constructeur.
 8. Étrier livré déjà rempli de liquide : suivre les consignes de son fabricant pour la purge.
 9. Purger le circuit dans l'ordre donné par le constructeur. Avec l'ABS ou l'ESP, un outil de diagnostic peut être nécessaire.
-10. Ouvrir la vis de purge et recueillir le liquide dans un récipient, jusqu'à ce qu'il sorte sans bulle d'air.
-11. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
-12. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
-13. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+10. Ouvrir la vis de purge et appuyer plusieurs fois sur la pédale : le liquide sort, le recueillir dans un récipient.
+11. Selon Brembo, garder la pédale enfoncée, fermer la vis, puis relâcher la pédale. Recommencer jusqu'à ce que le liquide sorte sans bulle d'air.
+12. Compléter le liquide jusqu'au repère maximum, puis fermer le bocal.
+13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
+14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
 
 ## Erreurs à éviter
 
 - **Démonter un étrier électrique sans l'outil de diagnostic** : l'étrier n'est pas prêt à être démonté → mettre d'abord le frein en mode entretien.
 - **Oublier de purger le circuit** : l'air ramollit la pédale et allonge la distance d'arrêt → purger après la pose.
 - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé → tenir l'étrier ou l'accrocher.
-- **Prendre n'importe quel produit** : les caoutchoucs peuvent s'abîmer → prendre celui que demande la notice.
-- **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt.
+- **Prendre n'importe quel produit** : les caoutchoucs peuvent gonfler → prendre celui que demande la notice.
+- **Laisser du liquide de frein sur la peinture** : il l'attaque → l'essuyer aussitôt et laver à l'eau.
 - **Serrer au hasard** : la valeur est fixée par le constructeur → utiliser une clé dynamométrique.
 
 ## Contrôles après la pose
@@ -673,7 +746,7 @@ Confier le travail à un professionnel dans ces cas :
 - Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, comme le demande la notice du véhicule : elle doit être ferme.
 - Vérifier que le niveau du liquide est entre les repères minimum et maximum.
 - Vérifier que l'étrier ne fuit pas.
-- Faire les autres contrôles demandés par le constructeur et par le fabricant de la pièce.
+- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 - Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
@@ -685,7 +758,7 @@ Les étriers de frein se vendent neufs ou reconditionnés. Un étrier reconditio
 
 ### Peut-on rouler avec un étrier grippé ?
 
-Un étrier grippé peut faire surchauffer le frein et user les plaquettes trop vite. Faire contrôler la voiture par un professionnel sans attendre.
+Non. Un étrier grippé peut faire surchauffer le disque et user les plaquettes trop vite. Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer.
 
 ### Faut-il purger les freins après avoir changé un étrier ?
 
@@ -711,7 +784,7 @@ De l'air est peut-être resté dans le circuit. Ne pas rouler et faire contrôle
 
 Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sans promotion. Elle remplacera la proposition #160 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Compléments MP-2 et MP-3 (24 décembre 2026) : aucun nom de source ne figure dans les champs exportés, niveaux de qualité compris. Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur, au fabricant de la pièce ou à un professionnel. Le mot « notice » figure une fois par bloc au plus.
+Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
@@ -730,4 +803,21 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 ### Rien trouvé dans les sources captées
 
-Reconnaître le côté par la position de la vis de purge ; rondelles d'étanchéité neuves au raccord ; bagues en EPDM ; décrochage du câble de frein à main ; colonnette à tenir pendant le desserrage ; piston à visser d'un étrier à câble. Ces sujets ne sont pas dans la fiche.
+Reconnaître le côté par la position de la vis de purge ; rondelles d'étanchéité neuves au raccord ; bagues en EPDM ; décrochage du câble de frein à main ; colonnette à tenir pendant le desserrage . Ces sujets ne sont pas dans la fiche.
+
+### Précautions à un seul éditeur, à confirmer
+
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- un étrier grippé peut faire perdre la maîtrise de la voiture dans un freinage d'urgence (ATE) ;
+- garder la pédale enfoncée pendant que l'on ferme la vis de purge (Brembo) ;
+- feux stop contrôlés, ne pas rouler s'ils restent éteints (Brembo) ;
+- yeux rincés à grande eau, puis médecin (Kia).
+
+### Précautions propres à un véhicule ou à un système, hors du texte
+
+Frein de stationnement électrique TRW (notice ZF) : mettre l'étrier en mode entretien avant de lever la voiture. À remettre au département 11.
+
+### Faits à un seul éditeur, hors du texte
+
+À confirmer : reprise de l'ancien étrier contre une consigne (ATE) ; flexible tenu en hauteur (Brembo) ; tuyau transparent sur la vis de purge (Brembo) ; contrôle des fuites moteur en marche (Brembo).

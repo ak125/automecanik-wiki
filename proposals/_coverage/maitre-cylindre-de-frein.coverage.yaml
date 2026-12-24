@@ -76,7 +76,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: maitre-selection-criteria-010
   section: '## Critères de choix selon le véhicule'
-  text_anchor: vérifier la marque et le modèle dans la notice
+  text_anchor: vérifier la marque et le modèle
   source_slug: brembo_notice_maitre_cylindre_20261222
   evidence_type: oem_technical_page
   confidence: high

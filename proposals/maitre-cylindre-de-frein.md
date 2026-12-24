@@ -296,7 +296,7 @@ entity_data:
       truth_level: sourced
     selection_criteria:
       content_md: |-
-        - **Le véhicule** : chercher la pièce avec les papiers de la voiture ou le numéro d'origine, puis vérifier la marque et le modèle dans la notice.
+        - **Le véhicule** : chercher la pièce avec les papiers de la voiture ou le numéro d'origine, puis vérifier la marque et le modèle.
         - **Le réservoir** : regarder s'il est livré avec la pièce.
         - **L'ABS** : si la voiture en a un, vérifier dans la notice que la pièce lui convient.
       source_ids:
@@ -341,8 +341,8 @@ entity_data:
         Changer le maître-cylindre ouvre le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
 
         - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes et les serrages.
-        - Le maître-cylindre neuf, avec les joints et les fixations demandés par la notice.
-        - Le réservoir de liquide, si la notice demande de le changer.
+        - Le maître-cylindre neuf, avec ses joints et ses fixations.
+        - Le réservoir de liquide, s'il faut aussi le changer.
         - Du liquide de frein neuf, du type demandé par le constructeur, en quantité suffisante pour tout le circuit.
         - Le matériel de purge et un récipient pour l'ancien liquide.
         - L'appareil de diagnostic, si le constructeur le demande pour purger l'ABS.
@@ -557,7 +557,7 @@ entity_data:
         - oem:ate_fuite_liquide_20261224
         - oem:brembo_notice_maitre_cylindre_20261222
         - oem:hella_liquide_frein_20261224
-content_hash: sha256:84832cb57335f535ca77cf3cadfd1ac462308b5a2ef6346ac0219d56d4ef1c64
+content_hash: sha256:9d97a3d5856390ae0d4616214d36d3d7da7a64ff09eee853f8921ef6104c3b4b
 ---
 
 ## Définition
@@ -596,7 +596,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Critères de choix selon le véhicule
 
-- **Le véhicule** : chercher la pièce avec les papiers de la voiture ou le numéro d'origine, puis vérifier la marque et le modèle dans la notice.
+- **Le véhicule** : chercher la pièce avec les papiers de la voiture ou le numéro d'origine, puis vérifier la marque et le modèle.
 - **Le réservoir** : regarder s'il est livré avec la pièce.
 - **L'ABS** : si la voiture en a un, vérifier dans la notice que la pièce lui convient.
 
@@ -614,8 +614,8 @@ Contrôler de temps en temps le niveau du liquide de frein. Le changer au rythme
 Changer le maître-cylindre ouvre le circuit de freinage : de l'air y entre. Il faudra le chasser à la fin, c'est la purge.
 
 - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes et les serrages.
-- Le maître-cylindre neuf, avec les joints et les fixations demandés par la notice.
-- Le réservoir de liquide, si la notice demande de le changer.
+- Le maître-cylindre neuf, avec ses joints et ses fixations.
+- Le réservoir de liquide, s'il faut aussi le changer.
 - Du liquide de frein neuf, du type demandé par le constructeur, en quantité suffisante pour tout le circuit.
 - Le matériel de purge et un récipient pour l'ancien liquide.
 - L'appareil de diagnostic, si le constructeur le demande pour purger l'ABS.

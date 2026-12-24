@@ -16,6 +16,11 @@ updated_at: '2026-12-24'
 truth_level: L2
 source_refs:
 - kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/machoires-de-frein/ate-freinage-fr-wl-kv-machoires-ate-produits-20261222-a2924f97.md
   cid: sha256:f7a9110e2e65fdb98a6484c87b0953e3d5da7f14ce516a9b33863e3b3ce15e97
   captured_at: '2026-12-22'
@@ -446,7 +451,7 @@ entity_data:
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
         6. Noter la place des ressorts et des leviers, puis démonter les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
         7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-        8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant.
+        8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
         9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
         10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
       source_ids:
@@ -465,6 +470,7 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:hella_montage_disque_20261224
       - oem:kia_cric_20261224
+      - oem:delphi_bruit_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -477,7 +483,7 @@ entity_data:
         7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
         8. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
         9. Régler le frein à main avec la méthode du constructeur.
-        10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         11. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
       source_ids:
       - oem:hella_rattrapage_tambour_20261224
@@ -494,6 +500,7 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:kia_liquide_frein_20261224
       - oem:ate_freins_tambour_20261222
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -515,7 +522,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale de frein a une course normale.
-        - Vérifier le niveau du liquide de frein et l'absence de fuite.
+        - Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Selon Brembo, vérifier que le frein à main fonctionne correctement.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
         - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
@@ -526,6 +533,7 @@ entity_data:
       - oem:ate_machoires_frein_20261222
       - oem:ate_duree_vie_disque_20261222
       - oem:brembo_notice_machoires_20261222
+      - oem:brembo_notice_plaquettes_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -715,7 +723,7 @@ Confier le travail à un professionnel dans ces cas :
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
 6. Noter la place des ressorts et des leviers, puis démonter les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
 7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant.
+8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
 10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
 
@@ -730,7 +738,7 @@ Confier le travail à un professionnel dans ces cas :
 7. Circuit de freinage ouvert : le purger, c'est-à-dire en chasser l'air, avec le liquide demandé par le constructeur. Éviter tout contact de ce liquide avec la peau et les yeux.
 8. Les deux tambours remontés, appuyer plusieurs fois sur la pédale, jusqu'à retrouver une course normale.
 9. Régler le frein à main avec la méthode du constructeur.
-10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 11. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
 
 ## Erreurs à éviter
@@ -743,7 +751,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale de frein a une course normale.
-- Vérifier le niveau du liquide de frein et l'absence de fuite.
+- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Selon Brembo, vérifier que le frein à main fonctionne correctement.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
@@ -791,6 +799,8 @@ Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux édi
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Les trois notices Brembo comptent pour un éditeur, les pages ATE aussi.
 
 Dangers complétés (mandat MV, 2026-12-24) : l'encadré dit maintenant que de la graisse ou du liquide sur les garnitures fait mal freiner la voiture (ATE et Brembo, donc sans nom). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire ; le risque d'un mauvais niveau de liquide est écrit avec « Selon Brembo » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

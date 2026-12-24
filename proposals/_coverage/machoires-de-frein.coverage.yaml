@@ -484,7 +484,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-before-replacement-061
   section: '## Avant de remplacer la pièce'
-  text_anchor: L'outil de dépose du tambour
+  text_anchor: L'outil pour démonter le tambour
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -492,7 +492,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-before-replacement-062
   section: '## Avant de remplacer la pièce'
-  text_anchor: L'outil de dépose du tambour
+  text_anchor: L'outil pour démonter le tambour
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -500,7 +500,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-before-replacement-063
   section: '## Avant de remplacer la pièce'
-  text_anchor: L'outil de dépose du tambour
+  text_anchor: L'outil pour démonter le tambour
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -636,7 +636,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-safety-warnings-080
   section: '## Précautions de sécurité'
-  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est déposé
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -844,7 +844,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-professional-help-106
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale ne retrouve pas une course normale après la pose
+  text_anchor: La pédale ne retrouve pas une course normale après le remontage
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -876,7 +876,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-removal-procedure-110
   section: '## Dépose de la pièce'
-  text_anchor: déposer l'ancien cylindre de roue
+  text_anchor: démonter l'ancien cylindre de roue
   source_slug: brembo_notice_machoires_kit_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -900,7 +900,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-removal-procedure-113
   section: '## Dépose de la pièce'
-  text_anchor: Relâcher le frein à main et déposer le tambour sans forcer
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -908,7 +908,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-removal-procedure-114
   section: '## Dépose de la pièce'
-  text_anchor: Relâcher le frein à main et déposer le tambour sans forcer
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -916,7 +916,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-removal-procedure-115
   section: '## Dépose de la pièce'
-  text_anchor: Relâcher le frein à main et déposer le tambour sans forcer
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -924,7 +924,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: machoires-removal-procedure-116
   section: '## Dépose de la pièce'
-  text_anchor: Relâcher le frein à main et déposer le tambour sans forcer
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1798,6 +1798,46 @@ coverage_entries:
   section: '### Peut-on changer les mâchoires de frein soi-même ?'
   text_anchor: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
   source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-226
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-227
+  section: '## Dépose de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-228
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-229
+  section: '## Précautions de sécurité'
+  text_anchor: sinon la voiture freine mal
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-230
+  section: '## Précautions de sécurité'
+  text_anchor: sinon la voiture freine mal
+  source_slug: ate_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-002
   section: '## Rôle technique'
   text_anchor: Le filtre à carburant ne laisse passer vers le moteur que du carburant propre
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-003
   section: '## Rôle technique'
   text_anchor: Il retient la rouille et la poussière
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-004
   section: '## Rôle technique'
   text_anchor: Il retient la rouille et la poussière
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-005
   section: '## Rôle technique'
   text_anchor: 'Il retient aussi l''eau : l''eau et la saleté nuisent à l''injection'
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-006
   section: '## Rôle technique'
   text_anchor: 'Il retient aussi l''eau : l''eau et la saleté nuisent à l''injection'
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-007
   section: '## Rôle technique'
   text_anchor: il sépare l'eau du gazole
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-function-008
   section: '## Rôle technique'
   text_anchor: il sépare l'eau du gazole
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-009
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-010
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-011
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-012
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-013
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-014
   section: '### Formes et types'
   text_anchor: Il existe des filtres vissés
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-015
   section: '### Formes et types'
   text_anchor: il se monte sur la conduite de carburant
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-016
   section: '### Formes et types'
   text_anchor: il se monte sur la conduite de carburant
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-017
   section: '### Formes et types'
   text_anchor: elle se place dans un boîtier
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-018
   section: '### Formes et types'
   text_anchor: elle se place dans un boîtier
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-019
   section: '### Formes et types'
   text_anchor: l'eau retenue s'accumule au fond
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-020
   section: '### Formes et types'
   text_anchor: l'eau retenue s'accumule au fond
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-021
   section: '### Formes et types'
   text_anchor: Le type dépend du véhicule
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-022
   section: '### Formes et types'
   text_anchor: Le type dépend du véhicule
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-023
   section: '### Formes et types'
   text_anchor: On ne change que la cartouche
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-024
   section: '### Formes et types'
   text_anchor: On ne change que la cartouche
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-025
   section: '### Formes et types'
   text_anchor: Certains filtres ont un bouchon pour la vider
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-variants-026
   section: '### Formes et types'
   text_anchor: Certains filtres ont un bouchon pour la vider
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche à partir du véhicule, dans le catalogue du fabricant
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche à partir du véhicule, dans le catalogue du fabricant
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: la consulter pour être sûr de prendre le bon filtre
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-030
   section: '## Critères de choix selon le véhicule'
   text_anchor: la consulter pour être sûr de prendre le bon filtre
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
   text_anchor: elle supporte très mal
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-032
   section: '## Critères de choix selon le véhicule'
   text_anchor: elle supporte très mal
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-033
   section: '## Critères de choix selon le véhicule'
   text_anchor: Prendre le filtre prévu pour le véhicule
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-034
   section: '## Critères de choix selon le véhicule'
   text_anchor: Prendre le filtre prévu pour le véhicule
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-selection-criteria-035
   section: '## Critères de choix selon le véhicule'
   text_anchor: Prendre le filtre prévu pour le véhicule
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Démarrage difficile ou impossible
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Démarrage difficile ou impossible
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: Démarrage difficile ou impossible
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance, surtout à l'accélération
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance, surtout à l'accélération
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Moteur qui hésite ou qui cale
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: Moteur qui hésite ou qui cale
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Moteur qui hésite ou qui cale
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-046
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant allumé
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-047
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant allumé
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant allumé
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: il peut signaler de l'eau dans le filtre
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: il peut signaler de l'eau dans le filtre
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-quality-tiers-051
   section: '## Marques & qualité'
   text_anchor: HELLA
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-quality-tiers-052
   section: '## Marques & qualité'
   text_anchor: MANN-FILTER
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-quality-tiers-053
   section: '## Marques & qualité'
   text_anchor: Filtron
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-quality-tiers-054
   section: '## Marques & qualité'
   text_anchor: MAHLE
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-quality-tiers-055
   section: '## Marques & qualité'
   text_anchor: Ryco
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-056
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-057
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-058
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du constructeur
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-059
   section: '## Entretien & bonnes pratiques'
   text_anchor: l'eau recueillie par le filtre doit être vidangée
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-060
   section: '## Entretien & bonnes pratiques'
   text_anchor: l'eau recueillie par le filtre doit être vidangée
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-061
   section: '## Entretien & bonnes pratiques'
   text_anchor: Il indique si le filtre se remplace, et quand
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-062
   section: '## Entretien & bonnes pratiques'
   text_anchor: Il indique si le filtre se remplace, et quand
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
   text_anchor: Sur certaines voitures, aucun remplacement n'est prévu
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
   text_anchor: Sur certaines voitures, aucun remplacement n'est prévu
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le remplacer plus souvent si le carburant est de mauvaise qualité
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-maintenance-interval-068
   section: '## Entretien & bonnes pratiques'
   text_anchor: de la paraffine peut se former dans le gazole et boucher le filtre
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-069
   section: '## Avant de remplacer la pièce'
   text_anchor: Du carburant peut couler
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-070
   section: '## Avant de remplacer la pièce'
   text_anchor: Du carburant peut couler
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-071
   section: '## Avant de remplacer la pièce'
   text_anchor: Les gestes changent avec le véhicule et le type de filtre
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-072
   section: '## Avant de remplacer la pièce'
   text_anchor: Les gestes changent avec le véhicule
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-073
   section: '## Avant de remplacer la pièce'
   text_anchor: Les gestes changent avec le véhicule
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-074
   section: '## Avant de remplacer la pièce'
   text_anchor: Travailler proprement
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-075
   section: '## Avant de remplacer la pièce'
   text_anchor: Travailler proprement
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: 'La notice du véhicule : elle montre'
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Un joint neuf
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-078
   section: '## Avant de remplacer la pièce'
   text_anchor: Un joint neuf
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-079
   section: '## Avant de remplacer la pièce'
   text_anchor: Des lunettes de protection et des gants
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-080
   section: '## Avant de remplacer la pièce'
   text_anchor: Des lunettes de protection et des gants
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-081
   section: '## Avant de remplacer la pièce'
   text_anchor: Des lunettes de protection et des gants
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: Un récipient pour le carburant
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: Un récipient pour le carburant
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-084
   section: '## Avant de remplacer la pièce'
   text_anchor: Des chandelles
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-085
   section: '## Avant de remplacer la pièce'
   text_anchor: Des chandelles
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-086
   section: '## Avant de remplacer la pièce'
   text_anchor: Une pince pour conduite
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-087
   section: '## Avant de remplacer la pièce'
   text_anchor: Une pince pour conduite
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-088
   section: '## Avant de remplacer la pièce'
   text_anchor: Un peu de carburant propre
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-089
   section: '## Avant de remplacer la pièce'
   text_anchor: Un peu de carburant propre
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-090
   section: '## Avant de remplacer la pièce'
   text_anchor: pour couvrir les conduites ouvertes
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-091
   section: '## Avant de remplacer la pièce'
   text_anchor: pour couvrir les conduites ouvertes
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-before-replacement-092
   section: '## Avant de remplacer la pièce'
   text_anchor: Un extincteur
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-093
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes de protection et des gants
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-094
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes de protection et des gants
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-095
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-096
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-097
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-098
   section: '## Précautions de sécurité'
   text_anchor: Porter des lunettes de protection et des gants
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-099
   section: '## Précautions de sécurité'
   text_anchor: Ne pas fumer et rester loin des flammes et des étincelles
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-100
   section: '## Précautions de sécurité'
   text_anchor: Ne pas fumer et rester loin des flammes et des étincelles
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-101
   section: '## Précautions de sécurité'
   text_anchor: Ne pas fumer et rester loin des flammes et des étincelles
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-102
   section: '## Précautions de sécurité'
   text_anchor: Ne pas fumer et rester loin des flammes et des étincelles
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-103
   section: '## Précautions de sécurité'
   text_anchor: le carburant peut prendre feu
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-104
   section: '## Précautions de sécurité'
   text_anchor: le carburant peut prendre feu
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-105
   section: '## Précautions de sécurité'
   text_anchor: le carburant peut prendre feu
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-106
   section: '## Précautions de sécurité'
   text_anchor: Garder les mains loin du ventilateur du moteur
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-107
   section: '## Précautions de sécurité'
   text_anchor: Garder les mains loin du ventilateur du moteur
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-108
   section: '## Précautions de sécurité'
   text_anchor: Selon Delphi, travailler dans un endroit bien ventilé
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-safety-warnings-109
   section: '## Précautions de sécurité'
   text_anchor: avec un extincteur à portée de main
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-110
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: qu'il est prévu pour ce véhicule
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-111
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: qu'il est prévu pour ce véhicule
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-112
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: en prévoir un pour chaque remplacement
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-113
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: en prévoir un pour chaque remplacement
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-114
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: les lire pour le sens de passage
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-115
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: les lire pour le sens de passage
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-116
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Deux filtres semblables à l'extérieur peuvent être différents à l'intérieur
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-pre-install-checks-117
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Deux filtres semblables à l'extérieur peuvent être différents à l'intérieur
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-118
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: En cas de doute
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-119
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: En cas de doute
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-120
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Un professionnel peut aussi s'en charger
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-121
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Un professionnel peut aussi s'en charger
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-122
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: faire vidanger l'eau en atelier, dès que possible
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-123
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: faire vidanger l'eau en atelier, dès que possible
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-124
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: dès que possible
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-125
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: demander à un professionnel
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-126
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: demander à un professionnel
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-127
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: tout travail sur ce circuit est réservé à un professionnel formé
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-128
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: tout travail sur ce circuit est réservé à un professionnel formé
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-129
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Selon Renault, si une odeur de carburant persiste
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-130
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: allumer les feux de détresse
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-professional-help-131
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: puis appeler un réparateur agréé
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-132
   section: '## Démontage de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-133
   section: '## Démontage de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-134
   section: '## Démontage de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-135
   section: '## Démontage de la pièce'
   text_anchor: du carburant sous pression peut blesser
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-136
   section: '## Démontage de la pièce'
   text_anchor: du carburant sous pression peut blesser
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-137
   section: '## Démontage de la pièce'
   text_anchor: Retirer la pression du circuit avant de l'ouvrir
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-138
   section: '## Démontage de la pièce'
   text_anchor: Lire la notice du véhicule
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-139
   section: '## Démontage de la pièce'
   text_anchor: Lire la notice du véhicule
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-140
   section: '## Démontage de la pièce'
   text_anchor: Si le véhicule est levé
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-141
   section: '## Démontage de la pièce'
   text_anchor: Si le véhicule est levé
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-142
   section: '## Démontage de la pièce'
   text_anchor: Placer un récipient sous le filtre pour recueillir le carburant
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-143
   section: '## Démontage de la pièce'
   text_anchor: Placer un récipient sous le filtre
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-144
   section: '## Démontage de la pièce'
   text_anchor: Placer un récipient sous le filtre
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-145
   section: '## Démontage de la pièce'
   text_anchor: Essuyer tout de suite le carburant répandu
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-146
   section: '## Démontage de la pièce'
   text_anchor: Essuyer tout de suite le carburant répandu
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-147
   section: '## Démontage de la pièce'
   text_anchor: Pincer la conduite
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-148
   section: '## Démontage de la pièce'
   text_anchor: Pincer la conduite
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-149
   section: '## Démontage de la pièce'
   text_anchor: car il peut rester de la pression
@@ -1193,7 +1193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-150
   section: '## Démontage de la pièce'
   text_anchor: car il peut rester de la pression
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-151
   section: '## Démontage de la pièce'
   text_anchor: ouvrir le boîtier, vider
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-152
   section: '## Démontage de la pièce'
   text_anchor: ouvrir le boîtier, vider
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-153
   section: '## Démontage de la pièce'
   text_anchor: Retirer l'ancien joint
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-154
   section: '## Démontage de la pièce'
   text_anchor: Retirer l'ancien joint
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-155
   section: '## Démontage de la pièce'
   text_anchor: Ne jamais se glisser dessous s'il n'est tenu que par un cric
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-156
   section: '## Démontage de la pièce'
   text_anchor: Ne jamais se glisser dessous s'il n'est tenu que par un cric
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-157
   section: '## Démontage de la pièce'
   text_anchor: Essuyer tout de suite le carburant répandu
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-158
   section: '## Démontage de la pièce'
   text_anchor: Couvrir les conduites et les ouvertures
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-159
   section: '## Démontage de la pièce'
   text_anchor: Couvrir les conduites et les ouvertures
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-160
   section: '## Démontage de la pièce'
   text_anchor: Selon Renault et Nissan, arrêter le moteur et le laisser refroidir
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-161
   section: '## Démontage de la pièce'
   text_anchor: Selon Renault et Nissan, arrêter le moteur et le laisser refroidir
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-162
   section: '## Remontage de la pièce'
   text_anchor: Mettre un joint neuf à chaque remplacement
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-163
   section: '## Remontage de la pièce'
   text_anchor: Mettre un joint neuf à chaque remplacement
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-164
   section: '## Remontage de la pièce'
   text_anchor: l'enduire de carburant propre
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-165
   section: '## Remontage de la pièce'
   text_anchor: l'enduire de carburant propre
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-166
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-167
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-168
   section: '## Remontage de la pièce'
   text_anchor: respecter le sens de montage
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-169
   section: '## Remontage de la pièce'
   text_anchor: respecter le sens de montage
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-170
   section: '## Remontage de la pièce'
   text_anchor: Purger l'air du circuit
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-171
   section: '## Remontage de la pièce'
   text_anchor: Purger l'air du circuit
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-installation-procedure-172
   section: '## Remontage de la pièce'
   text_anchor: Selon Renault, ne modifier aucune partie du circuit de carburant
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-173
   section: '## Erreurs à éviter'
   text_anchor: il peut s'écraser et fuir
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-174
   section: '## Erreurs à éviter'
   text_anchor: il peut s'écraser et fuir
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-175
   section: '## Erreurs à éviter'
   text_anchor: 'Laisser entrer de l''air ou de la saleté : le système d''injection peut être endommagé'
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-176
   section: '## Erreurs à éviter'
   text_anchor: 'Laisser entrer de l''air ou de la saleté : le système d''injection peut être endommagé'
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-177
   section: '## Erreurs à éviter'
   text_anchor: travailler proprement et purger le circuit
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-178
   section: '## Erreurs à éviter'
   text_anchor: travailler proprement et purger le circuit
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-179
   section: '## Erreurs à éviter'
   text_anchor: travailler proprement et purger le circuit
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-180
   section: '## Erreurs à éviter'
   text_anchor: deux filtres semblables peuvent être différents à l'intérieur
@@ -1441,7 +1441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-common-mistakes-181
   section: '## Erreurs à éviter'
   text_anchor: deux filtres semblables peuvent être différents à l'intérieur
@@ -1449,7 +1449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-182
   section: '## Contrôles après le remontage'
   text_anchor: arrêter aussitôt le moteur, ne pas rouler
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-183
   section: '## Contrôles après le remontage'
   text_anchor: arrêter aussitôt le moteur, ne pas rouler
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-184
   section: '## Contrôles après le remontage'
   text_anchor: arrêter aussitôt le moteur, ne pas rouler
@@ -1473,7 +1473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-185
   section: '## Contrôles après le remontage'
   text_anchor: il y a un risque d'incendie
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-186
   section: '## Contrôles après le remontage'
   text_anchor: il y a un risque d'incendie
@@ -1489,7 +1489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-187
   section: '## Contrôles après le remontage'
   text_anchor: que l'air du circuit est purgé
@@ -1497,7 +1497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-188
   section: '## Contrôles après le remontage'
   text_anchor: que l'air du circuit est purgé
@@ -1505,7 +1505,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-189
   section: '## Contrôles après le remontage'
   text_anchor: que l'air du circuit est purgé
@@ -1513,7 +1513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-190
   section: '## Contrôles après le remontage'
   text_anchor: chercher toute fuite de carburant
@@ -1521,7 +1521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-191
   section: '## Contrôles après le remontage'
   text_anchor: chercher toute fuite de carburant
@@ -1529,7 +1529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-192
   section: '## Contrôles après le remontage'
   text_anchor: En cas de fuite, arrêter aussitôt le moteur
@@ -1537,7 +1537,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-193
   section: '## Contrôles après le remontage'
   text_anchor: En cas de fuite, arrêter aussitôt le moteur
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-post-install-checks-194
   section: '## Contrôles après le remontage'
   text_anchor: En cas de fuite, arrêter aussitôt le moteur
@@ -1553,7 +1553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-195
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Suivre le programme d'entretien du constructeur
@@ -1561,7 +1561,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-196
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Suivre le programme d'entretien du constructeur
@@ -1569,7 +1569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-197
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Le moteur perd de la puissance, hésite ou démarre mal
@@ -1577,7 +1577,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-198
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Le moteur perd de la puissance, hésite ou démarre mal
@@ -1585,7 +1585,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-199
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Le moteur perd de la puissance, hésite ou démarre mal
@@ -1593,7 +1593,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-200
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Le moteur perd de la puissance, hésite ou démarre mal
@@ -1601,7 +1601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-201
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Un voyant peut s'allumer
@@ -1609,7 +1609,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-202
   section: '### Comment savoir si le filtre à carburant est bouché ou encrassé ?'
   text_anchor: Un voyant peut s'allumer
@@ -1617,7 +1617,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-203
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: Avec le temps, il se bouche
@@ -1625,7 +1625,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-204
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: Avec le temps, il se bouche
@@ -1633,7 +1633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-205
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: Avec le temps, il se bouche
@@ -1641,7 +1641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-206
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: Il réduit alors le débit de carburant, et le moteur perd de la puissance
@@ -1649,7 +1649,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-207
   section: '### Pourquoi changer le filtre à carburant ?'
   text_anchor: Il réduit alors le débit de carburant, et le moteur perd de la puissance
@@ -1657,7 +1657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-208
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: La méthode dépend du véhicule et de l'emplacement du filtre
@@ -1665,7 +1665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-209
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: La méthode dépend du véhicule et de l'emplacement du filtre
@@ -1673,7 +1673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-210
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: La méthode dépend du véhicule et de l'emplacement du filtre
@@ -1681,7 +1681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-211
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: La méthode dépend du véhicule et de l'emplacement du filtre
@@ -1689,7 +1689,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-212
   section: '### Peut-on nettoyer un filtre à carburant ?'
   text_anchor: Un filtre bouché se remplace
@@ -1697,7 +1697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-213
   section: '### Peut-on nettoyer un filtre à carburant ?'
   text_anchor: Un filtre bouché se remplace
@@ -1705,7 +1705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-214
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
   text_anchor: Faire vidanger l'eau en atelier, dès que possible
@@ -1713,7 +1713,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-215
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
   text_anchor: Faire vidanger l'eau en atelier, dès que possible
@@ -1721,7 +1721,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-216
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
   text_anchor: dès que possible
@@ -1729,7 +1729,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-217
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
   text_anchor: L'eau peut endommager le circuit de carburant
@@ -1737,7 +1737,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-218
   section: '### Que faire si le voyant d''eau dans le filtre à gazole s''allume ?'
   text_anchor: L'eau peut endommager le circuit de carburant
@@ -1745,7 +1745,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-219
   section: '### Comment réamorcer le circuit après une panne de gazole ?'
   text_anchor: 'La méthode dépend du véhicule : suivre sa notice'
@@ -1753,7 +1753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-220
   section: '### Comment réamorcer le circuit après une panne de gazole ?'
   text_anchor: 'La méthode dépend du véhicule : suivre sa notice'
@@ -1761,7 +1761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-221
   section: '### Comment réamorcer le circuit après une panne de gazole ?'
   text_anchor: 'La méthode dépend du véhicule : suivre sa notice'
@@ -1769,7 +1769,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-222
   section: '### Que faire du carburant recueilli ?'
   text_anchor: il doit être éliminé sans polluer
@@ -1777,7 +1777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-223
   section: '### Que faire du carburant recueilli ?'
   text_anchor: il doit être éliminé sans polluer
@@ -1785,7 +1785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-224
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Sur certaines voitures, aucun remplacement n'est prévu
@@ -1793,7 +1793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-225
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Sur certaines voitures, aucun remplacement n'est prévu
@@ -1809,7 +1809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-227
   section: '### Quand changer le filtre à carburant, essence ou diesel ?'
   text_anchor: Le remplacer plus souvent si le carburant est de mauvaise qualité
@@ -1825,7 +1825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-229
   section: '### Faut-il purger le circuit après le changement du filtre à gazole ?'
   text_anchor: L'air doit sortir du circuit avant de démarrer le moteur
@@ -1833,7 +1833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-230
   section: '### Faut-il purger le circuit après le changement du filtre à gazole ?'
   text_anchor: L'air doit sortir du circuit avant de démarrer le moteur
@@ -1841,7 +1841,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-231
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: monter le neuf avec un joint neuf
@@ -1849,7 +1849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-232
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: monter le neuf avec un joint neuf
@@ -1857,7 +1857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-233
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: faire sortir l'air du circuit
@@ -1865,7 +1865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-faq-234
   section: '### Comment changer un filtre à carburant ?'
   text_anchor: faire sortir l'air du circuit
@@ -1873,7 +1873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-235
   section: '## Démontage de la pièce'
   text_anchor: peut blesser et prendre feu
@@ -1881,7 +1881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fac-removal-procedure-236
   section: '## Démontage de la pièce'
   text_anchor: peut blesser et prendre feu
@@ -1889,4 +1889,4 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

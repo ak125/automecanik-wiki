@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-002
   section: '## Rôle technique'
   text_anchor: aussi appelé filtre à pollen
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-004
   section: '## Rôle technique'
   text_anchor: nettoie l'air qui entre dans la voiture par la ventilation
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-005
   section: '## Rôle technique'
   text_anchor: nettoie l'air qui entre dans la voiture
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-006
   section: '## Rôle technique'
   text_anchor: nettoie l'air qui entre dans la voiture
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-007
   section: '## Rôle technique'
   text_anchor: Il retient la poussière, le pollen et la suie
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-008
   section: '## Rôle technique'
   text_anchor: Il retient la poussière, le pollen et la suie
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-009
   section: '## Rôle technique'
   text_anchor: Il retient la poussière, le pollen et la suie
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-function-010
   section: '## Rôle technique'
   text_anchor: Il retient la poussière, le pollen et la suie
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-011
   section: '### Formes et types'
   text_anchor: il retient les particules solides, comme le pollen et la poussière
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-012
   section: '### Formes et types'
   text_anchor: il retient les particules solides, comme le pollen et la poussière
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-013
   section: '### Formes et types'
   text_anchor: il retient les particules solides
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-014
   section: '### Formes et types'
   text_anchor: il retient les particules solides
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-015
   section: '### Formes et types'
   text_anchor: il retient aussi des gaz et des odeurs
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-016
   section: '### Formes et types'
   text_anchor: il retient aussi des gaz et des odeurs
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-017
   section: '### Formes et types'
   text_anchor: il retient aussi des gaz et des odeurs
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-018
   section: '### Formes et types'
   text_anchor: il retient aussi des gaz et des odeurs
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-019
   section: '### Formes et types'
   text_anchor: il a en plus un traitement contre les allergènes
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-variants-020
   section: '### Formes et types'
   text_anchor: il a en plus un traitement contre les allergènes
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-021
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche à partir du véhicule
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-022
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche à partir du véhicule
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-023
   section: '## Critères de choix selon le véhicule'
   text_anchor: le filtre se cherche à partir du véhicule
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-024
   section: '## Critères de choix selon le véhicule'
   text_anchor: le charbon actif retient aussi des gaz et des odeurs
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: le charbon actif retient aussi des gaz et des odeurs
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: le charbon actif retient aussi des gaz et des odeurs
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: le charbon actif retient aussi des gaz et des odeurs
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-028
   section: '## Symptômes & diagnostic'
   text_anchor: Mauvaises odeurs dans la voiture
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-030
   section: '## Symptômes & diagnostic'
   text_anchor: Mauvaises odeurs dans la voiture
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-031
   section: '## Symptômes & diagnostic'
   text_anchor: Mauvaises odeurs
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: Débit d'air réduit
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-034
   section: '## Symptômes & diagnostic'
   text_anchor: Débit d'air réduit
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: Débit d'air réduit
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Débit d'air réduit
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Débit d'air réduit
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Vitres qui s'embuent
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: Ventilation bruyante
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Ventilation bruyante
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-047
   section: '## Symptômes & diagnostic'
   text_anchor: Ventilation bruyante
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Chauffage ou climatisation moins efficace
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: Chauffage ou climatisation moins efficace
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: Chauffage ou climatisation moins efficace
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-051
   section: '## Symptômes & diagnostic'
   text_anchor: Chauffage ou climatisation moins efficace
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-052
   section: '## Symptômes & diagnostic'
   text_anchor: Filtre visiblement très sale
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-failure-symptoms-053
   section: '## Symptômes & diagnostic'
   text_anchor: Filtre visiblement très sale
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-054
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du véhicule
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-055
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du véhicule
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-056
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du véhicule
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-057
   section: '## Entretien & bonnes pratiques'
   text_anchor: Suivre le programme d'entretien du véhicule
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-058
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-059
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-060
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler le filtre plus souvent
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-061
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler le filtre plus souvent
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-062
   section: '## Entretien & bonnes pratiques'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-065
   section: '## Entretien & bonnes pratiques'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
   text_anchor: Certains constructeurs vont jusqu'à deux ans
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-maintenance-interval-067
   section: '## Entretien & bonnes pratiques'
   text_anchor: Certains constructeurs vont jusqu'à deux ans
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-068
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-069
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-070
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-071
   section: '## Avant de remplacer la pièce'
   text_anchor: Il est parfois au pied du pare-brise
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-072
   section: '## Avant de remplacer la pièce'
   text_anchor: Il est parfois au pied du pare-brise
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-073
   section: '## Avant de remplacer la pièce'
   text_anchor: La notice du véhicule montre
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-074
   section: '## Avant de remplacer la pièce'
   text_anchor: avec ses instructions de montage
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-075
   section: '## Avant de remplacer la pièce'
   text_anchor: avec ses instructions de montage
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: Des outils si l'accès en demande
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Des outils si l'accès en demande
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-078
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-079
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-080
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-081
   section: '## Précautions de sécurité'
   text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-082
   section: '## Précautions de sécurité'
   text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-083
   section: '## Précautions de sécurité'
   text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-084
   section: '## Précautions de sécurité'
   text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-085
   section: '## Précautions de sécurité'
   text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-086
   section: '## Précautions de sécurité'
   text_anchor: Selon Renault, mettre les essuie-vitres sur arrêt
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-safety-warnings-087
   section: '## Précautions de sécurité'
   text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : sa haute pression peut blesser et son gaz est nocif'
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-088
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-089
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-090
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: les lire avant de commencer
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-091
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: les lire avant de commencer
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-092
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le repérer sur le filtre neuf
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-pre-install-checks-093
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le repérer sur le filtre neuf
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-professional-help-094
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: en cas de doute, confier le remplacement du filtre à un mécanicien
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-professional-help-095
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: en cas de doute, confier le remplacement du filtre à un mécanicien
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-professional-help-096
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'accès au filtre est difficile
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-professional-help-097
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'accès au filtre est difficile
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-098
   section: '## Démontage de la pièce'
   text_anchor: ouvrir la boîte à gants et l'abaisser
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-099
   section: '## Démontage de la pièce'
   text_anchor: ouvrir la boîte à gants et l'abaisser
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-100
   section: '## Démontage de la pièce'
   text_anchor: retirer les pièces qui cachent son logement
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-101
   section: '## Démontage de la pièce'
   text_anchor: retirer les pièces qui cachent son logement
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-102
   section: '## Démontage de la pièce'
   text_anchor: Retirer le couvercle du filtre s'il y en a un
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-103
   section: '## Démontage de la pièce'
   text_anchor: Retirer le couvercle du filtre s'il y en a un
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-104
   section: '## Démontage de la pièce'
   text_anchor: Retirer le couvercle du filtre
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-105
   section: '## Démontage de la pièce'
   text_anchor: Retirer le couvercle du filtre
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-106
   section: '## Démontage de la pièce'
   text_anchor: Repérer le sens de l'ancien filtre
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-removal-procedure-107
   section: '## Démontage de la pièce'
   text_anchor: Repérer le sens de l'ancien filtre
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-108
   section: '## Remontage de la pièce'
   text_anchor: Placer le filtre neuf dans le bon sens
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-109
   section: '## Remontage de la pièce'
   text_anchor: Placer le filtre neuf dans le bon sens
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-110
   section: '## Remontage de la pièce'
   text_anchor: Placer le filtre neuf dans le bon sens
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-111
   section: '## Remontage de la pièce'
   text_anchor: Remettre le couvercle du filtre s'il y en a un
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-112
   section: '## Remontage de la pièce'
   text_anchor: Remettre le couvercle du filtre
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-113
   section: '## Remontage de la pièce'
   text_anchor: Remettre le couvercle du filtre
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-114
   section: '## Remontage de la pièce'
   text_anchor: Remonter les autres pièces dans l'ordre inverse du démontage
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-115
   section: '## Remontage de la pièce'
   text_anchor: Remonter les autres pièces dans l'ordre inverse du démontage
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-116
   section: '## Remontage de la pièce'
   text_anchor: dans l'ordre inverse du démontage
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-installation-procedure-117
   section: '## Remontage de la pièce'
   text_anchor: dans l'ordre inverse du démontage
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-118
   section: '## Erreurs à éviter'
   text_anchor: il filtre moins bien
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-119
   section: '## Erreurs à éviter'
   text_anchor: il filtre moins bien
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-120
   section: '## Erreurs à éviter'
   text_anchor: suivre la flèche
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-121
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent, avec de mauvaises odeurs
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-122
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent, avec de mauvaises odeurs
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-123
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-common-mistakes-124
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-post-install-checks-125
   section: '## Contrôles après le remontage'
   text_anchor: vérifier qu'elles sont toutes remises en place
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-post-install-checks-126
   section: '## Contrôles après le remontage'
   text_anchor: vérifier qu'elles sont toutes remises en place
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-post-install-checks-127
   section: '## Contrôles après le remontage'
   text_anchor: vérifier qu'elle fonctionne normalement
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-post-install-checks-128
   section: '## Contrôles après le remontage'
   text_anchor: vérifier qu'elle fonctionne normalement
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-129
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-130
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-131
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-132
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-133
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-134
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-136
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-137
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-138
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-139
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-141
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-142
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-143
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-144
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-145
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-146
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: s'il est très sale, le changer
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-147
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: s'il est très sale, le changer
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-148
   section: '### Comment changer le filtre d''habitacle ?'
   text_anchor: monter le neuf dans le bon sens
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-149
   section: '### Comment changer le filtre d''habitacle ?'
   text_anchor: monter le neuf dans le bon sens
@@ -1193,7 +1193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-150
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre dans la voiture
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-151
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-152
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-153
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière, le pollen et la suie
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-154
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-155
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-156
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Le plus souvent derrière
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-157
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Le plus souvent derrière
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-158
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Le plus souvent derrière
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-159
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Il est parfois au pied du pare-brise
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-160
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Il est parfois au pied du pare-brise
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-161
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Suivre la flèche du filtre
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-162
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Suivre la flèche du filtre
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-163
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Mal monté, il filtre moins bien
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-164
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Mal monté, il filtre moins bien
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-165
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Un filtre bouché laisse passer moins d'air
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-166
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Un filtre bouché laisse passer moins d'air
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-167
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: laisse passer moins d'air
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-168
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Des moisissures et des bactéries peuvent s'y développer
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-169
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Des moisissures et des bactéries peuvent s'y développer
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-170
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Des moisissures et des bactéries peuvent
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-171
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Des moisissures et des bactéries peuvent
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-172
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Respirer un air pollué peut nuire à la santé
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-173
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Respirer un air pollué peut nuire à la santé
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-174
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Respirer un air pollué
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-175
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Respirer un air pollué
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-176
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-177
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-178
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-179
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: une fois par an ou tous les 15 000 km
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-180
   section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
   text_anchor: Les voitures récentes en ont un le plus souvent
@@ -1449,7 +1449,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-182
   section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
   text_anchor: Les voitures récentes en ont un le plus souvent
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-183
   section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
   text_anchor: Certaines voitures plus anciennes n'en ont pas
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-184
   section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
   text_anchor: Certaines voitures plus anciennes n'en ont pas
@@ -1473,7 +1473,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-185
   section: '### Peut-on changer le filtre d''habitacle soi-même ?'
   text_anchor: quand la notice du véhicule décrit les gestes
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: fdh-faq-186
   section: '### Peut-on changer le filtre d''habitacle soi-même ?'
   text_anchor: quand la notice du véhicule décrit les gestes
@@ -1489,4 +1489,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

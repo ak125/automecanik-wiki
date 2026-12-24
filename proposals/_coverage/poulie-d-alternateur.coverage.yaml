@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-002
   section: '## Rôle technique'
   text_anchor: la roue fixée au bout de l'arbre de l'alternateur
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-003
   section: '## Rôle technique'
   text_anchor: La courroie d'accessoire la fait tourner
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-005
   section: '## Rôle technique'
   text_anchor: fournir le courant et recharger la batterie
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-006
   section: '## Rôle technique'
   text_anchor: fournir le courant et recharger la batterie
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-007
   section: '## Rôle technique'
   text_anchor: l'alternateur peut continuer de tourner sur sa lancée
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-function-008
   section: '## Rôle technique'
   text_anchor: l'alternateur peut continuer de tourner sur sa lancée
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-variants-009
   section: '### Formes et types'
   text_anchor: Poulie fixe
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-variants-011
   section: '### Formes et types'
   text_anchor: elle entraîne l'alternateur dans un sens et le laisse tourner librement dans l'autre
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-selection-criteria-013
   section: '## Critères de choix selon le véhicule'
   text_anchor: fixe ou à roue libre, le même que celui d'origine
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-selection-criteria-016
   section: '## Critères de choix selon le véhicule'
   text_anchor: La poulie se vend seule
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-017
   section: '## Symptômes & diagnostic'
   text_anchor: Faire contrôler l'ensemble avant de commander
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-018
   section: '## Symptômes & diagnostic'
   text_anchor: Faire contrôler l'ensemble avant de commander
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-019
   section: '## Symptômes & diagnostic'
   text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-020
   section: '## Symptômes & diagnostic'
   text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-021
   section: '## Symptômes & diagnostic'
   text_anchor: la poulie, un galet ou l'alignement de la courroie peuvent être en cause
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-022
   section: '## Symptômes & diagnostic'
   text_anchor: Elle peut abîmer l'arbre de l'alternateur
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-023
   section: '## Symptômes & diagnostic'
   text_anchor: Elle peut abîmer l'arbre de l'alternateur
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-024
   section: '## Symptômes & diagnostic'
   text_anchor: la batterie se recharge mal
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-025
   section: '## Symptômes & diagnostic'
   text_anchor: la batterie se recharge mal
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-026
   section: '## Symptômes & diagnostic'
   text_anchor: S'arrêter dans un endroit sûr, couper le moteur
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-failure-symptoms-027
   section: '## Symptômes & diagnostic'
   text_anchor: S'arrêter dans un endroit sûr, couper le moteur
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-maintenance-interval-029
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faites-la contrôler avec la courroie, son tendeur et ses galets
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-maintenance-interval-030
   section: '## Entretien & bonnes pratiques'
   text_anchor: aux dates du carnet d'entretien
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-maintenance-interval-031
   section: '## Entretien & bonnes pratiques'
   text_anchor: aux dates du carnet d'entretien
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-maintenance-interval-032
   section: '## Entretien & bonnes pratiques'
   text_anchor: une ancienne poulie ne se remonte que si elle n'est ni usée ni abîmée
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-maintenance-interval-033
   section: '## Entretien & bonnes pratiques'
   text_anchor: une ancienne poulie ne se remonte que si elle n'est ni usée ni abîmée
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-034
   section: '## Avant de remplacer la pièce'
   text_anchor: Le démontage demande de bloquer la poulie pendant qu'on la desserre
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-036
   section: '## Avant de remplacer la pièce'
   text_anchor: l'outil de blocage et de montage
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-038
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-039
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-040
   section: '## Avant de remplacer la pièce'
   text_anchor: une courroie neuve, si l'ancienne est usée
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-before-replacement-041
   section: '## Avant de remplacer la pièce'
   text_anchor: une courroie neuve, si l'ancienne est usée
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-042
   section: '## Précautions de sécurité'
   text_anchor: un ventilateur peut se lancer sans prévenir
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-043
   section: '## Précautions de sécurité'
   text_anchor: un ventilateur peut se lancer sans prévenir
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-046
   section: '## Précautions de sécurité'
   text_anchor: débranchez la batterie avant tout travail sur l'alternateur
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-047
   section: '## Précautions de sécurité'
   text_anchor: débranchez la batterie avant tout travail sur l'alternateur
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-048
   section: '## Précautions de sécurité'
   text_anchor: un court-circuit peut détruire des pièces par la chaleur
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-049
   section: '## Précautions de sécurité'
   text_anchor: éloignez mains, cheveux et vêtements des courroies
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-050
   section: '## Précautions de sécurité'
   text_anchor: N'allez pas sous une voiture tenue par un cric seul
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-safety-warnings-051
   section: '## Précautions de sécurité'
   text_anchor: N'allez pas sous une voiture tenue par un cric seul
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-pre-install-checks-052
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: il correspond à votre alternateur
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-pre-install-checks-054
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ni coupée, ni fissurée, ni effilochée
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-professional-help-055
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants réservent ce travail à un atelier qualifié
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-professional-help-057
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'alternateur de certains diesels porte la pompe à vide qui aide le freinage
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-058
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-059
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-060
   section: '## Démontage de la pièce'
   text_anchor: couper le moteur et retirer la clé
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-062
   section: '## Démontage de la pièce'
   text_anchor: Laisser refroidir le moteur
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-064
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-065
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-066
   section: '## Démontage de la pièce'
   text_anchor: Lever la voiture aux points prévus
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-067
   section: '## Démontage de la pièce'
   text_anchor: Lever la voiture aux points prévus
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-068
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-069
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-070
   section: '## Démontage de la pièce'
   text_anchor: Détendre la courroie avec la méthode du constructeur, puis la retirer
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-removal-procedure-071
   section: '## Démontage de la pièce'
   text_anchor: Détendre la courroie avec la méthode du constructeur, puis la retirer
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-074
   section: '## Remontage de la pièce'
   text_anchor: Mettre en place la poulie neuve et vérifier sa position
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-075
   section: '## Remontage de la pièce'
   text_anchor: Mettre en place la poulie neuve et vérifier sa position
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-076
   section: '## Remontage de la pièce'
   text_anchor: La bloquer avec l'outil prévu
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-078
   section: '## Remontage de la pièce'
   text_anchor: La serrer à la clé dynamométrique, au couple du constructeur
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-080
   section: '## Remontage de la pièce'
   text_anchor: la tendre selon la méthode du constructeur
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-081
   section: '## Remontage de la pièce'
   text_anchor: la tendre selon la méthode du constructeur
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-082
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que la courroie est droite sur chaque poulie
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-installation-procedure-083
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que la courroie est droite sur chaque poulie
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-084
   section: '## Erreurs à éviter'
   text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-085
   section: '## Erreurs à éviter'
   text_anchor: l'arbre de l'alternateur peut casser → prendre une clé dynamométrique
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-088
   section: '## Erreurs à éviter'
   text_anchor: la poulie peut se desserrer et abîmer l'alternateur
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-089
   section: '## Erreurs à éviter'
   text_anchor: la poulie peut se desserrer et abîmer l'alternateur
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-090
   section: '## Erreurs à éviter'
   text_anchor: la contrôler d'abord, la remplacer au moindre défaut
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-common-mistakes-091
   section: '## Erreurs à éviter'
   text_anchor: la contrôler d'abord, la remplacer au moindre défaut
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-post-install-checks-092
   section: '## Contrôles après le remontage'
   text_anchor: il s'éteint quelques secondes après le démarrage
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-post-install-checks-094
   section: '## Contrôles après le remontage'
   text_anchor: elle tourne droit, sans bruit anormal
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-post-install-checks-095
   section: '## Contrôles après le remontage'
   text_anchor: elle tourne droit, sans bruit anormal
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-post-install-checks-096
   section: '## Contrôles après le remontage'
   text_anchor: porter des lunettes de protection pour la regarder tourner
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-097
   section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
   text_anchor: Le numéro d'origine de la pièce le dit
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-100
   section: '### À quoi sert une poulie d''alternateur à roue libre ?'
   text_anchor: Elle laisse l'alternateur tourner sur sa lancée
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-101
   section: '### À quoi sert une poulie d''alternateur à roue libre ?'
   text_anchor: Elle laisse l'alternateur tourner sur sa lancée
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-102
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: faites contrôler l'ensemble
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-103
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: faites contrôler l'ensemble
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-104
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: une poulie de travers
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-105
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: une poulie de travers
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-106
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: un voyant de charge allumé
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-107
   section: '### Comment savoir si la poulie d''alternateur est à changer ?'
   text_anchor: un voyant de charge allumé
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-108
   section: '### Quand faut-il changer une poulie d''alternateur ?'
   text_anchor: Quand elle est usée, abîmée ou desserrée
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-109
   section: '### Quand faut-il changer une poulie d''alternateur ?'
   text_anchor: Quand elle est usée, abîmée ou desserrée
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-110
   section: '### Quand faut-il changer une poulie d''alternateur ?'
   text_anchor: faites-la contrôler avec la courroie
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-111
   section: '### Quand faut-il changer une poulie d''alternateur ?'
   text_anchor: faites-la contrôler avec la courroie
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-112
   section: '### Peut-on changer une poulie d''alternateur soi-même ?'
   text_anchor: Les fabricants réservent ce travail à un atelier qualifié
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-114
   section: '### Peut-on changer une poulie d''alternateur soi-même ?'
   text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-116
   section: '### Peut-on changer une poulie d''alternateur soi-même ?'
   text_anchor: Il faut un outil pour bloquer la poulie et une clé dynamométrique
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-118
   section: '### Peut-on changer une poulie d''alternateur soi-même ?'
   text_anchor: Une clé à chocs peut casser l'arbre de l'alternateur
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: poulie-alt-faq-119
   section: '### Peut-on changer une poulie d''alternateur soi-même ?'
   text_anchor: Une clé à chocs peut casser l'arbre de l'alternateur

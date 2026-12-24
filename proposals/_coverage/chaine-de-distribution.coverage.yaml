@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-002
   section: '## Rôle technique'
   text_anchor: Elle relie le vilebrequin, que les pistons font tourner, à l'arbre à cames
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-003
   section: '## Rôle technique'
   text_anchor: qui ouvre et ferme les soupapes
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-004
   section: '## Rôle technique'
   text_anchor: qui ouvre et ferme les soupapes
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-005
   section: '## Rôle technique'
   text_anchor: les soupapes bougent au bon moment
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-006
   section: '## Rôle technique'
   text_anchor: les soupapes bougent au bon moment
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-007
   section: '## Rôle technique'
   text_anchor: Un tendeur la garde serrée
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-008
   section: '## Rôle technique'
   text_anchor: Un tendeur la garde serrée
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-009
   section: '## Rôle technique'
   text_anchor: Des pignons, de petites roues dentées, l'entraînent
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-010
   section: '## Rôle technique'
   text_anchor: Des pignons, de petites roues dentées, l'entraînent
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-011
   section: '## Rôle technique'
   text_anchor: Certains moteurs ont une chaîne, d'autres une courroie de distribution
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-function-012
   section: '## Rôle technique'
   text_anchor: Certains moteurs ont une chaîne, d'autres une courroie de distribution
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-013
   section: '### Formes et types'
   text_anchor: La courroie se remplace à une échéance fixée par le constructeur
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-014
   section: '### Formes et types'
   text_anchor: La courroie se remplace à une échéance fixée par le constructeur
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-015
   section: '### Formes et types'
   text_anchor: La chaîne demande en général moins d'entretien
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-016
   section: '### Formes et types'
   text_anchor: La chaîne demande en général moins d'entretien
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-017
   section: '### Formes et types'
   text_anchor: Elle se contrôle quand même
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-018
   section: '### Formes et types'
   text_anchor: Elle se contrôle quand même
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-019
   section: '### Formes et types'
   text_anchor: ses maillons s'usent et elle peut s'allonger
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-020
   section: '### Formes et types'
   text_anchor: ses maillons s'usent et elle peut s'allonger
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-021
   section: '### Formes et types'
   text_anchor: Un kit réunit la chaîne et des pièces voisines, comme le tendeur et les pignons
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-variants-022
   section: '### Formes et types'
   text_anchor: Un kit réunit la chaîne et des pièces voisines, comme le tendeur et les pignons
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-023
   section: '## Critères de choix selon le véhicule'
   text_anchor: La chaîne dépend du moteur exact
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-024
   section: '## Critères de choix selon le véhicule'
   text_anchor: La chaîne dépend du moteur exact
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: Une même voiture peut exister avec une chaîne ou avec une courroie
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: Une même voiture peut exister avec une chaîne ou avec une courroie
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifiez le numéro d'origine
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: chaîne seule, ou kit avec tendeur et pignons
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-030
   section: '## Symptômes & diagnostic'
   text_anchor: la chaîne se détend et peut se décaler
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-031
   section: '## Symptômes & diagnostic'
   text_anchor: la chaîne se détend et peut se décaler
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-032
   section: '## Symptômes & diagnostic'
   text_anchor: la chaîne se détend et peut se décaler
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: Faire mesurer son jeu par un atelier
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-034
   section: '## Symptômes & diagnostic'
   text_anchor: Faire mesurer son jeu par un atelier
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: les soupapes ne bougent plus au bon moment et un piston peut les heurter
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: les soupapes ne bougent plus au bon moment et un piston peut les heurter
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-037
   section: '## Entretien & bonnes pratiques'
   text_anchor: Une chaîne n'est pas éternelle
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-038
   section: '## Entretien & bonnes pratiques'
   text_anchor: Une chaîne n'est pas éternelle
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-039
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faites-la contrôler quand le carnet d'entretien le demande
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-040
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faites-la contrôler quand le carnet d'entretien le demande
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-041
   section: '## Entretien & bonnes pratiques'
   text_anchor: le jeu des maillons et le tendeur sont à vérifier
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-042
   section: '## Entretien & bonnes pratiques'
   text_anchor: le jeu des maillons et le tendeur sont à vérifier
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-043
   section: '## Entretien & bonnes pratiques'
   text_anchor: Changez aussi l'huile du moteur aux dates du carnet
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-044
   section: '## Entretien & bonnes pratiques'
   text_anchor: Changez aussi l'huile du moteur aux dates du carnet
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-045
   section: '## Entretien & bonnes pratiques'
   text_anchor: le filtre à huile en même temps
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-046
   section: '## Entretien & bonnes pratiques'
   text_anchor: le filtre à huile en même temps
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-047
   section: '## Entretien & bonnes pratiques'
   text_anchor: arrêtez-vous dès que l'endroit est sûr et coupez le moteur
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-048
   section: '## Entretien & bonnes pratiques'
   text_anchor: arrêtez-vous dès que l'endroit est sûr et coupez le moteur
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-maintenance-interval-050
   section: '## Entretien & bonnes pratiques'
   text_anchor: sans pression d'huile, il peut casser
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-before-replacement-051
   section: '## Avant de remplacer la pièce'
   text_anchor: Sans la méthode et les outils du constructeur, confiez-le à un atelier
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-before-replacement-052
   section: '## Avant de remplacer la pièce'
   text_anchor: Sans la méthode et les outils du constructeur, confiez-le à un atelier
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-before-replacement-053
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-before-replacement-054
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-057
   section: '## Précautions de sécurité'
   text_anchor: le ventilateur peut démarrer tout seul
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-058
   section: '## Précautions de sécurité'
   text_anchor: le ventilateur peut démarrer tout seul
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-060
   section: '## Précautions de sécurité'
   text_anchor: N'allez pas sous une voiture tenue par un cric seul
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-061
   section: '## Précautions de sécurité'
   text_anchor: Une chaîne mal calée peut détruire le moteur
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-062
   section: '## Précautions de sécurité'
   text_anchor: Une chaîne mal calée peut détruire le moteur
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-safety-warnings-063
   section: '## Précautions de sécurité'
   text_anchor: Une chaîne mal calée peut détruire le moteur
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-064
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: elle correspond au moteur et au numéro d'origine
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-065
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: elle correspond au moteur et au numéro d'origine
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-066
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le tendeur et les pignons annoncés sont dans la boîte
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-067
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le tendeur et les pignons annoncés sont dans la boîte
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-068
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: leur usure a été contrôlée avant le montage
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-pre-install-checks-069
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: leur usure a été contrôlée avant le montage
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-professional-help-070
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la chaîne a cassé ou s'est décalée
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-professional-help-071
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la chaîne a cassé ou s'est décalée
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-072
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-073
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-074
   section: '## Démontage de la pièce'
   text_anchor: couper le contact et retirer la clé
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-075
   section: '## Démontage de la pièce'
   text_anchor: couper le contact et retirer la clé
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-078
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-079
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-080
   section: '## Démontage de la pièce'
   text_anchor: Lever la voiture aux points prévus
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-081
   section: '## Démontage de la pièce'
   text_anchor: Lever la voiture aux points prévus
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-082
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-083
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-084
   section: '## Démontage de la pièce'
   text_anchor: Caler le moteur sur ses repères, avec les outils du constructeur
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-085
   section: '## Démontage de la pièce'
   text_anchor: Caler le moteur sur ses repères, avec les outils du constructeur
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-086
   section: '## Démontage de la pièce'
   text_anchor: Contrôler l'usure du tendeur, des pignons et des autres pièces voisines
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-removal-procedure-087
   section: '## Démontage de la pièce'
   text_anchor: Contrôler l'usure du tendeur, des pignons et des autres pièces voisines
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-088
   section: '## Remontage de la pièce'
   text_anchor: Placer la chaîne et la tendre comme le demande le constructeur
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-089
   section: '## Remontage de la pièce'
   text_anchor: Placer la chaîne et la tendre comme le demande le constructeur
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-090
   section: '## Remontage de la pièce'
   text_anchor: Placer la chaîne et la tendre comme le demande le constructeur
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-091
   section: '## Remontage de la pièce'
   text_anchor: Placer la chaîne et la tendre comme le demande le constructeur
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-092
   section: '## Remontage de la pièce'
   text_anchor: Contrôler le calage selon sa méthode, avant tout démarrage
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-093
   section: '## Remontage de la pièce'
   text_anchor: Contrôler le calage selon sa méthode, avant tout démarrage
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-094
   section: '## Remontage de la pièce'
   text_anchor: Refermer le moteur avec les joints prévus
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-095
   section: '## Remontage de la pièce'
   text_anchor: Refermer le moteur avec les joints prévus
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-096
   section: '## Remontage de la pièce'
   text_anchor: Serrer les vis au couple du constructeur
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-098
   section: '## Remontage de la pièce'
   text_anchor: Vérifier le niveau d'huile
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-installation-procedure-099
   section: '## Remontage de la pièce'
   text_anchor: Vérifier le niveau d'huile
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-100
   section: '## Erreurs à éviter'
   text_anchor: elle peut s'allonger et se décaler
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-101
   section: '## Erreurs à éviter'
   text_anchor: elle peut s'allonger et se décaler
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-102
   section: '## Erreurs à éviter'
   text_anchor: la faire contrôler aux dates du carnet
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-103
   section: '## Erreurs à éviter'
   text_anchor: la faire contrôler aux dates du carnet
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-104
   section: '## Erreurs à éviter'
   text_anchor: un tendeur usé laisse la chaîne neuve se détendre
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-105
   section: '## Erreurs à éviter'
   text_anchor: un tendeur usé laisse la chaîne neuve se détendre
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-106
   section: '## Erreurs à éviter'
   text_anchor: contrôler les pièces voisines
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-107
   section: '## Erreurs à éviter'
   text_anchor: contrôler les pièces voisines
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-108
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir d'une autre pièce → faire lire les codes défaut
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-109
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir d'une autre pièce → faire lire les codes défaut
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-110
   section: '## Erreurs à éviter'
   text_anchor: des dépôts peuvent boucher le circuit d'huile
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-111
   section: '## Erreurs à éviter'
   text_anchor: des dépôts peuvent boucher le circuit d'huile
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-112
   section: '## Erreurs à éviter'
   text_anchor: la changer aux dates du carnet, avec le filtre
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-113
   section: '## Erreurs à éviter'
   text_anchor: la changer aux dates du carnet, avec le filtre
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-114
   section: '## Erreurs à éviter'
   text_anchor: la changer aux dates du carnet, avec le filtre
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-common-mistakes-115
   section: '## Erreurs à éviter'
   text_anchor: la changer aux dates du carnet, avec le filtre
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-post-install-checks-116
   section: '## Contrôles après le remontage'
   text_anchor: il s'éteint après le démarrage
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-post-install-checks-118
   section: '## Contrôles après le remontage'
   text_anchor: faire lire les codes défaut
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-post-install-checks-119
   section: '## Contrôles après le remontage'
   text_anchor: faire lire les codes défaut
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-120
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: Faites contrôler la chaîne aux dates du carnet d'entretien
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-121
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: Faites contrôler la chaîne aux dates du carnet d'entretien
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-122
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: Elle se change quand elle est allongée
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-123
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: Elle se change quand elle est allongée
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-124
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: quand le contrôle montre un tendeur ou des pignons usés
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-125
   section: '### Quand faut-il changer une chaîne de distribution ?'
   text_anchor: quand le contrôle montre un tendeur ou des pignons usés
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-126
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: relier le vilebrequin à l'arbre à cames
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-127
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: relier le vilebrequin à l'arbre à cames
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-128
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: La courroie se remplace à l'échéance du constructeur
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-129
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: La courroie se remplace à l'échéance du constructeur
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-130
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: demande en général moins d'entretien, mais elle peut s'user et s'allonger
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-131
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: demande en général moins d'entretien, mais elle peut s'user et s'allonger
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-132
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: demande en général moins d'entretien, mais elle peut s'user et s'allonger
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-133
   section: '### Quelle différence entre une chaîne et une courroie de distribution ?'
   text_anchor: demande en général moins d'entretien, mais elle peut s'user et s'allonger
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-134
   section: '### Comment savoir si la chaîne de distribution est à changer ?'
   text_anchor: Il porte sur le jeu des maillons, le tendeur et les pignons
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-135
   section: '### Comment savoir si la chaîne de distribution est à changer ?'
   text_anchor: Il porte sur le jeu des maillons, le tendeur et les pignons
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-136
   section: '### Comment savoir si la chaîne de distribution est à changer ?'
   text_anchor: Il porte sur le jeu des maillons, le tendeur et les pignons
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-137
   section: '### Comment savoir si la chaîne de distribution est à changer ?'
   text_anchor: beaucoup d'autres pannes l'allument
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-138
   section: '### Comment savoir si la chaîne de distribution est à changer ?'
   text_anchor: beaucoup d'autres pannes l'allument
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-139
   section: '### Pourquoi une chaîne de distribution se détend-elle ?'
   text_anchor: Ses maillons s'usent et elle s'allonge
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-140
   section: '### Pourquoi une chaîne de distribution se détend-elle ?'
   text_anchor: Ses maillons s'usent et elle s'allonge
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-141
   section: '### Pourquoi une chaîne de distribution se détend-elle ?'
   text_anchor: Le tendeur rattrape une partie de ce jeu
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-142
   section: '### Pourquoi une chaîne de distribution se détend-elle ?'
   text_anchor: Le tendeur rattrape une partie de ce jeu
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-143
   section: '### Que se passe-t-il si la chaîne de distribution se décale ?'
   text_anchor: Les soupapes ne bougent plus au bon moment et un piston peut les heurter
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-144
   section: '### Que se passe-t-il si la chaîne de distribution se décale ?'
   text_anchor: Les soupapes ne bougent plus au bon moment et un piston peut les heurter
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-145
   section: '### Que se passe-t-il si la chaîne de distribution se décale ?'
   text_anchor: La réparation est alors lourde
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-146
   section: '### Que se passe-t-il si la chaîne de distribution se décale ?'
   text_anchor: La réparation est alors lourde
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-147
   section: '### Peut-on changer une chaîne de distribution soi-même ?'
   text_anchor: Une erreur peut détruire le moteur
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: chaine-faq-148
   section: '### Peut-on changer une chaîne de distribution soi-même ?'
   text_anchor: Une erreur peut détruire le moteur
@@ -1185,4 +1185,4 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured

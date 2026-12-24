@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-002
   section: '## Rôle technique'
   text_anchor: le jeu de fils qui porte la haute tension jusqu'aux bougies
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-003
   section: '## Rôle technique'
   text_anchor: Il part de la bobine ou du distributeur d'allumage
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-004
   section: '## Rôle technique'
   text_anchor: Il part de la bobine ou du distributeur d'allumage
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-005
   section: '## Rôle technique'
   text_anchor: Il part de la bobine ou du distributeur d'allumage
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-006
   section: '## Rôle technique'
   text_anchor: Il part de la bobine ou du distributeur d'allumage
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-007
   section: '## Rôle technique'
   text_anchor: leurs bobines sont posées directement sur les bougies
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-008
   section: '## Rôle technique'
   text_anchor: leurs bobines sont posées directement sur les bougies
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-function-009
   section: '## Rôle technique'
   text_anchor: leurs bobines sont posées directement sur les bougies
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-variants-010
   section: '### Formes et types'
   text_anchor: un fil relie la bobine au distributeur
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-variants-011
   section: '### Formes et types'
   text_anchor: un fil relie la bobine au distributeur
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-variants-012
   section: '### Formes et types'
   text_anchor: les fils relient directement les bobines aux bougies
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-variants-013
   section: '### Formes et types'
   text_anchor: les fils relient directement les bobines aux bougies
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-selection-criteria-014
   section: '## Critères de choix selon le véhicule'
   text_anchor: la forme des embouts, côté bougie et côté bobine
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-selection-criteria-015
   section: '## Critères de choix selon le véhicule'
   text_anchor: la forme des embouts, côté bougie et côté bobine
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-016
   section: '## Symptômes & diagnostic'
   text_anchor: contrôlez les trois ensemble
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-017
   section: '## Symptômes & diagnostic'
   text_anchor: contrôlez les trois ensemble
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-018
   section: '## Symptômes & diagnostic'
   text_anchor: Ratés, surtout quand on accélère
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-019
   section: '## Symptômes & diagnostic'
   text_anchor: Ratés, surtout quand on accélère
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-020
   section: '## Symptômes & diagnostic'
   text_anchor: Ratés, surtout quand on accélère
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-021
   section: '## Symptômes & diagnostic'
   text_anchor: N'insistez pas sur la route
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-022
   section: '## Symptômes & diagnostic'
   text_anchor: N'insistez pas sur la route
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-023
   section: '## Symptômes & diagnostic'
   text_anchor: le catalyseur peut surchauffer et s'abîmer
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-024
   section: '## Symptômes & diagnostic'
   text_anchor: le catalyseur peut surchauffer et s'abîmer
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-025
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance avec le voyant moteur allumé
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-026
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance avec le voyant moteur allumé
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-027
   section: '## Symptômes & diagnostic'
   text_anchor: Perte de puissance avec le voyant moteur allumé
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-028
   section: '## Symptômes & diagnostic'
   text_anchor: faire lire le code défaut
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-029
   section: '## Symptômes & diagnostic'
   text_anchor: faire lire le code défaut
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-030
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-031
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-032
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-034
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Fil abîmé, plié ou contact oxydé
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Fil abîmé, plié ou contact oxydé
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-maintenance-interval-038
   section: '## Entretien & bonnes pratiques'
   text_anchor: Ne lavez pas le moteur au jet à haute pression
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-maintenance-interval-039
   section: '## Entretien & bonnes pratiques'
   text_anchor: Ne lavez pas le moteur au jet à haute pression
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-maintenance-interval-040
   section: '## Entretien & bonnes pratiques'
   text_anchor: Ne lavez pas le moteur au jet à haute pression
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-before-replacement-041
   section: '## Avant de remplacer la pièce'
   text_anchor: Chaque fil va à une bougie précise
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-before-replacement-042
   section: '## Avant de remplacer la pièce'
   text_anchor: Chaque fil va à une bougie précise
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-before-replacement-043
   section: '## Avant de remplacer la pièce'
   text_anchor: Chaque fil va à une bougie précise
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-044
   section: '## Précautions de sécurité'
   text_anchor: Ces fils portent une très haute tension
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-045
   section: '## Précautions de sécurité'
   text_anchor: Ces fils portent une très haute tension
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-046
   section: '## Précautions de sécurité'
   text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-047
   section: '## Précautions de sécurité'
   text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-048
   section: '## Précautions de sécurité'
   text_anchor: le choc électrique peut être mortel
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-049
   section: '## Précautions de sécurité'
   text_anchor: contact coupé
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-050
   section: '## Précautions de sécurité'
   text_anchor: contact coupé
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-051
   section: '## Précautions de sécurité'
   text_anchor: 'moteur refroidi : les pièces voisines brûlent'
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-052
   section: '## Précautions de sécurité'
   text_anchor: 'moteur refroidi : les pièces voisines brûlent'
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-054
   section: '## Précautions de sécurité'
   text_anchor: arrêtez la voiture
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-055
   section: '## Précautions de sécurité'
   text_anchor: l'essence non brûlée fait surchauffer le catalyseur
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-safety-warnings-056
   section: '## Précautions de sécurité'
   text_anchor: l'essence non brûlée fait surchauffer le catalyseur
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-057
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ils correspondent aux bougies et à la bobine
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-058
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ils correspondent aux bougies et à la bobine
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-059
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ni eau, ni huile
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-060
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ni eau, ni huile
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-061
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: propres, sans trace d'oxydation
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-pre-install-checks-062
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: propres, sans trace d'oxydation
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-professional-help-063
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Demandez un contrôle à un atelier
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-professional-help-064
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Demandez un contrôle à un atelier
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-professional-help-065
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: il y a de l'huile dans les puits de bougie
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-professional-help-066
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: il y a de l'huile dans les puits de bougie
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-067
   section: '## Démontage de la pièce'
   text_anchor: Couper le contact
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-068
   section: '## Démontage de la pièce'
   text_anchor: Couper le contact
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-069
   section: '## Démontage de la pièce'
   text_anchor: laisser refroidir le moteur
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-070
   section: '## Démontage de la pièce'
   text_anchor: laisser refroidir le moteur
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-072
   section: '## Démontage de la pièce'
   text_anchor: marquer chacun d'eux
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-073
   section: '## Démontage de la pièce'
   text_anchor: marquer chacun d'eux
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-074
   section: '## Démontage de la pièce'
   text_anchor: Retirer le cache du moteur, s'il y en a un
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-075
   section: '## Démontage de la pièce'
   text_anchor: Retirer le cache du moteur, s'il y en a un
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-076
   section: '## Démontage de la pièce'
   text_anchor: Regarder l'intérieur des embouts et les puits de bougie
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-077
   section: '## Démontage de la pièce'
   text_anchor: Regarder l'intérieur des embouts et les puits de bougie
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-078
   section: '## Démontage de la pièce'
   text_anchor: Regarder l'intérieur des embouts et les puits de bougie
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-removal-procedure-079
   section: '## Démontage de la pièce'
   text_anchor: Regarder l'intérieur des embouts et les puits de bougie
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-080
   section: '## Remontage de la pièce'
   text_anchor: sans pli
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-081
   section: '## Remontage de la pièce'
   text_anchor: sans pli
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-082
   section: '## Remontage de la pièce'
   text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-083
   section: '## Remontage de la pièce'
   text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-084
   section: '## Remontage de la pièce'
   text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-085
   section: '## Remontage de la pièce'
   text_anchor: Pousser les embouts jusqu'au bout des deux côtés
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-installation-procedure-086
   section: '## Remontage de la pièce'
   text_anchor: Pousser les embouts jusqu'au bout des deux côtés
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-087
   section: '## Erreurs à éviter'
   text_anchor: l'étincelle part dans le mauvais cylindre
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-088
   section: '## Erreurs à éviter'
   text_anchor: l'étincelle part dans le mauvais cylindre
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-089
   section: '## Erreurs à éviter'
   text_anchor: l'étincelle part dans le mauvais cylindre
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-090
   section: '## Erreurs à éviter'
   text_anchor: Laisser un embout à moitié enfoncé
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-091
   section: '## Erreurs à éviter'
   text_anchor: Laisser un embout à moitié enfoncé
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-092
   section: '## Erreurs à éviter'
   text_anchor: Plier ou écraser un fil
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-093
   section: '## Erreurs à éviter'
   text_anchor: Plier ou écraser un fil
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-094
   section: '## Erreurs à éviter'
   text_anchor: l'eau gêne le passage du courant
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-common-mistakes-095
   section: '## Erreurs à éviter'
   text_anchor: l'eau gêne le passage du courant
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-post-install-checks-096
   section: '## Contrôles après le remontage'
   text_anchor: pas de ratés à l'accélération
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-post-install-checks-097
   section: '## Contrôles après le remontage'
   text_anchor: pas de ratés à l'accélération
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-post-install-checks-098
   section: '## Contrôles après le remontage'
   text_anchor: pas de ratés à l'accélération
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-post-install-checks-099
   section: '## Contrôles après le remontage'
   text_anchor: Un ancien défaut s'efface avec un outil de diagnostic
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-post-install-checks-100
   section: '## Contrôles après le remontage'
   text_anchor: Un ancien défaut s'efface avec un outil de diagnostic
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-101
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-102
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-103
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-104
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: Le voyant moteur peut s'allumer
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-105
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: Le voyant moteur peut s'allumer
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-106
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: faites contrôler l'ensemble
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-107
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
   text_anchor: faites contrôler l'ensemble
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-108
   section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
   text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-109
   section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
   text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-110
   section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
   text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-111
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
   text_anchor: Arrêtez-vous et faites contrôler la voiture
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-112
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
   text_anchor: Arrêtez-vous et faites contrôler la voiture
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-113
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
   text_anchor: le catalyseur peut surchauffer
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-114
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
   text_anchor: le catalyseur peut surchauffer
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-115
   section: '### Peut-on inverser deux fils de bougie ?'
   text_anchor: L'étincelle doit arriver dans le bon cylindre
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-116
   section: '### Peut-on inverser deux fils de bougie ?'
   text_anchor: L'étincelle doit arriver dans le bon cylindre
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-117
   section: '### Peut-on inverser deux fils de bougie ?'
   text_anchor: L'étincelle doit arriver dans le bon cylindre
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-118
   section: '### Peut-on inverser deux fils de bougie ?'
   text_anchor: L'étincelle doit arriver dans le bon cylindre
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-119
   section: '### Comment contrôler des fils d''allumage ?'
   text_anchor: cherchez une gaine abîmée, un pli, un contact oxydé
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-120
   section: '### Comment contrôler des fils d''allumage ?'
   text_anchor: cherchez une gaine abîmée, un pli, un contact oxydé
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-121
   section: '### Comment contrôler des fils d''allumage ?'
   text_anchor: Un atelier peut mesurer la résistance
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-122
   section: '### Comment contrôler des fils d''allumage ?'
   text_anchor: Un atelier peut mesurer la résistance
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-123
   section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
   text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-124
   section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
   text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-125
   section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
   text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-126
   section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
   text_anchor: ses bougies de préchauffage chauffent
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: faisceau-all-faq-127
   section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
   text_anchor: ses bougies de préchauffage chauffent
@@ -1017,4 +1017,4 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured

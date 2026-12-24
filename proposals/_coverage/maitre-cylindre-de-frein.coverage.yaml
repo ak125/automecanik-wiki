@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-function-002
   section: '## Rôle technique'
   text_anchor: met le liquide de frein sous pression
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-function-003
   section: '## Rôle technique'
   text_anchor: Cette pression pousse les pistons des freins
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-variants-005
   section: '### Formes et types'
   text_anchor: Avec ou sans réservoir
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-variants-006
   section: '### Formes et types'
   text_anchor: Avec ou sans réservoir
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-variants-007
   section: '### Formes et types'
   text_anchor: aluminium ou fonte
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-variants-008
   section: '### Formes et types'
   text_anchor: aluminium ou fonte
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-009
   section: '## Critères de choix selon le véhicule'
   text_anchor: chercher la pièce avec les papiers de la voiture ou le numéro d'origine
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-010
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier la marque et le modèle
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-011
   section: '## Critères de choix selon le véhicule'
   text_anchor: regarder s'il est livré avec la pièce
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-012
   section: '## Critères de choix selon le véhicule'
   text_anchor: regarder s'il est livré avec la pièce
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-013
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier dans la notice que la pièce lui convient
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-selection-criteria-014
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier dans la notice que la pièce lui convient
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-015
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale de frein molle
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-016
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale de frein molle
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-017
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale de frein molle
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-018
   section: '## Symptômes & diagnostic'
   text_anchor: Niveau du liquide qui baisse vite
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-019
   section: '## Symptômes & diagnostic'
   text_anchor: Niveau du liquide qui baisse vite
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-020
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale qui descend lentement quand on la garde appuyée
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-021
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale qui descend lentement quand on la garde appuyée
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-022
   section: '## Symptômes & diagnostic'
   text_anchor: le freinage n'est plus sûr
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-023
   section: '## Symptômes & diagnostic'
   text_anchor: le liquide peut passer dans le servofrein
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-024
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage plus faible
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-025
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage plus faible
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-026
   section: '## Symptômes & diagnostic'
   text_anchor: il faut s'arrêter tout de suite et ne pas reprendre la route
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-failure-symptoms-027
   section: '## Symptômes & diagnostic'
   text_anchor: il faut s'arrêter tout de suite et ne pas reprendre la route
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-quality-tiers-028
   section: '## Marques & qualité'
   text_anchor: une qualité d'origine
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-quality-tiers-029
   section: '## Marques & qualité'
   text_anchor: une qualité d'origine
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-quality-tiers-030
   section: '## Marques & qualité'
   text_anchor: des joints en caoutchouc conformes à ceux d'origine
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-quality-tiers-031
   section: '## Marques & qualité'
   text_anchor: des joints en caoutchouc conformes à ceux d'origine
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-032
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler de temps en temps le niveau
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-033
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler de temps en temps le niveau
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-034
   section: '## Entretien & bonnes pratiques'
   text_anchor: au rythme donné par le constructeur
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-035
   section: '## Entretien & bonnes pratiques'
   text_anchor: il se charge d'eau
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-036
   section: '## Entretien & bonnes pratiques'
   text_anchor: il se charge d'eau
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-037
   section: '## Entretien & bonnes pratiques'
   text_anchor: peut abîmer les pièces du circuit
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-maintenance-interval-038
   section: '## Entretien & bonnes pratiques'
   text_anchor: peut abîmer les pièces du circuit
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-039
   section: '## Avant de remplacer la pièce'
   text_anchor: 'ouvre le circuit de freinage : de l''air y entre'
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-040
   section: '## Avant de remplacer la pièce'
   text_anchor: 'ouvre le circuit de freinage : de l''air y entre'
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-041
   section: '## Avant de remplacer la pièce'
   text_anchor: 'ouvre le circuit de freinage : de l''air y entre'
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-042
   section: '## Avant de remplacer la pièce'
   text_anchor: Le réservoir de liquide
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-043
   section: '## Avant de remplacer la pièce'
   text_anchor: Le réservoir de liquide
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-044
   section: '## Avant de remplacer la pièce'
   text_anchor: du type demandé par le constructeur
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-045
   section: '## Avant de remplacer la pièce'
   text_anchor: du type demandé par le constructeur
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-046
   section: '## Avant de remplacer la pièce'
   text_anchor: du type demandé par le constructeur
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-047
   section: '## Avant de remplacer la pièce'
   text_anchor: en quantité suffisante pour tout le circuit
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-048
   section: '## Avant de remplacer la pièce'
   text_anchor: en quantité suffisante pour tout le circuit
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-049
   section: '## Avant de remplacer la pièce'
   text_anchor: Le matériel de purge et un récipient pour l'ancien liquide
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-050
   section: '## Avant de remplacer la pièce'
   text_anchor: Le matériel de purge et un récipient pour l'ancien liquide
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-051
   section: '## Avant de remplacer la pièce'
   text_anchor: L'appareil de diagnostic
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-052
   section: '## Avant de remplacer la pièce'
   text_anchor: pour protéger la peinture
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-053
   section: '## Avant de remplacer la pièce'
   text_anchor: pour protéger la peinture
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-054
   section: '## Avant de remplacer la pièce'
   text_anchor: Une clé pour les raccords des tuyaux et une clé dynamométrique
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-055
   section: '## Avant de remplacer la pièce'
   text_anchor: Une clé pour les raccords des tuyaux et une clé dynamométrique
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-056
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-before-replacement-057
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-058
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-059
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-060
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-061
   section: '## Précautions de sécurité'
   text_anchor: caler les roues restées au sol
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-062
   section: '## Précautions de sécurité'
   text_anchor: caler les roues restées au sol
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-063
   section: '## Précautions de sécurité'
   text_anchor: la poser sur des chandelles
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-064
   section: '## Précautions de sécurité'
   text_anchor: la poser sur des chandelles
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-065
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-066
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-067
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-safety-warnings-068
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-pre-install-checks-069
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: conviennent à la voiture
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-pre-install-checks-070
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le filetage des tuyaux et celui de la pièce doivent être les mêmes
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-pre-install-checks-071
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ils doivent être sans rouille
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-pre-install-checks-072
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ils doivent être sans rouille
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-pre-install-checks-073
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: il faut remplacer celles qui sont abîmées
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-074
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Des fabricants réservent ce travail à un professionnel
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-075
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Des fabricants réservent ce travail à un professionnel
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-076
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La purge demande un appareil de diagnostic
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-077
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La purge demande un appareil de diagnostic
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-078
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Un tuyau en métal est rouillé
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-079
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Un tuyau en métal est rouillé
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-080
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-professional-help-081
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-082
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat, serrer le frein à main
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-084
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-085
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-086
   section: '## Démontage de la pièce'
   text_anchor: Dégager l'accès et débrancher les fils
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-087
   section: '## Démontage de la pièce'
   text_anchor: Placer des chiffons et un récipient sous la pièce
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-088
   section: '## Démontage de la pièce'
   text_anchor: Placer des chiffons et un récipient sous la pièce
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-089
   section: '## Démontage de la pièce'
   text_anchor: Dévisser les raccords des tuyaux avec une clé adaptée
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-090
   section: '## Démontage de la pièce'
   text_anchor: Dévisser les raccords des tuyaux avec une clé adaptée
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-091
   section: '## Démontage de la pièce'
   text_anchor: écarter les tuyaux sans les plier ni les déformer
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-092
   section: '## Démontage de la pièce'
   text_anchor: il abîme la peinture
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-093
   section: '## Démontage de la pièce'
   text_anchor: il abîme la peinture
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-094
   section: '## Démontage de la pièce'
   text_anchor: Retirer les fixations, puis sortir la pièce
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-095
   section: '## Remontage de la pièce'
   text_anchor: il doit être bien placé et en bon état
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-096
   section: '## Remontage de la pièce'
   text_anchor: la tige du servofrein doit être bien en place
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-097
   section: '## Remontage de la pièce'
   text_anchor: la tige de la pédale doit bouger librement
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-098
   section: '## Remontage de la pièce'
   text_anchor: serrer les raccords et les fixations à la valeur donnée par le constructeur
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-099
   section: '## Remontage de la pièce'
   text_anchor: serrer les raccords et les fixations à la valeur donnée par le constructeur
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-100
   section: '## Remontage de la pièce'
   text_anchor: serrer les raccords et les fixations à la valeur donnée par le constructeur
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-101
   section: '## Remontage de la pièce'
   text_anchor: Remettre le réservoir
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-102
   section: '## Remontage de la pièce'
   text_anchor: Remplir avec le liquide neuf
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-103
   section: '## Remontage de la pièce'
   text_anchor: Remplir avec le liquide neuf
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-104
   section: '## Remontage de la pièce'
   text_anchor: Remplir avec le liquide neuf
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-105
   section: '## Remontage de la pièce'
   text_anchor: Remplir avec le liquide neuf
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-106
   section: '## Remontage de la pièce'
   text_anchor: purger le circuit jusqu'à ne plus voir de bulles
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-107
   section: '## Remontage de la pièce'
   text_anchor: purger le circuit jusqu'à ne plus voir de bulles
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-108
   section: '## Remontage de la pièce'
   text_anchor: purger le circuit jusqu'à ne plus voir de bulles
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-109
   section: '## Remontage de la pièce'
   text_anchor: purger le circuit jusqu'à ne plus voir de bulles
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-110
   section: '## Remontage de la pièce'
   text_anchor: éviter la purge par dépression
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-111
   section: '## Remontage de la pièce'
   text_anchor: Commencer en général par la roue la plus éloignée du maître-cylindre
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-112
   section: '## Remontage de la pièce'
   text_anchor: Commencer en général par la roue la plus éloignée du maître-cylindre
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-113
   section: '## Remontage de la pièce'
   text_anchor: Suivre l'ordre exact donné par le constructeur
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-114
   section: '## Remontage de la pièce'
   text_anchor: Suivre l'ordre exact donné par le constructeur
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-115
   section: '## Remontage de la pièce'
   text_anchor: surtout avec l'ABS
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-116
   section: '## Remontage de la pièce'
   text_anchor: surtout avec l'ABS
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-117
   section: '## Remontage de la pièce'
   text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-118
   section: '## Remontage de la pièce'
   text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-119
   section: '## Remontage de la pièce'
   text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-120
   section: '## Remontage de la pièce'
   text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-121
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-installation-procedure-122
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-124
   section: '## Erreurs à éviter'
   text_anchor: l'air rend la pédale molle et la voiture freine mal
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-125
   section: '## Erreurs à éviter'
   text_anchor: l'air rend la pédale molle et la voiture freine mal
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-126
   section: '## Erreurs à éviter'
   text_anchor: même un peu de mauvais liquide peut abîmer les freins
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-127
   section: '## Erreurs à éviter'
   text_anchor: Prendre le type demandé par le constructeur
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-128
   section: '## Erreurs à éviter'
   text_anchor: Prendre le type demandé par le constructeur
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-129
   section: '## Erreurs à éviter'
   text_anchor: Prendre le type demandé par le constructeur
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-130
   section: '## Erreurs à éviter'
   text_anchor: Rajouter du liquide sans chercher la fuite
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-131
   section: '## Erreurs à éviter'
   text_anchor: Rajouter du liquide sans chercher la fuite
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-132
   section: '## Erreurs à éviter'
   text_anchor: la voiture peut perdre une partie de son freinage
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-133
   section: '## Erreurs à éviter'
   text_anchor: la voiture peut perdre une partie de son freinage
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-common-mistakes-135
   section: '## Erreurs à éviter'
   text_anchor: une pédale molle peut venir d'une autre fuite ou de l'air
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-136
   section: '## Contrôles après le remontage'
   text_anchor: la pédale reste ferme et ne descend pas peu à peu
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-137
   section: '## Contrôles après le remontage'
   text_anchor: la pédale reste ferme et ne descend pas peu à peu
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-138
   section: '## Contrôles après le remontage'
   text_anchor: la pédale reste ferme et ne descend pas peu à peu
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-139
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide et l'absence de fuite
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-140
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide et l'absence de fuite
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-141
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide et l'absence de fuite
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-143
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide et l'absence de fuite
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-144
   section: '## Contrôles après le remontage'
   text_anchor: le voyant de frein est éteint
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-145
   section: '## Contrôles après le remontage'
   text_anchor: le voyant de frein est éteint
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-146
   section: '## Contrôles après le remontage'
   text_anchor: faire un premier essai sans freiner brusquement
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-147
   section: '## Contrôles après le remontage'
   text_anchor: faire un premier essai sans freiner brusquement
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-148
   section: '## Contrôles après le remontage'
   text_anchor: faire un premier essai sans freiner brusquement
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-149
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1193,7 +1193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-150
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-151
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-152
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-153
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-154
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une pédale molle, un niveau de liquide qui baisse vite ou un freinage plus faible
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-155
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une autre pièce du circuit peut donner les mêmes signes
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-156
   section: '### Quels sont les signes d''un maître-cylindre de frein usé ?'
   text_anchor: Une autre pièce du circuit peut donner les mêmes signes
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-157
   section: '### Peut-on rouler avec un maître-cylindre qui fuit ?'
   text_anchor: Non. La voiture freine moins bien
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-158
   section: '### Peut-on rouler avec un maître-cylindre qui fuit ?'
   text_anchor: Non. La voiture freine moins bien
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-160
   section: '### Faut-il purger les freins après le changement ?'
   text_anchor: Quand le circuit est ouvert, de l'air y entre
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-161
   section: '### Faut-il purger les freins après le changement ?'
   text_anchor: Quand le circuit est ouvert, de l'air y entre
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-162
   section: '### Faut-il purger les freins après le changement ?'
   text_anchor: Quand le circuit est ouvert, de l'air y entre
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-163
   section: '### Faut-il purger les freins après le changement ?'
   text_anchor: Quand le circuit est ouvert, de l'air y entre
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-164
   section: '### Par quelle roue commencer la purge ?'
   text_anchor: En général par la plus éloignée du maître-cylindre
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-165
   section: '### Par quelle roue commencer la purge ?'
   text_anchor: En général par la plus éloignée du maître-cylindre
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-166
   section: '### Par quelle roue commencer la purge ?'
   text_anchor: En général par la plus éloignée du maître-cylindre
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-167
   section: '### Par quelle roue commencer la purge ?'
   text_anchor: En général par la plus éloignée du maître-cylindre
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-168
   section: '### Quel liquide de frein faut-il mettre ?'
   text_anchor: Celui demandé par le constructeur de la voiture
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-169
   section: '### Quel liquide de frein faut-il mettre ?'
   text_anchor: Celui demandé par le constructeur de la voiture
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-170
   section: '### Faut-il changer tout le liquide de frein ?'
   text_anchor: Oui, c'est le bon moment
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-171
   section: '### Faut-il changer tout le liquide de frein ?'
   text_anchor: Oui, c'est le bon moment
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-172
   section: '### Peut-on changer un maître-cylindre soi-même ?'
   text_anchor: Des fabricants le réservent à un professionnel
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-173
   section: '### Peut-on changer un maître-cylindre soi-même ?'
   text_anchor: Des fabricants le réservent à un professionnel
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-faq-174
   section: '### Peut-on changer un maître-cylindre soi-même ?'
   text_anchor: Des fabricants le réservent à un professionnel
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-removal-procedure-175
   section: '## Démontage de la pièce'
   text_anchor: ne jamais mettre de pince sur un flexible de frein
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: maitre-post-install-checks-176
   section: '## Contrôles après le remontage'
   text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
@@ -1409,4 +1409,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

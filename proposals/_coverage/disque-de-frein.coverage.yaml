@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-function-003
   section: '## Rôle technique'
   text_anchor: les plaquettes frottent sur ses deux faces
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-function-005
   section: '## Rôle technique'
   text_anchor: que le disque absorbe en grande partie
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-function-006
   section: '## Rôle technique'
   text_anchor: que le disque absorbe en grande partie
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-function-007
   section: '## Rôle technique'
   text_anchor: Le disque s'use donc
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-009
   section: '### Formes et types'
   text_anchor: Disque plein
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-010
   section: '### Formes et types'
   text_anchor: Disque plein
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-011
   section: '### Formes et types'
   text_anchor: Disque ventilé
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-012
   section: '### Formes et types'
   text_anchor: Disque ventilé
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-013
   section: '### Formes et types'
   text_anchor: Disque rainuré
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-014
   section: '### Formes et types'
   text_anchor: Disque rainuré
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-015
   section: '### Formes et types'
   text_anchor: Disque percé
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-016
   section: '### Formes et types'
   text_anchor: Disque percé
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-018
   section: '### Formes et types'
   text_anchor: Disque en deux parties
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-019
   section: '### Formes et types'
   text_anchor: Disque en deux parties
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-020
   section: '### Formes et types'
   text_anchor: Disque revêtu
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-021
   section: '### Formes et types'
   text_anchor: Disque revêtu
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-022
   section: '### Formes et types'
   text_anchor: Disque avec piste ABS
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-variants-023
   section: '### Formes et types'
   text_anchor: Disque avec piste ABS
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-024
   section: '## Critères de choix selon le véhicule'
   text_anchor: Les cotes
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: Le type
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: Le type
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: prévoir un jeu neuf avec les disques neufs
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: prévoir un jeu neuf avec les disques neufs
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: homologué ECE R90
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
   text_anchor: le diamètre et la hauteur
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-032
   section: '## Critères de choix selon le véhicule'
   text_anchor: le diamètre et la hauteur
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-033
   section: '## Critères de choix selon le véhicule'
   text_anchor: prévu pour la voiture
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-selection-criteria-034
   section: '## Critères de choix selon le véhicule'
   text_anchor: prévu pour la voiture
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: Vibrations dans le volant ou la pédale
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Vibrations dans le volant ou la pédale
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Vibrations dans le volant ou la pédale
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: grincement, frottement ou grondement sourd
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage moins efficace
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage moins efficace
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Taches bleues ou sombres
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: Taches bleues ou sombres
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Fissures, rayures profondes ou forte rouille
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-046
   section: '## Symptômes & diagnostic'
   text_anchor: Fissures, rayures profondes ou forte rouille
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-047
   section: '## Symptômes & diagnostic'
   text_anchor: dès les premières vibrations
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Un disque voilé freine moins bien
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: un disque voilé
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: une épaisseur devenue irrégulière
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-051
   section: '## Symptômes & diagnostic'
   text_anchor: une épaisseur devenue irrégulière
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-053
   section: '## Symptômes & diagnostic'
   text_anchor: le moyeu ou le roulement
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-054
   section: '## Symptômes & diagnostic'
   text_anchor: Véhicule qui tire d'un côté
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-055
   section: '## Symptômes & diagnostic'
   text_anchor: dès les premières vibrations
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-failure-symptoms-056
   section: '## Symptômes & diagnostic'
   text_anchor: Un disque voilé freine moins bien
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-quality-tiers-057
   section: '## Marques & qualité'
   text_anchor: revêtu contre la rouille
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-quality-tiers-058
   section: '## Marques & qualité'
   text_anchor: revêtu contre la rouille
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-quality-tiers-059
   section: '## Marques & qualité'
   text_anchor: homologué ECE R90
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-quality-tiers-061
   section: '## Marques & qualité'
   text_anchor: Certains modèles sont en deux parties
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
   text_anchor: à chaque changement de plaquettes
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
   text_anchor: à chaque changement de plaquettes
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
   text_anchor: utiliser le frein moteur
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-067
   section: '## Entretien & bonnes pratiques'
   text_anchor: utiliser le frein moteur
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-068
   section: '## Entretien & bonnes pratiques'
   text_anchor: Un étrier resté serré
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-069
   section: '## Entretien & bonnes pratiques'
   text_anchor: Une baisse anormale du niveau
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-070
   section: '## Entretien & bonnes pratiques'
   text_anchor: Un usage intensif fait surchauffer les disques
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-071
   section: '## Entretien & bonnes pratiques'
   text_anchor: Un usage intensif fait surchauffer les disques
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-072
   section: '## Entretien & bonnes pratiques'
   text_anchor: Leur durée de vie n'est pas fixe
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-maintenance-interval-074
   section: '## Entretien & bonnes pratiques'
   text_anchor: Une baisse anormale du niveau
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-075
   section: '## Avant de remplacer la pièce'
   text_anchor: Les deux disques d'un même essieu
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: Les deux disques d'un même essieu
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Les deux disques d'un même essieu
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-079
   section: '## Avant de remplacer la pièce'
   text_anchor: Les plaquettes se changent en même temps
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-080
   section: '## Avant de remplacer la pièce'
   text_anchor: Les plaquettes se changent en même temps
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-081
   section: '## Avant de remplacer la pièce'
   text_anchor: les anciennes ont pris la forme du disque usé
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: Le disque se juge à son épaisseur et à son aspect
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: Le disque se juge à son épaisseur et à son aspect
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-084
   section: '## Avant de remplacer la pièce'
   text_anchor: en plusieurs points du disque
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-087
   section: '## Avant de remplacer la pièce'
   text_anchor: noté MIN TH
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-088
   section: '## Avant de remplacer la pièce'
   text_anchor: noté MIN TH
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-089
   section: '## Avant de remplacer la pièce'
   text_anchor: Au minimum ou en dessous
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-090
   section: '## Avant de remplacer la pièce'
   text_anchor: Au minimum ou en dessous
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-091
   section: '## Avant de remplacer la pièce'
   text_anchor: même s'il est assez épais
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-092
   section: '## Avant de remplacer la pièce'
   text_anchor: même s'il est assez épais
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-093
   section: '## Avant de remplacer la pièce'
   text_anchor: Réunir un cric, des chandelles
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-094
   section: '## Avant de remplacer la pièce'
   text_anchor: un repousse-piston adapté
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-095
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-096
   section: '## Avant de remplacer la pièce'
   text_anchor: Suivre la notice du constructeur
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-097
   section: '## Avant de remplacer la pièce'
   text_anchor: Suivre la notice du constructeur
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-098
   section: '## Avant de remplacer la pièce'
   text_anchor: Réunir un cric, des chandelles
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-099
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-100
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-101
   section: '## Avant de remplacer la pièce'
   text_anchor: des gants, un masque
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-102
   section: '## Avant de remplacer la pièce'
   text_anchor: des gants, un masque
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-103
   section: '## Avant de remplacer la pièce'
   text_anchor: Un disque trop mince freine moins bien
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-104
   section: '## Avant de remplacer la pièce'
   text_anchor: Un disque trop mince freine moins bien
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-105
   section: '## Avant de remplacer la pièce'
   text_anchor: se procurer d'abord un outil de diagnostic
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-106
   section: '## Avant de remplacer la pièce'
   text_anchor: se procurer d'abord un outil de diagnostic
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-before-replacement-107
   section: '## Avant de remplacer la pièce'
   text_anchor: garder la valeur la plus faible
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-108
   section: '## Précautions de sécurité'
   text_anchor: peut faire perdre tout le freinage
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-109
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-110
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-111
   section: '## Précautions de sécurité'
   text_anchor: au moindre doute, le confier à un professionnel
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-112
   section: '## Précautions de sécurité'
   text_anchor: au moindre doute, le confier à un professionnel
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-113
   section: '## Précautions de sécurité'
   text_anchor: un disque plus mince que le minimum gravé dessus
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-114
   section: '## Précautions de sécurité'
   text_anchor: un disque plus mince que le minimum gravé dessus
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-115
   section: '## Précautions de sécurité'
   text_anchor: un disque plus mince que le minimum gravé dessus
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-116
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-117
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-118
   section: '## Précautions de sécurité'
   text_anchor: cric seul
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-119
   section: '## Précautions de sécurité'
   text_anchor: un disque plus mince que le minimum gravé dessus
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-120
   section: '## Précautions de sécurité'
   text_anchor: un disque plus mince que le minimum gravé dessus
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-safety-warnings-121
   section: '## Précautions de sécurité'
   text_anchor: ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-122
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: comparer leurs cotes à celles demandées
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-123
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: aucun choc
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-124
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: aucun choc
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-125
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: repérer le sens de montage
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-126
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: repérer le sens de montage
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-127
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: repérer le sens de montage
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-128
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Regarder si le disque est revêtu
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-129
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Regarder si le disque est revêtu
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-130
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: comparer leurs cotes à celles demandées
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-131
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: même diamètre et même hauteur
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-pre-install-checks-132
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: même diamètre et même hauteur
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-133
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-134
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-135
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: reste collé au moyeu
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-136
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le moyeu est abîmé ou n'est plus plan
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-138
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après le montage
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-139
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les vibrations continuent
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-140
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: reste collé au moyeu
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-141
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les vibrations continuent
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-142
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le disque porte le roulement de roue
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-143
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le disque porte le roulement de roue
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-professional-help-144
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après le montage
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-146
   section: '## Démontage de la pièce'
   text_anchor: le poser sur des chandelles
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-147
   section: '## Démontage de la pièce'
   text_anchor: Finir un côté avant de commencer l'autre
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-148
   section: '## Démontage de la pièce'
   text_anchor: le côté encore monté sert de modèle
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-149
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-151
   section: '## Démontage de la pièce'
   text_anchor: sans débrancher le flexible
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-152
   section: '## Démontage de la pièce'
   text_anchor: Démonter le support d'étrier
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-153
   section: '## Démontage de la pièce'
   text_anchor: Démonter le support d'étrier
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-154
   section: '## Démontage de la pièce'
   text_anchor: Retirer la vis de fixation du disque
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-156
   section: '## Démontage de la pièce'
   text_anchor: Si la rouille colle le disque
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-157
   section: '## Démontage de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-158
   section: '## Démontage de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-159
   section: '## Démontage de la pièce'
   text_anchor: il est tendu et peut blesser
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-161
   section: '## Démontage de la pièce'
   text_anchor: sans plier, tordre ni tendre le flexible
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-163
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-164
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-165
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-166
   section: '## Démontage de la pièce'
   text_anchor: Finir un côté avant de commencer l'autre
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-167
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-168
   section: '## Démontage de la pièce'
   text_anchor: il est tendu et peut blesser
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-170
   section: '## Démontage de la pièce'
   text_anchor: Suspendre aussitôt l'étrier au châssis
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-171
   section: '## Démontage de la pièce'
   text_anchor: Suspendre aussitôt l'étrier au châssis
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-173
   section: '## Démontage de la pièce'
   text_anchor: démonter la roue
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-174
   section: '## Démontage de la pièce'
   text_anchor: le poser sur des chandelles
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-removal-procedure-175
   section: '## Démontage de la pièce'
   text_anchor: Caler les roues qui restent au sol
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-176
   section: '## Remontage de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-177
   section: '## Remontage de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-178
   section: '## Remontage de la pièce'
   text_anchor: Nettoyer la face d'appui du moyeu
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-179
   section: '## Remontage de la pièce'
   text_anchor: plane et sans dommage
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-180
   section: '## Remontage de la pièce'
   text_anchor: plane et sans dommage
@@ -1441,7 +1441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-181
   section: '## Remontage de la pièce'
   text_anchor: plane et sans dommage
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-183
   section: '## Remontage de la pièce'
   text_anchor: Contrôler avec un comparateur
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-184
   section: '## Remontage de la pièce'
   text_anchor: Contrôler avec un comparateur
@@ -1473,7 +1473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-185
   section: '## Remontage de la pièce'
   text_anchor: Contrôler avec un comparateur
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-186
   section: '## Remontage de la pièce'
   text_anchor: Suivre la tolérance du constructeur
@@ -1489,7 +1489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-187
   section: '## Remontage de la pièce'
   text_anchor: les guides coulissent
@@ -1497,7 +1497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-188
   section: '## Remontage de la pièce'
   text_anchor: en surveillant le niveau du liquide de frein
@@ -1513,7 +1513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-190
   section: '## Remontage de la pièce'
   text_anchor: Monter les plaquettes neuves
@@ -1521,7 +1521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-191
   section: '## Remontage de la pièce'
   text_anchor: Monter les plaquettes neuves
@@ -1529,7 +1529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-192
   section: '## Remontage de la pièce'
   text_anchor: le flexible n'est pas tordu
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-194
   section: '## Remontage de la pièce'
   text_anchor: Rebrancher le témoin d'usure
@@ -1561,7 +1561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-196
   section: '## Remontage de la pièce'
   text_anchor: se recule en le tournant ou par une vis de réglage
@@ -1569,7 +1569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-197
   section: '## Remontage de la pièce'
   text_anchor: sans outil à percussion
@@ -1577,7 +1577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-198
   section: '## Remontage de la pièce'
   text_anchor: remplacer des plaquettes souillées
@@ -1585,7 +1585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-199
   section: '## Remontage de la pièce'
   text_anchor: remplacer des plaquettes souillées
@@ -1593,7 +1593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-200
   section: '## Remontage de la pièce'
   text_anchor: Remettre la roue et serrer au couple du constructeur
@@ -1609,7 +1609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-202
   section: '## Remontage de la pièce'
   text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
@@ -1617,7 +1617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-203
   section: '## Remontage de la pièce'
   text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
@@ -1625,7 +1625,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-204
   section: '## Remontage de la pièce'
   text_anchor: Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement
@@ -1633,7 +1633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-205
   section: '## Remontage de la pièce'
   text_anchor: un disque nu porte une huile de protection à enlever
@@ -1641,7 +1641,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-206
   section: '## Remontage de la pièce'
   text_anchor: un disque nu porte une huile de protection à enlever
@@ -1649,7 +1649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-207
   section: '## Remontage de la pièce'
   text_anchor: un disque revêtu garde son revêtement
@@ -1657,7 +1657,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-208
   section: '## Remontage de la pièce'
   text_anchor: un disque revêtu garde son revêtement
@@ -1665,7 +1665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-209
   section: '## Remontage de la pièce'
   text_anchor: Si elle reste molle, ne pas rouler
@@ -1681,7 +1681,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-211
   section: '## Remontage de la pièce'
   text_anchor: les guides coulissent
@@ -1689,7 +1689,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-212
   section: '## Remontage de la pièce'
   text_anchor: en retirer un peu avant
@@ -1697,7 +1697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-213
   section: '## Remontage de la pièce'
   text_anchor: Repousser le piston
@@ -1705,7 +1705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-214
   section: '## Remontage de la pièce'
   text_anchor: Un piston lié au frein à main mécanique
@@ -1713,7 +1713,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-215
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que le flexible n'est pas tordu
@@ -1721,7 +1721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-216
   section: '## Remontage de la pièce'
   text_anchor: serrer sa vis au couple du constructeur
@@ -1729,7 +1729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-217
   section: '## Remontage de la pièce'
   text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
@@ -1737,7 +1737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-218
   section: '## Erreurs à éviter'
   text_anchor: le disque neuf tourne de travers et vibre
@@ -1745,7 +1745,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-219
   section: '## Erreurs à éviter'
   text_anchor: le disque neuf tourne de travers et vibre
@@ -1753,7 +1753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-220
   section: '## Erreurs à éviter'
   text_anchor: Roues serrées trop fort ou de travers
@@ -1761,7 +1761,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-221
   section: '## Erreurs à éviter'
   text_anchor: un serrage excessif fait vibrer les freins
@@ -1777,7 +1777,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-223
   section: '## Erreurs à éviter'
   text_anchor: le freinage devient inégal
@@ -1793,7 +1793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-225
   section: '## Erreurs à éviter'
   text_anchor: un serrage excessif fait vibrer les freins
@@ -1801,7 +1801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-226
   section: '## Erreurs à éviter'
   text_anchor: le disque peut se déformer
@@ -1809,7 +1809,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-common-mistakes-227
   section: '## Erreurs à éviter'
   text_anchor: le disque peut se déformer
@@ -1817,7 +1817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-228
   section: '## Contrôles après le remontage'
   text_anchor: terminer avec l'outil de diagnostic, par l'opération de serrage des freins
@@ -1825,7 +1825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-229
   section: '## Contrôles après le remontage'
   text_anchor: terminer avec l'outil de diagnostic, par l'opération de serrage des freins
@@ -1833,7 +1833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-230
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide de frein
@@ -1841,7 +1841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-231
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier le niveau du liquide de frein
@@ -1849,7 +1849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-232
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier qu'il n'y a pas de fuite
@@ -1857,7 +1857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-233
   section: '## Contrôles après le remontage'
   text_anchor: Essayer la voiture à basse vitesse
@@ -1865,7 +1865,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-234
   section: '## Contrôles après le remontage'
   text_anchor: elle freine droit
@@ -1873,7 +1873,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-235
   section: '## Contrôles après le remontage'
   text_anchor: pas de vibration, pas de bruit
@@ -1881,7 +1881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-236
   section: '## Contrôles après le remontage'
   text_anchor: nettoyer de nouveau le moyeu et remonter
@@ -1889,7 +1889,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-237
   section: '## Contrôles après le remontage'
   text_anchor: éviter tout freinage brusque ou prolongé
@@ -1897,7 +1897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-238
   section: '## Contrôles après le remontage'
   text_anchor: éviter tout freinage brusque ou prolongé
@@ -1905,7 +1905,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-239
   section: '## Contrôles après le remontage'
   text_anchor: éviter tout freinage brusque ou prolongé
@@ -1913,7 +1913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-240
   section: '## Contrôles après le remontage'
   text_anchor: rouler moins vite
@@ -1921,7 +1921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-241
   section: '## Contrôles après le remontage'
   text_anchor: rouler moins vite
@@ -1929,7 +1929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-242
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier qu'il n'y a pas de fuite
@@ -1945,7 +1945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-244
   section: '## Contrôles après le remontage'
   text_anchor: Pendant les premières centaines de kilomètres
@@ -1953,7 +1953,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-245
   section: '## Contrôles après le remontage'
   text_anchor: Pendant les premières centaines de kilomètres
@@ -1961,7 +1961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-246
   section: '### Quand changer les disques de frein ?'
   text_anchor: même s'il est encore épais
@@ -1969,7 +1969,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-247
   section: '### Quand changer les disques de frein ?'
   text_anchor: même s'il est encore épais
@@ -1977,7 +1977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-248
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
@@ -1985,7 +1985,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-249
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Le volant ou la pédale vibre au freinage
@@ -1993,7 +1993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-250
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
@@ -2001,7 +2001,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-251
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: avec un comparateur
@@ -2009,7 +2009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-252
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
@@ -2017,7 +2017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-253
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
@@ -2025,7 +2025,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-254
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: Oui, toujours
@@ -2033,7 +2033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-255
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: des plaquettes neuves peuvent aller sur un disque en bon état
@@ -2041,7 +2041,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-256
   section: '### Faut-il changer les plaquettes avec les disques ?'
   text_anchor: des plaquettes neuves peuvent aller sur un disque en bon état
@@ -2049,7 +2049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-257
   section: '### Comment enlever un disque de frein grippé ?'
   text_anchor: Retirer d'abord sa vis
@@ -2065,7 +2065,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-259
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Freiner transforme l'énergie
@@ -2073,7 +2073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-260
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Freiner transforme l'énergie
@@ -2081,7 +2081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-261
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: des disques trop usés
@@ -2089,7 +2089,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-262
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: des disques trop usés
@@ -2097,7 +2097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-263
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Un étrier resté serré
@@ -2105,7 +2105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-264
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Des taches bleues
@@ -2113,7 +2113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-265
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Des taches bleues
@@ -2121,7 +2121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-266
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: se voile surtout après une surchauffe
@@ -2129,7 +2129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-267
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: se voile surtout après une surchauffe
@@ -2137,7 +2137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-268
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un montage sur un moyeu sale
@@ -2145,7 +2145,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-269
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: un montage sur un moyeu sale
@@ -2153,7 +2153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-270
   section: '### Quand changer les disques de frein ?'
   text_anchor: Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous
@@ -2161,7 +2161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-271
   section: '### Quand changer les disques de frein ?'
   text_anchor: Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous
@@ -2169,7 +2169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-272
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Un moyeu sale ou un roulement usé peut donner le même signe
@@ -2177,7 +2177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-273
   section: '### Comment savoir si un disque est voilé, et pourquoi ?'
   text_anchor: Un moyeu sale ou un roulement usé peut donner le même signe
@@ -2185,7 +2185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-274
   section: '### Pourquoi les disques de frein chauffent-ils ?'
   text_anchor: Un étrier resté serré
@@ -2193,7 +2193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-faq-275
   section: '### Peut-on changer ses disques soi-même ?'
   text_anchor: Les fabricants réservent ce travail à une personne qualifiée
@@ -2209,7 +2209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-277
   section: '## Remontage de la pièce'
   text_anchor: sinon elle peut se détacher
@@ -2217,7 +2217,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-278
   section: '## Remontage de la pièce'
   text_anchor: sinon la voiture peut mal freiner
@@ -2225,7 +2225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-279
   section: '## Remontage de la pièce'
   text_anchor: sinon la voiture peut mal freiner
@@ -2233,7 +2233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-installation-procedure-280
   section: '## Remontage de la pièce'
   text_anchor: selon ATE, sans cela, le premier freinage ne marche pas
@@ -2241,7 +2241,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: disque-post-install-checks-281
   section: '## Contrôles après le remontage'
   text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
@@ -2249,4 +2249,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

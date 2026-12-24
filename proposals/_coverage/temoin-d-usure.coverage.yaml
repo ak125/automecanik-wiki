@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-function-003
   section: '## Rôle technique'
   text_anchor: Il peut être mécanique ou électrique
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-function-004
   section: '## Rôle technique'
   text_anchor: elle touche le disque et fait un bruit strident
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-function-006
   section: '## Rôle technique'
   text_anchor: elle touche le disque et fait un bruit strident
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-function-011
   section: '## Rôle technique'
   text_anchor: un voyant s'allume au tableau de bord
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-function-012
   section: '## Rôle technique'
   text_anchor: Il peut être mécanique ou électrique
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-variants-015
   section: '### Formes et types'
   text_anchor: une languette en métal qui crie au contact du disque
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-variants-017
   section: '### Formes et types'
   text_anchor: un capteur qui allume un voyant au tableau de bord
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-variants-019
   section: '### Formes et types'
   text_anchor: le système calcule aussi l'usure restante
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-variants-021
   section: '### Formes et types'
   text_anchor: il est pris dans la garniture
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-variants-022
   section: '### Formes et types'
   text_anchor: il se fixe sur la plaquette
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: la pièce doit convenir à la marque et au modèle
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: mécanique ou électrique
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-selection-criteria-032
   section: '## Critères de choix selon le véhicule'
   text_anchor: le témoin est vendu avec les plaquettes ou seul
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-selection-criteria-034
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier avec la notice du fabricant de la pièce
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-selection-criteria-035
   section: '## Critères de choix selon le véhicule'
   text_anchor: Le constructeur le précise
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt et abîment les disques
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: Contrôler d'abord l'épaisseur des plaquettes
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Contrôler d'abord l'épaisseur des plaquettes
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Ne pas continuer à rouler avec des plaquettes usées
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: Ne pas continuer à rouler avec des plaquettes usées
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-quality-tiers-053
   section: '## Marques & qualité'
   text_anchor: avec les plaquettes ou seul
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-quality-tiers-055
   section: '## Marques & qualité'
   text_anchor: Certains sont annoncés de qualité d'origine
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-maintenance-interval-059
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faire contrôler les plaquettes régulièrement
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-maintenance-interval-060
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faire contrôler les plaquettes régulièrement
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-063
   section: '## Avant de remplacer la pièce'
   text_anchor: Le bon nombre de témoins
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-065
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil de diagnostic si le frein à main est électrique
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-066
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil de diagnostic si le frein à main est électrique
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-067
   section: '## Avant de remplacer la pièce'
   text_anchor: la méthode de remise à zéro
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-069
   section: '## Avant de remplacer la pièce'
   text_anchor: il faut démonter la roue et accéder aux plaquettes
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-074
   section: '## Avant de remplacer la pièce'
   text_anchor: des plaquettes neuves pour les deux roues du même essieu
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-075
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-078
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-079
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-080
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-081
   section: '## Avant de remplacer la pièce'
   text_anchor: un cric, des chandelles
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: un cric, des chandelles
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: un cric, des chandelles
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-085
   section: '## Avant de remplacer la pièce'
   text_anchor: des plaquettes neuves
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-before-replacement-087
   section: '## Avant de remplacer la pièce'
   text_anchor: des plaquettes neuves
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-088
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-089
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-091
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-092
   section: '## Précautions de sécurité'
   text_anchor: ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-093
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins à l'air comprimé
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-safety-warnings-096
   section: '## Précautions de sécurité'
   text_anchor: 'Ne pas souffler les freins à l''air comprimé : leur poussière est nocive'
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-pre-install-checks-097
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Vérifier que le nombre de témoins est le bon
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-pre-install-checks-099
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Mesurer la garniture des plaquettes
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-pre-install-checks-100
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Contrôler le câble, la prise et les attaches
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-pre-install-checks-103
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque et au modèle
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-pre-install-checks-105
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: remplacer celles des deux roues du même essieu
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-professional-help-106
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Une intervention sur les freins revient à une personne qualifiée
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-professional-help-108
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-professional-help-109
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-professional-help-110
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale de frein ne retrouve pas sa course normale
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-professional-help-112
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale de frein ne retrouve
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-114
   section: '## Démontage de la pièce'
   text_anchor: mettre d'abord les étriers arrière en mode entretien
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-115
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-116
   section: '## Démontage de la pièce'
   text_anchor: Débrancher la prise du témoin
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-117
   section: '## Démontage de la pièce'
   text_anchor: Débrancher la prise du témoin
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-119
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-120
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-121
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-122
   section: '## Démontage de la pièce'
   text_anchor: libérer son câble
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-124
   section: '## Démontage de la pièce'
   text_anchor: Noter la place du témoin
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-126
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-127
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-128
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-129
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points de levage
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-130
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points de levage
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-131
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-132
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-133
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-134
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-135
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-136
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-137
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-138
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-139
   section: '## Démontage de la pièce'
   text_anchor: Sans cet outil, ne pas toucher aux plaquettes arrière
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-140
   section: '## Démontage de la pièce'
   text_anchor: Sans cet outil, ne pas toucher aux plaquettes arrière
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-141
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-removal-procedure-142
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-143
   section: '## Remontage de la pièce'
   text_anchor: Remonter les plaquettes et l'étrier
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-146
   section: '## Remontage de la pièce'
   text_anchor: appuyer plusieurs fois sur la pédale de frein
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-149
   section: '## Remontage de la pièce'
   text_anchor: Placer le témoin dans la plaquette
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-153
   section: '## Remontage de la pièce'
   text_anchor: reposer la voiture au sol
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-154
   section: '## Remontage de la pièce'
   text_anchor: Si le constructeur demande une remise à zéro
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-155
   section: '## Remontage de la pièce'
   text_anchor: Remettre le câble du témoin à sa place et brancher sa prise
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-156
   section: '## Remontage de la pièce'
   text_anchor: Remettre le câble du témoin à sa place et brancher sa prise
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-common-mistakes-160
   section: '## Erreurs à éviter'
   text_anchor: Mesurer la garniture d'abord
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-common-mistakes-161
   section: '## Erreurs à éviter'
   text_anchor: la distance d'arrêt s'allonge
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-common-mistakes-162
   section: '## Erreurs à éviter'
   text_anchor: la distance d'arrêt s'allonge
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-common-mistakes-163
   section: '## Erreurs à éviter'
   text_anchor: des plaquettes usées abîment les disques
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-post-install-checks-164
   section: '## Contrôles après le remontage'
   text_anchor: la pédale de frein a retrouvé une course normale
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-post-install-checks-167
   section: '## Contrôles après le remontage'
   text_anchor: un premier essai à basse vitesse
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-post-install-checks-168
   section: '## Contrôles après le remontage'
   text_anchor: un premier essai à basse vitesse
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-post-install-checks-169
   section: '## Contrôles après le remontage'
   text_anchor: niveau du liquide
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-173
   section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
   text_anchor: Un témoin abîmé se remplace toujours
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-177
   section: '### Peut-on rouler avec le voyant d''usure allumé ?'
   text_anchor: Des plaquettes usées allongent la distance d'arrêt
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-178
   section: '### Quelle différence entre un témoin électrique et un témoin mécanique ?'
   text_anchor: Le témoin électrique allume un voyant au tableau de bord
@@ -1441,7 +1441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-181
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Cela dépend de la voiture
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-183
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Toutes les plaquettes n'en ont pas forcément un
@@ -1473,7 +1473,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-185
   section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
   text_anchor: Contrôler aussi que la prise est branchée
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-186
   section: '### Faut-il changer le témoin à chaque changement de plaquettes ?'
   text_anchor: Un témoin abîmé se remplace toujours
@@ -1497,7 +1497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-faq-188
   section: '### Combien y a-t-il de témoins sur une voiture ?'
   text_anchor: Toutes les plaquettes n'en ont pas
@@ -1537,7 +1537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-193
   section: '## Remontage de la pièce'
   text_anchor: sinon elle peut se détacher
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-installation-procedure-194
   section: '## Remontage de la pièce'
   text_anchor: selon ATE, sans cela, le premier freinage ne marche pas
@@ -1553,7 +1553,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: temoin-post-install-checks-195
   section: '## Contrôles après le remontage'
   text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
@@ -1561,4 +1561,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

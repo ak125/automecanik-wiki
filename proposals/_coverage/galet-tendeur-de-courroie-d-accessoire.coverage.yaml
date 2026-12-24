@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-002
   section: '## Rôle technique'
   text_anchor: Le galet tendeur garde la courroie d'accessoire tendue
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-003
   section: '## Rôle technique'
   text_anchor: une roue qui tourne à vide contre la courroie
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-004
   section: '## Rôle technique'
   text_anchor: une roue qui tourne à vide contre la courroie
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-005
   section: '## Rôle technique'
   text_anchor: Sans tension suffisante, la courroie entraîne mal les pièces
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-006
   section: '## Rôle technique'
   text_anchor: Sans tension suffisante, la courroie entraîne mal les pièces
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-007
   section: '## Rôle technique'
   text_anchor: L'alternateur, qui recharge la batterie
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-008
   section: '## Rôle technique'
   text_anchor: L'alternateur, qui recharge la batterie
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-009
   section: '## Rôle technique'
   text_anchor: La pompe à eau et le compresseur de climatisation, selon la voiture
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-010
   section: '## Rôle technique'
   text_anchor: La pompe à eau et le compresseur de climatisation, selon la voiture
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-011
   section: '## Rôle technique'
   text_anchor: La pompe de direction assistée, si elle est entraînée par courroie
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-012
   section: '## Rôle technique'
   text_anchor: La pompe de direction assistée, si elle est entraînée par courroie
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-013
   section: '## Rôle technique'
   text_anchor: il guide la courroie
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-014
   section: '## Rôle technique'
   text_anchor: il guide la courroie
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-015
   section: '## Rôle technique'
   text_anchor: Le galet tendeur de la courroie de distribution est encore différent
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-function-016
   section: '## Rôle technique'
   text_anchor: Le galet tendeur de la courroie de distribution est encore différent
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-017
   section: '### Formes et types'
   text_anchor: il garde lui-même la courroie tendue
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-018
   section: '### Formes et types'
   text_anchor: il garde lui-même la courroie tendue
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-019
   section: '### Formes et types'
   text_anchor: la tension se contrôle et s'ajuste à la main
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-020
   section: '### Formes et types'
   text_anchor: la tension se contrôle et s'ajuste à la main
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-021
   section: '### Formes et types'
   text_anchor: Le galet seul, quand il peut se remplacer séparément
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-022
   section: '### Formes et types'
   text_anchor: Le galet seul, quand il peut se remplacer séparément
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-023
   section: '### Formes et types'
   text_anchor: L'ensemble tendeur
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-variants-024
   section: '### Formes et types'
   text_anchor: L'ensemble tendeur
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: par exemple avec ou sans climatisation
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: par exemple avec ou sans climatisation
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: à tendeur automatique ou à tension réglable
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: à tendeur automatique ou à tension réglable
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: comparez le numéro d'origine
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
   text_anchor: galet seul, ensemble tendeur, ou lot avec la courroie
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-032
   section: '## Symptômes & diagnostic'
   text_anchor: le galet peut être abîmé, ou la courroie manquer de tension
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: le galet peut être abîmé, ou la courroie manquer de tension
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-034
   section: '## Symptômes & diagnostic'
   text_anchor: Faire régler la tension ou remplacer la pièce usée
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: Faire régler la tension ou remplacer la pièce usée
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Faire régler la tension ou remplacer la pièce usée
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Faire régler la tension ou remplacer la pièce usée
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie est peut-être détendue ou cassée
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie est peut-être détendue ou cassée
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: S'arrêter dans un endroit sûr et couper le moteur
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: S'arrêter dans un endroit sûr et couper le moteur
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-043
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le galet tendeur se contrôle avec la courroie
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-044
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le galet tendeur se contrôle avec la courroie
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-045
   section: '## Entretien & bonnes pratiques'
   text_anchor: aux dates du carnet d'entretien
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-046
   section: '## Entretien & bonnes pratiques'
   text_anchor: aux dates du carnet d'entretien
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-047
   section: '## Entretien & bonnes pratiques'
   text_anchor: faites aussi contrôler le tendeur, les autres galets et les poulies
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-maintenance-interval-048
   section: '## Entretien & bonnes pratiques'
   text_anchor: faites aussi contrôler le tendeur, les autres galets et les poulies
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-049
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur automatique ou une tension à régler
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-050
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur automatique ou une tension à régler
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-051
   section: '## Avant de remplacer la pièce'
   text_anchor: une courroie neuve, si l'ancienne est usée
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-052
   section: '## Avant de remplacer la pièce'
   text_anchor: une courroie neuve, si l'ancienne est usée
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-053
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-before-replacement-054
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-safety-warnings-056
   section: '## Précautions de sécurité'
   text_anchor: le ventilateur du moteur peut se mettre en marche tout seul
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-safety-warnings-059
   section: '## Précautions de sécurité'
   text_anchor: il faut tenir ses mains, ses cheveux et ses vêtements loin des courroies
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-safety-warnings-060
   section: '## Précautions de sécurité'
   text_anchor: Ne passez jamais sous une voiture tenue par un cric seul
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-safety-warnings-061
   section: '## Précautions de sécurité'
   text_anchor: Ne passez jamais sous une voiture tenue par un cric seul
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-pre-install-checks-062
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: elle correspond à votre voiture et au numéro d'origine
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-pre-install-checks-064
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: sans coupure, fissure ni bord effiloché
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-professional-help-065
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants conseillent un atelier qualifié
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-professional-help-067
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: le bruit ou le voyant de charge reste présent
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-professional-help-068
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: le bruit ou le voyant de charge reste présent
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-070
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-071
   section: '## Démontage de la pièce'
   text_anchor: couper le contact et retirer la clé
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-072
   section: '## Démontage de la pièce'
   text_anchor: couper le contact et retirer la clé
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-075
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-076
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-077
   section: '## Démontage de la pièce'
   text_anchor: Lever ensuite la voiture aux points prévus
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-078
   section: '## Démontage de la pièce'
   text_anchor: Lever ensuite la voiture aux points prévus
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-079
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-080
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-081
   section: '## Démontage de la pièce'
   text_anchor: Relâcher la tension par le moyen prévu sur votre moteur, puis retirer la courroie
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-082
   section: '## Démontage de la pièce'
   text_anchor: Relâcher la tension par le moyen prévu sur votre moteur, puis retirer la courroie
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-removal-procedure-084
   section: '## Démontage de la pièce'
   text_anchor: Contrôler la courroie, les autres galets et les poulies
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-085
   section: '## Remontage de la pièce'
   text_anchor: Serrer les vis au couple donné par le constructeur
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-087
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que le galet est aligné avec la courroie
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-088
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que le galet est aligné avec la courroie
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-089
   section: '## Remontage de la pièce'
   text_anchor: Mettre la courroie en place, encore détendue, sur toutes les poulies
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-090
   section: '## Remontage de la pièce'
   text_anchor: Mettre la courroie en place, encore détendue, sur toutes les poulies
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-installation-procedure-092
   section: '## Remontage de la pièce'
   text_anchor: Tendre la courroie comme l'indique le constructeur
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-093
   section: '## Erreurs à éviter'
   text_anchor: le sifflement peut continuer
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-094
   section: '## Erreurs à éviter'
   text_anchor: le sifflement peut continuer
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-095
   section: '## Erreurs à éviter'
   text_anchor: contrôler le galet à chaque changement de courroie
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-096
   section: '## Erreurs à éviter'
   text_anchor: contrôler le galet à chaque changement de courroie
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-097
   section: '## Erreurs à éviter'
   text_anchor: elle peut casser → la remplacer en même temps
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-098
   section: '## Erreurs à éviter'
   text_anchor: elle peut casser → la remplacer en même temps
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-099
   section: '## Erreurs à éviter'
   text_anchor: la courroie fait du bruit → corriger l'alignement
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-common-mistakes-100
   section: '## Erreurs à éviter'
   text_anchor: la courroie fait du bruit → corriger l'alignement
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-101
   section: '## Contrôles après le remontage'
   text_anchor: elle est tendue et bien en place sur chaque poulie
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-102
   section: '## Contrôles après le remontage'
   text_anchor: elle est tendue et bien en place sur chaque poulie
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-103
   section: '## Contrôles après le remontage'
   text_anchor: elle est tendue et bien en place sur chaque poulie
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-104
   section: '## Contrôles après le remontage'
   text_anchor: elle est tendue et bien en place sur chaque poulie
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-105
   section: '## Contrôles après le remontage'
   text_anchor: il s'éteint quelques secondes après le démarrage
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-107
   section: '## Contrôles après le remontage'
   text_anchor: plus de sifflement
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-108
   section: '## Contrôles après le remontage'
   text_anchor: plus de sifflement
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-109
   section: '## Contrôles après le remontage'
   text_anchor: porter des lunettes de protection pour observer la courroie en marche
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-110
   section: '## Contrôles après le remontage'
   text_anchor: la climatisation fonctionne et la direction reste souple
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-post-install-checks-111
   section: '## Contrôles après le remontage'
   text_anchor: la climatisation fonctionne et la direction reste souple
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-112
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: Un sifflement côté courroie ou une courroie détendue doivent alerter
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-113
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: Un sifflement côté courroie ou une courroie détendue doivent alerter
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-114
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: Le voyant de charge peut aussi s'allumer
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-115
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: Le voyant de charge peut aussi s'allumer
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-116
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: faites contrôler le galet, la courroie et les poulies ensemble
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-117
   section: '### Comment savoir si le galet tendeur est usé ?'
   text_anchor: faites contrôler le galet, la courroie et les poulies ensemble
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-118
   section: '### Quand faut-il changer le galet tendeur ?'
   text_anchor: Quand il est usé ou abîmé
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-119
   section: '### Quand faut-il changer le galet tendeur ?'
   text_anchor: Quand il est usé ou abîmé
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-120
   section: '### Quand faut-il changer le galet tendeur ?'
   text_anchor: aux dates du carnet d'entretien
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-121
   section: '### Quand faut-il changer le galet tendeur ?'
   text_anchor: aux dates du carnet d'entretien
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-122
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: la courroie peut perdre sa tension
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-123
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: la courroie peut perdre sa tension
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-124
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: L'alternateur ne recharge alors plus bien la batterie
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-125
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: L'alternateur ne recharge alors plus bien la batterie
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-126
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: arrêtez-vous dans un endroit sûr et faites appel à un professionnel
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-127
   section: '### Peut-on rouler avec un galet tendeur abîmé ?'
   text_anchor: arrêtez-vous dans un endroit sûr et faites appel à un professionnel
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-129
   section: '### Faut-il changer la courroie avec le galet tendeur ?'
   text_anchor: si elle est coupée, fissurée, effilochée ou très usée
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-130
   section: '### Faut-il changer la courroie avec le galet tendeur ?'
   text_anchor: si elle est coupée, fissurée, effilochée ou très usée
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-131
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Le galet tendeur met la courroie en tension
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-132
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Le galet tendeur met la courroie en tension
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-133
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Le galet enrouleur la guide sur son trajet
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-134
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Le galet enrouleur la guide sur son trajet
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-135
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Les deux se contrôlent en même temps
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-136
   section: '### Quelle différence entre un galet tendeur et un galet enrouleur ?'
   text_anchor: Les deux se contrôlent en même temps
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: galet-faq-137
   section: '### Peut-on changer un galet tendeur soi-même ?'
   text_anchor: Les fabricants conseillent un atelier qualifié
@@ -1105,4 +1105,4 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-002
   section: '## Rôle technique'
   text_anchor: La courroie d'accessoire transmet la force du moteur
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-004
   section: '## Rôle technique'
   text_anchor: L'alternateur, qui fournit le courant et recharge la batterie
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-005
   section: '## Rôle technique'
   text_anchor: Le compresseur de climatisation
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-006
   section: '## Rôle technique'
   text_anchor: Le compresseur de climatisation
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-007
   section: '## Rôle technique'
   text_anchor: La pompe à eau, qui fait circuler le liquide de refroidissement
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-008
   section: '## Rôle technique'
   text_anchor: La pompe à eau, qui fait circuler le liquide de refroidissement
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-009
   section: '## Rôle technique'
   text_anchor: Un tendeur et des galets peuvent l'accompagner
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-010
   section: '## Rôle technique'
   text_anchor: Un tendeur et des galets peuvent l'accompagner
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-011
   section: '## Rôle technique'
   text_anchor: elle est dentée et commande l'arbre à cames
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-function-012
   section: '## Rôle technique'
   text_anchor: elle est dentée et commande l'arbre à cames
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-013
   section: '### Formes et types'
   text_anchor: Une voiture peut avoir une ou plusieurs courroies d'accessoire
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-014
   section: '### Formes et types'
   text_anchor: Une voiture peut avoir une ou plusieurs courroies d'accessoire
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-015
   section: '### Formes et types'
   text_anchor: cette pièce garde la courroie tendue
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-016
   section: '### Formes et types'
   text_anchor: cette pièce garde la courroie tendue
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-017
   section: '### Formes et types'
   text_anchor: la tension se contrôle et se règle
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-018
   section: '### Formes et types'
   text_anchor: la tension se contrôle et se règle
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-019
   section: '### Formes et types'
   text_anchor: sur certaines voitures hybrides, la courroie est reliée à une machine
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-variants-020
   section: '### Formes et types'
   text_anchor: sur certaines voitures hybrides, la courroie est reliée à une machine
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-selection-criteria-021
   section: '## Critères de choix selon le véhicule'
   text_anchor: des pièces entraînées, par exemple avec ou sans climatisation
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-selection-criteria-022
   section: '## Critères de choix selon le véhicule'
   text_anchor: des pièces entraînées, par exemple avec ou sans climatisation
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-selection-criteria-023
   section: '## Critères de choix selon le véhicule'
   text_anchor: du montage, avec tendeur ou à tension réglable
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-selection-criteria-024
   section: '## Critères de choix selon le véhicule'
   text_anchor: du montage, avec tendeur ou à tension réglable
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifiez le numéro d'origine
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-027
   section: '## Symptômes & diagnostic'
   text_anchor: 'Coupures, fissures ou bords effilochés : la courroie est à remplacer'
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-028
   section: '## Symptômes & diagnostic'
   text_anchor: 'Coupures, fissures ou bords effilochés : la courroie est à remplacer'
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-029
   section: '## Symptômes & diagnostic'
   text_anchor: 'Coupures, fissures ou bords effilochés : la courroie est à remplacer'
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-030
   section: '## Symptômes & diagnostic'
   text_anchor: faire régler la tension ou changer la courroie
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-031
   section: '## Symptômes & diagnostic'
   text_anchor: faire régler la tension ou changer la courroie
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-032
   section: '## Symptômes & diagnostic'
   text_anchor: l'alternateur recharge mal la batterie
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: l'alternateur recharge mal la batterie
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-035
   section: '## Symptômes & diagnostic'
   text_anchor: S'arrêter dans un endroit sûr et couper le moteur
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Regarder ensuite si la courroie est détendue ou cassée
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie peut être mal alignée
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie peut être mal alignée
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: ou un galet abîmé
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: ou un galet abîmé
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie n'entraîne peut-être plus la pompe à eau
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: la courroie n'entraîne peut-être plus la pompe à eau
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: il faut arrêter tout de suite le moteur et appeler un atelier
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-maintenance-interval-045
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faites contrôler régulièrement l'état et la tension de la courroie
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-maintenance-interval-046
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faites contrôler régulièrement l'état et la tension de la courroie
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-maintenance-interval-047
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le contrôle porte aussi sur le tendeur, les galets et la poulie de l'alternateur
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-maintenance-interval-048
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le contrôle porte aussi sur le tendeur, les galets et la poulie de l'alternateur
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-maintenance-interval-049
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le contrôle porte aussi sur le tendeur, les galets et la poulie de l'alternateur
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-050
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur garde la courroie tendue
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-051
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur garde la courroie tendue
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-052
   section: '## Avant de remplacer la pièce'
   text_anchor: la tension se règle à la main
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-053
   section: '## Avant de remplacer la pièce'
   text_anchor: la tension se règle à la main
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-054
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur et des galets neufs, si les anciens sont usés
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-055
   section: '## Avant de remplacer la pièce'
   text_anchor: un tendeur et des galets neufs, si les anciens sont usés
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-056
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique, pour serrer au bon couple
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-before-replacement-057
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique, pour serrer au bon couple
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-safety-warnings-059
   section: '## Précautions de sécurité'
   text_anchor: le moteur ou son ventilateur peut démarrer sans prévenir
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-safety-warnings-063
   section: '## Précautions de sécurité'
   text_anchor: Ne vous glissez jamais sous une voiture tenue par un cric seul
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-safety-warnings-064
   section: '## Précautions de sécurité'
   text_anchor: Ne vous glissez jamais sous une voiture tenue par un cric seul
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-safety-warnings-065
   section: '## Précautions de sécurité'
   text_anchor: gardez les mains, les cheveux et les vêtements loin de la courroie et du ventilateur
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-pre-install-checks-066
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: elle correspond à votre voiture et au numéro d'origine
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-pre-install-checks-068
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: la courroie neuve n'a ni coupure ni fissure
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-professional-help-069
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants réservent ce travail à un atelier qualifié
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-professional-help-071
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: le voyant de charge reste allumé
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-professional-help-072
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: le voyant de charge reste allumé
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-professional-help-074
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: contrôler en même temps le tendeur, les galets et la poulie de l'alternateur
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-075
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-076
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-077
   section: '## Démontage de la pièce'
   text_anchor: couper le moteur et retirer la clé
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-078
   section: '## Démontage de la pièce'
   text_anchor: couper le moteur et retirer la clé
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-081
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-082
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-083
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points prévus
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-084
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points prévus
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-085
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-086
   section: '## Démontage de la pièce'
   text_anchor: la poser sur des chandelles
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-087
   section: '## Démontage de la pièce'
   text_anchor: Détendre la courroie comme l'indique le constructeur, puis la retirer
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-089
   section: '## Démontage de la pièce'
   text_anchor: Contrôler le tendeur, les galets et les poulies
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-090
   section: '## Démontage de la pièce'
   text_anchor: Remplacer ceux qui sont abîmés
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-removal-procedure-091
   section: '## Démontage de la pièce'
   text_anchor: Remplacer ceux qui sont abîmés
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-installation-procedure-092
   section: '## Remontage de la pièce'
   text_anchor: Serrer les vis au couple donné par le constructeur
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-installation-procedure-094
   section: '## Remontage de la pièce'
   text_anchor: Placer la courroie sur toutes les poulies
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-installation-procedure-096
   section: '## Remontage de la pièce'
   text_anchor: Régler la tension comme l'indique le constructeur
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-installation-procedure-097
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que la courroie est bien alignée sur chaque poulie
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-installation-procedure-098
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que la courroie est bien alignée sur chaque poulie
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-099
   section: '## Erreurs à éviter'
   text_anchor: une pièce usée peut continuer à faire du bruit
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-100
   section: '## Erreurs à éviter'
   text_anchor: une pièce usée peut continuer à faire du bruit
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-101
   section: '## Erreurs à éviter'
   text_anchor: les contrôler et remplacer ceux qui sont abîmés
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-102
   section: '## Erreurs à éviter'
   text_anchor: les contrôler et remplacer ceux qui sont abîmés
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-103
   section: '## Erreurs à éviter'
   text_anchor: l'alternateur recharge mal la batterie
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-104
   section: '## Erreurs à éviter'
   text_anchor: l'alternateur recharge mal la batterie
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-105
   section: '## Erreurs à éviter'
   text_anchor: elle fait du bruit → vérifier son alignement
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-106
   section: '## Erreurs à éviter'
   text_anchor: elle fait du bruit → vérifier son alignement
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-107
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir de la courroie
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-108
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir de la courroie
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-common-mistakes-109
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir de la courroie
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-110
   section: '## Contrôles après le remontage'
   text_anchor: il s'éteint quelques secondes après le démarrage
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-112
   section: '## Contrôles après le remontage'
   text_anchor: aucun sifflement ni grincement
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-113
   section: '## Contrôles après le remontage'
   text_anchor: aucun sifflement ni grincement
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-114
   section: '## Contrôles après le remontage'
   text_anchor: porter des lunettes de protection pour observer la courroie en marche
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-115
   section: '## Contrôles après le remontage'
   text_anchor: la courroie est bien en place sur chaque poulie
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-116
   section: '## Contrôles après le remontage'
   text_anchor: la courroie est bien en place sur chaque poulie
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-post-install-checks-117
   section: '## Contrôles après le remontage'
   text_anchor: l'alternateur et la climatisation fonctionnent
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-119
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Dès qu'elle est coupée, fissurée, effilochée ou très usée
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-120
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Dès qu'elle est coupée, fissurée, effilochée ou très usée
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-121
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-122
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-123
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie nettement détendue se voit moteur arrêté
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-124
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie nettement détendue se voit moteur arrêté
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-125
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie trop lâche peut aussi empêcher la batterie de bien se recharger
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-126
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie trop lâche peut aussi empêcher la batterie de bien se recharger
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-127
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: L'alternateur ne recharge plus la batterie
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-128
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: L'alternateur ne recharge plus la batterie
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-129
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: le moteur peut surchauffer
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-130
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: le moteur peut surchauffer
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-131
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: Arrêtez-vous dans un endroit sûr, coupez le moteur et appelez un professionnel
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-132
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: Arrêtez-vous dans un endroit sûr, coupez le moteur et appelez un professionnel
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-134
   section: '### La courroie d''alternateur est-elle la même pièce ?'
   text_anchor: La courroie qui entraîne l'alternateur est une courroie d'accessoire
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-136
   section: '### La courroie d''alternateur est-elle la même pièce ?'
   text_anchor: Elle peut entraîner aussi la pompe à eau et le compresseur
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-137
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: remplacez ceux qui sont usés ou abîmés
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-138
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: remplacez ceux qui sont usés ou abîmés
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-139
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: Certains ensembles réunissent la courroie, le tendeur et les galets
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: accessoire-faq-140
   section: '### Peut-on changer une courroie d''accessoire soi-même ?'
   text_anchor: Les fabricants recommandent un atelier qualifié
@@ -1129,4 +1129,4 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

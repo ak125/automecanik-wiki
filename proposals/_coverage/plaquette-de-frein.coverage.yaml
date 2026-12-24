@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-002
   section: '## Rôle technique'
   text_anchor: l'étrier serre les plaquettes contre le disque
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-004
   section: '## Rôle technique'
   text_anchor: Le frottement ralentit la roue, puis l'arrête
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-005
   section: '## Rôle technique'
   text_anchor: Une plaquette se compose d'un support en métal et d'une garniture
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-006
   section: '## Rôle technique'
   text_anchor: Une plaquette se compose d'un support en métal et d'une garniture
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-007
   section: '## Rôle technique'
   text_anchor: 'Cette garniture s''use à chaque freinage : c''est normal'
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-function-008
   section: '## Rôle technique'
   text_anchor: Cette garniture s'use à chaque freinage
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-009
   section: '### Formes et types'
   text_anchor: douce et silencieuse, pour les trajets de tous les jours
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-010
   section: '### Formes et types'
   text_anchor: douce et silencieuse, pour les trajets de tous les jours
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-012
   section: '### Formes et types'
   text_anchor: elle supporte mieux la forte chaleur, pour une charge lourde ou une conduite soutenue
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-014
   section: '### Formes et types'
   text_anchor: un freinage silencieux et peu de poussière
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-019
   section: '### Formes et types'
   text_anchor: elle a un sens de montage, souvent marqué par une flèche
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-020
   section: '### Formes et types'
   text_anchor: elle a un sens de montage, souvent marqué par une flèche
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-variants-022
   section: '### Formes et types'
   text_anchor: un freinage silencieux et peu de poussière
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: la choisir selon l'usage de la voiture et les préconisations du constructeur
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: elle est obligatoire en Europe
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: toutes les plaquettes n'en portent pas un
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-032
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant d'usure allumé
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-033
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant d'usure allumé
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-034
   section: '## Symptômes & diagnostic'
   text_anchor: Voyant d'usure allumé
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Grincement ou crissement métallique
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-037
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage plus long
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: Freinage plus long
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale molle, qui s'enfonce plus loin ou qui vibre
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale molle, qui s'enfonce plus loin ou qui vibre
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Véhicule qui tire d'un côté
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Véhicule qui tire d'un côté
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Usure différente entre deux plaquettes
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-046
   section: '## Symptômes & diagnostic'
   text_anchor: Usure différente entre deux plaquettes
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: Dès le premier signe, faire contrôler les freins
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-051
   section: '## Symptômes & diagnostic'
   text_anchor: Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-failure-symptoms-052
   section: '## Symptômes & diagnostic'
   text_anchor: Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-quality-tiers-053
   section: '## Marques & qualité'
   text_anchor: Préférer un jeu livré avec ses accessoires de montage
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-quality-tiers-056
   section: '## Marques & qualité'
   text_anchor: Préférer un jeu livré avec ses accessoires de montage
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-058
   section: '## Entretien & bonnes pratiques'
   text_anchor: Faire contrôler les plaquettes à chaque entretien
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-059
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les contrôler plus souvent en cas de conduite sportive ou en montagne
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-060
   section: '## Entretien & bonnes pratiques'
   text_anchor: elle change avec la conduite, le trajet et la matière de la garniture
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-061
   section: '## Entretien & bonnes pratiques'
   text_anchor: Leur durée de vie n'est pas fixe
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-062
   section: '## Entretien & bonnes pratiques'
   text_anchor: 'L''épaisseur minimale dépend du véhicule : suivre la limite du constructeur'
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
   text_anchor: la rouille peut coller les plaquettes aux disques
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
   text_anchor: allonger la distance d'arrêt
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-065
   section: '## Entretien & bonnes pratiques'
   text_anchor: avancer et reculer un peu en appuyant légèrement sur la pédale
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il est très bas, une fuite est possible
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-067
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les contrôler plus souvent en cas de conduite sportive ou en montagne
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-068
   section: '## Entretien & bonnes pratiques'
   text_anchor: il baisse un peu quand les plaquettes s'usent
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-069
   section: '## Entretien & bonnes pratiques'
   text_anchor: il baisse un peu quand les plaquettes s'usent
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-070
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il est très bas, une fuite est possible. Faire contrôler les freins tout de suite
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-071
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il est très bas, une fuite est possible. Faire contrôler les freins tout de suite
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-maintenance-interval-072
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il est très bas, une fuite est possible
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-073
   section: '## Avant de remplacer la pièce'
   text_anchor: L'étrier flottant, le plus courant, glisse sur des guides
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: Les plaquettes se remplacent toujours sur les deux roues d'un même essieu
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Les plaquettes se remplacent toujours sur les deux roues d'un même essieu
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-078
   section: '## Avant de remplacer la pièce'
   text_anchor: Réunir un cric, des chandelles
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-079
   section: '## Avant de remplacer la pièce'
   text_anchor: Réunir un cric, des chandelles
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-080
   section: '## Avant de remplacer la pièce'
   text_anchor: Prévoir des gants, un masque
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-081
   section: '## Avant de remplacer la pièce'
   text_anchor: Prévoir des gants, un masque
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: se procurer d'abord un outil de diagnostic
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: se procurer d'abord un outil de diagnostic
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-084
   section: '## Avant de remplacer la pièce'
   text_anchor: se procurer d'abord un outil de diagnostic
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-085
   section: '## Avant de remplacer la pièce'
   text_anchor: Chercher les couples de serrage dans la documentation du constructeur
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-088
   section: '## Avant de remplacer la pièce'
   text_anchor: l'épaisseur minimale est gravée dessus
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-090
   section: '## Avant de remplacer la pièce'
   text_anchor: L'étrier fixe a des pistons des deux côtés
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-091
   section: '## Avant de remplacer la pièce'
   text_anchor: À l'arrière, l'étrier peut aussi porter le frein à main, parfois électrique
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-093
   section: '## Avant de remplacer la pièce'
   text_anchor: Réunir un cric, des chandelles
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-094
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-095
   section: '## Avant de remplacer la pièce'
   text_anchor: un crochet pour suspendre l'étrier
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-096
   section: '## Avant de remplacer la pièce'
   text_anchor: un crochet pour suspendre l'étrier
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-097
   section: '## Avant de remplacer la pièce'
   text_anchor: Prévoir des gants, un masque
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-098
   section: '## Avant de remplacer la pièce'
   text_anchor: Prévoir des gants, un masque
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-before-replacement-099
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-100
   section: '## Précautions de sécurité'
   text_anchor: confier le travail à un professionnel
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-101
   section: '## Précautions de sécurité'
   text_anchor: confier le travail à un professionnel
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-102
   section: '## Précautions de sécurité'
   text_anchor: confier le travail à un professionnel
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-104
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins à l'air comprimé
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-107
   section: '## Précautions de sécurité'
   text_anchor: 'Ne pas souffler les freins à l''air comprimé : leur poussière est nocive'
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-108
   section: '## Précautions de sécurité'
   text_anchor: 'Ne pas souffler les freins à l''air comprimé : leur poussière est nocive'
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-109
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins à l'air comprimé
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-110
   section: '## Précautions de sécurité'
   text_anchor: leur poussière est nocive
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-safety-warnings-111
   section: '## Précautions de sécurité'
   text_anchor: ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-pre-install-checks-112
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: sont prévues pour la marque et le modèle de la voiture
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-pre-install-checks-114
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Vérifier si le jeu contient les accessoires
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-pre-install-checks-116
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: sous le minimum gravé, le remplacer aussi
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-pre-install-checks-118
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Prendre un jeu complet pour les deux roues de l'essieu
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-121
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le frein de stationnement est électrique et vous n'avez pas l'outil de diagnostic
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-122
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le piston reste bloqué ou porte de la rouille
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-123
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après le montage
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-125
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La voiture tire d'un côté
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-126
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: les freins font encore du bruit après le montage
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-129
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: un soufflet est déchiré
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-130
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Un travail mal exécuté peut rendre les freins totalement inefficaces
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-132
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le piston reste bloqué
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-133
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: L'étrier fuit ou un soufflet est déchiré
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-134
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le piston reste bloqué ou porte de la rouille
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-professional-help-135
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La voiture tire d'un côté
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-136
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-137
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-138
   section: '## Démontage de la pièce'
   text_anchor: Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-139
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-140
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-141
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure avant de sortir l'étrier
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-142
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure avant de sortir l'étrier
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-144
   section: '## Démontage de la pièce'
   text_anchor: Noter la place et le sens des plaquettes, des ressorts et des clips
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-145
   section: '## Démontage de la pièce'
   text_anchor: Noter la place et le sens des plaquettes, des ressorts et des clips
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-146
   section: '## Démontage de la pièce'
   text_anchor: ils sont sous tension
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-149
   section: '## Démontage de la pièce'
   text_anchor: sans débrancher le flexible
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-151
   section: '## Démontage de la pièce'
   text_anchor: une usure inégale peut venir de l'étrier ou de ses guides
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-152
   section: '## Démontage de la pièce'
   text_anchor: une usure inégale peut venir de l'étrier ou de ses guides
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-155
   section: '## Démontage de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-156
   section: '## Démontage de la pièce'
   text_anchor: en position de montage avec l'outil de diagnostic
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-157
   section: '## Démontage de la pièce'
   text_anchor: Suspendre aussitôt l'étrier avec un crochet
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-158
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-159
   section: '## Démontage de la pièce'
   text_anchor: Desserrer un peu les écrous de roue
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-160
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points de levage prévus
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-161
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-162
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-163
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-164
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-165
   section: '## Démontage de la pièce'
   text_anchor: Travailler un côté à la fois
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-166
   section: '## Démontage de la pièce'
   text_anchor: Suspendre aussitôt l'étrier avec un crochet
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-167
   section: '## Démontage de la pièce'
   text_anchor: Retirer les anciennes plaquettes
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-168
   section: '## Démontage de la pièce'
   text_anchor: Retirer les anciennes plaquettes
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-169
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-170
   section: '## Démontage de la pièce'
   text_anchor: Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-171
   section: '## Démontage de la pièce'
   text_anchor: 'Travailler un côté à la fois : l''autre côté sert de modèle'
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-172
   section: '## Démontage de la pièce'
   text_anchor: sans débrancher le flexible
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-173
   section: '## Démontage de la pièce'
   text_anchor: Démonter les vis de l'étrier
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-174
   section: '## Démontage de la pièce'
   text_anchor: Démonter les vis de l'étrier
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-175
   section: '## Démontage de la pièce'
   text_anchor: Regarder si l'usure est la même partout
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-176
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-removal-procedure-177
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-178
   section: '## Remontage de la pièce'
   text_anchor: s'il est fissuré, profondément rayé
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-179
   section: '## Remontage de la pièce'
   text_anchor: sous son épaisseur minimale
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-180
   section: '## Remontage de la pièce'
   text_anchor: sous son épaisseur minimale
@@ -1449,7 +1449,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-182
   section: '## Remontage de la pièce'
   text_anchor: Contrôler le soufflet du piston
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-184
   section: '## Remontage de la pièce'
   text_anchor: Remplacer les pièces abîmées
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-186
   section: '## Remontage de la pièce'
   text_anchor: il monte quand le piston recule
@@ -1489,7 +1489,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-187
   section: '## Remontage de la pièce'
   text_anchor: il monte quand le piston recule
@@ -1513,7 +1513,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-190
   section: '## Remontage de la pièce'
   text_anchor: Repousser le piston lentement avec un repousse-piston
@@ -1521,7 +1521,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-191
   section: '## Remontage de la pièce'
   text_anchor: Repousser le piston lentement avec un repousse-piston
@@ -1537,7 +1537,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-193
   section: '## Remontage de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-194
   section: '## Remontage de la pièce'
   text_anchor: Monter les ressorts et les clips neufs, à la même place que les anciens
@@ -1553,7 +1553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-195
   section: '## Remontage de la pièce'
   text_anchor: Monter les ressorts et les clips neufs, à la même place que les anciens
@@ -1561,7 +1561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-196
   section: '## Remontage de la pièce'
   text_anchor: garniture contre le disque
@@ -1569,7 +1569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-197
   section: '## Remontage de la pièce'
   text_anchor: Respecter la flèche ou le sens noté au démontage
@@ -1585,7 +1585,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-199
   section: '## Remontage de la pièce'
   text_anchor: Respecter la flèche ou le sens noté au démontage
@@ -1593,7 +1593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-200
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que les plaquettes bougent librement dans leur logement
@@ -1601,7 +1601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-201
   section: '## Remontage de la pièce'
   text_anchor: Remonter l'étrier sans tordre ni tendre le flexible
@@ -1609,7 +1609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-202
   section: '## Remontage de la pièce'
   text_anchor: Serrer au couple donné par le constructeur
@@ -1625,7 +1625,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-204
   section: '## Remontage de la pièce'
   text_anchor: Brancher le témoin d'usure
@@ -1633,7 +1633,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-205
   section: '## Remontage de la pièce'
   text_anchor: Brancher le témoin d'usure
@@ -1649,7 +1649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-207
   section: '## Remontage de la pièce'
   text_anchor: Contrôler le soufflet du piston
@@ -1657,7 +1657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-208
   section: '## Remontage de la pièce'
   text_anchor: vérifier que l'étrier glisse librement sur ses guides
@@ -1665,7 +1665,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-209
   section: '## Remontage de la pièce'
   text_anchor: Remonter l'étrier sans tordre ni tendre le flexible
@@ -1689,7 +1689,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-212
   section: '## Remontage de la pièce'
   text_anchor: Nettoyer l'étrier et les portées des plaquettes
@@ -1697,7 +1697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-213
   section: '## Remontage de la pièce'
   text_anchor: remplacer les plaquettes souillées
@@ -1713,7 +1713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-215
   section: '## Remontage de la pièce'
   text_anchor: Retirer un peu de liquide
@@ -1721,7 +1721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-216
   section: '## Remontage de la pièce'
   text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
@@ -1729,7 +1729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-217
   section: '## Remontage de la pièce'
   text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
@@ -1737,7 +1737,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-218
   section: '## Remontage de la pièce'
   text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
@@ -1745,7 +1745,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-219
   section: '## Remontage de la pièce'
   text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
@@ -1753,7 +1753,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-220
   section: '## Remontage de la pièce'
   text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
@@ -1761,7 +1761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-221
   section: '## Remontage de la pièce'
   text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
@@ -1769,7 +1769,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-222
   section: '## Remontage de la pièce'
   text_anchor: Monter les ressorts et les clips neufs
@@ -1777,7 +1777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-223
   section: '## Remontage de la pièce'
   text_anchor: Monter les plaquettes, garniture contre le disque
@@ -1785,7 +1785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-224
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que les plaquettes bougent librement dans leur logement
@@ -1793,7 +1793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-225
   section: '## Remontage de la pièce'
   text_anchor: Ne jamais mettre de graisse sur la garniture ni sur le disque
@@ -1809,7 +1809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-227
   section: '## Remontage de la pièce'
   text_anchor: Ne jamais mettre de graisse sur la garniture ni sur le disque
@@ -1817,7 +1817,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-228
   section: '## Remontage de la pièce'
   text_anchor: s'il est fissuré, profondément rayé
@@ -1825,7 +1825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-229
   section: '## Remontage de la pièce'
   text_anchor: garniture contre le disque
@@ -1833,7 +1833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-230
   section: '## Remontage de la pièce'
   text_anchor: remplacer les plaquettes souillées
@@ -1841,7 +1841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-231
   section: '## Remontage de la pièce'
   text_anchor: Monter les ressorts et les clips neufs
@@ -1865,7 +1865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-234
   section: '## Remontage de la pièce'
   text_anchor: Si la pédale reste molle
@@ -1873,7 +1873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-235
   section: '## Remontage de la pièce'
   text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
@@ -1881,7 +1881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-236
   section: '## Remontage de la pièce'
   text_anchor: jusqu'à ce qu'elle devienne ferme
@@ -1889,7 +1889,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-237
   section: '## Remontage de la pièce'
   text_anchor: jusqu'à ce qu'elle devienne ferme
@@ -1897,7 +1897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-238
   section: '## Remontage de la pièce'
   text_anchor: serrer les écrous au couple donné par le constructeur
@@ -1929,7 +1929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-242
   section: '## Remontage de la pièce'
   text_anchor: le premier freinage ne marche pas
@@ -1937,7 +1937,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-common-mistakes-243
   section: '## Erreurs à éviter'
   text_anchor: bruit, usure plus rapide et freinage moins bon
@@ -1961,7 +1961,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-common-mistakes-246
   section: '## Erreurs à éviter'
   text_anchor: Remplacer les plaquettes des deux roues de l'essieu
@@ -1969,7 +1969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-common-mistakes-247
   section: '## Erreurs à éviter'
   text_anchor: un mauvais couple peut abîmer les freins
@@ -1985,7 +1985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-249
   section: '## Contrôles après le remontage'
   text_anchor: sans dépasser le repère maximum
@@ -1993,7 +1993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-250
   section: '## Contrôles après le remontage'
   text_anchor: sans dépasser le repère maximum
@@ -2025,7 +2025,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-254
   section: '## Contrôles après le remontage'
   text_anchor: terminer avec l'outil de diagnostic, par l'opération de serrage des freins
@@ -2033,7 +2033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-255
   section: '## Contrôles après le remontage'
   text_anchor: terminer avec l'outil de diagnostic, par l'opération de serrage des freins
@@ -2041,7 +2041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-256
   section: '## Contrôles après le remontage'
   text_anchor: Faire un premier essai à basse vitesse
@@ -2049,7 +2049,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-257
   section: '## Contrôles après le remontage'
   text_anchor: Faire un premier essai à basse vitesse
@@ -2057,7 +2057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-258
   section: '## Contrôles après le remontage'
   text_anchor: sans bruit ni vibration
@@ -2065,7 +2065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-259
   section: '## Contrôles après le remontage'
   text_anchor: les plaquettes neuves freinent un peu moins bien au début
@@ -2073,7 +2073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-260
   section: '## Contrôles après le remontage'
   text_anchor: les plaquettes neuves freinent un peu moins bien au début
@@ -2081,7 +2081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-261
   section: '## Contrôles après le remontage'
   text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
@@ -2089,7 +2089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-262
   section: '## Contrôles après le remontage'
   text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
@@ -2097,7 +2097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-263
   section: '## Contrôles après le remontage'
   text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
@@ -2105,7 +2105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-264
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier qu'il n'y a aucune fuite
@@ -2113,7 +2113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-265
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier qu'il n'y a aucune fuite
@@ -2145,7 +2145,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-269
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: son piston se bloque, ou ses guides rouillent et il ne glisse plus bien
@@ -2153,7 +2153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-270
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: son piston se bloque, ou ses guides rouillent et il ne glisse plus bien
@@ -2169,7 +2169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-272
   section: '### Peut-on rouler avec un frein qui grince ?'
   text_anchor: Un grincement métallique peut venir de plaquettes usées
@@ -2177,7 +2177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-273
   section: '### Peut-on rouler avec un frein qui grince ?'
   text_anchor: Un grincement métallique peut venir de plaquettes usées
@@ -2185,7 +2185,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-274
   section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
   text_anchor: Elles peuvent rayer ou déformer les disques
@@ -2193,7 +2193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-275
   section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
   text_anchor: Elles peuvent rayer ou déformer les disques
@@ -2201,7 +2201,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-276
   section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
   text_anchor: la réparation coûte alors plus cher
@@ -2209,7 +2209,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-277
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Le disque peut rester en place s'il est en bon état et assez épais
@@ -2217,7 +2217,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-278
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Sous son épaisseur minimale, il se remplace aussi
@@ -2225,7 +2225,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-279
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Sous son épaisseur minimale, il se remplace aussi
@@ -2241,7 +2241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-281
   section: '### Pourquoi mes plaquettes neuves grincent-elles ?'
   text_anchor: Un disque usé ou déformé peut aussi grincer
@@ -2249,7 +2249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-282
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: Un mauvais montage peut aussi donner une usure irrégulière
@@ -2257,7 +2257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-283
   section: '### Peut-on changer ses plaquettes soi-même ?'
   text_anchor: Les fabricants réservent ce travail à une personne qualifiée
@@ -2265,7 +2265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-faq-284
   section: '### Peut-on changer ses plaquettes soi-même ?'
   text_anchor: Les fabricants réservent ce travail à une personne qualifiée
@@ -2281,7 +2281,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-286
   section: '## Remontage de la pièce'
   text_anchor: la voiture peut mal freiner
@@ -2289,7 +2289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-installation-procedure-287
   section: '## Remontage de la pièce'
   text_anchor: la voiture peut mal freiner
@@ -2297,7 +2297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: plaquette-post-install-checks-288
   section: '## Contrôles après le remontage'
   text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
@@ -2305,4 +2305,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

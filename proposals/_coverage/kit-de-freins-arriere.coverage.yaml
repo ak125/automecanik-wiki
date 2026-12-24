@@ -9,7 +9,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-002
   section: '## Rôle technique'
   text_anchor: les mâchoires, les cylindres de roue, les ressorts et les petites fixations
@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-003
   section: '## Rôle technique'
   text_anchor: les mâchoires, les cylindres de roue, les ressorts et les petites fixations
@@ -25,7 +25,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-004
   section: '## Rôle technique'
   text_anchor: les mâchoires, les cylindres de roue, les ressorts et les petites fixations
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-005
   section: '## Rôle technique'
   text_anchor: les mâchoires, les cylindres de roue, les ressorts et les petites fixations
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-006
   section: '## Rôle technique'
   text_anchor: les mâchoires, les cylindres de roue, les ressorts et les petites fixations
@@ -49,7 +49,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-007
   section: '## Rôle technique'
   text_anchor: le cylindre pousse les mâchoires contre le tambour
@@ -57,7 +57,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-008
   section: '## Rôle technique'
   text_anchor: le cylindre pousse les mâchoires contre le tambour
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-009
   section: '## Rôle technique'
   text_anchor: évite de remonter des pièces usées ou rouillées
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-function-010
   section: '## Rôle technique'
   text_anchor: évite de remonter des pièces usées ou rouillées
@@ -81,7 +81,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-011
   section: '### Formes et types'
   text_anchor: les pièces sont déjà assemblées
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-012
   section: '### Formes et types'
   text_anchor: les pièces sont déjà assemblées
@@ -97,7 +97,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-013
   section: '### Formes et types'
   text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-014
   section: '### Formes et types'
   text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-015
   section: '### Formes et types'
   text_anchor: Le montage est plus rapide et le risque d'erreur est plus faible
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-016
   section: '### Formes et types'
   text_anchor: Il faut remettre chaque ressort à sa place
@@ -129,7 +129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-017
   section: '### Formes et types'
   text_anchor: Il faut remettre chaque ressort à sa place
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-018
   section: '### Formes et types'
   text_anchor: il change d'un kit à l'autre
@@ -145,7 +145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-019
   section: '### Formes et types'
   text_anchor: il change d'un kit à l'autre
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-020
   section: '### Formes et types'
   text_anchor: il change d'un kit à l'autre
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-variants-021
   section: '### Formes et types'
   text_anchor: il change d'un kit à l'autre
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-022
   section: '## Critères de choix selon le véhicule'
   text_anchor: ce kit va avec des freins à tambour, pas avec des freins à disque
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-023
   section: '## Critères de choix selon le véhicule'
   text_anchor: ce kit va avec des freins à tambour, pas avec des freins à disque
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-024
   section: '## Critères de choix selon le véhicule'
   text_anchor: ce kit va avec des freins à tambour, pas avec des freins à disque
@@ -193,7 +193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-025
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier la marque, le modèle et l'année de fabrication
@@ -201,7 +201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-026
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier la marque, le modèle et l'année de fabrication
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-027
   section: '## Critères de choix selon le véhicule'
   text_anchor: vérifier la marque, le modèle et l'année de fabrication
@@ -217,7 +217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-028
   section: '## Critères de choix selon le véhicule'
   text_anchor: il peut changer d'une voiture à l'autre
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: il peut changer d'une voiture à l'autre
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-030
   section: '## Critères de choix selon le véhicule'
   text_anchor: il faut les pièces de gauche et de droite
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
   text_anchor: il faut les pièces de gauche et de droite
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-032
   section: '## Critères de choix selon le véhicule'
   text_anchor: il faut les pièces de gauche et de droite
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-033
   section: '## Critères de choix selon le véhicule'
   text_anchor: Vérifier que la boîte contient les deux côtés
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-034
   section: '## Critères de choix selon le véhicule'
   text_anchor: Vérifier que la boîte contient les deux côtés
@@ -273,7 +273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-035
   section: '## Critères de choix selon le véhicule'
   text_anchor: il n'est pas dans le kit
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-036
   section: '## Critères de choix selon le véhicule'
   text_anchor: il n'est pas dans le kit
@@ -289,7 +289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-037
   section: '## Critères de choix selon le véhicule'
   text_anchor: En prévoir deux si les anciens sont abîmés ou trop usés
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-038
   section: '## Critères de choix selon le véhicule'
   text_anchor: En prévoir deux si les anciens sont abîmés ou trop usés
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-039
   section: '## Critères de choix selon le véhicule'
   text_anchor: En prévoir deux si les anciens sont abîmés ou trop usés
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-selection-criteria-040
   section: '## Critères de choix selon le véhicule'
   text_anchor: En prévoir deux si les anciens sont abîmés ou trop usés
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Bruit au freinage
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Bruit au freinage
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: l'écart entre les mâchoires et le tambour est devenu trop grand
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: l'écart entre les mâchoires et le tambour est devenu trop grand
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: les roues ne freinent plus autant à gauche et à droite
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-046
   section: '## Symptômes & diagnostic'
   text_anchor: les roues ne freinent plus autant à gauche et à droite
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-047
   section: '## Symptômes & diagnostic'
   text_anchor: Frein à main moins ferme
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Frein à main moins ferme
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: un cylindre de roue peut fuir
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: un cylindre de roue peut fuir
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-051
   section: '## Symptômes & diagnostic'
   text_anchor: un cylindre de roue peut fuir
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-052
   section: '## Symptômes & diagnostic'
   text_anchor: un cylindre de roue peut fuir
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-053
   section: '## Symptômes & diagnostic'
   text_anchor: un cylindre de roue peut fuir
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-054
   section: '## Symptômes & diagnostic'
   text_anchor: Ne pas rouler et faire réparer le frein
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-055
   section: '## Symptômes & diagnostic'
   text_anchor: Ne pas rouler et faire réparer le frein
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-057
   section: '## Symptômes & diagnostic'
   text_anchor: Roue arrière qui se bloque
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-058
   section: '## Symptômes & diagnostic'
   text_anchor: Roue arrière qui se bloque
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-failure-symptoms-059
   section: '## Symptômes & diagnostic'
   text_anchor: Selon ZF, la voiture peut déraper
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-060
   section: '## Marques & qualité'
   text_anchor: homologuées ECE R90
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-061
   section: '## Marques & qualité'
   text_anchor: homologuées ECE R90
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-062
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-063
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-064
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-065
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-066
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-quality-tiers-067
   section: '## Marques & qualité'
   text_anchor: un kit complet comprend les cylindres de roue, les ressorts et les fixations
@@ -537,7 +537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-068
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les mâchoires sont cachées dans le tambour
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-069
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les mâchoires sont cachées dans le tambour
@@ -553,7 +553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-070
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les faire contrôler
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-071
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les faire contrôler
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-072
   section: '## Entretien & bonnes pratiques'
   text_anchor: faire vérifier les ressorts
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-073
   section: '## Entretien & bonnes pratiques'
   text_anchor: faire vérifier les ressorts
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-074
   section: '## Entretien & bonnes pratiques'
   text_anchor: faire vérifier les ressorts
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-075
   section: '## Entretien & bonnes pratiques'
   text_anchor: chercher une fuite aux cylindres de roue
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-maintenance-interval-076
   section: '## Entretien & bonnes pratiques'
   text_anchor: chercher une fuite aux cylindres de roue
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Le kit se monte sur les deux roues arrière
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-078
   section: '## Avant de remplacer la pièce'
   text_anchor: Le kit se monte sur les deux roues arrière
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-079
   section: '## Avant de remplacer la pièce'
   text_anchor: Le kit se monte sur les deux roues arrière
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-080
   section: '## Avant de remplacer la pièce'
   text_anchor: il faut ouvrir le circuit de freinage
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-081
   section: '## Avant de remplacer la pièce'
   text_anchor: il faut ouvrir le circuit de freinage
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: il faut ouvrir le circuit de freinage
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: il faut ouvrir le circuit de freinage
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-084
   section: '## Avant de remplacer la pièce'
   text_anchor: Le kit, avec les pièces des deux côtés
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-085
   section: '## Avant de remplacer la pièce'
   text_anchor: Le kit, avec les pièces des deux côtés
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-086
   section: '## Avant de remplacer la pièce'
   text_anchor: Des tambours neufs si les anciens sont abîmés ou trop usés
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-087
   section: '## Avant de remplacer la pièce'
   text_anchor: Des tambours neufs si les anciens sont abîmés ou trop usés
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-088
   section: '## Avant de remplacer la pièce'
   text_anchor: Des tambours neufs si les anciens sont abîmés ou trop usés
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-089
   section: '## Avant de remplacer la pièce'
   text_anchor: du liquide de frein neuf, du type demandé par le constructeur
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-090
   section: '## Avant de remplacer la pièce'
   text_anchor: du liquide de frein neuf, du type demandé par le constructeur
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-091
   section: '## Avant de remplacer la pièce'
   text_anchor: le matériel de purge et un récipient
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-092
   section: '## Avant de remplacer la pièce'
   text_anchor: le matériel de purge et un récipient
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-093
   section: '## Avant de remplacer la pièce'
   text_anchor: De quoi fermer le circuit pendant le travail
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-094
   section: '## Avant de remplacer la pièce'
   text_anchor: De quoi fermer le circuit pendant le travail
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-095
   section: '## Avant de remplacer la pièce'
   text_anchor: Les outils pour les ressorts et le tambour
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-096
   section: '## Avant de remplacer la pièce'
   text_anchor: Les outils pour les ressorts et le tambour
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-097
   section: '## Avant de remplacer la pièce'
   text_anchor: Les outils pour les ressorts et le tambour
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-098
   section: '## Avant de remplacer la pièce'
   text_anchor: Les outils pour les ressorts et le tambour
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-099
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-100
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-101
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-102
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-103
   section: '## Avant de remplacer la pièce'
   text_anchor: des chandelles
@@ -825,7 +825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-104
   section: '## Avant de remplacer la pièce'
   text_anchor: des chandelles
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-105
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-106
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-107
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-before-replacement-108
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-109
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-110
   section: '## Précautions de sécurité'
   text_anchor: Au moindre doute, confier le travail à un professionnel
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-111
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-112
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-113
   section: '## Précautions de sécurité'
   text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-114
   section: '## Précautions de sécurité'
   text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
@@ -913,7 +913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-115
   section: '## Précautions de sécurité'
   text_anchor: La poussière des freins peut être nocive
@@ -921,7 +921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-116
   section: '## Précautions de sécurité'
   text_anchor: La poussière des freins peut être nocive
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-117
   section: '## Précautions de sécurité'
   text_anchor: ne jamais la souffler à l'air comprimé
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-118
   section: '## Précautions de sécurité'
   text_anchor: ne jamais la souffler à l'air comprimé
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-119
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-safety-warnings-120
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-121
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque, au modèle et à l'année de la voiture
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-122
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque, au modèle et à l'année de la voiture
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-123
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque, au modèle et à l'année de la voiture
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-124
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-125
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-126
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-127
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-128
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-129
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: mâchoires, cylindres de roue, ressorts et fixations
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-130
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: abîmés ou usés au-delà du diamètre maximal prévu, ils se remplacent
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-131
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: abîmés ou usés au-delà du diamètre maximal prévu, ils se remplacent
@@ -1049,7 +1049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-132
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: abîmés ou usés au-delà du diamètre maximal prévu, ils se remplacent
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-133
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: ne pas garder non plus un tambour trop proche de ce maximum
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-134
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Chercher une fuite aux cylindres de roue et aux tuyaux
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-135
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Chercher une fuite aux cylindres de roue et aux tuyaux
@@ -1081,7 +1081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-136
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le liquide salirait les mâchoires neuves
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-137
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le liquide salirait les mâchoires neuves
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-138
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: le liquide salirait les mâchoires neuves
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-139
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: usé, il se remplace
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-pre-install-checks-140
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: usé, il se remplace
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-141
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Des fabricants réservent ce travail à une personne formée ou expérimentée
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-142
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Des fabricants réservent ce travail à une personne formée ou expérimentée
@@ -1137,7 +1137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-143
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le tambour reste bloqué
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-144
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le tambour reste bloqué
@@ -1153,7 +1153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-145
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Une roue arrière s'est bloquée en roulant
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-146
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Une roue arrière s'est bloquée en roulant
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-147
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le tuyau de frein en métal est rouillé
@@ -1177,7 +1177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-148
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Le tuyau de frein en métal est rouillé
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-149
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la purge demande un appareil de diagnostic
@@ -1193,7 +1193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-150
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la purge demande un appareil de diagnostic
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-151
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-professional-help-152
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-153
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-154
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1233,7 +1233,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-155
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-156
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-157
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-158
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-159
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-160
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-161
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-162
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-163
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points prévus
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-164
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points prévus
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-165
   section: '## Démontage de la pièce'
   text_anchor: La poser tout de suite sur des chandelles
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-166
   section: '## Démontage de la pièce'
   text_anchor: La poser tout de suite sur des chandelles
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-167
   section: '## Démontage de la pièce'
   text_anchor: Relâcher complètement le frein à main
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-168
   section: '## Démontage de la pièce'
   text_anchor: Relâcher complètement le frein à main
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-169
   section: '## Démontage de la pièce'
   text_anchor: démonter le tambour sans forcer
@@ -1353,7 +1353,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-170
   section: '## Démontage de la pièce'
   text_anchor: démonter le tambour sans forcer
@@ -1361,7 +1361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-171
   section: '## Démontage de la pièce'
   text_anchor: le système qui rattrape l'usure peut retenir les mâchoires
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-172
   section: '## Démontage de la pièce'
   text_anchor: le système qui rattrape l'usure peut retenir les mâchoires
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-173
   section: '## Démontage de la pièce'
   text_anchor: abîmé ou trop usé, il se remplace
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-174
   section: '## Démontage de la pièce'
   text_anchor: abîmé ou trop usé, il se remplace
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-175
   section: '## Démontage de la pièce'
   text_anchor: abîmé ou trop usé, il se remplace
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-176
   section: '## Démontage de la pièce'
   text_anchor: Démonter les ressorts et les mâchoires
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-177
   section: '## Démontage de la pièce'
   text_anchor: Démonter les ressorts et les mâchoires
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-178
   section: '## Démontage de la pièce'
   text_anchor: décrocher le câble du frein à main
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-179
   section: '## Démontage de la pièce'
   text_anchor: fermer le circuit avec la méthode du constructeur
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-180
   section: '## Démontage de la pièce'
   text_anchor: fermer le circuit avec la méthode du constructeur
@@ -1441,7 +1441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-181
   section: '## Démontage de la pièce'
   text_anchor: Dévisser le tuyau, puis retirer l'ancien cylindre
@@ -1449,7 +1449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-182
   section: '## Démontage de la pièce'
   text_anchor: Dévisser le tuyau, puis retirer l'ancien cylindre
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-183
   section: '## Démontage de la pièce'
   text_anchor: Dévisser le tuyau, puis retirer l'ancien cylindre
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-184
   section: '## Démontage de la pièce'
   text_anchor: ne pas abîmer ni déformer le tuyau
@@ -1473,7 +1473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-185
   section: '## Démontage de la pièce'
   text_anchor: il abîme la peinture
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-186
   section: '## Démontage de la pièce'
   text_anchor: il abîme la peinture
@@ -1489,7 +1489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-removal-procedure-187
   section: '## Démontage de la pièce'
   text_anchor: Nettoyer le tambour et le support des mâchoires
@@ -1497,7 +1497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-188
   section: '## Remontage de la pièce'
   text_anchor: placer le cylindre neuf, rebrancher le tuyau
@@ -1505,7 +1505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-189
   section: '## Remontage de la pièce'
   text_anchor: placer le cylindre neuf, rebrancher le tuyau
@@ -1513,7 +1513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-190
   section: '## Remontage de la pièce'
   text_anchor: serrer à la valeur donnée par le constructeur
@@ -1521,7 +1521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-191
   section: '## Remontage de la pièce'
   text_anchor: serrer à la valeur donnée par le constructeur
@@ -1529,7 +1529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-192
   section: '## Remontage de la pièce'
   text_anchor: Graisser seulement les points indiqués par le fabricant
@@ -1537,7 +1537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-193
   section: '## Remontage de la pièce'
   text_anchor: Graisser seulement les points indiqués par le fabricant
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-194
   section: '## Remontage de la pièce'
   text_anchor: Pas de graisse sur les garnitures ni dans le tambour
@@ -1553,7 +1553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-195
   section: '## Remontage de la pièce'
   text_anchor: Pas de graisse sur les garnitures ni dans le tambour
@@ -1569,7 +1569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-197
   section: '## Remontage de la pièce'
   text_anchor: Raccrocher le câble du frein à main, puis mettre le kit en place
@@ -1577,7 +1577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-198
   section: '## Remontage de la pièce'
   text_anchor: remettre les ressorts dans l'ordre donné par le fabricant
@@ -1585,7 +1585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-199
   section: '## Remontage de la pièce'
   text_anchor: Régler l'écart entre les mâchoires et le tambour
@@ -1593,7 +1593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-200
   section: '## Remontage de la pièce'
   text_anchor: Régler l'écart entre les mâchoires et le tambour
@@ -1601,7 +1601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-201
   section: '## Remontage de la pièce'
   text_anchor: Refaire les mêmes gestes sur l'autre roue arrière
@@ -1609,7 +1609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-202
   section: '## Remontage de la pièce'
   text_anchor: Refaire les mêmes gestes sur l'autre roue arrière
@@ -1617,7 +1617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-203
   section: '## Remontage de la pièce'
   text_anchor: Refaire les mêmes gestes sur l'autre roue arrière
@@ -1625,7 +1625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-204
   section: '## Remontage de la pièce'
   text_anchor: rouvrir le circuit et le purger avec le liquide neuf
@@ -1633,7 +1633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-205
   section: '## Remontage de la pièce'
   text_anchor: rouvrir le circuit et le purger avec le liquide neuf
@@ -1641,7 +1641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-206
   section: '## Remontage de la pièce'
   text_anchor: rouvrir le circuit et le purger avec le liquide neuf
@@ -1649,7 +1649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-207
   section: '## Remontage de la pièce'
   text_anchor: rouvrir le circuit et le purger avec le liquide neuf
@@ -1657,7 +1657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-208
   section: '## Remontage de la pièce'
   text_anchor: jusqu'à ne plus voir de bulles
@@ -1665,7 +1665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-209
   section: '## Remontage de la pièce'
   text_anchor: jusqu'à ne plus voir de bulles
@@ -1673,7 +1673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-210
   section: '## Remontage de la pièce'
   text_anchor: L'ordre des roues est dans la notice du véhicule
@@ -1681,7 +1681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-211
   section: '## Remontage de la pièce'
   text_anchor: L'ordre des roues est dans la notice du véhicule
@@ -1689,7 +1689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-212
   section: '## Remontage de la pièce'
   text_anchor: éviter la purge par dépression
@@ -1697,7 +1697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-213
   section: '## Remontage de la pièce'
   text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
@@ -1705,7 +1705,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-214
   section: '## Remontage de la pièce'
   text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
@@ -1713,7 +1713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-215
   section: '## Remontage de la pièce'
   text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
@@ -1721,7 +1721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-216
   section: '## Remontage de la pièce'
   text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
@@ -1729,7 +1729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-217
   section: '## Remontage de la pièce'
   text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
@@ -1737,7 +1737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-218
   section: '## Remontage de la pièce'
   text_anchor: Régler ensuite le frein à main
@@ -1745,7 +1745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-219
   section: '## Remontage de la pièce'
   text_anchor: Régler ensuite le frein à main
@@ -1753,7 +1753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-220
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -1761,7 +1761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-221
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -1777,7 +1777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-223
   section: '## Remontage de la pièce'
   text_anchor: reposer la voiture au sol, puis serrer les vis de roue
@@ -1785,7 +1785,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-installation-procedure-224
   section: '## Remontage de la pièce'
   text_anchor: reposer la voiture au sol, puis serrer les vis de roue
@@ -1793,7 +1793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-225
   section: '## Erreurs à éviter'
   text_anchor: la voiture peut tirer d'un côté au freinage
@@ -1801,7 +1801,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-226
   section: '## Erreurs à éviter'
   text_anchor: la voiture peut tirer d'un côté au freinage
@@ -1809,7 +1809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-227
   section: '## Erreurs à éviter'
   text_anchor: la voiture peut tirer d'un côté au freinage
@@ -1817,7 +1817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-228
   section: '## Erreurs à éviter'
   text_anchor: Changer les pièces des deux roues arrière
@@ -1825,7 +1825,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-229
   section: '## Erreurs à éviter'
   text_anchor: Changer les pièces des deux roues arrière
@@ -1833,7 +1833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-230
   section: '## Erreurs à éviter'
   text_anchor: Changer les pièces des deux roues arrière
@@ -1841,7 +1841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-231
   section: '## Erreurs à éviter'
   text_anchor: l'air rend la pédale molle et la voiture freine mal
@@ -1849,7 +1849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-232
   section: '## Erreurs à éviter'
   text_anchor: l'air rend la pédale molle et la voiture freine mal
@@ -1857,7 +1857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-233
   section: '## Erreurs à éviter'
   text_anchor: ils perdent de leur force
@@ -1865,7 +1865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-234
   section: '## Erreurs à éviter'
   text_anchor: ils perdent de leur force
@@ -1873,7 +1873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-235
   section: '## Erreurs à éviter'
   text_anchor: le frein peut faire du bruit et freiner de travers
@@ -1881,7 +1881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-236
   section: '## Erreurs à éviter'
   text_anchor: le frein peut faire du bruit et freiner de travers
@@ -1889,7 +1889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-237
   section: '## Erreurs à éviter'
   text_anchor: le frein peut faire du bruit et freiner de travers
@@ -1897,7 +1897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-238
   section: '## Erreurs à éviter'
   text_anchor: le liquide salit les mâchoires neuves et la roue freine mal
@@ -1905,7 +1905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-239
   section: '## Erreurs à éviter'
   text_anchor: le liquide salit les mâchoires neuves et la roue freine mal
@@ -1913,7 +1913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-240
   section: '## Erreurs à éviter'
   text_anchor: le liquide salit les mâchoires neuves et la roue freine mal
@@ -1921,7 +1921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-241
   section: '## Erreurs à éviter'
   text_anchor: Trouver et réparer la fuite avant le montage
@@ -1929,7 +1929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-242
   section: '## Erreurs à éviter'
   text_anchor: Trouver et réparer la fuite avant le montage
@@ -1937,7 +1937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-243
   section: '## Erreurs à éviter'
   text_anchor: des pièces peuvent s'abîmer
@@ -1945,7 +1945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-244
   section: '## Erreurs à éviter'
   text_anchor: des pièces peuvent s'abîmer
@@ -1953,7 +1953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-245
   section: '## Erreurs à éviter'
   text_anchor: Ramener d'abord en position de départ
@@ -1961,7 +1961,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-common-mistakes-246
   section: '## Erreurs à éviter'
   text_anchor: Ramener d'abord en position de départ
@@ -1969,7 +1969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-247
   section: '## Contrôles après le remontage'
   text_anchor: la pédale est ferme et ne descend pas peu à peu
@@ -1977,7 +1977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-248
   section: '## Contrôles après le remontage'
   text_anchor: la pédale est ferme et ne descend pas peu à peu
@@ -1985,7 +1985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-249
   section: '## Contrôles après le remontage'
   text_anchor: la pédale est ferme et ne descend pas peu à peu
@@ -1993,7 +1993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-250
   section: '## Contrôles après le remontage'
   text_anchor: le niveau du liquide de frein et l'absence de fuite
@@ -2001,7 +2001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-251
   section: '## Contrôles après le remontage'
   text_anchor: le niveau du liquide de frein et l'absence de fuite
@@ -2009,7 +2009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-252
   section: '## Contrôles après le remontage'
   text_anchor: le niveau du liquide de frein et l'absence de fuite
@@ -2025,7 +2025,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-254
   section: '## Contrôles après le remontage'
   text_anchor: le frein à main tient seul la voiture dans une pente
@@ -2033,7 +2033,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-255
   section: '## Contrôles après le remontage'
   text_anchor: le frein à main tient seul la voiture dans une pente
@@ -2041,7 +2041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-256
   section: '## Contrôles après le remontage'
   text_anchor: faire un premier essai sans freiner brusquement
@@ -2049,7 +2049,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-257
   section: '## Contrôles après le remontage'
   text_anchor: faire un premier essai sans freiner brusquement
@@ -2057,7 +2057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-258
   section: '## Contrôles après le remontage'
   text_anchor: Pour les premiers kilomètres, suivre les consignes
@@ -2065,7 +2065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-post-install-checks-259
   section: '## Contrôles après le remontage'
   text_anchor: Pour les premiers kilomètres, suivre les consignes
@@ -2073,7 +2073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-260
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2081,7 +2081,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-261
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2089,7 +2089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-262
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2097,7 +2097,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-263
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2105,7 +2105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-264
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2113,7 +2113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-265
   section: '### Que contient un kit de freins arrière ?'
   text_anchor: Un kit complet réunit les mâchoires, les cylindres de roue, les ressorts et les fixations
@@ -2121,7 +2121,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-266
   section: '### Kit complet ou pièces séparées ?'
   text_anchor: Le kit évite de remonter des pièces usées ou rouillées
@@ -2129,7 +2129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-267
   section: '### Kit complet ou pièces séparées ?'
   text_anchor: Le kit évite de remonter des pièces usées ou rouillées
@@ -2137,7 +2137,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-268
   section: '### Kit complet ou pièces séparées ?'
   text_anchor: Les pièces existent aussi à l'unité
@@ -2145,7 +2145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-269
   section: '### Kit complet ou pièces séparées ?'
   text_anchor: Les pièces existent aussi à l'unité
@@ -2153,7 +2153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-270
   section: '### Kit prémonté ou à assembler ?'
   text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
@@ -2161,7 +2161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-271
   section: '### Kit prémonté ou à assembler ?'
   text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
@@ -2169,7 +2169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-272
   section: '### Kit prémonté ou à assembler ?'
   text_anchor: Le kit prémonté se monte plus vite et limite les erreurs
@@ -2177,7 +2177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-273
   section: '### Faut-il changer le kit des deux côtés ?'
   text_anchor: Oui, sur les deux roues arrière
@@ -2185,7 +2185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-274
   section: '### Faut-il changer le kit des deux côtés ?'
   text_anchor: Oui, sur les deux roues arrière
@@ -2193,7 +2193,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-275
   section: '### Faut-il changer le kit des deux côtés ?'
   text_anchor: Oui, sur les deux roues arrière
@@ -2201,7 +2201,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-276
   section: '### Faut-il changer le kit des deux côtés ?'
   text_anchor: la voiture peut tirer d'un côté quand vous freinez
@@ -2209,7 +2209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-277
   section: '### Faut-il changer le kit des deux côtés ?'
   text_anchor: la voiture peut tirer d'un côté quand vous freinez
@@ -2217,7 +2217,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-278
   section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
@@ -2225,7 +2225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-279
   section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
@@ -2233,7 +2233,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-280
   section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
@@ -2241,7 +2241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-281
   section: '### Faut-il purger les freins après le remontage ?'
   text_anchor: Oui, si les cylindres de roue ont été changés
@@ -2249,7 +2249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-282
   section: '### Faut-il changer le tambour avec le kit ?'
   text_anchor: abîmé ou trop usé, il se remplace, des deux côtés
@@ -2257,7 +2257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-283
   section: '### Faut-il changer le tambour avec le kit ?'
   text_anchor: abîmé ou trop usé, il se remplace, des deux côtés
@@ -2265,7 +2265,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-284
   section: '### Faut-il changer le tambour avec le kit ?'
   text_anchor: abîmé ou trop usé, il se remplace, des deux côtés
@@ -2273,7 +2273,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-285
   section: '### Faut-il changer le tambour avec le kit ?'
   text_anchor: abîmé ou trop usé, il se remplace, des deux côtés
@@ -2281,7 +2281,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-286
   section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
@@ -2289,7 +2289,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-287
   section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
@@ -2297,7 +2297,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: kit-arriere-faq-288
   section: '### Peut-on monter un kit de freins arrière soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon outillage
@@ -2305,4 +2305,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

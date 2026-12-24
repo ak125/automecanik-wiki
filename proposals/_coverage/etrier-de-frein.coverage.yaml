@@ -17,7 +17,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-function-003
   section: '## Rôle technique'
   text_anchor: Les pistons serrent les plaquettes contre le disque, et la roue ralentit
@@ -33,7 +33,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-function-005
   section: '## Rôle technique'
   text_anchor: le joint du piston le ramène un peu en arrière
@@ -41,7 +41,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-function-006
   section: '## Rôle technique'
   text_anchor: L'étrier est fixé à la suspension
@@ -65,7 +65,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-function-009
   section: '## Rôle technique'
   text_anchor: le liquide de frein pousse les pistons
@@ -73,7 +73,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-010
   section: '### Formes et types'
   text_anchor: ses pistons sont d'un seul côté, et son corps glisse sur des guides
@@ -89,7 +89,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-012
   section: '### Formes et types'
   text_anchor: C'est le plus répandu
@@ -105,7 +105,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-014
   section: '### Formes et types'
   text_anchor: C'est le plus répandu
@@ -113,7 +113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-015
   section: '### Formes et types'
   text_anchor: il ne bouge pas et a des pistons des deux côtés
@@ -121,7 +121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-016
   section: '### Formes et types'
   text_anchor: il ne bouge pas et a des pistons des deux côtés
@@ -137,7 +137,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-018
   section: '### Formes et types'
   text_anchor: Il équipe surtout les voitures sportives ou haut de gamme
@@ -153,7 +153,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-020
   section: '### Formes et types'
   text_anchor: un moteur électrique le commande
@@ -161,7 +161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-021
   section: '### Formes et types'
   text_anchor: un moteur électrique le commande
@@ -169,7 +169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-022
   section: '### Formes et types'
   text_anchor: un ancien étrier remis en état, avec ses pièces usées remplacées
@@ -177,7 +177,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-023
   section: '### Formes et types'
   text_anchor: un ancien étrier remis en état, avec ses pièces usées remplacées
@@ -185,7 +185,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-024
   section: '### Formes et types'
   text_anchor: Étrier arrière avec frein à main intégré
@@ -209,7 +209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-variants-027
   section: '### Formes et types'
   text_anchor: un étrier flottant est fait de deux pièces
@@ -225,7 +225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-029
   section: '## Critères de choix selon le véhicule'
   text_anchor: la pièce doit convenir à la marque et au modèle
@@ -233,7 +233,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-030
   section: '## Critères de choix selon le véhicule'
   text_anchor: certains étriers arrière le contiennent
@@ -241,7 +241,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-031
   section: '## Critères de choix selon le véhicule'
   text_anchor: les deux existent
@@ -249,7 +249,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-032
   section: '## Critères de choix selon le véhicule'
   text_anchor: les deux existent
@@ -257,7 +257,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-033
   section: '## Critères de choix selon le véhicule'
   text_anchor: avant ou arrière, gauche ou droite
@@ -265,7 +265,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-selection-criteria-034
   section: '## Critères de choix selon le véhicule'
   text_anchor: certains étriers arrière le contiennent
@@ -281,7 +281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-036
   section: '## Symptômes & diagnostic'
   text_anchor: Voiture qui tire d'un côté
@@ -297,7 +297,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-038
   section: '## Symptômes & diagnostic'
   text_anchor: Roue qui chauffe
@@ -305,7 +305,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-039
   section: '## Symptômes & diagnostic'
   text_anchor: les plaquettes frottent sur le disque même sans freiner
@@ -313,7 +313,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-040
   section: '## Symptômes & diagnostic'
   text_anchor: les plaquettes frottent sur le disque même sans freiner
@@ -321,7 +321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-041
   section: '## Symptômes & diagnostic'
   text_anchor: Plaquettes usées trop vite ou de façon inégale
@@ -329,7 +329,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-042
   section: '## Symptômes & diagnostic'
   text_anchor: Plaquettes usées trop vite ou de façon inégale
@@ -337,7 +337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-043
   section: '## Symptômes & diagnostic'
   text_anchor: Plaquettes usées trop vite ou de façon inégale
@@ -345,7 +345,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-044
   section: '## Symptômes & diagnostic'
   text_anchor: Fuite de liquide
@@ -353,7 +353,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-045
   section: '## Symptômes & diagnostic'
   text_anchor: Fuite de liquide
@@ -361,7 +361,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-046
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale molle
@@ -369,7 +369,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-047
   section: '## Symptômes & diagnostic'
   text_anchor: Pédale molle
@@ -377,7 +377,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-048
   section: '## Symptômes & diagnostic'
   text_anchor: Le piston ou les guides peuvent se bloquer
@@ -385,7 +385,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-049
   section: '## Symptômes & diagnostic'
   text_anchor: Le piston ou les guides peuvent se bloquer
@@ -393,7 +393,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-050
   section: '## Symptômes & diagnostic'
   text_anchor: Le piston ou les guides peuvent se bloquer
@@ -401,7 +401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-051
   section: '## Symptômes & diagnostic'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
@@ -409,7 +409,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-052
   section: '## Symptômes & diagnostic'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
@@ -417,7 +417,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-053
   section: '## Symptômes & diagnostic'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
@@ -425,7 +425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-failure-symptoms-054
   section: '## Symptômes & diagnostic'
   text_anchor: la voiture peut devenir difficile à maîtriser dans un freinage d'urgence
@@ -433,7 +433,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-055
   section: '## Marques & qualité'
   text_anchor: neufs ou reconditionnés
@@ -441,7 +441,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-056
   section: '## Marques & qualité'
   text_anchor: neufs ou reconditionnés
@@ -449,7 +449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-057
   section: '## Marques & qualité'
   text_anchor: neufs ou reconditionnés
@@ -457,7 +457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-058
   section: '## Marques & qualité'
   text_anchor: un ancien étrier remis en état
@@ -465,7 +465,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-059
   section: '## Marques & qualité'
   text_anchor: un ancien étrier remis en état
@@ -473,7 +473,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-060
   section: '## Marques & qualité'
   text_anchor: convenir à la marque et au modèle
@@ -481,7 +481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-quality-tiers-061
   section: '## Marques & qualité'
   text_anchor: convenir à la marque et au modèle
@@ -489,7 +489,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-062
   section: '## Entretien & bonnes pratiques'
   text_anchor: Contrôler l'étrier à chaque changement de plaquettes
@@ -497,7 +497,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
   text_anchor: 'Contrôler l''étrier à chaque changement de plaquettes : le piston, son soufflet et les guides'
@@ -505,7 +505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les guides doivent bouger facilement
@@ -513,7 +513,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-065
   section: '## Entretien & bonnes pratiques'
   text_anchor: Les guides doivent bouger facilement
@@ -521,7 +521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté
@@ -529,7 +529,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-067
   section: '## Entretien & bonnes pratiques'
   text_anchor: Le soufflet et les caoutchoucs protègent l'étrier de l'eau et de la saleté
@@ -545,7 +545,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-069
   section: '## Entretien & bonnes pratiques'
   text_anchor: la rouille peut bloquer le piston ou les guides
@@ -561,7 +561,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-071
   section: '## Entretien & bonnes pratiques'
   text_anchor: Remplacer toute pièce abîmée
@@ -569,7 +569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-072
   section: '## Entretien & bonnes pratiques'
   text_anchor: Des kits de réparation existent
@@ -577,7 +577,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-073
   section: '## Entretien & bonnes pratiques'
   text_anchor: Des kits de réparation existent
@@ -585,7 +585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-074
   section: '## Entretien & bonnes pratiques'
   text_anchor: leur montage demande une personne qualifiée
@@ -593,7 +593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-075
   section: '## Entretien & bonnes pratiques'
   text_anchor: leur montage demande une personne qualifiée
@@ -601,7 +601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-076
   section: '## Entretien & bonnes pratiques'
   text_anchor: Pour graisser les guides, suivre la notice de l'étrier
@@ -609,7 +609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-077
   section: '## Entretien & bonnes pratiques'
   text_anchor: doit rester entre les repères minimum et maximum
@@ -617,7 +617,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-078
   section: '## Entretien & bonnes pratiques'
   text_anchor: doit rester entre les repères minimum et maximum
@@ -625,7 +625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-079
   section: '## Entretien & bonnes pratiques'
   text_anchor: Changer le liquide au rythme donné par le constructeur
@@ -633,7 +633,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-080
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il baisse, contrôler l'usure des plaquettes
@@ -641,7 +641,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-maintenance-interval-081
   section: '## Entretien & bonnes pratiques'
   text_anchor: S'il baisse, contrôler l'usure des plaquettes
@@ -649,7 +649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-082
   section: '## Avant de remplacer la pièce'
   text_anchor: 'parfois électrique : le travail change alors'
@@ -657,7 +657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-083
   section: '## Avant de remplacer la pièce'
   text_anchor: 'parfois électrique : le travail change alors'
@@ -665,7 +665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-084
   section: '## Avant de remplacer la pièce'
   text_anchor: une clé dynamométrique
@@ -673,7 +673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-085
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil de diagnostic si le frein à main est électrique
@@ -681,7 +681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-086
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil de diagnostic si le frein à main est électrique
@@ -689,7 +689,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-087
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil de diagnostic si le frein à main est électrique
@@ -697,7 +697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-088
   section: '## Avant de remplacer la pièce'
   text_anchor: Les valeurs de serrage et l'ordre de purge
@@ -705,7 +705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-089
   section: '## Avant de remplacer la pièce'
   text_anchor: Les valeurs de serrage et l'ordre de purge
@@ -713,7 +713,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-090
   section: '## Avant de remplacer la pièce'
   text_anchor: l'ordre de purge
@@ -721,7 +721,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-091
   section: '## Avant de remplacer la pièce'
   text_anchor: puis à le purger
@@ -729,7 +729,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-092
   section: '## Avant de remplacer la pièce'
   text_anchor: puis à le purger
@@ -737,7 +737,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-093
   section: '## Avant de remplacer la pièce'
   text_anchor: Un récipient pour le liquide
@@ -745,7 +745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-094
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil pour repousser le piston
@@ -753,7 +753,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-095
   section: '## Avant de remplacer la pièce'
   text_anchor: Un outil pour repousser le piston
@@ -761,7 +761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-096
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -769,7 +769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-097
   section: '## Avant de remplacer la pièce'
   text_anchor: des cales pour les roues
@@ -777,7 +777,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-098
   section: '## Avant de remplacer la pièce'
   text_anchor: Du liquide de frein neuf
@@ -785,7 +785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-099
   section: '## Avant de remplacer la pièce'
   text_anchor: Du liquide de frein neuf
@@ -793,7 +793,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-100
   section: '## Avant de remplacer la pièce'
   text_anchor: Un cric, des chandelles
@@ -801,7 +801,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-101
   section: '## Avant de remplacer la pièce'
   text_anchor: Un cric, des chandelles
@@ -809,7 +809,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-102
   section: '## Avant de remplacer la pièce'
   text_anchor: Un cric, des chandelles
@@ -817,7 +817,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-103
   section: '## Avant de remplacer la pièce'
   text_anchor: Du liquide de frein neuf
@@ -833,7 +833,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-105
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -841,7 +841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-before-replacement-106
   section: '## Avant de remplacer la pièce'
   text_anchor: Des gants, un masque
@@ -849,7 +849,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-107
   section: '## Précautions de sécurité'
   text_anchor: au moindre doute, confier le travail à un professionnel
@@ -857,7 +857,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-108
   section: '## Précautions de sécurité'
   text_anchor: au moindre doute, confier le travail à un professionnel
@@ -865,7 +865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-109
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -873,7 +873,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-110
   section: '## Précautions de sécurité'
   text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
@@ -881,7 +881,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-111
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -889,7 +889,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-112
   section: '## Précautions de sécurité'
   text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
@@ -897,7 +897,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-113
   section: '## Précautions de sécurité'
   text_anchor: un étrier mal monté peut provoquer un accident
@@ -905,7 +905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-114
   section: '## Précautions de sécurité'
   text_anchor: Ne pas souffler les freins à l'air comprimé
@@ -929,7 +929,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-safety-warnings-117
   section: '## Précautions de sécurité'
   text_anchor: 'Ne pas souffler les freins à l''air comprimé : leur poussière est nocive'
@@ -937,7 +937,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-118
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque et au modèle
@@ -945,7 +945,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-119
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: convient à la marque et au modèle
@@ -953,7 +953,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-120
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Vérifier sa place et le nombre de pistons
@@ -961,7 +961,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-121
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: 'le soufflet du piston et les caoutchoucs des guides : ils ne doivent pas être abîmés'
@@ -969,7 +969,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-122
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: 'le soufflet du piston et les caoutchoucs des guides : ils ne doivent pas être abîmés'
@@ -977,7 +977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-123
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Vérifier que les guides bougent facilement
@@ -985,7 +985,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-pre-install-checks-124
   section: '## Vérifier la pièce avant le remontage'
   text_anchor: Vérifier que les guides bougent facilement
@@ -993,7 +993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-125
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -1001,7 +1001,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-126
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: vous n'avez pas l'outil de diagnostic
@@ -1009,7 +1009,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-127
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -1017,7 +1017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-128
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La pédale reste molle après la purge
@@ -1025,7 +1025,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-129
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: La voiture a l'ABS ou l'ESP
@@ -1033,7 +1033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-130
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Du liquide fuit après le remontage
@@ -1041,7 +1041,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-131
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Du liquide fuit après le remontage
@@ -1057,7 +1057,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-133
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants recommandent un technicien qualifié
@@ -1065,7 +1065,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-134
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants recommandent un technicien qualifié
@@ -1073,7 +1073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-professional-help-135
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Les fabricants recommandent un technicien qualifié
@@ -1089,7 +1089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-137
   section: '## Démontage de la pièce'
   text_anchor: mettre d'abord l'étrier arrière en mode entretien
@@ -1097,7 +1097,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-138
   section: '## Démontage de la pièce'
   text_anchor: mettre d'abord l'étrier arrière en mode entretien
@@ -1105,7 +1105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-139
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -1113,7 +1113,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-140
   section: '## Démontage de la pièce'
   text_anchor: démonter la roue
@@ -1121,7 +1121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-141
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure
@@ -1129,7 +1129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-142
   section: '## Démontage de la pièce'
   text_anchor: Débrancher le témoin d'usure
@@ -1145,7 +1145,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-144
   section: '## Démontage de la pièce'
   text_anchor: 'contrôler le niveau du liquide dans le bocal : il monte et peut déborder'
@@ -1161,7 +1161,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-146
   section: '## Démontage de la pièce'
   text_anchor: Fermer le circuit avec la méthode du constructeur
@@ -1169,7 +1169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-147
   section: '## Démontage de la pièce'
   text_anchor: Contrôler le flexible et le remplacer s'il est abîmé
@@ -1185,7 +1185,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-149
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1193,7 +1193,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-150
   section: '## Démontage de la pièce'
   text_anchor: Poser tout de suite la voiture sur des chandelles
@@ -1201,7 +1201,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-151
   section: '## Démontage de la pièce'
   text_anchor: Noter la place des plaquettes et des ressorts
@@ -1209,7 +1209,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-152
   section: '## Démontage de la pièce'
   text_anchor: Noter la place des plaquettes et des ressorts
@@ -1217,7 +1217,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-153
   section: '## Démontage de la pièce'
   text_anchor: Tenir le ressort de maintien
@@ -1225,7 +1225,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-154
   section: '## Démontage de la pièce'
   text_anchor: Tenir le ressort de maintien
@@ -1241,7 +1241,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-156
   section: '## Démontage de la pièce'
   text_anchor: Essuyer aussitôt le liquide qui coule
@@ -1249,7 +1249,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-157
   section: '## Démontage de la pièce'
   text_anchor: Contrôler le flexible
@@ -1257,7 +1257,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-158
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -1265,7 +1265,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-159
   section: '## Démontage de la pièce'
   text_anchor: Garer la voiture sur un sol plat et stable
@@ -1273,7 +1273,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-160
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1281,7 +1281,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-161
   section: '## Démontage de la pièce'
   text_anchor: Débloquer un peu les vis de roue
@@ -1289,7 +1289,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-162
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points de levage
@@ -1297,7 +1297,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-163
   section: '## Démontage de la pièce'
   text_anchor: lever la voiture aux points de levage
@@ -1305,7 +1305,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-164
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1313,7 +1313,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-165
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1321,7 +1321,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-166
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1329,7 +1329,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-167
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1337,7 +1337,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-168
   section: '## Démontage de la pièce'
   text_anchor: caler les roues qui restent au sol
@@ -1345,7 +1345,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-169
   section: '## Démontage de la pièce'
   text_anchor: il est tendu et peut blesser
@@ -1369,7 +1369,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-172
   section: '## Démontage de la pièce'
   text_anchor: 'puis laver à l''eau : il abîme la peinture'
@@ -1377,7 +1377,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-173
   section: '## Démontage de la pièce'
   text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
@@ -1385,7 +1385,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-174
   section: '## Démontage de la pièce'
   text_anchor: Mettre des gants et un masque
@@ -1393,7 +1393,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-175
   section: '## Démontage de la pièce'
   text_anchor: Desserrer le raccord du flexible avant de retirer les vis
@@ -1401,7 +1401,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-176
   section: '## Démontage de la pièce'
   text_anchor: Desserrer le raccord du flexible avant de retirer les vis
@@ -1409,7 +1409,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-177
   section: '## Démontage de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
@@ -1417,7 +1417,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-178
   section: '## Démontage de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
@@ -1425,7 +1425,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-179
   section: '## Démontage de la pièce'
   text_anchor: Sans cet outil, ne pas démonter l'étrier arrière
@@ -1433,7 +1433,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-180
   section: '## Démontage de la pièce'
   text_anchor: Sans cet outil, ne pas démonter l'étrier arrière
@@ -1441,7 +1441,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-181
   section: '## Démontage de la pièce'
   text_anchor: Sans cet outil, ne pas démonter l'étrier arrière
@@ -1449,7 +1449,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-182
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1457,7 +1457,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-183
   section: '## Démontage de la pièce'
   text_anchor: le flexible peut être abîmé
@@ -1465,7 +1465,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-184
   section: '## Remontage de la pièce'
   text_anchor: Nettoyer le support de l'étrier
@@ -1481,7 +1481,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-186
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que les guides bougent librement
@@ -1489,7 +1489,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-187
   section: '## Remontage de la pièce'
   text_anchor: Vérifier que les guides bougent librement
@@ -1497,7 +1497,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-188
   section: '## Remontage de la pièce'
   text_anchor: Ne pas mettre de graisse sur la garniture ni sur le disque
@@ -1505,7 +1505,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-189
   section: '## Remontage de la pièce'
   text_anchor: Ne pas mettre de graisse sur la garniture ni sur le disque
@@ -1521,7 +1521,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-191
   section: '## Remontage de la pièce'
   text_anchor: serrer les vis avec une clé dynamométrique
@@ -1529,7 +1529,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-192
   section: '## Remontage de la pièce'
   text_anchor: Rebrancher le flexible
@@ -1537,7 +1537,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-193
   section: '## Remontage de la pièce'
   text_anchor: vérifier qu'il n'est pas tordu
@@ -1545,7 +1545,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-194
   section: '## Remontage de la pièce'
   text_anchor: Rebrancher le témoin d'usure
@@ -1553,7 +1553,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-195
   section: '## Remontage de la pièce'
   text_anchor: Rebrancher le témoin d'usure
@@ -1569,7 +1569,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-197
   section: '## Remontage de la pièce'
   text_anchor: Étrier livré déjà rempli de liquide
@@ -1577,7 +1577,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-198
   section: '## Remontage de la pièce'
   text_anchor: fermer le bocal
@@ -1585,7 +1585,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-199
   section: '## Remontage de la pièce'
   text_anchor: le remettre en service avec l'outil de diagnostic
@@ -1593,7 +1593,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-200
   section: '## Remontage de la pièce'
   text_anchor: le remettre en service avec l'outil de diagnostic
@@ -1601,7 +1601,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-201
   section: '## Remontage de la pièce'
   text_anchor: avec les produits demandés par la notice
@@ -1609,7 +1609,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-202
   section: '## Remontage de la pièce'
   text_anchor: avec les produits demandés par la notice
@@ -1625,7 +1625,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-204
   section: '## Remontage de la pièce'
   text_anchor: Remettre les ressorts et les plaquettes à la place notée
@@ -1633,7 +1633,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-205
   section: '## Remontage de la pièce'
   text_anchor: Purger le circuit
@@ -1641,7 +1641,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-206
   section: '## Remontage de la pièce'
   text_anchor: Purger le circuit
@@ -1649,7 +1649,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-207
   section: '## Remontage de la pièce'
   text_anchor: Purger le circuit
@@ -1657,7 +1657,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-208
   section: '## Remontage de la pièce'
   text_anchor: Ouvrir la vis
@@ -1665,7 +1665,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-209
   section: '## Remontage de la pièce'
   text_anchor: Ouvrir la vis
@@ -1673,7 +1673,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-210
   section: '## Remontage de la pièce'
   text_anchor: Ouvrir la vis
@@ -1681,7 +1681,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-211
   section: '## Remontage de la pièce'
   text_anchor: Ouvrir la vis
@@ -1689,7 +1689,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-212
   section: '## Remontage de la pièce'
   text_anchor: Compléter le liquide
@@ -1697,7 +1697,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-213
   section: '## Remontage de la pièce'
   text_anchor: reposer la voiture au sol
@@ -1705,7 +1705,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-214
   section: '## Remontage de la pièce'
   text_anchor: reposer la voiture au sol
@@ -1713,7 +1713,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-215
   section: '## Remontage de la pièce'
   text_anchor: Avec l'ABS ou l'ESP
@@ -1721,7 +1721,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-216
   section: '## Remontage de la pièce'
   text_anchor: Avec l'ABS ou l'ESP
@@ -1729,7 +1729,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-217
   section: '## Remontage de la pièce'
   text_anchor: Ne jamais mettre d'huile ni de graisse minérale sur les caoutchoucs
@@ -1745,7 +1745,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-219
   section: '## Remontage de la pièce'
   text_anchor: appuyer plusieurs fois sur la pédale
@@ -1753,7 +1753,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-220
   section: '## Remontage de la pièce'
   text_anchor: appuyer plusieurs fois sur la pédale
@@ -1761,7 +1761,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-221
   section: '## Remontage de la pièce'
   text_anchor: garder la pédale enfoncée, fermer la vis, puis relâcher la pédale
@@ -1769,7 +1769,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-222
   section: '## Remontage de la pièce'
   text_anchor: appuyer plusieurs fois sur la pédale
@@ -1777,7 +1777,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-223
   section: '## Remontage de la pièce'
   text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
@@ -1785,7 +1785,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-224
   section: '## Remontage de la pièce'
   text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
@@ -1793,7 +1793,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-225
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -1809,7 +1809,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-227
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -1817,7 +1817,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-228
   section: '## Remontage de la pièce'
   text_anchor: 'Pédale molle ou fuite : ne pas rouler'
@@ -1825,7 +1825,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-229
   section: '## Erreurs à éviter'
   text_anchor: l'air ramollit la pédale et allonge la distance d'arrêt
@@ -1833,7 +1833,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-230
   section: '## Erreurs à éviter'
   text_anchor: l'air ramollit la pédale et allonge la distance d'arrêt
@@ -1841,7 +1841,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-231
   section: '## Erreurs à éviter'
   text_anchor: Purger après le remontage
@@ -1849,7 +1849,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-232
   section: '## Erreurs à éviter'
   text_anchor: Purger après le remontage
@@ -1857,7 +1857,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-233
   section: '## Erreurs à éviter'
   text_anchor: Prendre celui que demande la notice
@@ -1865,7 +1865,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-234
   section: '## Erreurs à éviter'
   text_anchor: les caoutchoucs peuvent gonfler
@@ -1873,7 +1873,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-235
   section: '## Erreurs à éviter'
   text_anchor: les caoutchoucs peuvent gonfler
@@ -1881,7 +1881,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-common-mistakes-236
   section: '## Erreurs à éviter'
   text_anchor: un mauvais serrage peut abîmer les freins
@@ -1897,7 +1897,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-238
   section: '## Contrôles après le remontage'
   text_anchor: entre les repères minimum et maximum
@@ -1905,7 +1905,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-239
   section: '## Contrôles après le remontage'
   text_anchor: entre les repères minimum et maximum
@@ -1913,7 +1913,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-240
   section: '## Contrôles après le remontage'
   text_anchor: un premier essai à basse vitesse
@@ -1921,7 +1921,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-241
   section: '## Contrôles après le remontage'
   text_anchor: un premier essai à basse vitesse
@@ -1929,7 +1929,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-242
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier que l'étrier ne fuit pas
@@ -1945,7 +1945,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-244
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier que la pédale est ferme
@@ -1953,7 +1953,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-245
   section: '## Contrôles après le remontage'
   text_anchor: Vérifier que la pédale est ferme
@@ -1969,7 +1969,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-247
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: l'air qui reste ramollit la pédale
@@ -1977,7 +1977,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-248
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Oui. Le circuit a été ouvert
@@ -1985,7 +1985,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-249
   section: '### Peut-on réparer un étrier au lieu de le changer ?'
   text_anchor: Des kits de réparation existent
@@ -1993,7 +1993,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-250
   section: '### Peut-on réparer un étrier au lieu de le changer ?'
   text_anchor: Des kits de réparation existent
@@ -2001,7 +2001,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-251
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Le circuit a été ouvert
@@ -2009,7 +2009,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-252
   section: '### Faut-il purger les freins après avoir changé un étrier ?'
   text_anchor: Le circuit a été ouvert
@@ -2017,7 +2017,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-253
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: un ancien étrier remis en état
@@ -2025,7 +2025,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-254
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: un ancien étrier remis en état
@@ -2033,7 +2033,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-255
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: Les deux peuvent se bloquer
@@ -2041,7 +2041,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-256
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: Les deux peuvent se bloquer
@@ -2049,7 +2049,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-257
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: Les deux peuvent se bloquer
@@ -2057,7 +2057,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-258
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: contrôler les guides, le piston et son soufflet
@@ -2065,7 +2065,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-259
   section: '### Le problème vient-il du piston ou des guides ?'
   text_anchor: contrôler les guides, le piston et son soufflet
@@ -2073,7 +2073,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-260
   section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: De l'air est peut-être resté
@@ -2081,7 +2081,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-261
   section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: De l'air est peut-être resté
@@ -2089,7 +2089,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-262
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: Les deux existent
@@ -2097,7 +2097,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-263
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: Les deux existent
@@ -2105,7 +2105,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-264
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: convenir à la marque et au modèle
@@ -2113,7 +2113,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-265
   section: '### Vaut-il mieux un étrier neuf ou reconditionné ?'
   text_anchor: convenir à la marque et au modèle
@@ -2121,7 +2121,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-266
   section: '### Peut-on rouler avec un étrier grippé ?'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
@@ -2129,7 +2129,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-faq-267
   section: '### Peut-on rouler avec un étrier grippé ?'
   text_anchor: Un étrier grippé peut faire surchauffer le disque
@@ -2137,7 +2137,7 @@ coverage_entries:
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-268
   section: '## Remontage de la pièce'
   text_anchor: sinon elle peut se détacher
@@ -2145,7 +2145,7 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-removal-procedure-269
   section: '## Démontage de la pièce'
   text_anchor: ne jamais mettre de pince sur un flexible de frein
@@ -2153,7 +2153,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-270
   section: '## Remontage de la pièce'
   text_anchor: la voiture peut mal freiner
@@ -2161,7 +2161,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-installation-procedure-271
   section: '## Remontage de la pièce'
   text_anchor: la voiture peut mal freiner
@@ -2169,7 +2169,7 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured
 - claim_id: etrier-post-install-checks-272
   section: '## Contrôles après le remontage'
   text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
@@ -2177,4 +2177,4 @@ coverage_entries:
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: pending_capture
+  source_status: captured

@@ -16,6 +16,11 @@ updated_at: '2026-12-24'
 truth_level: L2
 source_refs:
 - kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/flexible-de-frein/ate-freinage-fr-wl-kv-flexible-ate-produits-20261222-befa6252.md
   cid: sha256:59470c633bb2d6397112d4ccd831fa6f0c9ef66f31eb1bf7df0fc60b5a9f7044
   captured_at: '2026-12-22'
@@ -387,7 +392,7 @@ entity_data:
       content_md: |-
         1. Mettre des gants. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
         2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
-        3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur.
+        3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
         4. Dévisser les deux bouts du flexible dans l'ordre donné par le constructeur.
         5. Retirer le flexible. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
       source_ids:
@@ -402,6 +407,7 @@ entity_data:
       - oem:brembo_notice_etrier_20261224
       - oem:kia_liquide_frein_20261224
       - oem:brembo_notice_maitre_cylindre_20261222
+      - oem:delphi_bruit_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -413,7 +419,7 @@ entity_data:
         6. Remettre le niveau du liquide entre les repères minimum et maximum.
         7. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
         8. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
-        9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
       source_ids:
       - oem:hella_conduites_cables_20261224
       - oem:delphi_flexibles_20261224
@@ -426,6 +432,7 @@ entity_data:
       - oem:renault_kangoo_changement_roue_cric
       - oem:brembo_notice_freins_tambour_20261222
       - oem:bremboparts_remplacement_kit
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -639,7 +646,7 @@ Confier le travail à un professionnel dans ces cas :
 
 1. Mettre des gants. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
 2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
-3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur.
+3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 4. Dévisser les deux bouts du flexible dans l'ordre donné par le constructeur.
 5. Retirer le flexible. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 
@@ -653,7 +660,7 @@ Confier le travail à un professionnel dans ces cas :
 6. Remettre le niveau du liquide entre les repères minimum et maximum.
 7. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
 8. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
-9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 
 ## Erreurs à éviter
 
@@ -710,6 +717,8 @@ Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplace
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
 Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

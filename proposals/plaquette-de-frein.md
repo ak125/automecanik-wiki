@@ -282,7 +282,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : bords coupants, outil pointu et pistons à surveiller (Brembo) revenus dans le texte ; homologation ECE R90 obligatoire appuyée par une deuxième page, HELLA.'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : bords coupants et pistons à surveiller (Brembo) revenus dans le texte ; homologation ECE R90 obligatoire appuyée par une deuxième page, HELLA. Complément MT-1 (mandat MT) : outil pointu (Brembo) hors du texte affiché, gardé dans le dossier et en Provenance.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -524,7 +524,7 @@ entity_data:
         9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
         10. Démonter les vis de l'étrier, sans débrancher le flexible.
         11. Suspendre aussitôt l'étrier avec un crochet : s'il pend, le flexible peut être abîmé.
-        12. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
+        12. Retirer les anciennes plaquettes.
         13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
       source_ids:
       - oem:ate_montage_plaquettes_20261224
@@ -690,7 +690,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/plaquette-de-frein.md
   sha256: 64642c141f7ac36e6fad8bf1a7c8836568c70e17bda6329e92cdcada3aa62f01
-content_hash: sha256:9d9dcaf0d59df21fd8374534c237cafcb357bc34af6b60e354d7b6f65a875901
+content_hash: sha256:a809d6df4032f781fcd87e19ea77a9cda30120dbdee9dd89f62d6ad8c7c6148b
 ---
 
 ## Définition
@@ -810,7 +810,7 @@ Confier le travail à un professionnel dans ces cas :
 9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
 10. Démonter les vis de l'étrier, sans débrancher le flexible.
 11. Suspendre aussitôt l'étrier avec un crochet : s'il pend, le flexible peut être abîmé.
-12. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
+12. Retirer les anciennes plaquettes.
 13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
 
 ## Pose de la pièce
@@ -913,7 +913,6 @@ Elles sont affichées « Selon … » et remises au département 11 :
 - selon ATE, sans cela, le premier freinage ne marche pas ;
 - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints ;
 - Selon Brembo, certaines pièces ont des bords coupants : mettre des gants ;
-- Selon Brembo, ne pas utiliser d'outil pointu pour retirer les plaquettes ;
 - Selon Brembo, reculer un piston peut faire sortir les autres : les surveiller tous ;
 - selon ATE, le freinage n'est plus équilibré.
 
@@ -923,7 +922,7 @@ Aucune.
 
 ### Faits à un seul éditeur, hors du texte
 
-Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
+Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE) ; Un outil pointu peut abîmer les pièces quand on retire les plaquettes (Brembo).
 
 ### FAQ
 

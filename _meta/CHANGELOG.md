@@ -3,6 +3,12 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## Titres affichés — 2026-12-24
+
+Un seul vocabulaire pour le client, « démontage » et « remontage » (mandat NE). Ni champ, ni clé, ni export ne change, donc aucune version ne change.
+
+- `_scripts/editorial_sections.py` : « Démontage de la pièce », « Remontage de la pièce », « Vérifier la pièce avant le remontage », « Contrôles après le remontage ». Une fiche qui porte encore l'ancien titre reste lue sous ce titre (`FORMER_TITLE`).
+
 ## \[1.7.0\] — 2026-12-24
 
 FAQ en paires question et réponse (mandat MO-7). Ajout rétrocompatible : sans `qa`, une fiche donne exactement le même export.

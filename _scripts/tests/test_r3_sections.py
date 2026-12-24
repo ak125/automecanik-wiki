@@ -13,7 +13,7 @@ import yaml
 import author_from_raw as author_mod
 import build_exports_seo as builder
 import gen_coverage_map as coverage
-from editorial_sections import FORMER_SECTION, SECTION_FORMAT, SECTION_SPEC, format_facts
+from editorial_sections import FORMER_SECTION, FORMER_TITLE, SECTION_FORMAT, SECTION_SPEC, format_facts, written_title
 
 ROOT = Path(__file__).resolve().parents[2]
 ENTITY_SCHEMA = json.loads((ROOT / "_meta/schema/entity-data/gamme.schema.json").read_text(encoding="utf-8"))
@@ -198,3 +198,32 @@ def test_raw_mistakes_go_to_their_own_section(tmp_path: Path, aspect: str) -> No
     new, old = SECTION_SPEC["common_mistakes"][0], SECTION_SPEC[FORMER_SECTION["common_mistakes"]][0]
     for headings, expected in (({new}, new), ({old}, old), ({new, old}, new), (set(), new)):
         assert [c["section"] for c in coverage._collect_claims(slug, raw, headings)] == [expected]
+
+
+@pytest.mark.parametrize("section, title", [
+    ("pre_install_checks", "## Vérifier la pièce avant le remontage"),
+    ("removal_procedure", "## Démontage de la pièce"),
+    ("installation_procedure", "## Remontage de la pièce"),
+    ("post_install_checks", "## Contrôles après le remontage"),
+])
+def test_renamed_title_is_written_and_the_former_one_still_read(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, section: str, title: str) -> None:
+    old = FORMER_TITLE[section]
+    assert SECTION_SPEC[section] == (title, section) and old != title
+    assert old not in {t for t, _ in SECTION_SPEC.values()}
+    raw, slug = tmp_path / "raw", "piece-test"
+    bucket = raw / "sources" / "web-research" / slug
+    bucket.mkdir(parents=True)
+    (bucket / "essai.md").write_text(
+        f"---\naspect: essai\n---\n\n## Faits sourcés\n- {'x' * 130} — https://exemple.test/p — high\n",
+        encoding="utf-8")
+    monkeypatch.setitem(author_mod.ASPECT_TO_SECTION, "essai", section)
+    for headings, expected in (({title}, title), ({old}, old), ({title, old}, title), (set(), title)):
+        assert written_title(section, headings) == expected
+        assert [c["section"] for c in coverage._collect_claims(slug, raw, headings)] == [expected]
+
+
+def test_title_changes_leave_keys_and_other_titles_alone() -> None:
+    assert set(FORMER_TITLE) == {"pre_install_checks", "removal_procedure", "installation_procedure",
+                                 "post_install_checks"}
+    assert all(key == section for section, (_, key) in SECTION_SPEC.items())

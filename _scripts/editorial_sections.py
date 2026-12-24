@@ -17,18 +17,36 @@ SECTION_SPEC: dict[str, tuple[str, str]] = {
     "replacement_guidance": ("## Montage & erreurs fréquentes", "replacement_guidance"),
     "before_replacement": ("## Avant de remplacer la pièce", "before_replacement"),
     "safety_warnings": ("## Précautions de sécurité", "safety_warnings"),
-    "pre_install_checks": ("## Vérifier la pièce avant la pose", "pre_install_checks"),
+    "pre_install_checks": ("## Vérifier la pièce avant le remontage", "pre_install_checks"),
     "professional_help": ("## Quand confier l'intervention à un professionnel", "professional_help"),
-    "removal_procedure": ("## Dépose de la pièce", "removal_procedure"),
-    "installation_procedure": ("## Pose de la pièce", "installation_procedure"),
+    "removal_procedure": ("## Démontage de la pièce", "removal_procedure"),
+    "installation_procedure": ("## Remontage de la pièce", "installation_procedure"),
     "common_mistakes": ("## Erreurs à éviter", "common_mistakes"),
-    "post_install_checks": ("## Contrôles après la pose", "post_install_checks"),
+    "post_install_checks": ("## Contrôles après le remontage", "post_install_checks"),
     "faq": ("## FAQ", "faq"),
 }
 
 # A section split out of an older one keeps the older H2 as home: a fiche written before the
 # split still carries its claims there (gen_coverage_map), until the fiche itself is rewritten.
 FORMER_SECTION: dict[str, str] = {"common_mistakes": "replacement_guidance"}
+
+# Titres employés avant le 24 décembre 2026 : une fiche qui les porte encore reste lue sous son titre.
+FORMER_TITLE: dict[str, str] = {
+    "pre_install_checks": "## Vérifier la pièce avant la pose",
+    "removal_procedure": "## Dépose de la pièce",
+    "installation_procedure": "## Pose de la pièce",
+    "post_install_checks": "## Contrôles après la pose",
+}
+
+
+def written_title(section: str, headings: set[str]) -> str:
+    """Titre sous lequel la fiche porte cette section : l'actuel, sinon son ancien titre, sinon celui
+    de sa section d'origine. Aucun des trois dans la fiche : le titre actuel."""
+    title = SECTION_SPEC[section][0]
+    older = [FORMER_TITLE.get(section)]
+    if section in FORMER_SECTION:
+        older.append(SECTION_SPEC[FORMER_SECTION[section]][0])
+    return next((t for t in (title, *older) if t in headings), title)
 
 # Written form of the R3 page sections, as the site renders them (_meta/source-policy.md §9.4).
 # Older sections are absent on purpose: their form is not constrained.

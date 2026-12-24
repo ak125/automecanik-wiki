@@ -571,7 +571,7 @@ entity_data:
       - oem:hella_disques_types_20261224
       - oem:hella_notes_garnitures_20261224
       truth_level: sourced
-content_hash: sha256:d5533c425452cc2496ec83a43ed23c4a2db15f195b41e5d8851fa4b23e873e4f
+content_hash: sha256:43fa687cd5f371bb5e40b204d29db0be1cfbf6f135e39f3fea63b743a1bd7d0c
 ---
 
 ## Définition
@@ -780,7 +780,7 @@ Elles sont affichées « Selon … » et remises au département 11 :
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 
-Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattrapage de l'usure, sinon le freinage devient faible (ZF).
+Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattrapage de l'usure, sinon le freinage devient faible (HELLA).
 
 ### Faits à un seul éditeur, hors du texte
 

@@ -124,6 +124,16 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+  cid: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
   cid: sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53
   captured_at: '2026-12-22'
@@ -199,6 +209,12 @@ source_refs:
 - kind: external_url
   url: https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -415,7 +431,7 @@ entity_data:
       content_md: |-
         1. Garer la voiture sur un sol plat, couper le moteur et retirer la clé.
         2. Laisser refroidir le moteur.
-        3. Si l'accès se fait par-dessous, lever la voiture aux points prévus et la poser sur des chandelles.
+        3. Si l'accès se fait par-dessous, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
         4. Repérer le trajet de la courroie avec la méthode du constructeur, avant de la retirer.
         5. Détendre la courroie comme l'indique le constructeur, puis la retirer.
         6. Contrôler le tendeur, les galets et les poulies. Remplacer ceux qui sont abîmés.
@@ -426,6 +442,8 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:renault_captur2_niveau_vidange_huile
       - oem:kia_dl3kh_2024_surchauffe_courroie_20261223
+      - oem:brembo_notice_remplacement_disque_20261222
+      - oem:kia_cric_20261224
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:febi_entrainement_auxiliaire_20261223
@@ -558,7 +576,7 @@ entity_data:
         - oem:hella_poulie_alternateur_20261021
         - oem:nissan_xtrail2024_courroie_20261223
 confidence_score: 0.71
-content_hash: sha256:6132040aeca4b17e0c3adb73f77c800341d3d3b05f59cd3d2a2dbd65c2651942
+content_hash: sha256:d11731141c90ac021e17dcb7b9a05a7ceaf660a7984efd601fe932fc0a2deb34
 ---
 
 ## Définition
@@ -664,7 +682,7 @@ Demandez à l'atelier de contrôler en même temps le tendeur, les galets et la 
 
 1. Garer la voiture sur un sol plat, couper le moteur et retirer la clé.
 2. Laisser refroidir le moteur.
-3. Si l'accès se fait par-dessous, lever la voiture aux points prévus et la poser sur des chandelles.
+3. Si l'accès se fait par-dessous, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
 4. Repérer le trajet de la courroie avec la méthode du constructeur, avant de la retirer.
 5. Détendre la courroie comme l'indique le constructeur, puis la retirer.
 6. Contrôler le tendeur, les galets et les poulies. Remplacer ceux qui sont abîmés.

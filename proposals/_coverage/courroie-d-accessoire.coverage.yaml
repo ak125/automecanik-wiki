@@ -644,13 +644,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: accessoire-removal-procedure-081
   section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-removal-procedure-082
+  section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-removal-procedure-083
+  section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus
   source_slug: nissan_juke2024_cric_levage
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-082
+- claim_id: accessoire-removal-procedure-084
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus
   source_slug: ate_etriers_frein_20261222
@@ -658,7 +674,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-083
+- claim_id: accessoire-removal-procedure-085
   section: '## Dépose de la pièce'
   text_anchor: la poser sur des chandelles
   source_slug: ate_etriers_frein_20261222
@@ -666,7 +682,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-084
+- claim_id: accessoire-removal-procedure-086
   section: '## Dépose de la pièce'
   text_anchor: la poser sur des chandelles
   source_slug: brembo_notice_cylindres_roue_20261222
@@ -674,7 +690,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-085
+- claim_id: accessoire-removal-procedure-087
   section: '## Dépose de la pièce'
   text_anchor: Détendre la courroie comme l'indique le constructeur, puis la retirer
   source_slug: hella_poulie_alternateur_20261021
@@ -682,7 +698,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-removal-procedure-086
+- claim_id: accessoire-removal-procedure-088
   section: '## Dépose de la pièce'
   text_anchor: Contrôler le tendeur, les galets et les poulies
   source_slug: febi_entrainement_auxiliaire_20261223
@@ -690,7 +706,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-087
+- claim_id: accessoire-removal-procedure-089
   section: '## Dépose de la pièce'
   text_anchor: Contrôler le tendeur, les galets et les poulies
   source_slug: kia_dl3_2022_programme_entretien_20261223
@@ -698,7 +714,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-088
+- claim_id: accessoire-removal-procedure-090
   section: '## Dépose de la pièce'
   text_anchor: Remplacer ceux qui sont abîmés
   source_slug: hella_dommages_alternateur_20261223
@@ -706,7 +722,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-removal-procedure-089
+- claim_id: accessoire-removal-procedure-091
   section: '## Dépose de la pièce'
   text_anchor: Remplacer ceux qui sont abîmés
   source_slug: kia_dl3_2022_programme_entretien_20261223
@@ -714,25 +730,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-installation-procedure-090
-  section: '## Pose de la pièce'
-  text_anchor: Serrer les vis au couple donné par le constructeur
-  source_slug: hella_poulie_alternateur_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: accessoire-installation-procedure-091
-  section: '## Pose de la pièce'
-  text_anchor: Serrer les vis au couple donné par le constructeur
-  source_slug: delphi_compresseur_climatisation_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: accessoire-installation-procedure-092
   section: '## Pose de la pièce'
-  text_anchor: Placer la courroie sur toutes les poulies
+  text_anchor: Serrer les vis au couple donné par le constructeur
   source_slug: hella_poulie_alternateur_20261021
   evidence_type: oem_technical_page
   confidence: high
@@ -740,13 +740,29 @@ coverage_entries:
   source_status: captured
 - claim_id: accessoire-installation-procedure-093
   section: '## Pose de la pièce'
+  text_anchor: Serrer les vis au couple donné par le constructeur
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-installation-procedure-094
+  section: '## Pose de la pièce'
+  text_anchor: Placer la courroie sur toutes les poulies
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: accessoire-installation-procedure-095
+  section: '## Pose de la pièce'
   text_anchor: Régler la tension comme l'indique le constructeur
   source_slug: hella_dommages_alternateur_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-installation-procedure-094
+- claim_id: accessoire-installation-procedure-096
   section: '## Pose de la pièce'
   text_anchor: Régler la tension comme l'indique le constructeur
   source_slug: kia_sp2_2024_courroies_entrainement_20261224
@@ -754,7 +770,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-installation-procedure-095
+- claim_id: accessoire-installation-procedure-097
   section: '## Pose de la pièce'
   text_anchor: Vérifier que la courroie est bien alignée sur chaque poulie
   source_slug: hella_seicento_sifflement_tendeur_20261223
@@ -762,7 +778,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-installation-procedure-096
+- claim_id: accessoire-installation-procedure-098
   section: '## Pose de la pièce'
   text_anchor: Vérifier que la courroie est bien alignée sur chaque poulie
   source_slug: delphi_compresseur_climatisation_20261224
@@ -770,7 +786,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-097
+- claim_id: accessoire-common-mistakes-099
   section: '## Erreurs à éviter'
   text_anchor: une pièce usée peut continuer à faire du bruit
   source_slug: hella_seicento_sifflement_tendeur_20261223
@@ -778,7 +794,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-098
+- claim_id: accessoire-common-mistakes-100
   section: '## Erreurs à éviter'
   text_anchor: une pièce usée peut continuer à faire du bruit
   source_slug: febi_entrainement_auxiliaire_20261223
@@ -786,7 +802,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-099
+- claim_id: accessoire-common-mistakes-101
   section: '## Erreurs à éviter'
   text_anchor: les contrôler et remplacer ceux qui sont abîmés
   source_slug: hella_dommages_alternateur_20261223
@@ -794,7 +810,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-100
+- claim_id: accessoire-common-mistakes-102
   section: '## Erreurs à éviter'
   text_anchor: les contrôler et remplacer ceux qui sont abîmés
   source_slug: kia_dl3_2022_programme_entretien_20261223
@@ -802,7 +818,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-101
+- claim_id: accessoire-common-mistakes-103
   section: '## Erreurs à éviter'
   text_anchor: l'alternateur recharge mal la batterie
   source_slug: hella_controle_alternateur_20261223
@@ -810,7 +826,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-102
+- claim_id: accessoire-common-mistakes-104
   section: '## Erreurs à éviter'
   text_anchor: l'alternateur recharge mal la batterie
   source_slug: kia_sp2_2024_voyants_20261224
@@ -818,7 +834,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-103
+- claim_id: accessoire-common-mistakes-105
   section: '## Erreurs à éviter'
   text_anchor: elle fait du bruit → vérifier son alignement
   source_slug: hella_seicento_sifflement_tendeur_20261223
@@ -826,26 +842,10 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-common-mistakes-104
+- claim_id: accessoire-common-mistakes-106
   section: '## Erreurs à éviter'
   text_anchor: elle fait du bruit → vérifier son alignement
   source_slug: delphi_compresseur_climatisation_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: accessoire-common-mistakes-105
-  section: '## Erreurs à éviter'
-  text_anchor: la panne peut venir de la courroie
-  source_slug: kia_sp2_2024_voyants_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: accessoire-common-mistakes-106
-  section: '## Erreurs à éviter'
-  text_anchor: la panne peut venir de la courroie
-  source_slug: hella_controle_alternateur_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -853,22 +853,22 @@ coverage_entries:
 - claim_id: accessoire-common-mistakes-107
   section: '## Erreurs à éviter'
   text_anchor: la panne peut venir de la courroie
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-common-mistakes-108
+  section: '## Erreurs à éviter'
+  text_anchor: la panne peut venir de la courroie
   source_slug: hella_controle_alternateur_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-108
-  section: '## Contrôles après la pose'
-  text_anchor: il s'éteint quelques secondes après le démarrage
-  source_slug: renault_clio5p1_alerte_pression_huile
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: accessoire-post-install-checks-109
-  section: '## Contrôles après la pose'
-  text_anchor: il s'éteint quelques secondes après le démarrage
+- claim_id: accessoire-common-mistakes-109
+  section: '## Erreurs à éviter'
+  text_anchor: la panne peut venir de la courroie
   source_slug: hella_controle_alternateur_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -876,13 +876,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: accessoire-post-install-checks-110
   section: '## Contrôles après la pose'
+  text_anchor: il s'éteint quelques secondes après le démarrage
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: accessoire-post-install-checks-111
+  section: '## Contrôles après la pose'
+  text_anchor: il s'éteint quelques secondes après le démarrage
+  source_slug: hella_controle_alternateur_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-post-install-checks-112
+  section: '## Contrôles après la pose'
   text_anchor: aucun sifflement ni grincement
   source_slug: hella_seicento_sifflement_tendeur_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-111
+- claim_id: accessoire-post-install-checks-113
   section: '## Contrôles après la pose'
   text_anchor: aucun sifflement ni grincement
   source_slug: delphi_compresseur_climatisation_20261224
@@ -890,7 +906,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-112
+- claim_id: accessoire-post-install-checks-114
   section: '## Contrôles après la pose'
   text_anchor: porter des lunettes de protection pour observer la courroie en marche
   source_slug: hella_controle_roue_libre_alternateur_20261223
@@ -898,7 +914,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-113
+- claim_id: accessoire-post-install-checks-115
   section: '## Contrôles après la pose'
   text_anchor: la courroie est bien en place sur chaque poulie
   source_slug: hella_seicento_sifflement_tendeur_20261223
@@ -906,7 +922,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-114
+- claim_id: accessoire-post-install-checks-116
   section: '## Contrôles après la pose'
   text_anchor: la courroie est bien en place sur chaque poulie
   source_slug: delphi_compresseur_climatisation_20261224
@@ -914,7 +930,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-post-install-checks-115
+- claim_id: accessoire-post-install-checks-117
   section: '## Contrôles après la pose'
   text_anchor: l'alternateur et la climatisation fonctionnent
   source_slug: hella_poulie_alternateur_20261021
@@ -922,7 +938,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-post-install-checks-116
+- claim_id: accessoire-post-install-checks-118
   section: '## Contrôles après la pose'
   text_anchor: l'alternateur et la climatisation fonctionnent
   source_slug: delphi_compresseur_climatisation_20261224
@@ -930,7 +946,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-117
+- claim_id: accessoire-faq-119
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Dès qu'elle est coupée, fissurée, effilochée ou très usée
   source_slug: nissan_xtrail2024_courroie_20261223
@@ -938,7 +954,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-118
+- claim_id: accessoire-faq-120
   section: '### Quand faut-il changer la courroie d''accessoire ?'
   text_anchor: Dès qu'elle est coupée, fissurée, effilochée ou très usée
   source_slug: kia_sp2_2024_courroies_entrainement_20261224
@@ -946,33 +962,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-119
-  section: '### Quand faut-il changer la courroie d''accessoire ?'
-  text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
-  source_slug: nissan_qashqai2024_courroie_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: accessoire-faq-120
-  section: '### Quand faut-il changer la courroie d''accessoire ?'
-  text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
-  source_slug: kia_sp2_2024_courroies_entrainement_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: accessoire-faq-121
-  section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
-  text_anchor: Une courroie nettement détendue se voit moteur arrêté
+  section: '### Quand faut-il changer la courroie d''accessoire ?'
+  text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
   source_slug: nissan_qashqai2024_courroie_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: accessoire-faq-122
-  section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
-  text_anchor: Une courroie nettement détendue se voit moteur arrêté
+  section: '### Quand faut-il changer la courroie d''accessoire ?'
+  text_anchor: Faites-la contrôler régulièrement, aux dates du carnet d'entretien
   source_slug: kia_sp2_2024_courroies_entrainement_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -980,13 +980,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: accessoire-faq-123
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
+  text_anchor: Une courroie nettement détendue se voit moteur arrêté
+  source_slug: nissan_qashqai2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-faq-124
+  section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
+  text_anchor: Une courroie nettement détendue se voit moteur arrêté
+  source_slug: kia_sp2_2024_courroies_entrainement_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-faq-125
+  section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie trop lâche peut aussi empêcher la batterie de bien se recharger
   source_slug: hella_controle_alternateur_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-124
+- claim_id: accessoire-faq-126
   section: '### Comment savoir si la courroie d''accessoire est bien tendue ?'
   text_anchor: Une courroie trop lâche peut aussi empêcher la batterie de bien se recharger
   source_slug: kia_sp2_2024_voyants_20261224
@@ -994,7 +1010,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-125
+- claim_id: accessoire-faq-127
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: L'alternateur ne recharge plus la batterie
   source_slug: hella_controle_alternateur_20261223
@@ -1002,7 +1018,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-126
+- claim_id: accessoire-faq-128
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: L'alternateur ne recharge plus la batterie
   source_slug: kia_sp2_2024_voyants_20261224
@@ -1010,7 +1026,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-127
+- claim_id: accessoire-faq-129
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: le moteur peut surchauffer
   source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
@@ -1018,7 +1034,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-128
+- claim_id: accessoire-faq-130
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: le moteur peut surchauffer
   source_slug: hella_pompe_eau_defaillante_20261223
@@ -1026,7 +1042,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-129
+- claim_id: accessoire-faq-131
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: Arrêtez-vous dans un endroit sûr, coupez le moteur et appelez un professionnel
   source_slug: kia_sp2_2024_voyants_20261224
@@ -1034,7 +1050,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-130
+- claim_id: accessoire-faq-132
   section: '### Peut-on rouler avec une courroie d''accessoire cassée ?'
   text_anchor: Arrêtez-vous dans un endroit sûr, coupez le moteur et appelez un professionnel
   source_slug: renault_clio5p1_alerte_pression_huile
@@ -1042,25 +1058,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-faq-131
-  section: '### La courroie d''alternateur est-elle la même pièce ?'
-  text_anchor: La courroie qui entraîne l'alternateur est une courroie d'accessoire
-  source_slug: kia_dl3_2022_programme_entretien_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: accessoire-faq-132
-  section: '### La courroie d''alternateur est-elle la même pièce ?'
-  text_anchor: La courroie qui entraîne l'alternateur est une courroie d'accessoire
-  source_slug: hella_poulie_alternateur_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: accessoire-faq-133
   section: '### La courroie d''alternateur est-elle la même pièce ?'
-  text_anchor: Elle peut entraîner aussi la pompe à eau et le compresseur
+  text_anchor: La courroie qui entraîne l'alternateur est une courroie d'accessoire
   source_slug: kia_dl3_2022_programme_entretien_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1068,13 +1068,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: accessoire-faq-134
   section: '### La courroie d''alternateur est-elle la même pièce ?'
+  text_anchor: La courroie qui entraîne l'alternateur est une courroie d'accessoire
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: accessoire-faq-135
+  section: '### La courroie d''alternateur est-elle la même pièce ?'
+  text_anchor: Elle peut entraîner aussi la pompe à eau et le compresseur
+  source_slug: kia_dl3_2022_programme_entretien_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: accessoire-faq-136
+  section: '### La courroie d''alternateur est-elle la même pièce ?'
   text_anchor: Elle peut entraîner aussi la pompe à eau et le compresseur
   source_slug: nissan_xtrail2024_courroie_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-135
+- claim_id: accessoire-faq-137
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: remplacez ceux qui sont usés ou abîmés
   source_slug: hella_dommages_alternateur_20261223
@@ -1082,7 +1098,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-136
+- claim_id: accessoire-faq-138
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: remplacez ceux qui sont usés ou abîmés
   source_slug: kia_dl3_2022_programme_entretien_20261223
@@ -1090,7 +1106,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: accessoire-faq-137
+- claim_id: accessoire-faq-139
   section: '### Faut-il changer le tendeur et les galets en même temps ?'
   text_anchor: Certains ensembles réunissent la courroie, le tendeur et les galets
   source_slug: febi_entrainement_auxiliaire_20261223
@@ -1098,7 +1114,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: accessoire-faq-138
+- claim_id: accessoire-faq-140
   section: '### Peut-on changer une courroie d''accessoire soi-même ?'
   text_anchor: Les fabricants recommandent un atelier qualifié
   source_slug: hella_poulie_alternateur_20261021
@@ -1106,7 +1122,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-faq-139
+- claim_id: accessoire-faq-141
   section: '### Peut-on changer une courroie d''accessoire soi-même ?'
   text_anchor: Les fabricants recommandent un atelier qualifié
   source_slug: nissan_xtrail2024_courroie_20261223

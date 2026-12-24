@@ -252,6 +252,12 @@ Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` 
 - Les `source_ids` d'un montage figurent aussi dans ceux du bloc. Une consigne de `warning_md` ou de `checklist_md` a sa source dans ceux du bloc.
 - Le `content_md` du bloc reste obligatoire : c'est exactement le texte que rend `render_mountings_content_md` (`_scripts/editorial_sections.py`), que l'export refabrique. Tout écart est refusé.
 
+**FAQ en paires.** `faq` accepte en plus `qa`, une liste ordonnée de paires : `question` (une ligne finie par « ? »), `answer_md` (réponse courte, sans titre, tableau ni HTML) et `source_ids` (au moins une source). Le site n'affiche une FAQ que sous cette forme.
+
+- Le `content_md` du bloc reste obligatoire : c'est exactement le texte que rend `render_qa_content_md` (`_scripts/editorial_sections.py`). Tout écart est refusé.
+- Les `source_ids` du bloc sont l'ensemble des sources des questions, ni plus ni moins.
+- `qa` est refusé dans une autre section que `faq`.
+
 ## Références
 
 - ADR-031 — Raw / Wiki / RAG / SEO Separation (vault)

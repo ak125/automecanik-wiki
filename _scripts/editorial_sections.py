@@ -112,6 +112,68 @@ def render_mountings_content_md(block: dict) -> str:
     return "\n\n".join(parts)
 
 
+# Une réponse est un texte court : ni titre, ni tableau, ni HTML, que le site afficherait mal sous une question.
+_ANSWER_FORBIDDEN = re.compile(r"^\s*(?:#{1,6}\s|\|)|</?[A-Za-z][^>]*>", re.MULTILINE)
+_QA_KEYS = {"question", "answer_md", "source_ids"}
+
+
+def render_qa_content_md(qa: list[dict]) -> str:
+    """Texte complet d'une FAQ en paires : chaque question en titre, puis sa réponse.
+
+    Seul rendu admis du `content_md` de ce bloc : les lecteurs sans `qa` gardent tout le texte."""
+    return "\n\n".join(f"## {pair['question'].strip()}\n\n{pair['answer_md'].strip()}" for pair in qa)
+
+
+def _qa_block_issues(block: dict) -> list[str]:
+    qa = block["qa"]
+    if not isinstance(qa, list) or not qa:
+        return ["qa : au moins une question attendue"]
+    issues: list[str] = []
+    asked: set[str] = set()
+    used: list[str] = []
+    for number, pair in enumerate(qa, 1):
+        label = f"question {number}"
+        if not isinstance(pair, dict):
+            issues.append(f"{label} : question, answer_md et source_ids attendus")
+            continue
+        unknown = sorted(str(key) for key in set(pair) - _QA_KEYS)
+        if unknown:
+            issues.append(f"{label} : champ inconnu {', '.join(unknown)}")
+        question, answer, sources = (pair.get(key) for key in ("question", "answer_md", "source_ids"))
+        if not _filled(question) or "\n" in question.strip() or not question.strip().endswith("?"):
+            issues.append(f"{label} : une ligne finie par « ? » attendue")
+        else:
+            key = " ".join(question.split()).casefold()
+            if key in asked:
+                issues.append(f"{label} : question déjà posée")
+            asked.add(key)
+        if not _filled(answer):
+            issues.append(f"{label} : réponse vide")
+        elif _ANSWER_FORBIDDEN.search(answer):
+            issues.append(f"{label} : titre, tableau ou HTML dans la réponse")
+        if not isinstance(sources, list) or not sources:
+            issues.append(f"{label} : aucune source")
+        else:
+            used += [str(source) for source in sources]
+    block_sources = block["source_ids"] if isinstance(block.get("source_ids"), list) else []
+    if not issues and set(used) != set(block_sources):
+        issues.append("source_ids du bloc différent de l'ensemble des sources des questions")
+    if not issues and block.get("content_md") != render_qa_content_md(qa):
+        issues.append("content_md différent du texte fabriqué à partir de qa (render_qa_content_md)")
+    return issues
+
+
+def qa_issues(editorial: dict) -> list[str]:
+    """Défauts de la FAQ en paires (`faq.qa`), question fautive numérotée. Admis dans `faq` seulement."""
+    issues: list[str] = []
+    for section, block in editorial.items():
+        if not isinstance(block, dict) or "qa" not in block:
+            continue
+        found = _qa_block_issues(block) if section == "faq" else ["qa interdit ici, admis seulement dans faq"]
+        issues += [f"entity_data.editorial.{section} : {issue}" for issue in found]
+    return issues
+
+
 def _block_mounting_issues(section: str, block: dict) -> list[str]:
     if section not in MOUNTING_SECTIONS:
         found = ", ".join(f for f in MOUNTING_FIELDS if f in block)

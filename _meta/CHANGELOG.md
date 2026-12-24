@@ -3,6 +3,12 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## \[1.6.0\] — 2026-12-24
+
+Dates de la fiche dans l'export SEO (mandat MO-5). Ajout rétrocompatible : une fiche sans ces dates donne exactement le même export.
+
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : `updated_at` (dernière modification) et `reviewed_at` (relecture faite), facultatifs, recopiés tels quels du frontmatter. Une date absente ou nulle reste absente ; aucune n'est déduite de l'autre, du commit ou du jour. Une date sans guillemets est refusée. Les versions écrites dans les exports ne changent pas.
+
 ## \[1.5.0\] — 2026-12-23
 
 Étapes séparées par montage (mandat ML). Ajout rétrocompatible : sans ces champs, une fiche donne exactement le même export.

@@ -3,6 +3,47 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## Titres affichés — 2026-12-24
+
+Un seul vocabulaire pour le client, « démontage » et « remontage » (mandat NE). Ni champ, ni clé, ni export ne change, donc aucune version ne change.
+
+- `_scripts/editorial_sections.py` : « Démontage de la pièce », « Remontage de la pièce », « Vérifier la pièce avant le remontage », « Contrôles après le remontage ». Une fiche qui porte encore l'ancien titre reste lue sous ce titre (`FORMER_TITLE`).
+
+## \[1.7.0\] — 2026-12-24
+
+FAQ en paires question et réponse (mandat MO-7). Ajout rétrocompatible : sans `qa`, une fiche donne exactement le même export.
+
+- `entity-data/gamme.schema.json` v2.7.0 : `faq` accepte `qa`, liste ordonnée de `question`, `answer_md` et `source_ids`. Admis dans `faq` seulement.
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : `qa` est recopié à côté de `content_md`. Une FAQ fautive arrête l'export.
+- `_scripts/editorial_sections.py` et `quality-gates.py` : question finie par « ? » et posée une seule fois ; réponse sans titre, tableau ni HTML ; `source_ids` du bloc égal à l'ensemble des sources des questions ; `content_md` égal au texte fabriqué à partir des paires (`render_qa_content_md`). Les versions écrites dans les exports ne changent pas.
+
+## \[1.6.0\] — 2026-12-24
+
+Dates de la fiche dans l'export SEO (mandat MO-5). Ajout rétrocompatible : une fiche sans ces dates donne exactement le même export.
+
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : `updated_at` (dernière modification) et `reviewed_at` (relecture faite), facultatifs, recopiés tels quels du frontmatter. Une date absente ou nulle reste absente ; aucune n'est déduite de l'autre, du commit ou du jour. Une date sans guillemets est refusée. Les versions écrites dans les exports ne changent pas.
+
+## \[1.5.0\] — 2026-12-23
+
+Étapes séparées par montage (mandat ML). Ajout rétrocompatible : sans ces champs, une fiche donne exactement le même export.
+
+- `entity-data/gamme.schema.json` v2.6.0 : `removal_procedure`, `installation_procedure` et `post_install_checks` acceptent `mountings`, `warning_md` et `checklist_md`. `content_md`, `source_ids` et `truth_level` restent obligatoires.
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : ces champs sont recopiés mot pour mot dans le bloc, et `content_md` est fabriqué à partir d'eux. Les versions écrites dans les exports ne changent pas.
+- `_scripts/editorial_sections.py` : contrôle des montages et texte fabriqué. `_scripts/quality-gates.py` (`schema_invalid`) et l'export refusent une forme fautive avec le même message, qui nomme le montage.
+- Règle de rédaction : `_meta/source-policy.md` §9.4, « Étapes par montage ».
+
+## \[1.4.0\] — 2026-12-23
+
+Sections de la page conseil R3 (mandat LU). Ajout rétrocompatible : tous les champs sont optionnels, aucune fiche existante ne change, aucun export existant ne change.
+
+- `entity-data/gamme.schema.json` v2.5.0 : `editorial` accepte `before_replacement`, `safety_warnings`, `removal_procedure`, `installation_procedure`, `common_mistakes` et `post_install_checks`, avec texte et source obligatoires comme les autres sections. `replacement_guidance` reste accepté.
+- `_scripts/build_exports_seo.py` : ces sections partent en rôle `R3_CONSEILS`. `_scripts/editorial_sections.py` : leurs titres et leur forme.
+- `_scripts/quality-gates.py` : `schema_invalid` refuse aussi une de ces sections mal formée, en nommant le champ et la ligne. Les sections antérieures ne sont pas concernées.
+- `_scripts/author_from_raw.py` : les aspects RAW `common_mistakes` et `selection_anti_mistakes` vont dans `common_mistakes`, et non plus dans `replacement_guidance`. `_scripts/gen_coverage_map.py` garde leurs faits sous l'ancien titre pour une fiche qui l'utilise encore.
+- Règle de rédaction : `_meta/source-policy.md` §9.4.
+- `pre_install_checks` et `professional_help` : mêmes règles, pour les blocs « choix avant montage » et « en atelier ».
+- Hook `wiki-quality-gates` : installe `jsonschema`, nécessaire dès qu'une fiche remplit un de ces champs. `_scripts/tests/test_quality_gates_hook.py` y passe une fiche d'essai.
+
 ## \[1.3.0\] — 2026-10-16
 
 ADR-116 (relations hors sécurité relues par une règle de preuve), mise en œuvre report-only. Ajout rétrocompatible : les deux champs sont optionnels, aucune fiche existante ne change, et le décideur n'en écrit aucun tant que `RELATION_REVIEW_ADR` est vide (ADR-116 D4).

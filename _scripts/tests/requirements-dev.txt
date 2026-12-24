@@ -4,4 +4,6 @@
 pytest>=7.0
 pyyaml>=5.4
 jsonschema>=4.18      # Draft202012Validator
+click>=8.1,<9         # build_exports_seo.py (test_r3_sections.py)
+pre-commit>=3.7,<5    # test_quality_gates_hook.py
 -r ../requirements-scoring.txt

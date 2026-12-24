@@ -29,7 +29,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import yaml
-from editorial_sections import SECTION_SPEC
+from editorial_sections import SECTION_SPEC, format_facts
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RAW_REPO_PATH = Path(os.environ.get("AUTOMECANIK_RAW_PATH", REPO_ROOT.parent / "automecanik-raw")).resolve()
@@ -40,8 +40,8 @@ MIN_LEN = 120  # content_md minimal (schema editorialBlock minLength=60 ; on dur
 # aspect (champ MACHINE des buckets) → section canonique. Fail-closed : hors table → skip (jamais deviné).
 ASPECT_TO_SECTION: dict[str, str] = {
     "selection_criteria":            "selection_criteria",
-    "selection_anti_mistakes":       "replacement_guidance",
-    "common_mistakes":               "replacement_guidance",
+    "selection_anti_mistakes":       "common_mistakes",
+    "common_mistakes":               "common_mistakes",
     "compatibility":                 "variants",
     "compatibility_technical":       "variants",
     "compatibility_and_technical":   "variants",
@@ -142,13 +142,14 @@ def _parse_bucket(text: str) -> tuple[str | None, list[dict]]:
     return aspect, [it["fact"] for it in items if it["matched"]]
 
 
-def _section_prose(facts: list[dict]) -> str:
-    """Prose body déterministe = faits OE structurés en phrases (0 invention). 1 fait = 1 phrase."""
+def _section_prose(facts: list[dict], section: str = "") -> str:
+    """Texte déterministe = faits OE structurés en phrases (0 invention). 1 fait = 1 phrase, ou une
+    ligne de liste pour les sections de la page R3 qui l'exigent (editorial_sections.SECTION_FORMAT)."""
     out = []
     for f in facts:
         c = f["claim"].rstrip()
         out.append(c if c.endswith((".", "!", "?")) else c + ".")
-    return " ".join(out)
+    return format_facts(section, out)
 
 
 def _finalize_accounting(items: list[dict], editorial: dict) -> dict:
@@ -252,7 +253,7 @@ def author(slug: str, raw_root: Path, proposals_dir: Path,
         slot = acc.get(section)
         if not slot:
             continue
-        prose = _section_prose(slot["facts"])
+        prose = _section_prose(slot["facts"], section)
         if len(prose) < MIN_LEN:
             report["skipped"].append({"section": section, "skip": "prose_courte", "len": len(prose)})
             # A7 : facts parsés+mappés mais section sous le plancher anti-thin → INTENTIONAL_DROP

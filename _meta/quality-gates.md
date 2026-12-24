@@ -104,7 +104,7 @@ maintenance_advice_missing — fiche gamme matchant un kg_nodes.MaintenanceInter
                              mais sans entity_data.maintenance.educational_advice (ADR-032 §D1)
 ```
 
-Tout autre valeur fait échouer le gate `schema_invalid`.
+Tout autre valeur fait échouer le gate `schema_invalid`. Ce gate refuse aussi une section de la page R3 mal formée (`source-policy.md` §9.4).
 
 ## §5.bis — Gates spécifiques ADR-033 (canon `diagnostic_relations[]`)
 

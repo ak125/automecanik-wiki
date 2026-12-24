@@ -394,6 +394,49 @@ sources:
     notes: |
       URL canonique : https://fr.wikipedia.org/wiki/Volkswagen_Golf_VI
       Capture via preset wikipedia-vehicle. Action humaine Phase 3.
+  # ─── Poulie d'arbre à cames, blocs R3 (mandat MX, 2026-12-24) ───
+  - slug: wikipedia_fr_distribution_variable_20261224
+    title: 'Wikipedia FR — Distribution variable'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-2f37e73c9ef1dddfd9ec0f31a592b3b4db8331af0b3056796b02a3af76ef62c4
+      expected_sha256: 'sha256:0e35f95ac8a34eea85fc62caa5557e9086ec654a98fc380f1c459cf52424afe4'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/fr-wikipedia-org-wl-mx-wikipedia-distri-variable-20261224-2f37e73c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution variable (capture RAW du 2026-12-24, sha256:0e35f95a…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_variable
+      Passages retenus : arbre à cames entraîné par le vilebrequin ; déphaseur qui avance ou retarde l'arbre à cames.
+      Portée : générique, moteurs à distribution variable.
+      Ne fonde PAS : un symptôme, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_huile_moteur_20261224
+    title: 'Delphi — Choisir une huile moteur adaptée'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-738dca729a032d554126945a98172ceb1b896e6e686d68200a0da6abad3321c0
+      expected_sha256: 'sha256:296828a413ca147866e4cbc6f975ff8d4e62b25f007c29397322987e16f754b2'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-mx-delphi-huile-20261224-738dca72.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur l'huile moteur inadaptée (capture RAW du 2026-12-24, sha256:296828a4…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/gbr/en/toolbox/what-happens-if-you-use-poor-quality-oil
+      Passages retenus : une bonne huile ne convient pas à toutes les voitures ; norme donnée par la notice du constructeur.
+      Portée : générique, moteurs essence et diesel.
+      Ne fonde PAS : un lien avec la distribution, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
 
   # ─── Caradisiac (proprietary-citation-only, ≤200 mots) ──────────────────
 
@@ -995,49 +1038,6 @@ sources:
       d'autres interventions. Ne fonde PAS : un intervalle de remplacement
       chiffré, ni la cause d'un voyant de frein allumé (relève de l'outil de
       diagnostic).
-
-  # ─── Poulie d'arbre à cames, blocs R3 (mandat MX, 2026-12-24) ───
-  - slug: wikipedia_fr_distribution_variable_20261224
-    title: 'Wikipedia FR — Distribution variable'
-    type: wiki_externe                     # → max confidence: medium
-    publisher: 'Wikipedia'
-    publisher_class: reference_externe
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: auto-capture-2f37e73c9ef1dddfd9ec0f31a592b3b4db8331af0b3056796b02a3af76ef62c4
-      expected_sha256: 'sha256:0e35f95ac8a34eea85fc62caa5557e9086ec654a98fc380f1c459cf52424afe4'
-    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/fr-wikipedia-org-wl-mx-wikipedia-distri-variable-20261224-2f37e73c.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Article Wikipédia sur la distribution variable (capture RAW du 2026-12-24, sha256:0e35f95a…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
-      URL canonique : https://fr.wikipedia.org/wiki/Distribution_variable
-      Passages retenus : arbre à cames entraîné par le vilebrequin ; déphaseur qui avance ou retarde l'arbre à cames.
-      Portée : générique, moteurs à distribution variable.
-      Ne fonde PAS : un symptôme, une méthode de remplacement ni une compatibilité.
-      Licence unknown ; examen interne WIKI uniquement.
-
-  - slug: delphi_huile_moteur_20261224
-    title: 'Delphi — Choisir une huile moteur adaptée'
-    type: oem_manual                     # → max confidence: high
-    publisher: 'Delphi'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: auto-capture-738dca729a032d554126945a98172ceb1b896e6e686d68200a0da6abad3321c0
-      expected_sha256: 'sha256:296828a413ca147866e4cbc6f975ff8d4e62b25f007c29397322987e16f754b2'
-    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-mx-delphi-huile-20261224-738dca72.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Page Delphi sur l'huile moteur inadaptée (capture RAW du 2026-12-24, sha256:296828a4…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
-      URL canonique : https://www.delphiautoparts.com/gbr/en/toolbox/what-happens-if-you-use-poor-quality-oil
-      Passages retenus : une bonne huile ne convient pas à toutes les voitures ; norme donnée par la notice du constructeur.
-      Portée : générique, moteurs essence et diesel.
-      Ne fonde PAS : un lien avec la distribution, un intervalle ni une compatibilité.
-      Licence unknown ; examen interne WIKI uniquement.
 
   - slug: hella_techworld_egr_20261021
     title: Recirculation des gaz d’échappement — structure et diagnostic

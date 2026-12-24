@@ -215,3 +215,10 @@ notes: |
   Filtron et MANN-FILTER : même groupe, un seul éditeur. Les claims portés par un
   seul fabricant (anti-siphon, qualité selon l'intervalle, papier MICROSTAR)
   ne sont plus que dans le corps de la fiche.
+
+  Complément MO-4 (2026-12-24), aucun claim ajouté. Appuis de l'ordre et des ajouts :
+  - niveau lu avant de démarrer : ryco_mercedes_a200_entretien ; relu après l'arrêt :
+    filtron_oem_remplacement_filtre_huile, nissan_juke2024_remplacement_filtre_huile ;
+  - véhicule levé sur chandelles : ryco_entretien_voiture_quatre_filtres ;
+  - cache sous le moteur : nissan_juke2024_vidange_huile, ryco_mercedes_a200_entretien ;
+  - bac et rondelle neuve : nissan_juke2024_vidange_huile.

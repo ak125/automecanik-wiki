@@ -1380,29 +1380,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-removal-procedure-173
   section: '## Dépose de la pièce'
-  text_anchor: Attention aux bords coupants
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-removal-procedure-174
-  section: '## Dépose de la pièce'
-  text_anchor: Attention aux bords coupants
-  source_slug: kia_changer_roue_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-removal-procedure-175
-  section: '## Dépose de la pièce'
   text_anchor: Travailler un côté à la fois
   source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-176
+- claim_id: plaquette-removal-procedure-174
   section: '## Dépose de la pièce'
   text_anchor: Suspendre aussitôt l'étrier avec un crochet
   source_slug: jurid_pose_plaquettes_20261224
@@ -1410,7 +1394,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-177
+- claim_id: plaquette-removal-procedure-175
   section: '## Dépose de la pièce'
   text_anchor: Retirer les anciennes plaquettes
   source_slug: ate_changer_plaquettes_20261224
@@ -1418,7 +1402,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-178
+- claim_id: plaquette-removal-procedure-176
   section: '## Dépose de la pièce'
   text_anchor: Retirer les anciennes plaquettes
   source_slug: jurid_pose_plaquettes_20261224
@@ -1426,7 +1410,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-179
+- claim_id: plaquette-removal-procedure-177
   section: '## Dépose de la pièce'
   text_anchor: Garer la voiture sur un sol plat
   source_slug: kia_cric_20261224
@@ -1434,7 +1418,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-180
+- claim_id: plaquette-removal-procedure-178
   section: '## Dépose de la pièce'
   text_anchor: Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus
   source_slug: kia_cric_20261224
@@ -1442,7 +1426,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-181
+- claim_id: plaquette-removal-procedure-179
   section: '## Dépose de la pièce'
   text_anchor: 'Travailler un côté à la fois : l''autre côté sert de modèle'
   source_slug: hella_montage_disque_20261224
@@ -1450,7 +1434,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-182
+- claim_id: plaquette-removal-procedure-180
   section: '## Dépose de la pièce'
   text_anchor: sans débrancher le flexible
   source_slug: hella_montage_disque_20261224
@@ -1458,7 +1442,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-183
+- claim_id: plaquette-removal-procedure-181
   section: '## Dépose de la pièce'
   text_anchor: Démonter les vis de l'étrier
   source_slug: hella_montage_disque_20261224
@@ -1466,7 +1450,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-184
+- claim_id: plaquette-removal-procedure-182
   section: '## Dépose de la pièce'
   text_anchor: Démonter les vis de l'étrier
   source_slug: jurid_pose_plaquettes_20261224
@@ -1474,7 +1458,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-removal-procedure-185
+- claim_id: plaquette-removal-procedure-183
   section: '## Dépose de la pièce'
   text_anchor: Regarder si l'usure est la même partout
   source_slug: delphi_douze_conseils_freins_20261224
@@ -1482,7 +1466,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-186
+- claim_id: plaquette-removal-procedure-184
+  section: '## Dépose de la pièce'
+  text_anchor: attention aux bords coupants
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-185
   section: '## Pose de la pièce'
   text_anchor: s'il est fissuré, profondément rayé
   source_slug: brembo_notice_plaquettes_20261222
@@ -1490,7 +1482,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-187
+- claim_id: plaquette-installation-procedure-186
   section: '## Pose de la pièce'
   text_anchor: sous son épaisseur minimale
   source_slug: ate_montage_plaquettes_20261224
@@ -1498,7 +1490,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-188
+- claim_id: plaquette-installation-procedure-187
   section: '## Pose de la pièce'
   text_anchor: sous son épaisseur minimale
   source_slug: hella_disques_frein_20261021
@@ -1506,7 +1498,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-189
+- claim_id: plaquette-installation-procedure-188
   section: '## Pose de la pièce'
   text_anchor: Contrôler le soufflet du piston
   source_slug: ate_changer_plaquettes_20261224
@@ -1514,7 +1506,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-190
+- claim_id: plaquette-installation-procedure-189
   section: '## Pose de la pièce'
   text_anchor: Contrôler le soufflet du piston
   source_slug: hella_disques_frein_20261021
@@ -1522,7 +1514,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-191
+- claim_id: plaquette-installation-procedure-190
   section: '## Pose de la pièce'
   text_anchor: vérifier que l'étrier glisse librement sur ses guides
   source_slug: zf_epb_plaquettes_20261224
@@ -1530,7 +1522,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-192
+- claim_id: plaquette-installation-procedure-191
   section: '## Pose de la pièce'
   text_anchor: Remplacer les pièces abîmées
   source_slug: hella_disques_frein_20261021
@@ -1538,7 +1530,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-193
+- claim_id: plaquette-installation-procedure-192
   section: '## Pose de la pièce'
   text_anchor: il monte quand le piston recule
   source_slug: brembo_notice_plaquettes_20261222
@@ -1546,7 +1538,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-194
+- claim_id: plaquette-installation-procedure-193
   section: '## Pose de la pièce'
   text_anchor: il monte quand le piston recule
   source_slug: ate_changer_plaquettes_20261224
@@ -1554,7 +1546,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-195
+- claim_id: plaquette-installation-procedure-194
   section: '## Pose de la pièce'
   text_anchor: il monte quand le piston recule
   source_slug: hella_disques_frein_20261021
@@ -1562,7 +1554,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-196
+- claim_id: plaquette-installation-procedure-195
   section: '## Pose de la pièce'
   text_anchor: Retirer un peu de liquide avant qu'il déborde
   source_slug: bremboparts_remplacement_kit
@@ -1570,7 +1562,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-197
+- claim_id: plaquette-installation-procedure-196
   section: '## Pose de la pièce'
   text_anchor: Retirer un peu de liquide avant qu'il déborde
   source_slug: ate_montage_plaquettes_20261224
@@ -1578,7 +1570,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-198
+- claim_id: plaquette-installation-procedure-197
   section: '## Pose de la pièce'
   text_anchor: Repousser le piston lentement avec un repousse-piston
   source_slug: ate_changer_plaquettes_20261224
@@ -1586,7 +1578,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-199
+- claim_id: plaquette-installation-procedure-198
   section: '## Pose de la pièce'
   text_anchor: Repousser le piston lentement avec un repousse-piston
   source_slug: hella_disques_frein_20261021
@@ -1594,7 +1586,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-200
+- claim_id: plaquette-installation-procedure-199
   section: '## Pose de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
   source_slug: ate_changer_plaquettes_20261224
@@ -1602,9 +1594,17 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-201
+- claim_id: plaquette-installation-procedure-200
   section: '## Pose de la pièce'
   text_anchor: certains pistons se poussent et d'autres se vissent
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-201
+  section: '## Pose de la pièce'
+  text_anchor: Monter les ressorts et les clips neufs, à la même place que les anciens
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1613,20 +1613,12 @@ coverage_entries:
 - claim_id: plaquette-installation-procedure-202
   section: '## Pose de la pièce'
   text_anchor: Monter les ressorts et les clips neufs, à la même place que les anciens
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-203
-  section: '## Pose de la pièce'
-  text_anchor: Monter les ressorts et les clips neufs, à la même place que les anciens
   source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-204
+- claim_id: plaquette-installation-procedure-203
   section: '## Pose de la pièce'
   text_anchor: garniture contre le disque
   source_slug: brembo_notice_plaquettes_20261222
@@ -1634,7 +1626,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-205
+- claim_id: plaquette-installation-procedure-204
   section: '## Pose de la pièce'
   text_anchor: Respecter la flèche ou le sens noté au démontage
   source_slug: zf_installation_plaquettes
@@ -1642,7 +1634,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-206
+- claim_id: plaquette-installation-procedure-205
   section: '## Pose de la pièce'
   text_anchor: Respecter la flèche ou le sens noté au démontage
   source_slug: ate_montage_plaquettes_20261224
@@ -1650,9 +1642,17 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-207
+- claim_id: plaquette-installation-procedure-206
   section: '## Pose de la pièce'
   text_anchor: Respecter la flèche ou le sens noté au démontage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-207
+  section: '## Pose de la pièce'
+  text_anchor: Vérifier que les plaquettes bougent librement dans leur logement
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1660,7 +1660,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-208
   section: '## Pose de la pièce'
-  text_anchor: Vérifier que les plaquettes bougent librement dans leur logement
+  text_anchor: Remonter l'étrier sans tordre ni tendre le flexible
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1668,24 +1668,24 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-209
   section: '## Pose de la pièce'
-  text_anchor: Remonter l'étrier sans tordre ni tendre le flexible
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-210
-  section: '## Pose de la pièce'
   text_anchor: Serrer au couple donné par le constructeur
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-211
+- claim_id: plaquette-installation-procedure-210
   section: '## Pose de la pièce'
   text_anchor: Serrer au couple donné par le constructeur
   source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-211
+  section: '## Pose de la pièce'
+  text_anchor: Brancher le témoin d'usure
+  source_slug: ate_montage_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1693,20 +1693,12 @@ coverage_entries:
 - claim_id: plaquette-installation-procedure-212
   section: '## Pose de la pièce'
   text_anchor: Brancher le témoin d'usure
-  source_slug: ate_montage_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-213
-  section: '## Pose de la pièce'
-  text_anchor: Brancher le témoin d'usure
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-214
+- claim_id: plaquette-installation-procedure-213
   section: '## Pose de la pièce'
   text_anchor: refaire tout le travail sur l'autre roue de l'essieu
   source_slug: brembo_notice_plaquettes_20261222
@@ -1714,15 +1706,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-215
-  section: '## Pose de la pièce'
-  text_anchor: Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-216
+- claim_id: plaquette-installation-procedure-214
   section: '## Pose de la pièce'
   text_anchor: Contrôler le soufflet du piston
   source_slug: brembo_notice_plaquettes_20261222
@@ -1730,7 +1714,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-217
+- claim_id: plaquette-installation-procedure-215
   section: '## Pose de la pièce'
   text_anchor: vérifier que l'étrier glisse librement sur ses guides
   source_slug: ate_changer_plaquettes_20261224
@@ -1738,7 +1722,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-218
+- claim_id: plaquette-installation-procedure-216
   section: '## Pose de la pièce'
   text_anchor: Remonter l'étrier sans tordre ni tendre le flexible
   source_slug: hella_disques_frein_20261021
@@ -1746,7 +1730,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-219
+- claim_id: plaquette-installation-procedure-217
   section: '## Pose de la pièce'
   text_anchor: Nettoyer l'étrier et les portées des plaquettes
   source_slug: hella_disques_frein_20261021
@@ -1754,7 +1738,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-220
+- claim_id: plaquette-installation-procedure-218
   section: '## Pose de la pièce'
   text_anchor: Nettoyer l'étrier et les portées des plaquettes
   source_slug: ate_montage_plaquettes_20261224
@@ -1762,7 +1746,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-221
+- claim_id: plaquette-installation-procedure-219
   section: '## Pose de la pièce'
   text_anchor: Nettoyer l'étrier et les portées des plaquettes
   source_slug: brembo_notice_plaquettes_20261222
@@ -1770,7 +1754,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-222
+- claim_id: plaquette-installation-procedure-220
   section: '## Pose de la pièce'
   text_anchor: remplacer les plaquettes souillées
   source_slug: bremboparts_remplacement_kit
@@ -1778,7 +1762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-223
+- claim_id: plaquette-installation-procedure-221
   section: '## Pose de la pièce'
   text_anchor: Remplacer les pièces abîmées
   source_slug: delphi_bruit_freins_20261224
@@ -1786,7 +1770,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-224
+- claim_id: plaquette-installation-procedure-222
   section: '## Pose de la pièce'
   text_anchor: Retirer un peu de liquide
   source_slug: delphi_douze_conseils_freins_20261224
@@ -1794,7 +1778,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-225
+- claim_id: plaquette-installation-procedure-223
   section: '## Pose de la pièce'
   text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
   source_slug: brembo_notice_plaquettes_20261222
@@ -1802,9 +1786,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-226
+- claim_id: plaquette-installation-procedure-224
   section: '## Pose de la pièce'
   text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-225
+  section: '## Pose de la pièce'
+  text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-226
+  section: '## Pose de la pièce'
+  text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
   source_slug: kia_liquide_frein_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1812,15 +1812,15 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-227
   section: '## Pose de la pièce'
-  text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
-  source_slug: kia_liquide_frein_20261224
-  evidence_type: oem_owner_manual_excerpt
+  text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-228
   section: '## Pose de la pièce'
-  text_anchor: en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin
+  text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
   source_slug: kia_liquide_frein_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1828,29 +1828,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-installation-procedure-229
   section: '## Pose de la pièce'
-  text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
-  source_slug: brembo_notice_maitre_cylindre_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-230
-  section: '## Pose de la pièce'
-  text_anchor: 'Sur la peinture, laver aussitôt à l''eau : il l''abîme'
-  source_slug: kia_liquide_frein_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-231
-  section: '## Pose de la pièce'
   text_anchor: quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-232
+- claim_id: plaquette-installation-procedure-230
   section: '## Pose de la pièce'
   text_anchor: Monter les ressorts et les clips neufs
   source_slug: delphi_bruit_freins_20261224
@@ -1858,7 +1842,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-233
+- claim_id: plaquette-installation-procedure-231
   section: '## Pose de la pièce'
   text_anchor: Poser les plaquettes, garniture contre le disque
   source_slug: hella_plaquette_structure_20261224
@@ -1866,7 +1850,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-234
+- claim_id: plaquette-installation-procedure-232
   section: '## Pose de la pièce'
   text_anchor: Vérifier que les plaquettes bougent librement dans leur logement
   source_slug: delphi_bruit_freins_20261224
@@ -1874,7 +1858,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-235
+- claim_id: plaquette-installation-procedure-233
   section: '## Pose de la pièce'
   text_anchor: Ne jamais mettre de graisse sur la garniture ni sur le disque
   source_slug: bremboparts_remplacement_kit
@@ -1882,7 +1866,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-236
+- claim_id: plaquette-installation-procedure-234
   section: '## Pose de la pièce'
   text_anchor: remplacer les vis autobloquantes par des vis neuves du même type
   source_slug: bremboparts_remplacement_kit
@@ -1890,7 +1874,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-installation-procedure-237
+- claim_id: plaquette-installation-procedure-235
   section: '## Pose de la pièce'
   text_anchor: refaire tout le travail sur l'autre roue de l'essieu
   source_slug: hella_montage_disque_20261224
@@ -1898,15 +1882,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-238
-  section: '## Pose de la pièce'
-  text_anchor: serrer les écrous en croix
-  source_slug: brembo_notice_freins_tambour_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-installation-procedure-239
+- claim_id: plaquette-installation-procedure-236
   section: '## Pose de la pièce'
   text_anchor: Ne jamais mettre de graisse sur la garniture ni sur le disque
   source_slug: ate_montage_plaquettes_20261224
@@ -1914,7 +1890,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-240
+- claim_id: plaquette-installation-procedure-237
   section: '## Pose de la pièce'
   text_anchor: s'il est fissuré, profondément rayé
   source_slug: jurid_pose_plaquettes_20261224
@@ -1922,7 +1898,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-241
+- claim_id: plaquette-installation-procedure-238
   section: '## Pose de la pièce'
   text_anchor: garniture contre le disque
   source_slug: hella_plaquette_structure_20261224
@@ -1930,7 +1906,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-242
+- claim_id: plaquette-installation-procedure-239
   section: '## Pose de la pièce'
   text_anchor: remplacer les plaquettes souillées
   source_slug: hella_montage_disque_20261224
@@ -1938,7 +1914,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-installation-procedure-243
+- claim_id: plaquette-installation-procedure-240
   section: '## Pose de la pièce'
   text_anchor: Monter les ressorts et les clips neufs
   source_slug: zf_installation_plaquettes
@@ -1946,15 +1922,71 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: plaquette-installation-procedure-241
+  section: '## Pose de la pièce'
+  text_anchor: Si la pédale reste molle ou change sous le pied, ne pas rouler
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-installation-procedure-242
+  section: '## Pose de la pièce'
+  text_anchor: que les feux stop s'allument
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-243
+  section: '## Pose de la pièce'
+  text_anchor: Si la pédale reste molle
+  source_slug: ate_montage_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: plaquette-installation-procedure-244
   section: '## Pose de la pièce'
-  text_anchor: serrer les écrous en croix
+  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-245
+  section: '## Pose de la pièce'
+  text_anchor: jusqu'à ce qu'elle devienne ferme
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-245
+- claim_id: plaquette-installation-procedure-246
+  section: '## Pose de la pièce'
+  text_anchor: jusqu'à ce qu'elle devienne ferme
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-installation-procedure-247
+  section: '## Pose de la pièce'
+  text_anchor: serrer les écrous au couple donné par le constructeur
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-installation-procedure-248
+  section: '## Pose de la pièce'
+  text_anchor: serrer les écrous au couple donné par le constructeur
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-common-mistakes-249
   section: '## Erreurs à éviter'
   text_anchor: Repousser un piston arrière électrique sans l'outil de diagnostic
   source_slug: ate_changer_plaquettes_20261224
@@ -1962,15 +1994,15 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-246
+- claim_id: plaquette-common-mistakes-250
   section: '## Erreurs à éviter'
-  text_anchor: activer d'abord le mode de changement de plaquettes
+  text_anchor: Activer d'abord le mode de changement de plaquettes
   source_slug: zf_epb_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-247
+- claim_id: plaquette-common-mistakes-251
   section: '## Erreurs à éviter'
   text_anchor: le flexible peut être abîmé
   source_slug: brembo_notice_plaquettes_20261222
@@ -1978,23 +2010,23 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-248
+- claim_id: plaquette-common-mistakes-252
   section: '## Erreurs à éviter'
-  text_anchor: le suspendre avec un crochet
+  text_anchor: Le suspendre avec un crochet
   source_slug: ate_changer_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-249
+- claim_id: plaquette-common-mistakes-253
   section: '## Erreurs à éviter'
-  text_anchor: le suspendre avec un crochet
+  text_anchor: Le suspendre avec un crochet
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-common-mistakes-250
+- claim_id: plaquette-common-mistakes-254
   section: '## Erreurs à éviter'
   text_anchor: bruit, usure plus rapide et freinage moins bon
   source_slug: bremboparts_oe_vs_equivalent
@@ -2002,7 +2034,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-common-mistakes-251
+- claim_id: plaquette-common-mistakes-255
   section: '## Erreurs à éviter'
   text_anchor: bruit, usure plus rapide et freinage moins bon
   source_slug: zf_installation_plaquettes
@@ -2010,7 +2042,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-common-mistakes-252
+- claim_id: plaquette-common-mistakes-256
   section: '## Erreurs à éviter'
   text_anchor: le freinage n'est plus équilibré
   source_slug: ate_montage_plaquettes_20261224
@@ -2018,15 +2050,15 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-253
+- claim_id: plaquette-common-mistakes-257
   section: '## Erreurs à éviter'
-  text_anchor: remplacer les plaquettes des deux roues de l'essieu
+  text_anchor: Remplacer les plaquettes des deux roues de l'essieu
   source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-254
+- claim_id: plaquette-common-mistakes-258
   section: '## Erreurs à éviter'
   text_anchor: le premier freinage ne marche pas
   source_slug: ate_changer_plaquettes_20261224
@@ -2034,7 +2066,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-255
+- claim_id: plaquette-common-mistakes-259
   section: '## Erreurs à éviter'
   text_anchor: un mauvais couple peut abîmer les freins
   source_slug: bremboparts_remplacement_kit
@@ -2042,15 +2074,15 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-common-mistakes-256
+- claim_id: plaquette-common-mistakes-260
   section: '## Erreurs à éviter'
-  text_anchor: pomper avant de démarrer le moteur
+  text_anchor: Pomper avant de démarrer le moteur
   source_slug: jurid_pose_plaquettes_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-257
+- claim_id: plaquette-common-mistakes-261
   section: '## Erreurs à éviter'
   text_anchor: un mauvais couple peut abîmer les freins
   source_slug: jurid_defauts_disques_20261224
@@ -2058,7 +2090,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-258
+- claim_id: plaquette-common-mistakes-262
   section: '## Erreurs à éviter'
   text_anchor: le flexible peut être abîmé
   source_slug: hella_montage_disque_20261224
@@ -2066,7 +2098,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-259
+- claim_id: plaquette-common-mistakes-263
   section: '## Erreurs à éviter'
   text_anchor: le premier freinage ne marche pas
   source_slug: jurid_pose_plaquettes_20261224
@@ -2074,57 +2106,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-common-mistakes-260
+- claim_id: plaquette-common-mistakes-264
   section: '## Erreurs à éviter'
-  text_anchor: pomper avant de démarrer le moteur
+  text_anchor: Pomper avant de démarrer le moteur
   source_slug: ate_montage_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-post-install-checks-261
-  section: '## Contrôles après la pose'
-  text_anchor: jusqu'à ce qu'elle devienne ferme
-  source_slug: ate_changer_plaquettes_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: plaquette-post-install-checks-262
-  section: '## Contrôles après la pose'
-  text_anchor: jusqu'à ce qu'elle devienne ferme
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-post-install-checks-263
-  section: '## Contrôles après la pose'
-  text_anchor: Si la pédale reste molle ou change sous le pied, ne pas rouler
-  source_slug: bremboparts_remplacement_kit
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: plaquette-post-install-checks-264
-  section: '## Contrôles après la pose'
-  text_anchor: sans dépasser le repère maximum
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: plaquette-post-install-checks-265
   section: '## Contrôles après la pose'
   text_anchor: sans dépasser le repère maximum
-  source_slug: hella_disques_frein_20261021
+  source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
-  source_status: captured
+  source_status: pending_capture
 - claim_id: plaquette-post-install-checks-266
   section: '## Contrôles après la pose'
-  text_anchor: Compléter seulement avec du liquide neuf prévu pour la voiture
+  text_anchor: sans dépasser le repère maximum
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
@@ -2133,26 +2133,26 @@ coverage_entries:
 - claim_id: plaquette-post-install-checks-267
   section: '## Contrôles après la pose'
   text_anchor: Compléter seulement avec du liquide neuf prévu pour la voiture
-  source_slug: bremboparts_remplacement_kit
+  source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
 - claim_id: plaquette-post-install-checks-268
   section: '## Contrôles après la pose'
+  text_anchor: Compléter seulement avec du liquide neuf prévu pour la voiture
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: plaquette-post-install-checks-269
+  section: '## Contrôles après la pose'
   text_anchor: Vérifier qu'il n'y a aucune fuite
   source_slug: ate_montage_plaquettes_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: plaquette-post-install-checks-269
-  section: '## Contrôles après la pose'
-  text_anchor: que les feux stop s'allument
-  source_slug: brembo_notice_plaquettes_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
   source_status: pending_capture
 - claim_id: plaquette-post-install-checks-270
   section: '## Contrôles après la pose'
@@ -2196,8 +2196,8 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-post-install-checks-275
   section: '## Contrôles après la pose'
-  text_anchor: Si la pédale reste molle
-  source_slug: ate_montage_disque_20261222
+  text_anchor: les plaquettes neuves freinent un peu moins bien au début
+  source_slug: brembo_notice_plaquettes_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2205,15 +2205,15 @@ coverage_entries:
 - claim_id: plaquette-post-install-checks-276
   section: '## Contrôles après la pose'
   text_anchor: les plaquettes neuves freinent un peu moins bien au début
-  source_slug: brembo_notice_plaquettes_20261222
+  source_slug: hella_montage_disque_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: plaquette-post-install-checks-277
   section: '## Contrôles après la pose'
-  text_anchor: les plaquettes neuves freinent un peu moins bien au début
-  source_slug: hella_montage_disque_20261224
+  text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
+  source_slug: jurid_rodage_freins_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2221,7 +2221,7 @@ coverage_entries:
 - claim_id: plaquette-post-install-checks-278
   section: '## Contrôles après la pose'
   text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
-  source_slug: jurid_rodage_freins_20261224
+  source_slug: ate_montage_disque_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -2229,28 +2229,12 @@ coverage_entries:
 - claim_id: plaquette-post-install-checks-279
   section: '## Contrôles après la pose'
   text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
-  source_slug: ate_montage_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-post-install-checks-280
-  section: '## Contrôles après la pose'
-  text_anchor: pendant les premières centaines de kilomètres, éviter les freinages brusques
   source_slug: jurid_rodage_freins_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-post-install-checks-281
-  section: '## Contrôles après la pose'
-  text_anchor: vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints
-  source_slug: brembo_notice_remplacement_disque_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-post-install-checks-282
+- claim_id: plaquette-post-install-checks-280
   section: '## Contrôles après la pose'
   text_anchor: Vérifier qu'il n'y a aucune fuite
   source_slug: hella_montage_disque_20261224
@@ -2258,7 +2242,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-post-install-checks-283
+- claim_id: plaquette-post-install-checks-281
   section: '## Contrôles après la pose'
   text_anchor: Vérifier qu'il n'y a aucune fuite
   source_slug: bremboparts_remplacement_kit
@@ -2266,7 +2250,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-faq-284
+- claim_id: plaquette-faq-282
   section: '### Pourquoi mes plaquettes neuves grincent-elles ?'
   text_anchor: Des plaquettes ou des accessoires mal montés font du bruit
   source_slug: zf_installation_plaquettes
@@ -2274,7 +2258,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-faq-285
+- claim_id: plaquette-faq-283
   section: '### Pourquoi mes plaquettes neuves grincent-elles ?'
   text_anchor: Des plaquettes ou des accessoires mal montés font du bruit
   source_slug: bremboparts_oe_vs_equivalent
@@ -2282,7 +2266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-faq-286
+- claim_id: plaquette-faq-284
   section: '### Pourquoi mes plaquettes neuves grincent-elles ?'
   text_anchor: Un disque usé ou déformé peut aussi grincer
   source_slug: ate_changer_plaquettes_20261224
@@ -2290,7 +2274,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-faq-287
+- claim_id: plaquette-faq-285
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: son piston se bloque, ou ses guides rouillent et il ne glisse plus bien
   source_slug: zf_pannes_etrier_20261222
@@ -2298,7 +2282,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-faq-288
+- claim_id: plaquette-faq-286
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: son piston se bloque, ou ses guides rouillent et il ne glisse plus bien
   source_slug: hella_disques_frein_20261021
@@ -2306,7 +2290,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-faq-289
+- claim_id: plaquette-faq-287
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: Un mauvais montage peut aussi donner une usure irrégulière
   source_slug: brembo_plaquettes_usees_20261222
@@ -2314,7 +2298,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-faq-290
+- claim_id: plaquette-faq-288
   section: '### Peut-on rouler avec un frein qui grince ?'
   text_anchor: Un grincement métallique peut venir de plaquettes usées
   source_slug: brembo_plaquettes_usees_20261222
@@ -2322,9 +2306,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-faq-291
+- claim_id: plaquette-faq-289
   section: '### Peut-on rouler avec un frein qui grince ?'
   text_anchor: Un grincement métallique peut venir de plaquettes usées
+  source_slug: ate_plaquettes_frein_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: plaquette-faq-290
+  section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
+  text_anchor: Elles peuvent rayer ou déformer les disques
+  source_slug: brembo_plaquettes_usees_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-faq-291
+  section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
+  text_anchor: Elles peuvent rayer ou déformer les disques
   source_slug: ate_plaquettes_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -2332,29 +2332,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: plaquette-faq-292
   section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
-  text_anchor: Elles peuvent rayer ou déformer les disques
-  source_slug: brembo_plaquettes_usees_20261222
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: plaquette-faq-293
-  section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
-  text_anchor: Elles peuvent rayer ou déformer les disques
-  source_slug: ate_plaquettes_frein_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: plaquette-faq-294
-  section: '### Des plaquettes usées peuvent-elles abîmer autre chose ?'
   text_anchor: la réparation coûte alors plus cher
   source_slug: ate_plaquettes_frein_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-faq-295
+- claim_id: plaquette-faq-293
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Le disque peut rester en place s'il est en bon état et assez épais
   source_slug: ate_plaquettes_frein_20261222
@@ -2362,7 +2346,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-faq-296
+- claim_id: plaquette-faq-294
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Sous son épaisseur minimale, il se remplace aussi
   source_slug: ate_montage_plaquettes_20261224
@@ -2370,7 +2354,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: plaquette-faq-297
+- claim_id: plaquette-faq-295
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Sous son épaisseur minimale, il se remplace aussi
   source_slug: hella_disques_frein_20261021
@@ -2378,7 +2362,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: plaquette-faq-298
+- claim_id: plaquette-faq-296
   section: '### Faut-il changer les disques avec les plaquettes ?'
   text_anchor: Le disque peut rester en place
   source_slug: delphi_douze_conseils_freins_20261224
@@ -2386,7 +2370,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-faq-299
+- claim_id: plaquette-faq-297
   section: '### Pourquoi mes plaquettes neuves grincent-elles ?'
   text_anchor: Un disque usé ou déformé peut aussi grincer
   source_slug: delphi_bruit_freins_20261224
@@ -2394,7 +2378,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: plaquette-faq-300
+- claim_id: plaquette-faq-298
   section: '### Pourquoi une plaquette est-elle plus usée que l''autre ?'
   text_anchor: Un mauvais montage peut aussi donner une usure irrégulière
   source_slug: jurid_defauts_disques_20261224
@@ -2402,3 +2386,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: plaquette-faq-299
+  section: '### Peut-on changer ses plaquettes soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à une personne qualifiée
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: plaquette-faq-300
+  section: '### Peut-on changer ses plaquettes soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à une personne qualifiée
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

@@ -152,18 +152,8 @@ source_refs:
   captured_at: '2026-12-24'
   confidence: high
 - kind: raw
-  path: sources/auto-captures/plaquette-de-frein/ownersmanual-kia-com-wl-mp4-kia-changer-roue-20261224-20a19941.md
-  cid: sha256:b61f131e0fdc8d8b8f834ea9246c7e840022b18227b3a9ace5ff8292eed7f44f
-  captured_at: '2026-12-24'
-  confidence: high
-- kind: raw
   path: sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
   cid: sha256:2fa3ed4f707c1b6016c0e6cf051f6f4009b5efcf147e597bf9087b95a3583121
-  captured_at: '2026-12-22'
-  confidence: high
-- kind: raw
-  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
-  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
   captured_at: '2026-12-22'
   confidence: high
 - kind: raw
@@ -266,13 +256,7 @@ source_refs:
   url: https://www.delphiautoparts.com/fr-fr/masters-of-motion/ce-que-vous-devez-savoir/article/12-conseils-essentiels-pour-l'entretien-des-freins
   captured_at: '2026-12-24'
 - kind: external_url
-  url: https://ownersmanual.kia.com/full_webhelp/SP2I/2020/en_IN/topics/chapter7_7_3.html
-  captured_at: '2026-12-24'
-- kind: external_url
   url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518
-  captured_at: '2026-12-22'
-- kind: external_url
-  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
   captured_at: '2026-12-22'
 - kind: external_url
   url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
@@ -529,7 +513,7 @@ entity_data:
         3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
         4. Poser tout de suite la voiture sur des chandelles.
         5. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
-        6. Mettre des gants et un masque, puis déposer la roue. Attention aux bords coupants.
+        6. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, attention aux bords coupants.
         7. Travailler un côté à la fois : l'autre côté sert de modèle.
         8. Débrancher le témoin d'usure avant de sortir l'étrier.
         9. Noter la place et le sens des plaquettes, des ressorts et des clips.
@@ -550,7 +534,6 @@ entity_data:
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:hella_montage_disque_20261224
       - oem:nissan_juke2024_cric_levage
-      - oem:kia_changer_roue_20261224
       - oem:jurid_pose_plaquettes_20261224
       - oem:delphi_douze_conseils_freins_20261224
       truth_level: sourced
@@ -570,7 +553,10 @@ entity_data:
         12. Remonter l'étrier sans tordre ni tendre le flexible. Selon Brembo, remplacer les vis autobloquantes par des vis neuves du même type.
         13. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
         14. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-        15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
+        15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur.
+        16. Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la consigne du constructeur.
+        17. Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
+        18. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_montage_plaquettes_20261224
@@ -585,17 +571,18 @@ entity_data:
       - oem:brembo_notice_maitre_cylindre_20261222
       - oem:hella_plaquette_structure_20261224
       - oem:hella_montage_disque_20261224
-      - oem:brembo_notice_freins_tambour_20261222
       - oem:jurid_pose_plaquettes_20261224
+      - oem:ate_montage_disque_20261222
+      - oem:brembo_notice_remplacement_disque_20261222
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Repousser un piston arrière électrique sans l'outil de diagnostic** : l'étrier peut être abîmé → activer d'abord le mode de changement de plaquettes.
-        - **Laisser pendre l'étrier** : le flexible peut être abîmé → le suspendre avec un crochet.
-        - **Monter une plaquette dans le mauvais sens** : bruit, usure plus rapide et freinage moins bon → suivre la flèche ou la position notée.
-        - **Ne changer qu'un côté** : le freinage n'est plus équilibré → remplacer les plaquettes des deux roues de l'essieu.
-        - **Oublier de pomper la pédale** : le premier freinage ne marche pas → pomper avant de démarrer le moteur.
-        - **Serrer au hasard** : un mauvais couple peut abîmer les freins → suivre le couple du constructeur.
+        - **Repousser un piston arrière électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Activer d'abord le mode de changement de plaquettes.
+        - **Laisser pendre l'étrier** : le flexible peut être abîmé. → Le suspendre avec un crochet.
+        - **Monter une plaquette dans le mauvais sens** : bruit, usure plus rapide et freinage moins bon. → Suivre la flèche ou la position notée.
+        - **Ne changer qu'un côté** : Selon ATE, le freinage n'est plus équilibré. → Remplacer les plaquettes des deux roues de l'essieu.
+        - **Oublier de pomper la pédale** : Selon ATE, le premier freinage ne marche pas. → Pomper avant de démarrer le moteur.
+        - **Serrer au hasard** : un mauvais couple peut abîmer les freins. → Suivre le couple du constructeur.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
@@ -611,26 +598,22 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
-        - Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
         - Vérifier qu'il n'y a aucune fuite.
         - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
-        - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
         - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
         - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
         - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
       source_ids:
-      - oem:ate_changer_plaquettes_20261224
       - oem:brembo_notice_plaquettes_20261222
-      - oem:bremboparts_remplacement_kit
       - oem:hella_disques_frein_20261021
+      - oem:bremboparts_remplacement_kit
       - oem:ate_montage_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
       - oem:delphi_epb_plaquettes_20261224
-      - oem:ate_montage_disque_20261222
+      - oem:ate_changer_plaquettes_20261224
       - oem:hella_montage_disque_20261224
       - oem:jurid_rodage_freins_20261224
-      - oem:brembo_notice_remplacement_disque_20261222
+      - oem:ate_montage_disque_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -653,6 +636,10 @@ entity_data:
         ## Des plaquettes usées peuvent-elles abîmer autre chose ?
 
         Oui. Elles peuvent rayer ou déformer les disques, et la réparation coûte alors plus cher.
+
+        ## Peut-on changer ses plaquettes soi-même ?
+
+        Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
       source_ids:
       - oem:zf_installation_plaquettes
       - oem:bremboparts_oe_vs_equivalent
@@ -665,11 +652,12 @@ entity_data:
       - oem:delphi_douze_conseils_freins_20261224
       - oem:delphi_bruit_freins_20261224
       - oem:jurid_defauts_disques_20261224
+      - oem:brembo_notice_plaquettes_20261222
       truth_level: sourced
 revision_of:
   path: wiki/gamme/plaquette-de-frein.md
   sha256: 64642c141f7ac36e6fad8bf1a7c8836568c70e17bda6329e92cdcada3aa62f01
-content_hash: sha256:013e66e674b58b0bbe3c7de325f9285bb252061040a07fee48a2025695bffdc8
+content_hash: sha256:59aeceda8804074935cb8fd8a35572c0dff911d5683852587e426feed87dc2d0
 ---
 
 ## Définition
@@ -787,7 +775,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
 4. Poser tout de suite la voiture sur des chandelles.
 5. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
-6. Mettre des gants et un masque, puis déposer la roue. Attention aux bords coupants.
+6. Mettre des gants et un masque, puis déposer la roue. Selon Brembo, attention aux bords coupants.
 7. Travailler un côté à la fois : l'autre côté sert de modèle.
 8. Débrancher le témoin d'usure avant de sortir l'étrier.
 9. Noter la place et le sens des plaquettes, des ressorts et des clips.
@@ -813,24 +801,24 @@ Confier le travail à un professionnel dans ces cas :
 12. Remonter l'étrier sans tordre ni tendre le flexible. Selon Brembo, remplacer les vis autobloquantes par des vis neuves du même type.
 13. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
 14. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
+15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur.
+16. Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la consigne du constructeur.
+17. Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
+18. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
-- **Repousser un piston arrière électrique sans l'outil de diagnostic** : l'étrier peut être abîmé → activer d'abord le mode de changement de plaquettes.
-- **Laisser pendre l'étrier** : le flexible peut être abîmé → le suspendre avec un crochet.
-- **Monter une plaquette dans le mauvais sens** : bruit, usure plus rapide et freinage moins bon → suivre la flèche ou la position notée.
-- **Ne changer qu'un côté** : le freinage n'est plus équilibré → remplacer les plaquettes des deux roues de l'essieu.
-- **Oublier de pomper la pédale** : le premier freinage ne marche pas → pomper avant de démarrer le moteur.
-- **Serrer au hasard** : un mauvais couple peut abîmer les freins → suivre le couple du constructeur.
+- **Repousser un piston arrière électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Activer d'abord le mode de changement de plaquettes.
+- **Laisser pendre l'étrier** : le flexible peut être abîmé. → Le suspendre avec un crochet.
+- **Monter une plaquette dans le mauvais sens** : bruit, usure plus rapide et freinage moins bon. → Suivre la flèche ou la position notée.
+- **Ne changer qu'un côté** : Selon ATE, le freinage n'est plus équilibré. → Remplacer les plaquettes des deux roues de l'essieu.
+- **Oublier de pomper la pédale** : Selon ATE, le premier freinage ne marche pas. → Pomper avant de démarrer le moteur.
+- **Serrer au hasard** : un mauvais couple peut abîmer les freins. → Suivre le couple du constructeur.
 
 ## Contrôles après la pose
 
-- Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
-- Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
 - Vérifier qu'il n'y a aucune fuite.
 - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
-- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
 - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
 - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
@@ -863,6 +851,10 @@ Mieux vaut le faire contrôler vite. Un grincement métallique peut venir de pla
 
 Oui. Elles peuvent rayer ou déformer les disques, et la réparation coûte alors plus cher.
 
+### Peut-on changer ses plaquettes soi-même ?
+
+Les fabricants réservent ce travail à une personne qualifiée. Au moindre doute, confier la voiture à un professionnel.
+
 ## Provenance & qualité
 
 Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, complément MP-4)**, sans promotion. Elle remplacera la proposition #159 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
@@ -891,18 +883,26 @@ Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- ne pas toucher à la pédale ni au frein de stationnement pendant le travail (Brembo) ;
-- pas d'outil pointu pour sortir les plaquettes (Brembo) ;
-- un piston qui recule peut en faire sortir un autre (Brembo) ;
-- vis autobloquantes remplacées (Brembo) ;
-- feux stop contrôlés, ne pas rouler s'ils restent éteints (Brembo) ;
-- rouille après un long arrêt (Brembo) ;
-- yeux rincés à grande eau, puis médecin (Kia).
+- Selon Brembo, après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale ;
+- Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
+- Selon Brembo, attention aux bords coupants ;
+- Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces ;
+- Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin ;
+- Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous ;
+- Selon Brembo, remplacer les vis autobloquantes par des vis neuves du même type ;
+- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints ;
+- Selon ATE, l'étrier peut être abîmé ;
+- Selon ATE, le freinage n'est plus équilibré ;
+- Selon ATE, le premier freinage ne marche pas.
 
-### Précautions propres à un système, hors du texte
+### Précautions propres à un véhicule ou à un système, hors du texte
 
-Frein de stationnement électrique TRW (notice ZF) : activer le mode de changement de plaquettes avant de lever la voiture ; repousser le piston tout droit, sans le visser. À remettre au département 11.
+Aucune.
 
-### Absents, faute de source suffisante
+### Faits à un seul éditeur, hors du texte
 
-À un seul éditeur, à confirmer : homologation marquée au dos de la plaquette (HELLA) ; même marque et même type sur l'essieu (ATE) ; plaquettes usées qui font surchauffer les freins (Brembo). Comparer l'ancienne plaquette et la neuve côte à côte ; languette sonore cassée ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; choix d'une graisse ; type de piston par véhicule. Aucun fait ne vient d'une vidéo. Le levier pour dégager les plaquettes, vu en vidéo, n'est pas repris : Brembo refuse les outils pointus.
+Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE).
+
+### FAQ
+
+La FAQ est écrite en paires question et réponse dans `content_md`. Le champ `qa` n'existe pas encore dans le schéma en vigueur.

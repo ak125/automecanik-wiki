@@ -366,7 +366,7 @@ entity_data:
         Un symptôme seul ne désigne pas le filtre à huile : le témoin de pression d'huile a plusieurs causes possibles.
 
         - **Le témoin s'allume quand on met le contact, puis s'éteint** : c'est normal. Il s'éteint quand la pression d'huile monte, au démarrage du moteur.
-        - **Le témoin s'allume en roulant** : s'arrêter dans un endroit sûr dès que la circulation le permet, et couper le moteur. Contrôler le niveau d'huile et en ajouter s'il est bas. Si le niveau est bon ou si le témoin reste allumé, ne pas reprendre la route et faire appel à un garage : continuer peut détruire le moteur.
+        - **Le témoin s'allume en roulant** : s'arrêter dans un endroit sûr dès que la circulation le permet, et couper le moteur. Contrôler le niveau d'huile et en ajouter s'il est bas. Si le niveau est bon ou si le témoin reste allumé, ne pas reprendre la route et faire appel à un garage : continuer peut endommager le moteur.
         - **Le témoin ne s'éteint pas après le remplacement du filtre** : couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
         - **Le témoin reste allumé alors que le niveau est correct** : laisser le moteur coupé et faire appel à un garage. Le capteur de pression, son câblage ou la pompe à huile peuvent être en cause.
         - **Une fuite apparaît près du filtre après la pose** : arrêter le moteur et vérifier que l'ancien joint n'est pas resté en place.
@@ -375,6 +375,7 @@ entity_data:
       source_ids:
       - oem:renault_clio5p1_alerte_pression_huile
       - oem:filtron_oem_voyant_pression_huile
+      - oem:filtron_oem_clapets_filtre_huile
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:mahle_oem_joint_filtre_huile
       - oem:ryco_entretien_4x4
@@ -457,7 +458,7 @@ entity_data:
       content_md: |-
         Ne jamais se placer sous un véhicule tenu par un cric seul : le poser d'abord sur des chandelles.
 
-        Couper le contact avant toute intervention dans le compartiment moteur.
+        Selon Renault, couper le contact avant toute intervention dans le compartiment moteur.
 
         Attention au moteur : il peut être chaud et son ventilateur peut démarrer même moteur arrêté.
 
@@ -512,7 +513,7 @@ entity_data:
         **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
         1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-        2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+        2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
         3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
         4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
         5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -524,7 +525,7 @@ entity_data:
         **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
         1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-        2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+        2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
         3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
         4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
         5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -540,7 +541,7 @@ entity_data:
         hint: Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
         content_md: |-
           1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-          2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+          2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
           3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
           4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
           5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -568,7 +569,7 @@ entity_data:
         hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
           1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-          2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+          2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
           3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
           4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
           5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -1027,7 +1028,7 @@ Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/
 
 Ne jamais se placer sous un véhicule tenu par un cric seul : le poser d'abord sur des chandelles.
 
-Couper le contact avant toute intervention dans le compartiment moteur.
+Selon Renault, couper le contact avant toute intervention dans le compartiment moteur.
 
 Attention au moteur : il peut être chaud et son ventilateur peut démarrer même moteur arrêté.
 
@@ -1063,7 +1064,7 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
 1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
 3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
 4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
 5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -1075,7 +1076,7 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
 1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+2. **Couper le contact** : selon Renault, le faire avant toute intervention dans le compartiment moteur.
 3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
 4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
 5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
@@ -1225,6 +1226,7 @@ Désaccord, non affirmé dans le texte affiché : MAHLE interdit de serrer le fi
 - Renault : huile sur une pièce chaude ou électrique, risque d'incendie. Kia dit seulement que des huiles inflammables du compartiment moteur peuvent causer un feu et qu'il ne faut pas en renverser. Un document de Volkswagen dit la même chose que Renault ; il a été lu, mais RAW ne peut pas archiver son format.
 - Renault : niveau au-dessus du maximum, ne pas démarrer et appeler un garage. Le risque pour le moteur a deux éditeurs (Renault, Kia).
 - Renault : bouchon de remplissage mal fermé, projection d'huile sur le moteur chaud.
+- Renault : couper le contact avant toute intervention dans le compartiment moteur (notices du Captur 2 et de la Talisman).
 - Renault : contrôle du niveau avant chaque grand voyage ; baisse anormale ou répétée, consulter un garage.
 - MAHLE : un serrage excessif abîme la surface et fait fuir le filtre ; un outil inadapté abîme le boîtier de la cartouche.
 - Filtron : date de péremption dépassée et témoin qui reste allumé ; bouchon de vidange abîmé à remplacer ; filtre à remplir avant la pose sur certains moteurs turbocompressés.

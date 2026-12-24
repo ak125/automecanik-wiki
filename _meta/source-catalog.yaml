@@ -996,6 +996,112 @@ sources:
       chiffré, ni la cause d'un voyant de frein allumé (relève de l'outil de
       diagnostic).
 
+  # ─── Chaîne de distribution, blocs R3 (mandat MX, 2026-12-24) ───
+  - slug: wikipedia_fr_distribution_20261224
+    title: 'Wikipedia FR — Distribution (moteur à explosion)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7ed46d960b993ad9419c7e50539e2ab433dce41f97e592597871cf64348ec34d
+      expected_sha256: 'sha256:55d126a8fe9165176d7042f9e2549c21c57771976b166a33a61a7aa03a3393b3'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/fr-wikipedia-org-wl-mx-wikipedia-distribution-20261224-7ed46d96.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution (capture RAW du 2026-12-24, sha256:55d126a8…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_(moteur)
+      Passages retenus : chaîne ou courroie entre vilebrequin et arbre à cames ; entretien moins fréquent de la chaîne mais vérification selon le constructeur ; chaîne allongée, tendeur défectueux.
+      Portée : générique, moteurs à explosion.
+      Ne fonde PAS : un intervalle, une méthode de calage, une durée de vie ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: mahle_circuit_huile_20261224
+    title: 'MAHLE — Circuit d''huile du moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-41323bfdeb6627416d4705490753e14b7769c1ca83b1bd5ce1687f9b8274db72
+      expected_sha256: 'sha256:109ae694a3b3a636508d706916cb0776b491e7123be70ff9283e3b7bf676d2f1'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/workshop-heroes-mahle-com-wl-mx-mahle-running-20261224-41323bfd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le circuit d'huile (capture RAW du 2026-12-24, sha256:109ae694…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/running-smoothly
+      Passages retenus : huile à changer aux intervalles prévus ; filtre à changer avec l'huile ; manque d'huile et casse du moteur.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un intervalle chiffré ni un lien avec la chaîne de distribution.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: mahle_montage_arbre_a_cames_20261224
+    title: 'MAHLE — Montage d''un arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7aa7c49c0229f72247777b87cf587ec85479dcb1d54058f799a985792e800631
+      expected_sha256: 'sha256:e364823234cc6784d5cee9a8da7fe54f881de3d5c5f485dfdd8fb80d599b477e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/mahle-aftermarket-com-wl-mx-mahle-pose-aac-20261224-7aa7c49c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE sur le montage d'un arbre à cames (capture RAW du 2026-12-24, sha256:e3648232…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.mahle-aftermarket.com/na/en/support/installation-tips/camshaft-installation.jsp
+      Passages retenus : les conseils ne remplacent pas la méthode du constructeur ; propreté, contrôle des pièces voisines, rotation libre.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un couple, une méthode de calage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_capteur_arbre_a_cames_20261224
+    title: 'HELLA — Capteur de position d''arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-d7044e7a825f88f54279d972caf93188a267185c19f8301baf703e5e34ca86b1
+      expected_sha256: 'sha256:0771abbef1a0765d40c886dfd9c8a01c8db95c0b126e6061c637791e7cbd8d9e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-capteur-aac-20261224-d7044e7a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur le capteur d'arbre à cames (capture RAW du 2026-12-24, sha256:0771abbe…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/sensors-and-actuators/camshaft-position-sensor/
+      Passages retenus : démarrage difficile, voyant moteur, code défaut quand le capteur est en panne.
+      Portée : générique, capteur.
+      Ne fonde PAS : une panne de la chaîne, de la poulie ou du déphaseur.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_vw_up_puissance_20261224
+    title: 'HELLA — VW Up, Seat Mii, Skoda Citigo : manque de puissance'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-a269e9e5e5eb58f6c9c96a3cb4cadaf3a8b5754d73ac08d59c16314b3c87c5a8
+      expected_sha256: 'sha256:08fd661e24cf6f6e4a812df4afe38d09c1f06daa7e797a292e37a6f99e9900c0'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-vw-up-20261224-a269e9e5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur un manque de puissance (capture RAW du 2026-12-24, sha256:08fd661e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/bi/vw-up-seat-mii-skoda-citigo-engine-performance-poor/
+      Passages retenus : canaux d'huile bouchés et calage variable de l'arbre à cames perturbé.
+      Portée : VW Up, Seat Mii, Skoda Citigo seulement.
+      Ne fonde PAS : un symptôme général ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: hella_techworld_egr_20261021
     title: Recirculation des gaz d’échappement — structure et diagnostic
     publisher: HELLA TECH WORLD

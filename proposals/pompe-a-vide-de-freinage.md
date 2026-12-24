@@ -284,7 +284,7 @@ entity_data:
 
         - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes et les serrages.
         - La pompe neuve et ses joints neufs.
-        - De l'huile du type demandé par le constructeur, si la pompe doit en recevoir avant la pose.
+        - De l'huile du type demandé par le constructeur, si la pompe doit en recevoir avant le montage.
         - Des chiffons propres.
         - Les clés adaptées aux fixations et une clé dynamométrique, qui serre à la valeur voulue.
         - Des gants.
@@ -307,7 +307,7 @@ entity_data:
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Après la pose, ne pas rouler si la pédale reste dure.
+        Après le remontage, ne pas rouler si la pédale reste dure.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
@@ -341,7 +341,7 @@ entity_data:
         - Vous ne savez pas si la panne vient de la pompe, d'un tuyau ou du servofrein.
         - La pompe est difficile à atteindre, ou il faut démonter une autre pièce du moteur.
         - La notice demande un appareil de diagnostic.
-        - La pédale reste dure après la pose.
+        - La pédale reste dure après le remontage.
       source_ids:
       - oem:hella_pompe_depression_20261224
       - oem:zf_panne_servofrein_20261224
@@ -353,7 +353,7 @@ entity_data:
         2. Dégager l'accès à la pompe avec la méthode du constructeur.
         3. Débrancher le tuyau de dépression, et les fils si la pompe en a.
         4. Retirer les fixations dans l'ordre donné par la notice, puis sortir la pompe et son ancien joint.
-        5. Essuyer l'endroit où la pompe se pose avec un chiffon propre.
+        5. Essuyer avec un chiffon propre l'endroit où la pompe se monte.
       source_ids:
       - oem:nissan_juke2024_remplacement_filtre_huile
       - oem:kia_cric_20261224
@@ -476,7 +476,7 @@ entity_data:
         source_ids:
         - oem:hella_pompe_depression_20261224
         - oem:zf_panne_servofrein_20261224
-content_hash: sha256:21b39870de2bb0b83a1597a19e609c0915351ded6a4fd8969fa0d00916d27557
+content_hash: sha256:b02fae78fd775332b6d2a36e7143bbba547eeaa97fe289fd8b1008c28e8ce882
 ---
 
 ## Définition
@@ -533,7 +533,7 @@ La pompe à vide est reliée au servofrein par un tuyau. Repérer d'abord où el
 
 - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes et les serrages.
 - La pompe neuve et ses joints neufs.
-- De l'huile du type demandé par le constructeur, si la pompe doit en recevoir avant la pose.
+- De l'huile du type demandé par le constructeur, si la pompe doit en recevoir avant le montage.
 - Des chiffons propres.
 - Les clés adaptées aux fixations et une clé dynamométrique, qui serre à la valeur voulue.
 - Des gants.
@@ -549,7 +549,7 @@ S'il faut lever la voiture, caler les roues restées au sol et la poser sur des 
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Après la pose, ne pas rouler si la pédale reste dure.
+Après le remontage, ne pas rouler si la pédale reste dure.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -568,7 +568,7 @@ Ce travail touche directement au freinage. Confier la voiture à un professionne
 - Vous ne savez pas si la panne vient de la pompe, d'un tuyau ou du servofrein.
 - La pompe est difficile à atteindre, ou il faut démonter une autre pièce du moteur.
 - La notice demande un appareil de diagnostic.
-- La pédale reste dure après la pose.
+- La pédale reste dure après le remontage.
 
 ## Dépose de la pièce
 
@@ -576,7 +576,7 @@ Ce travail touche directement au freinage. Confier la voiture à un professionne
 2. Dégager l'accès à la pompe avec la méthode du constructeur.
 3. Débrancher le tuyau de dépression, et les fils si la pompe en a.
 4. Retirer les fixations dans l'ordre donné par la notice, puis sortir la pompe et son ancien joint.
-5. Essuyer l'endroit où la pompe se pose avec un chiffon propre.
+5. Essuyer avec un chiffon propre l'endroit où la pompe se monte.
 
 ## Pose de la pièce
 
@@ -642,11 +642,11 @@ Aucun désaccord relevé entre les pages lues. `no_disputed_claims` est donc à 
 
 ### Limites
 
-Aucune source admise ne déroule le remplacement de la pompe. Les étapes de dépose et de pose renvoient à la méthode du constructeur.
+Aucune source admise ne déroule le remplacement de la pompe. Les étapes de démontage et de remontage renvoient à la méthode du constructeur.
 
 ### Faits à un seul éditeur, hors du texte
 
-Pompe électrique, avec ou sans capteur de pression, sans entretien (HELLA) ; pompe fixée sur l'alternateur de certains moteurs diesel, joint à changer avec la pompe, huile à mettre avant la pose, trace d'huile et bruit (HELLA) ; tuyaux et servofrein sans saleté, pour ne pas abîmer la pompe (HELLA) ; bruit de la pompe à écouter, moteur au ralenti (HELLA, sur une Opel) ; clapet qui garde la dépression moteur arrêté (ZF).
+Pompe électrique, avec ou sans capteur de pression, sans entretien (HELLA) ; pompe fixée sur l'alternateur de certains moteurs diesel, joint à changer avec la pompe, huile à mettre avant le montage, trace d'huile et bruit (HELLA) ; tuyaux et servofrein sans saleté, pour ne pas abîmer la pompe (HELLA) ; bruit de la pompe à écouter, moteur au ralenti (HELLA, sur une Opel) ; clapet qui garde la dépression moteur arrêté (ZF).
 
 ### FAQ
 

@@ -548,7 +548,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: pompe-professional-help-069
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale reste dure après la pose
+  text_anchor: La pédale reste dure après le remontage
   source_slug: hella_pompe_depression_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -556,7 +556,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: pompe-professional-help-070
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale reste dure après la pose
+  text_anchor: La pédale reste dure après le remontage
   source_slug: nissan_juke2024_freins_assistes_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high

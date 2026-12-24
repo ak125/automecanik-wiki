@@ -221,7 +221,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #161 (541cf77e), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Quatre captures nouvelles de HELLA (branche RAW du mandat MP, non fusionnée) : kits de mâchoires, rattrapage Renault, Citroën et Peugeot, notes de montage, tambour intégré au disque. Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Toutes les sources citées sont sur main ou ajoutées ici. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : homologation ECE R90 accordée avec la fiche plaquette de frein ; l''obligation n''est pas écrite, une seule source admise (HELLA) la donne. Tambour trop proche du maximum (ZF) et agrafe d''arrêt (HELLA) revenus dans le texte.'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -343,8 +343,9 @@ entity_data:
       truth_level: sourced
     quality_tiers:
       content_md: |-
-        Certaines mâchoires de rechange portent l'homologation ECE R90 : c'est la conformité à un règlement européen. Le contenu de la boîte change aussi : mâchoires seules, ou kit avec les cylindres de roue et les accessoires.
+        Choisir des mâchoires homologuées ECE R90, le règlement européen des garnitures de frein de rechange. Le contenu de la boîte change aussi : mâchoires seules, ou kit avec les cylindres de roue et les accessoires.
       source_ids:
+      - oem:hella_homologation_r90_20261224
       - oem:ate_machoires_frein_20261222
       - oem:zf_frein_tambour_produits_20261222
       - oem:ate_freins_tambour_20261222
@@ -408,7 +409,7 @@ entity_data:
         - Vérifier que les [mâchoires de frein](/pieces/machoires-de-frein-70.html) conviennent à la marque, au modèle et à la date de la voiture, avec la notice de la pièce.
         - Contrôler les cylindres de roue : aucune fuite.
         - Contrôler les ressorts : ils perdent de leur force. Remplacer ceux qui sont détendus ou abîmés.
-        - Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas.
+        - Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas. Selon ZF, ne pas remonter non plus un tambour trop proche de ce maximum.
         - Garder les pièces neuves propres, comme le demande le fabricant.
       source_ids:
       - oem:brembo_notice_machoires_20261222
@@ -469,7 +470,7 @@ entity_data:
       content_md: |-
         1. Kit avec cylindre : monter le cylindre de roue neuf comme le demande la notice de la pièce.
         2. Graisser seulement les points indiqués par le fabricant, avec la graisse qu'il demande.
-        3. Raccrocher le câble du frein à main, placer les mâchoires et remettre les ressorts dans l'ordre donné par le fabricant.
+        3. Raccrocher le câble du frein à main, placer les mâchoires et remettre les ressorts dans l'ordre donné par le fabricant. Selon HELLA, sur certaines voitures, une agrafe d'arrêt montée à la verticale peut rendre le freinage trop faible : suivre la notice.
         4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur.
         5. Remonter le tambour en suivant les consignes de son fabricant.
         6. Refaire les mêmes gestes sur l'autre roue, de l'autre côté de la voiture.
@@ -479,6 +480,7 @@ entity_data:
         10. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
         11. Si la pédale n'a pas une course normale ou si du liquide fuit, ne pas rouler et appeler un professionnel.
       source_ids:
+      - oem:hella_rattrapage_tambour_20261224
       - oem:brembo_notice_machoires_kit_20261222
       - oem:brembo_notice_machoires_20261222
       - oem:zf_frein_tambour_produits_20261222
@@ -690,7 +692,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 - Vérifier que les [mâchoires de frein](/pieces/machoires-de-frein-70.html) conviennent à la marque, au modèle et à la date de la voiture, avec la notice de la pièce.
 - Contrôler les cylindres de roue : aucune fuite.
 - Contrôler les ressorts : ils perdent de leur force. Remplacer ceux qui sont détendus ou abîmés.
-- Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas.
+- Comparer le tambour au diamètre maximal prévu : au-delà, il ne se remonte pas. Selon ZF, ne pas remonter non plus un tambour trop proche de ce maximum.
 - Garder les pièces neuves propres, comme le demande le fabricant.
 
 ## Quand confier l'intervention à un professionnel
@@ -721,7 +723,7 @@ Confier le travail à un professionnel dans ces cas :
 
 1. Kit avec cylindre : monter le cylindre de roue neuf comme le demande la notice de la pièce.
 2. Graisser seulement les points indiqués par le fabricant, avec la graisse qu'il demande.
-3. Raccrocher le câble du frein à main, placer les mâchoires et remettre les ressorts dans l'ordre donné par le fabricant.
+3. Raccrocher le câble du frein à main, placer les mâchoires et remettre les ressorts dans l'ordre donné par le fabricant. Selon HELLA, sur certaines voitures, une agrafe d'arrêt montée à la verticale peut rendre le freinage trop faible : suivre la notice.
 4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur.
 5. Remonter le tambour en suivant les consignes de son fabricant.
 6. Refaire les mêmes gestes sur l'autre roue, de l'autre côté de la voiture.
@@ -748,7 +750,7 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Marques & qualité
 
-Certaines mâchoires de rechange portent l'homologation ECE R90 : c'est la conformité à un règlement européen. Le contenu de la boîte change aussi : mâchoires seules, ou kit avec les cylindres de roue et les accessoires.
+Choisir des mâchoires homologuées ECE R90, le règlement européen des garnitures de frein de rechange. Le contenu de la boîte change aussi : mâchoires seules, ou kit avec les cylindres de roue et les accessoires.
 
 ## FAQ
 
@@ -807,6 +809,8 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
+- Selon ZF, ne pas remonter un tambour trop proche du diamètre maximal ;
+- Selon HELLA, une agrafe d'arrêt montée à la verticale peut rendre le freinage trop faible ;
 - Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein ;
 - Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
 - Selon Brembo, vérifier que le frein à main fonctionne correctement.
@@ -817,7 +821,7 @@ Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattra
 
 ### Faits à un seul éditeur, hors du texte
 
-L'autre côté sert de modèle pendant le montage (Brembo) ; Ouverture au dos du frein pour voir la garniture (ZF) ; Graisse haute température sur les points d'appui du support (Brembo (HELLA parle de graisse pour freins, sans la température ni l'endroit)) ; Garniture décollée, cause d'une roue bloquée (ZF) ; Tambour ovalisé, pédale qui tremble (ATE) ; Diamètre maximal inscrit sur le tambour (ZF) ; Dates de montage du kit, image du catalogue (Brembo, ZF (chacun un des deux faits)) ; Usure selon la charge et la conduite (ATE) ; Frein à main actionné légèrement avant la pose du tambour (Brembo) ; Petit tambour logé au centre du disque (HELLA) ; Autoréglage à garder libre et lubrifié (Delphi) ; Mâchoires grippées (ATE) ; Pièces en caoutchouc contrôlées à la fin (Brembo) ; Travailler une roue à la fois (Brembo) ; Tambour trop proche du diamètre maximal (ZF) ; Serrage des roues « en croix » (ATE).
+L'autre côté sert de modèle pendant le montage (Brembo) ; Ouverture au dos du frein pour voir la garniture (ZF) ; Graisse haute température sur les points d'appui du support (Brembo (HELLA parle de graisse pour freins, sans la température ni l'endroit)) ; Garniture décollée, cause d'une roue bloquée (ZF) ; Tambour ovalisé, pédale qui tremble (ATE) ; Diamètre maximal inscrit sur le tambour (ZF) ; Dates de montage du kit, image du catalogue (Brembo, ZF (chacun un des deux faits)) ; Usure selon la charge et la conduite (ATE) ; Frein à main actionné légèrement avant la pose du tambour (Brembo) ; Petit tambour logé au centre du disque (HELLA) ; Autoréglage à garder libre et lubrifié (Delphi) ; Mâchoires grippées (ATE) ; Pièces en caoutchouc contrôlées à la fin (Brembo) ; Travailler une roue à la fois (Brembo) ; Serrage des roues « en croix » (ATE).
 
 ### FAQ
 

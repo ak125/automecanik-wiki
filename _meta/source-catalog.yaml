@@ -215,6 +215,70 @@ sources:
       Ne fonde PAS : l'historique, les applications moto, avion et train, les
       émissions de particules, ni les modèles de véhicules cités en légende.
 
+  # ─── Témoin d'usure, blocs R3 (mandat MP, 2026-12-24) ───
+  - slug: hella_temoin_usure_20261224
+    title: 'HELLA — Brake pad wear indicator'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-148882ad44356f2192a7a6a84a30d43cbd1a934ac1a6f4133459b45a29622d36
+      expected_sha256: 'sha256:fe51aeef29b99073f788e3b13f3802d7359f60b1c0e42a5edfff0a5dd3977c60'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-usure-20261224-148882ad.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake pad wear indicator » (en anglais) (capture RAW du 2026-12-24, sha256:fe51aeef…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/temoin-dusure-de-plaquette-de-frein/
+      Passages retenus : témoin mécanique et témoin électrique ; voyant au tableau de bord ; nombre selon le système de freinage ; témoins électriques neufs avec les plaquettes neuves.
+      Portée : principe général, freins à disque.
+      Ne fonde PAS : l'épaisseur chiffrée, le nombre exact de témoins, le détail du circuit électrique : Delphi décrit l'inverse.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: brembo_capteurs_usure_20261224
+    title: 'Brembo — Prime Line, wear sensors'
+    type: brochure                     # → max confidence: medium
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7fb89bc158a07b5ce1b9651920ddd5a44014c02902a3de949255e8bc3f88d1f8
+      expected_sha256: 'sha256:9e9c45de1e304c9357f1195c3b6c1319971acec4c13630dffd1dc7dcfda3dd40'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-mp-brembo-capteurs-usure-20261224-7fb89bc1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Brembo « Wear Sensors » (en anglais, Amérique du Nord) (capture RAW du 2026-12-24, sha256:9e9c45de…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://bremboparts.com/america/en/products/prime/wear-sensors
+      Passages retenus : capteur neuf conseillé à chaque changement de plaquettes ; estimation de l'usure restante ; dimensions d'origine ; câble et prise résistants à la chaleur.
+      Portée : capteurs électriques de la gamme Prime.
+      Ne fonde PAS : une comparaison avec d'autres marques.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_temoin_bmw_20261224
+    title: 'HELLA — Service information, brake pad wear indicator BMW F10/F11'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-d99d583e7a01496ce119ced4ce2ba7f5b0b7a06836a3338161b918488c1e8df3
+      expected_sha256: 'sha256:58764f489e2deaac62e7cd665962f584f54f77b085d81456fa17b0e3f1d93906'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-bmw-20261224-d99d583e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World, BMW Série 5 F10 et F11 (en anglais) (capture RAW du 2026-12-24, sha256:58764f48…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/bi/service-information-brake-pad-wear-indicator
+      Passages retenus : surveillance des plaquettes avant et arrière ; remise à zéro après le remplacement ; confirmation au tableau de bord.
+      Portée : BMW F10 et F11.
+      Ne fonde PAS : la suite de touches de la remise à zéro, une règle pour d'autres voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: wikipedia_fr_plaquette_de_frein
     title: 'Wikipedia FR — Plaquette de frein'
     type: wiki_externe

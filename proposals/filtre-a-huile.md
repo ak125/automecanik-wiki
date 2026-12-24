@@ -122,6 +122,106 @@ source_refs:
   cid: sha256:cdad28e2327749850f0b1b472a02efd244fb01768acd18691fb84ee543ed0c37
   captured_at: '2026-11-17'
   confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/mann-filter-com-wl-mo-mann-qualite-oe-20261224-0b6ae1f2.md
+  cid: sha256:bd4a9ba597d95f735a1d6cbd03054c408c0c83421228c4ad290558394f438987
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-entretien-4x4-20261224-e07abc2f.md
+  cid: sha256:69dab790a428eaa9ef88d1cd4efc63bf028a187022cf113c8f9cef5c43580073
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-clapets-20261224-35a30068.md
+  cid: sha256:bebe3eb9a2b036f9310e45d1ea18772edc058dc00dedeca6cd798766b7ec1c09
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-syntec-20261224-dea05e2e.md
+  cid: sha256:f4b30e39092e432db5ff707557c719cb9a878c5cf9b7d19d74edac87e22a7d7b
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-jukehybrid-filtre-20261223-1e0e9df1.md
+  cid: sha256:276e5fba76074e4a82e97bec1d56f8c70b076608884b50ba5f971d6271f338fb
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-niveau-20261224-ef47a564.md
+  cid: sha256:86c62bbb9ab43dd78fe280a7a037d62f44b03fde729915cd213d7cf694afd08e
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-temoin-pression-20261224-d8a42841.md
+  cid: sha256:be312a07db77fec155eb67c21fe858b0839e19e4c8dd7b88c0313da6c0fa36ca
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md
+  cid: sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-entretien-precautions-2026122-7a1ceaf1.md
+  cid: sha256:78807d4d8cc2029c962d16c7c795641d172a1ae3e78058354c1de0ba27974e27
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-levage-20261223-81b290a8.md
+  cid: sha256:207240faf0a100aa93152ff748b2718ae71258939551cdb30d66a386ad6c1179
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-huile-filtre-20261223-28e66463.md
+  cid: sha256:4eb7ca1814ff99c9f50cbd17532cce5b953a600b3a365a363974cfa9fe11a611
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-manocontact-20261224-2368e1e8.md
+  cid: sha256:ed560f4a0b32b201133f44e700a89b9e128c2c0ce684c8b351116bae60b442c4
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-20261224-8bb95f51.md
+  cid: sha256:7dc3944b682e0c05d974e74d91882dcd3bb8df1fa95caaaf923dab972e365dbb
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-suzuki-20261224-f0724c05.md
+  cid: sha256:ce98c0bf6c81057559fd7e9e279bf79f84ea95d8d37c636ca9d95daa5d5df91d
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-uk-20261224-2e866692.md
+  cid: sha256:88f97ea96eb00e61a6ded42f31a9a4296f2aa57734333878820c180300a8f020
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-lv-delphi-huile-20261223-6be417c9.md
+  cid: sha256:5565fff7db9b812ab27e2f60b016b864fc3fd85eb00f89e058079ec1ce8e8fb2
+  captured_at: '2026-12-23'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-mo-delphi-manque-huile-20261224-0b9e8a89.md
+  cid: sha256:13285ca9358b1db5ca50690e027a95f257d9cd26db2b4deab86b88b0289206da
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-filtration-febi-20261222-5aa1e57d.md
+  cid: sha256:468b78b74aaa68216b7636bfb51fd72b455d0ecb7dccff26ab089ca8b2c64f37
+  captured_at: '2026-12-22'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/fr-wikipedia-org-wl-mo-wikipedia-monoxyde-20261224-a682405c.md
+  cid: sha256:f0d02053ec341986ff5516149c4b9de573b3787e07a5fe6b3c0aa859e0d0a281
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-huile-vidange-2026-61640734.md
+  cid: sha256:09c93009b44a88d36c7030b2ca504f48c9de6b2ce736e8b0b3f69e867e2c5f87
+  captured_at: '2026-12-23'
+  confidence: medium
 - kind: external_url
   url: https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html
   captured_at: '2026-09-13'
@@ -136,9 +236,9 @@ provenance:
   promoted_from: proposals/filtre-a-huile.md
   promoted_at: '2026-09-30T22:42:35+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Complément LP-5 : pre_install_checks et professional_help remplis, failure_symptoms en un signe et une vérification par ligne, related_parts corrigée. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22. Mandat ML (2026-12-23) : dépose, pose et contrôles séparés par montage. « Filtre vissé » reprend le texte précédent, avec un titre par étape ; s''y ajoutent le bac de récupération, la cloche pour un filtre bloqué et la consigne sur le cric. « Cartouche » est nouvelle. Dans ces trois blocs, le texte ne nomme plus sa source, sauf une consigne propre à un véhicule ou à une référence ; la source reste dans source_ids. Les captures Ryco, MAHLE (couvercles) et Nissan (vidange, levage) ne sont pas encore actives au catalogue. À confirmer par le département 11 : la liste est dans « Provenance & qualité ». Mandat MO (2026-12-24) : texte affiché plus court et sans nom de véhicule ; cinq consignes dans safety_warnings, cric et chandelles une seule fois ; contrôles après la pose en six lignes par montage ; remise du bouchon de vidange ajoutée au filtre vissé. Les sources restent dans source_ids et dans les notes de la couverture. À relire. Complément MO-3 (même jour) : plus aucun nom de source dans le texte affiché, sauf la liste de marques de quality_tiers ; les phrases portées par un seul fabricant sont retirées ou remplacées par un renvoi. Complément MO-4 (même jour) : niveau d''huile lu avant de démarrer puis relu après l''arrêt ; notice et risque d''incendie dits une fois par bloc ; réponses données sur place. À relire.'
+review_notes: 'Révisée le 2026-12-23 (mandat LP, session Claude Code autrice, pour le département 06) après la troisième relecture de sens indépendante (LD, verdict FAIL) et le tri LF (essai B). Corrigés : valeurs, attributions (Captur 2 et Talisman séparées), précautions absentes d''entity_data, portée des notices, conduite complète du témoin d''arrêt impératif. Complétées avec les dix captures citées : function, variants, selection_criteria, failure_symptoms, quality_tiers, maintenance_interval, faq. Le même jour (complément LP-4) : replacement_guidance retirée, son contenu réparti dans before_replacement, safety_warnings, removal_procedure, installation_procedure, common_mistakes et post_install_checks ; faq réduite aux six questions sans réponse ailleurs ; doublons retirés de failure_symptoms, maintenance_interval et quality_tiers. Complément LP-5 : pre_install_checks et professional_help remplis, failure_symptoms en un signe et une vérification par ligne, related_parts corrigée. Règle de comptage : Filtron et MAHLE sont deux fabricants de filtres ; Renault et Nissan forment un seul groupe (Alliance Renault-Nissan). Un fait ou une précaution porté par une seule source est attribué à cette source ; toute précaution de ce type est « à confirmer par le département 11 » (P52), y compris dans entity_data, où la mention n''est pas répétée car ce texte est affiché. Aucune valeur chiffrée (rotation, couple, délai, intervalle, seuil) : chacune n''a qu''une source. Les trois références external_url désignent les mêmes pages que trois références raw (même document, pas une source indépendante). truth_level L2 conservé. no_disputed_claims reste true : les divergences sont déclarées et attribuées sans être tranchées (section Entretien) ; à trancher par Marwane. Aucune promotion n''est demandée ; seuls les passages corrigés sont à relire (question 44). Historique : révision du 2026-09-30, proposition du 2026-12-11, recalage du 2026-12-20, révisions HE-27 à HE-29 du 2026-12-22. Mandat ML (2026-12-23) : dépose, pose et contrôles séparés par montage. « Filtre vissé » reprend le texte précédent, avec un titre par étape ; s''y ajoutent le bac de récupération, la cloche pour un filtre bloqué et la consigne sur le cric. « Cartouche » est nouvelle. Dans ces trois blocs, le texte ne nomme plus sa source, sauf une consigne propre à un véhicule ou à une référence ; la source reste dans source_ids. Les captures Ryco, MAHLE (couvercles) et Nissan (vidange, levage) ne sont pas encore actives au catalogue. À confirmer par le département 11 : la liste est dans « Provenance & qualité ». Mandat MO (2026-12-24) : texte affiché plus court et sans nom de véhicule ; cinq consignes dans safety_warnings, cric et chandelles une seule fois ; contrôles après la pose en six lignes par montage ; remise du bouchon de vidange ajoutée au filtre vissé. Les sources restent dans source_ids et dans les notes de la couverture. À relire. Complément MO-3 (même jour) : plus aucun nom de source dans le texte affiché, sauf la liste de marques de quality_tiers ; les phrases portées par un seul fabricant sont retirées ou remplacées par un renvoi. Complément MO-4 (même jour) : niveau d''huile lu avant de démarrer puis relu après l''arrêt ; notice et risque d''incendie dits une fois par bloc ; réponses données sur place. Compléments MO-6 et MO-7 (même jour) : deux éditeurs indépendants pour chaque fait affiché, « Selon … » pour une précaution à un seul éditeur, vingt captures ajoutées aux références, FAQ en paires question et réponse. À relire.'
 no_disputed_claims: true
-confidence_score: 0.90
+confidence_score: 0.88
 exportable:
   rag: false
   seo: true
@@ -207,15 +307,21 @@ entity_data:
       content_md: |-
         Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile et les performances du moteur.
 
-        Un filtre vissé peut aussi comporter des clapets. Leur présence dépend du moteur :
+        Il doit retenir les saletés, laisser passer assez d'huile et résister à la pression.
 
-        - **Clapet anti-retour** : il empêche l'huile de s'échapper du filtre quand le moteur est arrêté. Il aide aussi l'huile à arriver au moteur au démarrage.
-        - **Clapet de dérivation (by-pass)** : il s'ouvre sous la montée de pression quand le filtre est colmaté, ou quand l'huile est froide et épaisse. Le moteur reçoit alors une huile non filtrée : une huile sale vaut toujours mieux que pas d'huile du tout, car un manque de lubrification peut endommager le moteur.
+        Il peut aussi comporter des clapets. Leur présence dépend du moteur :
+
+        - **Clapet anti-retour** : il garde l'huile dans le filtre quand le moteur est arrêté. Elle arrive ainsi plus vite au moteur au démarrage.
+        - **Clapet de dérivation (by-pass)** : il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse. Le moteur reçoit alors une huile non filtrée : cela vaut mieux que pas d'huile du tout, car un manque de lubrification peut endommager le moteur.
+        - **Clapet anti-siphon** : sur certains filtres, il retient aussi l'huile du côté de la sortie.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_clapets_filtre_huile
       - oem:ryco_faq_filtres
+      - oem:ryco_clapets_filtre_huile
+      - oem:ryco_syntec_filtre_huile
       - oem:mann_filter_filtres_huile_gamme
+      - oem:hella_filtres_huile
       truth_level: sourced
     variants:
       content_md: |-
@@ -224,44 +330,57 @@ entity_data:
         - **Filtre vissé** : il se visse sur le moteur et se change en entier.
         - **Cartouche** : elle se loge dans un boîtier démontable. Seul l'élément filtrant est renouvelé ; le boîtier reste en place.
 
-        Le média filtrant varie aussi d'un filtre à l'autre.
+        La matière qui retient les saletés varie aussi. Certains filtres emploient des fibres synthétiques.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:mann_filter_filtres_huile_gamme
       - oem:ryco_faq_filtres
       - oem:filtron_oem_remplacement_filtre_huile
+      - oem:ryco_syntec_filtre_huile
+      - oem:mann_filter_qualite_origine
       truth_level: sourced
     selection_criteria:
       content_md: |-
         Le bon filtre dépend du moteur, pas de l'apparence. Des filtres qui se ressemblent peuvent être très différents à l'intérieur. Peuvent changer d'un filtre à l'autre :
 
         - la présence de clapets et leur pression d'ouverture ;
-        - le média filtrant.
+        - le clapet anti-retour, nécessaire selon la position du filtre sur le moteur ;
+        - la matière filtrante et la finesse de filtration ;
+        - la résistance à la pression.
 
         Les dimensions et le filetage ne suffisent donc pas pour choisir. Pour la bonne référence, suivre la notice du véhicule ou les indications du fabricant du filtre.
 
-        Si le témoin de pression d'huile reste allumé après le remplacement, couper le moteur immédiatement et contrôler le niveau d'huile.
+        Plus l'intervalle entre deux vidanges est long, plus la qualité du filtre compte.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_voyant_pression_huile
       - oem:filtron_choisir_bon_filtre
+      - oem:filtron_oem_clapets_filtre_huile
+      - oem:ryco_faq_filtres
+      - oem:ryco_clapets_filtre_huile
+      - oem:hella_filtres_huile
+      - oem:febi_filtration
       truth_level: sourced
     failure_symptoms:
       content_md: |-
         Un symptôme seul ne désigne pas le filtre à huile : le témoin de pression d'huile a plusieurs causes possibles.
 
-        - **Le témoin s'allume au démarrage, puis s'éteint après quelques secondes** : ce fonctionnement peut être normal.
-        - **Le témoin s'allume en roulant, avec le témoin d'arrêt impératif et un signal sonore** : s'arrêter impérativement et immédiatement, de façon compatible avec les conditions de circulation. Couper le contact et ne pas redémarrer le moteur. Vérifier le niveau d'huile ; s'il est normal, l'alerte a une autre cause. Faire appel à un garage.
+        - **Le témoin s'allume quand on met le contact, puis s'éteint** : c'est normal. Il s'éteint quand la pression d'huile monte, au démarrage du moteur.
+        - **Le témoin s'allume en roulant** : s'arrêter dans un endroit sûr dès que la circulation le permet, et couper le moteur. Contrôler le niveau d'huile et en ajouter s'il est bas. Si le niveau est bon ou si le témoin reste allumé, ne pas reprendre la route et faire appel à un garage : continuer peut détruire le moteur.
         - **Le témoin ne s'éteint pas après le remplacement du filtre** : couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
-        - **Le témoin reste allumé alors que le niveau est correct** : laisser le moteur coupé et faire appel à un garage.
+        - **Le témoin reste allumé alors que le niveau est correct** : laisser le moteur coupé et faire appel à un garage. Le capteur de pression, son câblage ou la pompe à huile peuvent être en cause.
         - **Une fuite apparaît près du filtre après la pose** : arrêter le moteur et vérifier que l'ancien joint n'est pas resté en place.
 
         L'affichage du témoin dépend du véhicule : suivre aussi sa notice.
       source_ids:
       - oem:renault_clio5p1_alerte_pression_huile
       - oem:filtron_oem_voyant_pression_huile
+      - oem:filtron_oem_remplacement_filtre_huile
       - oem:mahle_oem_joint_filtre_huile
-      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:ryco_entretien_4x4
+      - oem:kia_temoin_pression_huile
+      - oem:hella_manocontact_huile
+      - oem:hella_temoin_pompe_huile
       truth_level: sourced
     quality_tiers:
       content_md: |-
@@ -279,21 +398,31 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule. Un filtre vissé se remplace toujours en même temps que l'huile moteur. Il n'existe pas de durée ni de kilométrage valables pour tous les véhicules : suivre le document d'entretien du véhicule.
+        Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule, en même temps que l'huile moteur. Il n'existe pas de durée ni de kilométrage valables pour tous les véhicules : suivre le document d'entretien du véhicule.
 
         ### Quand faut-il rapprocher les remplacements ?
 
-        Certains usages peuvent demander un calendrier plus rapproché. Le document d'entretien du véhicule dit lesquels : suivre le calendrier qu'il donne.
+        Certains usages fatiguent l'huile plus vite et demandent un remplacement plus fréquent :
+
+        - les trajets courts et les démarrages répétés ;
+        - la circulation dense ;
+        - les routes ou l'air poussiéreux.
+
+        Le document d'entretien du véhicule donne le calendrier à suivre dans ce cas.
 
         ### Entre deux vidanges
 
-        Contrôler régulièrement le niveau d'huile : un moteur en consomme normalement. Le vérifier aussi avant chaque grand voyage : un manque d'huile risque de détériorer le moteur. Le lire à la jauge, sur sol horizontal, après un arrêt prolongé du moteur et contact coupé.
+        Contrôler régulièrement le niveau d'huile : un moteur en consomme normalement, et un manque d'huile peut le détériorer. Le lire à la jauge, sur sol horizontal, moteur arrêté depuis un moment et contact coupé. Selon Renault, le vérifier aussi avant chaque grand voyage.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_remplacement_filtre_huile
-      - oem:filtron_oem_clapets_filtre_huile
+      - oem:hella_filtres_huile
       - oem:kia_programme_entretien_huile_filtre
+      - oem:delphi_intervalle_huile
+      - oem:ryco_entretien_4x4
       - oem:renault_talisman_niveau_huile
+      - oem:kia_niveau_huile_moteur
+      - oem:delphi_manque_huile_turbo
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -301,24 +430,28 @@ entity_data:
 
         À réunir avant de commencer :
 
-        - Un filtre à huile neuf, prévu pour ce moteur, avec ses joints neufs.
+        - Un filtre à huile neuf, prévu pour ce moteur.
+        - Des joints neufs : vérifier s'ils sont livrés avec le filtre, sinon en prévoir.
         - Le document d'entretien du véhicule, pour l'intervalle, la quantité et le type d'huile.
         - De l'huile moteur neuve, pour le joint et pour le remplissage.
         - Une rondelle neuve pour le bouchon de vidange.
         - Un grand bac pour récupérer l'huile usagée.
         - Des chandelles, si le véhicule doit être levé.
         - Une clé à filtre à huile, si nécessaire.
-        - Un chiffon propre pour la surface de fixation, et un chiffon non pelucheux pour la jauge.
-        - Un entonnoir, ou de quoi protéger la zone de l'orifice de remplissage.
+        - Des chiffons propres, pour la surface de fixation et pour la jauge.
+        - Un entonnoir, pour ne pas renverser d'huile sur le moteur.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
+      - oem:mahle_oem_joint_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:nissan_juke2024_vidange_huile
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
       - oem:filtron_oem_remplacement_filtre_huile
-      - oem:nissan_juke2024_vidange_huile
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:ryco_joints_toriques_couvercle_filtre
+      - oem:ryco_entretien_4x4
+      - oem:kia_niveau_huile_moteur
       truth_level: sourced
     safety_warnings:
       content_md: |-
@@ -326,41 +459,51 @@ entity_data:
 
         Couper le contact avant toute intervention dans le compartiment moteur.
 
-        Attention au moteur : il peut être chaud et son ventilateur peut démarrer à tout moment.
+        Attention au moteur : il peut être chaud et son ventilateur peut démarrer même moteur arrêté.
 
-        Ne pas faire couler d'huile sur une pièce chaude ou électrique : risque d'incendie.
+        Selon Renault, une huile renversée sur une pièce chaude ou électrique peut provoquer un incendie.
 
         Ne jamais faire tourner le moteur dans un local fermé : les gaz d'échappement sont toxiques.
       source_ids:
       - oem:nissan_juke2024_cric_levage
       - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:kia_levage_cric
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
+      - oem:kia_ventilateur_moteur
+      - oem:kia_remplacement_huile_filtre
+      - web:wikipedia_monoxyde_carbone
       truth_level: sourced
     pre_install_checks:
       content_md: |-
         - **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
-        - **Date limite d'utilisation** : suivre les indications du fabricant du filtre.
+        - **Joints neufs** : vérifier qu'ils sont bien là avant de commencer. Changer le filtre, c'est changer ses joints.
+        - **Date limite d'utilisation** : la contrôler avant la pose. Selon Filtron, un filtre dont la date est dépassée peut laisser le témoin de pression d'huile allumé.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
       - oem:filtron_oem_voyant_pression_huile
       - oem:filtron_choisir_bon_filtre
+      - oem:mahle_oem_joint_filtre_huile
+      - oem:ryco_joints_toriques_couvercle_filtre
       truth_level: sourced
     professional_help:
       content_md: |-
         Un garage peut remplacer le filtre à huile. Faire appel à un professionnel dans ces cas :
 
-        - **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié.
-        - **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé.
-        - **Le niveau d'huile est trop haut** : ne pas démarrer.
-        - **Le témoin de pression d'huile s'allume en roulant** : s'arrêter immédiatement, de façon compatible avec les conditions de circulation, et ne pas redémarrer.
+        - **L'outil adapté manque** : selon le moteur, le filtre demande une clé ou une cloche spéciale.
+        - **Le niveau d'huile baisse de façon anormale ou répétée** : un moteur en consomme un peu en temps normal, pas plus. Selon Renault, il faut consulter un garage.
+        - **Le niveau d'huile est trop haut** : le moteur peut être endommagé. Selon Renault, il ne faut pas démarrer.
+        - **Le témoin de pression d'huile s'allume en roulant** : s'arrêter dans un endroit sûr dès que la circulation le permet et couper le moteur. Si le niveau est bon ou si le témoin reste allumé, ne pas reprendre la route.
       source_ids:
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:ryco_faq_filtres
+      - oem:ryco_entretien_4x4
       - oem:renault_captur2_niveau_vidange_huile
-      - oem:renault_entretien_revision_filtre_huile
       - oem:renault_talisman_niveau_huile
       - oem:renault_clio5p1_alerte_pression_huile
+      - oem:kia_niveau_huile_moteur
+      - oem:kia_temoin_pression_huile
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -369,273 +512,376 @@ entity_data:
         **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
         1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-        2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-        3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-        4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
+        2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+        3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+        4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
         5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
-        6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-        7. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-        8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. S'il est bloqué, une cloche à la taille du filtre peut aider.
-        9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
+        6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+        7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+        8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
+        9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint. Un joint resté collé ferait fuir l'huile.
 
         **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
         1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-        2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-        3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-        4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
-        5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous.
-        6. **Accéder au boîtier du filtre** : il se trouve sur le dessus ou sous le moteur, selon le véhicule. Retirer les caches qui en gênent l'accès.
-        7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-        8. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-        9. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté. Un outil inadapté peut abîmer définitivement le boîtier.
+        2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+        3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+        4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
+        5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
+        6. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+        7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+        8. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+        9. **Ouvrir le boîtier** : dévisser le couvercle. Selon MAHLE, un outil inadapté peut abîmer définitivement le boîtier.
         10. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
-        11. **Repérer la place du joint** : bien noter la gorge où il est logé, puis retirer l'ancien joint.
-        12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure, une cassure ou un filetage abîmé. Vérifier que le logement du joint est propre et intact.
+        11. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
+        12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure ou une partie abîmée : le plastique vieillit.
       mountings:
       - name: Filtre vissé
-        hint: 'Le boîtier et l''élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.'
+        hint: Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
         content_md: |-
           1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-          2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-          3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-          4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
+          2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+          3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+          4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
           5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
-          6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-          7. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-          8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. S'il est bloqué, une cloche à la taille du filtre peut aider.
-          9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
+          6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+          7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+          8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
+          9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint. Un joint resté collé ferait fuir l'huile.
         source_ids:
         - oem:filtron_oem_remplacement_filtre_huile
         - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:nissan_juke2024_vidange_huile
         - oem:renault_captur2_niveau_vidange_huile
         - oem:renault_talisman_niveau_huile
         - oem:mahle_oem_conception_filtre_huile
-        - oem:nissan_juke2024_vidange_huile
+        - oem:mahle_oem_joint_filtre_huile
         - oem:ryco_faq_filtres
+        - oem:ryco_entretien_4x4
         - oem:ryco_entretien_voiture_quatre_filtres
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_ventilateur_moteur
+        - oem:kia_levage_cric
+        - oem:kia_remplacement_huile_filtre
+        - oem:nissan_juke_hybride2023_huile_filtre
       - name: Cartouche
-        hint: 'Seul l''élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.'
+        hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
           1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-          2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-          3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-          4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
-          5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous.
-          6. **Accéder au boîtier du filtre** : il se trouve sur le dessus ou sous le moteur, selon le véhicule. Retirer les caches qui en gênent l'accès.
-          7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-          8. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-          9. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté. Un outil inadapté peut abîmer définitivement le boîtier.
+          2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+          3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+          4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
+          5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
+          6. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+          7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+          8. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+          9. **Ouvrir le boîtier** : dévisser le couvercle. Selon MAHLE, un outil inadapté peut abîmer définitivement le boîtier.
           10. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
-          11. **Repérer la place du joint** : bien noter la gorge où il est logé, puis retirer l'ancien joint.
-          12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure, une cassure ou un filetage abîmé. Vérifier que le logement du joint est propre et intact.
+          11. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
+          12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure ou une partie abîmée : le plastique vieillit.
         source_ids:
+        - oem:filtron_oem_remplacement_filtre_huile
+        - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:nissan_juke2024_vidange_huile
+        - oem:renault_captur2_niveau_vidange_huile
+        - oem:renault_talisman_niveau_huile
+        - oem:mahle_oem_conception_filtre_huile
+        - oem:mahle_oem_joint_filtre_huile
+        - oem:mahle_module_couvercle_filtre_huile
         - oem:ryco_joints_toriques_couvercle_filtre
         - oem:ryco_mercedes_a200_entretien
         - oem:ryco_bmw_x5_sdrive25d_entretien
-        - oem:mahle_module_couvercle_filtre_huile
-        - oem:mahle_oem_conception_filtre_huile
-        - oem:filtron_oem_remplacement_filtre_huile
-        - oem:nissan_juke2024_remplacement_filtre_huile
-        - oem:nissan_juke2024_vidange_huile
-        - oem:renault_captur2_niveau_vidange_huile
-        - oem:renault_talisman_niveau_huile
         - oem:ryco_entretien_voiture_quatre_filtres
-      warning_md: |-
-        Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propres consignes de sécurité.
+        - oem:ryco_entretien_4x4
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_ventilateur_moteur
+        - oem:kia_levage_cric
+        - oem:kia_remplacement_huile_filtre
+        - oem:nissan_juke_hybride2023_huile_filtre
+      warning_md: 'Suivre aussi la notice du véhicule : elle donne l''accès au filtre et ses propres consignes de sécurité.'
       source_ids:
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:nissan_juke2024_vidange_huile
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
       - oem:mahle_oem_conception_filtre_huile
-      - oem:nissan_juke2024_vidange_huile
+      - oem:mahle_oem_joint_filtre_huile
       - oem:ryco_faq_filtres
+      - oem:ryco_entretien_4x4
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:kia_niveau_huile_moteur
+      - oem:kia_ventilateur_moteur
+      - oem:kia_levage_cric
+      - oem:kia_remplacement_huile_filtre
+      - oem:nissan_juke_hybride2023_huile_filtre
+      - oem:mahle_module_couvercle_filtre_huile
       - oem:ryco_joints_toriques_couvercle_filtre
       - oem:ryco_mercedes_a200_entretien
       - oem:ryco_bmw_x5_sdrive25d_entretien
-      - oem:mahle_module_couvercle_filtre_huile
-      - oem:ryco_entretien_voiture_quatre_filtres
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        Suivre la notice du véhicule pour le serrage et la quantité d'huile. Ne pas renverser d'huile sur une pièce chaude ou électrique : risque d'incendie.
+        Suivre la notice du véhicule pour le serrage et la quantité d'huile. Ne pas renverser d'huile sur le moteur : elle peut prendre feu.
 
         **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
-        1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne jamais utiliser de lubrifiant solide.
-        2. **Remplir le filtre si le constructeur le demande** : sur un moteur turbocompressé, il peut être nécessaire de remplir le filtre d'huile propre avant de le visser. Consulter les recommandations du constructeur.
+        1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+        2. **Remplir le filtre si le constructeur le demande** : selon Filtron, cela peut être nécessaire sur un moteur turbocompressé, avec de l'huile propre, avant de visser le filtre.
         3. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-        4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le carter moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
-        5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-        6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-        7. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+        4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+        5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+        6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+        7. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
 
         **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
-        1. **Prendre les joints neufs** : remplacer tous les joints par des joints neufs. Vérifier que le joint du couvercle est à la taille de sa gorge.
-        2. **Huiler le joint** : l'enduire d'un film d'huile moteur propre. Ne pas mettre de graisse, elle pourrait provoquer une fuite.
-        3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Ne pas le placer dans le dernier filet du couvercle : il s'y abîmerait et le boîtier fuirait.
-        4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule. Si d'autres pièces sont fournies avec elle, suivre leurs indications de montage.
-        5. **Refermer le couvercle** : le serrer au couple indiqué dans le manuel du véhicule, avec un outil adapté.
-        6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-        7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-        8. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+        1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
+        2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+        3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé : un joint mal posé fait fuir l'huile. Selon Ryco, ne pas le placer dans le dernier filet du couvercle, où il s'abîmerait.
+        4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
+        5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
+        6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+        7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+        8. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
 
         **Avant la remise en service**
 
-        - **Bouchon de vidange** : il est remis en place avec une rondelle neuve et serré, sans excès.
+        - **Bouchon de vidange** : il est remis en place avec une rondelle neuve et bien serré.
         - **Bouchon de remplissage** : il est bien fermé.
-        - **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur.
+        - **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur, sans le dépasser.
       mountings:
       - name: Filtre vissé
-        hint: 'Le boîtier et l''élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.'
+        hint: Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
         content_md: |-
-          1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne jamais utiliser de lubrifiant solide.
-          2. **Remplir le filtre si le constructeur le demande** : sur un moteur turbocompressé, il peut être nécessaire de remplir le filtre d'huile propre avant de le visser. Consulter les recommandations du constructeur.
+          1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+          2. **Remplir le filtre si le constructeur le demande** : selon Filtron, cela peut être nécessaire sur un moteur turbocompressé, avec de l'huile propre, avant de visser le filtre.
           3. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-          4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le carter moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
-          5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-          6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-          7. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+          4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+          5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+          6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+          7. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
         source_ids:
         - oem:filtron_oem_remplacement_filtre_huile
         - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:nissan_juke2024_vidange_huile
         - oem:renault_captur2_niveau_vidange_huile
         - oem:renault_talisman_niveau_huile
         - oem:mahle_oem_conception_filtre_huile
-        - oem:nissan_juke2024_vidange_huile
+        - oem:mahle_oem_joint_filtre_huile
+        - oem:ryco_joints_toriques_couvercle_filtre
         - oem:ryco_bmw_x5_sdrive25d_entretien
         - oem:ryco_mercedes_a200_entretien
+        - oem:ryco_entretien_4x4
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_precautions_compartiment_moteur
       - name: Cartouche
-        hint: 'Seul l''élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.'
+        hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
-          1. **Prendre les joints neufs** : remplacer tous les joints par des joints neufs. Vérifier que le joint du couvercle est à la taille de sa gorge.
-          2. **Huiler le joint** : l'enduire d'un film d'huile moteur propre. Ne pas mettre de graisse, elle pourrait provoquer une fuite.
-          3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Ne pas le placer dans le dernier filet du couvercle : il s'y abîmerait et le boîtier fuirait.
-          4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule. Si d'autres pièces sont fournies avec elle, suivre leurs indications de montage.
-          5. **Refermer le couvercle** : le serrer au couple indiqué dans le manuel du véhicule, avec un outil adapté.
-          6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-          7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-          8. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+          1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
+          2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+          3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé : un joint mal posé fait fuir l'huile. Selon Ryco, ne pas le placer dans le dernier filet du couvercle, où il s'abîmerait.
+          4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
+          5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
+          6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+          7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+          8. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
         source_ids:
+        - oem:mahle_oem_conception_filtre_huile
+        - oem:mahle_oem_joint_filtre_huile
+        - oem:mahle_module_couvercle_filtre_huile
         - oem:ryco_joints_toriques_couvercle_filtre
         - oem:ryco_mercedes_a200_entretien
         - oem:ryco_bmw_x5_sdrive25d_entretien
-        - oem:mahle_module_couvercle_filtre_huile
-        - oem:mahle_oem_conception_filtre_huile
-        - oem:filtron_oem_remplacement_filtre_huile
+        - oem:nissan_juke2024_remplacement_filtre_huile
         - oem:nissan_juke2024_vidange_huile
         - oem:renault_captur2_niveau_vidange_huile
         - oem:renault_talisman_niveau_huile
+        - oem:filtron_oem_remplacement_filtre_huile
+        - oem:ryco_entretien_4x4
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_precautions_compartiment_moteur
       checklist_md: |-
-        - **Bouchon de vidange** : il est remis en place avec une rondelle neuve et serré, sans excès.
+        - **Bouchon de vidange** : il est remis en place avec une rondelle neuve et bien serré.
         - **Bouchon de remplissage** : il est bien fermé.
-        - **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur.
-      warning_md: |-
-        Suivre la notice du véhicule pour le serrage et la quantité d'huile. Ne pas renverser d'huile sur une pièce chaude ou électrique : risque d'incendie.
+        - **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur, sans le dépasser.
+      warning_md: 'Suivre la notice du véhicule pour le serrage et la quantité d''huile. Ne pas renverser d''huile sur le moteur : elle peut prendre feu.'
       source_ids:
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:nissan_juke2024_vidange_huile
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
       - oem:mahle_oem_conception_filtre_huile
+      - oem:mahle_oem_joint_filtre_huile
       - oem:ryco_joints_toriques_couvercle_filtre
-      - oem:ryco_mercedes_a200_entretien
       - oem:ryco_bmw_x5_sdrive25d_entretien
+      - oem:ryco_mercedes_a200_entretien
+      - oem:ryco_entretien_4x4
+      - oem:kia_niveau_huile_moteur
+      - oem:kia_precautions_compartiment_moteur
       - oem:mahle_module_couvercle_filtre_huile
-      - oem:nissan_juke2024_vidange_huile
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Laisser l'ancien joint collé** : il peut provoquer une fuite → vérifier qu'il est retiré avant de poser le filtre neuf.
-        - **Trop serrer le filtre** : ne pas forcer → suivre les indications du fabricant du filtre.
-        - **Se fier au seul tableau de bord pour le niveau d'huile** : il peut n'alerter qu'au niveau minimum → lire le niveau à la jauge, selon la notice du véhicule.
+        - **Laisser l'ancien joint collé** : l'huile peut fuir en grande quantité. → Vérifier qu'il est retiré avant de poser le filtre neuf.
+        - **Trop serrer le filtre** : selon MAHLE, cela peut abîmer la surface et faire fuir le filtre. → Serrer sans forcer, en suivant les indications du fabricant du filtre.
+        - **Attendre le témoin pour contrôler le niveau d'huile** : il ne s'allume que lorsque la pression d'huile est déjà trop basse. → Lire régulièrement le niveau à la jauge, selon la notice du véhicule.
       source_ids:
       - oem:mahle_oem_joint_filtre_huile
       - oem:ryco_entretien_voiture_quatre_filtres
-      - oem:renault_talisman_niveau_huile
+      - oem:ryco_entretien_4x4
       - oem:filtron_oem_remplacement_filtre_huile
-      - oem:renault_captur2_niveau_vidange_huile
+      - oem:renault_talisman_niveau_huile
+      - oem:kia_temoin_pression_huile
+      - oem:kia_niveau_huile_moteur
+      - oem:hella_manocontact_huile
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        Faire ces contrôles dans l'ordre. Suivre la notice du véhicule pour lire le niveau et ajouter de l'huile. Ne pas faire couler d'huile sur le moteur : risque d'incendie.
+        Faire ces contrôles dans l'ordre et suivre la notice du véhicule. Ne pas faire couler d'huile sur le moteur : elle peut prendre feu.
+
+        Trop d'huile peut endommager le moteur. Selon Renault, si le niveau dépasse le maximum, il ne faut pas démarrer : faire appel à un garage.
 
         **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
-        - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-        - **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+        - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
         - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-        - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+        - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
         - **Fuites** : regarder autour du joint du filtre et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
         - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
 
         **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
-        - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-        - **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+        - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
         - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-        - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+        - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
         - **Fuites** : regarder autour du couvercle du boîtier et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
         - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
       mountings:
       - name: Filtre vissé
-        hint: 'Le boîtier et l''élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.'
+        hint: Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
         content_md: |-
-          - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-          - **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+          - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
           - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-          - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+          - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
           - **Fuites** : regarder autour du joint du filtre et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
           - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
         source_ids:
         - oem:filtron_oem_remplacement_filtre_huile
         - oem:filtron_oem_voyant_pression_huile
         - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:nissan_juke2024_vidange_huile
         - oem:renault_captur2_niveau_vidange_huile
         - oem:renault_talisman_niveau_huile
         - oem:mahle_oem_conception_filtre_huile
-        - oem:ryco_mercedes_a200_entretien
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_temoin_pression_huile
+        - oem:kia_precautions_compartiment_moteur
+        - oem:hella_manocontact_huile
+        - web:wikipedia_monoxyde_carbone
       - name: Cartouche
-        hint: 'Seul l''élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.'
+        hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
-          - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-          - **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+          - **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
           - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-          - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+          - **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
           - **Fuites** : regarder autour du couvercle du boîtier et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
           - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
         source_ids:
-        - oem:ryco_joints_toriques_couvercle_filtre
         - oem:filtron_oem_remplacement_filtre_huile
         - oem:filtron_oem_voyant_pression_huile
         - oem:nissan_juke2024_remplacement_filtre_huile
         - oem:nissan_juke2024_vidange_huile
         - oem:renault_captur2_niveau_vidange_huile
         - oem:renault_talisman_niveau_huile
-        - oem:mahle_module_couvercle_filtre_huile
         - oem:mahle_oem_conception_filtre_huile
+        - oem:mahle_module_couvercle_filtre_huile
+        - oem:ryco_joints_toriques_couvercle_filtre
         - oem:ryco_mercedes_a200_entretien
+        - oem:ryco_bmw_x5_sdrive25d_entretien
+        - oem:kia_niveau_huile_moteur
+        - oem:kia_temoin_pression_huile
+        - oem:kia_precautions_compartiment_moteur
+        - oem:hella_manocontact_huile
+        - web:wikipedia_monoxyde_carbone
       warning_md: |-
-        Faire ces contrôles dans l'ordre. Suivre la notice du véhicule pour lire le niveau et ajouter de l'huile. Ne pas faire couler d'huile sur le moteur : risque d'incendie.
+        Faire ces contrôles dans l'ordre et suivre la notice du véhicule. Ne pas faire couler d'huile sur le moteur : elle peut prendre feu.
+
+        Trop d'huile peut endommager le moteur. Selon Renault, si le niveau dépasse le maximum, il ne faut pas démarrer : faire appel à un garage.
       source_ids:
       - oem:filtron_oem_remplacement_filtre_huile
       - oem:filtron_oem_voyant_pression_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:nissan_juke2024_vidange_huile
       - oem:renault_captur2_niveau_vidange_huile
       - oem:renault_talisman_niveau_huile
       - oem:mahle_oem_conception_filtre_huile
-      - oem:ryco_joints_toriques_couvercle_filtre
-      - oem:nissan_juke2024_vidange_huile
+      - oem:kia_niveau_huile_moteur
+      - oem:kia_temoin_pression_huile
+      - oem:kia_precautions_compartiment_moteur
+      - oem:hella_manocontact_huile
+      - web:wikipedia_monoxyde_carbone
       - oem:mahle_module_couvercle_filtre_huile
+      - oem:ryco_joints_toriques_couvercle_filtre
       - oem:ryco_mercedes_a200_entretien
+      - oem:ryco_bmw_x5_sdrive25d_entretien
       truth_level: sourced
     faq:
+      qa:
+      - question: Pourquoi changer le filtre à huile ?
+        answer_md: Parce qu'il se remplit de saletés avec le temps. S'il se bouche, l'huile passe moins bien, ou passe sans être filtrée. Le moteur est alors moins bien graissé et s'use plus vite.
+        source_ids:
+        - oem:mahle_oem_conception_filtre_huile
+        - oem:filtron_oem_clapets_filtre_huile
+        - oem:hella_filtres_huile
+      - question: L'échéance est-elle la même en essence et en diesel ?
+        answer_md: Elle dépend du véhicule et de son moteur. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
+        source_ids:
+        - oem:mahle_oem_conception_filtre_huile
+        - oem:kia_programme_entretien_huile_filtre
+      - question: Peut-on changer le filtre à huile sans faire la vidange ?
+        answer_md: 'Ce n''est pas la bonne méthode : le filtre se change à chaque vidange, en même temps que l''huile. L''huile se vidange avant de déposer le filtre.'
+        source_ids:
+        - oem:filtron_oem_remplacement_filtre_huile
+        - oem:hella_filtres_huile
+        - oem:nissan_juke2024_remplacement_filtre_huile
+      - question: Faut-il changer le joint du filtre à huile ?
+        answer_md: 'Oui : changer le filtre, c''est changer les joints. Retirer toute trace de l''ancien joint, puis enduire le neuf d''huile moteur propre avant de le poser.'
+        source_ids:
+        - oem:mahle_oem_joint_filtre_huile
+        - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:ryco_joints_toriques_couvercle_filtre
+      - question: 'Filtre à huile OE ou adaptable : lequel choisir ?'
+        answer_md: 'Les deux peuvent convenir, si le filtre est prévu pour ce moteur. OE désigne la qualité des pièces montées sur les voitures neuves. Des fabricants de filtres fournissent à la fois les constructeurs et la rechange. L''aspect et les dimensions ne suffisent pas : vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre.'
+        source_ids:
+        - oem:mann_filter_qualite_origine
+        - oem:hella_filtration_premiere_monte
+        - oem:febi_filtration
+        - oem:mahle_oem_conception_filtre_huile
+        - oem:filtron_choisir_bon_filtre
+      - question: Puis-je changer le filtre à huile moi-même ?
+        answer_md: 'Oui, si l''on est bien équipé et à l''aise avec ces gestes. Il faut pouvoir lever le véhicule en sécurité, récupérer l''huile usagée, puis contrôler le niveau et les fuites. Des constructeurs recommandent de confier l''opération à un atelier : c''est le bon choix s''il manque un outil ou en cas de doute.'
+        source_ids:
+        - oem:ryco_entretien_voiture_quatre_filtres
+        - oem:ryco_entretien_4x4
+        - oem:nissan_juke2024_remplacement_filtre_huile
+        - oem:nissan_juke2024_vidange_huile
+        - oem:nissan_juke_hybride2023_huile_filtre
+        - oem:kia_remplacement_huile_filtre
+        - oem:filtron_oem_remplacement_filtre_huile
+      - question: Que faire du filtre et de l'huile usagés ?
+        answer_md: 'Le filtre déposé et l''huile usagée sont des déchets dangereux. Ils ne vont ni dans les ordures ménagères, ni dans la nature : les porter à la déchèterie. Les garder hors de portée des enfants. Se laver les mains après tout contact, car un contact long et répété avec l''huile usagée peut provoquer un cancer de la peau.'
+        source_ids:
+        - oem:filtron_oem_remplacement_filtre_huile
+        - oem:ademe_dechet_filtre_huile
+        - oem:ademe_dechet_huile_vidange
+        - oem:nissan_juke_hybride2023_huile_filtre
+        - oem:kia_remplacement_huile_filtre
       content_md: |-
         ## Pourquoi changer le filtre à huile ?
 
-        Parce qu'un filtre gardé trop longtemps peut se colmater : l'huile passe alors par le clapet de dérivation, s'il en a un, sans être filtrée.
+        Parce qu'il se remplit de saletés avec le temps. S'il se bouche, l'huile passe moins bien, ou passe sans être filtrée. Le moteur est alors moins bien graissé et s'use plus vite.
 
         ## L'échéance est-elle la même en essence et en diesel ?
 
@@ -643,24 +889,43 @@ entity_data:
 
         ## Peut-on changer le filtre à huile sans faire la vidange ?
 
-        Un filtre vissé se remplace toujours en même temps que l'huile moteur. La vidange se fait avant de déposer le filtre. Pour un autre cas, demander la méthode à un garage.
+        Ce n'est pas la bonne méthode : le filtre se change à chaque vidange, en même temps que l'huile. L'huile se vidange avant de déposer le filtre.
 
         ## Faut-il changer le joint du filtre à huile ?
 
         Oui : changer le filtre, c'est changer les joints. Retirer toute trace de l'ancien joint, puis enduire le neuf d'huile moteur propre avant de le poser.
 
+        ## Filtre à huile OE ou adaptable : lequel choisir ?
+
+        Les deux peuvent convenir, si le filtre est prévu pour ce moteur. OE désigne la qualité des pièces montées sur les voitures neuves. Des fabricants de filtres fournissent à la fois les constructeurs et la rechange. L'aspect et les dimensions ne suffisent pas : vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre.
+
+        ## Puis-je changer le filtre à huile moi-même ?
+
+        Oui, si l'on est bien équipé et à l'aise avec ces gestes. Il faut pouvoir lever le véhicule en sécurité, récupérer l'huile usagée, puis contrôler le niveau et les fuites. Des constructeurs recommandent de confier l'opération à un atelier : c'est le bon choix s'il manque un outil ou en cas de doute.
+
         ## Que faire du filtre et de l'huile usagés ?
 
-        Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont pas dans les ordures ménagères.
+        Le filtre déposé et l'huile usagée sont des déchets dangereux. Ils ne vont ni dans les ordures ménagères, ni dans la nature : les porter à la déchèterie. Les garder hors de portée des enfants. Se laver les mains après tout contact, car un contact long et répété avec l'huile usagée peut provoquer un cancer de la peau.
       source_ids:
       - oem:mahle_oem_conception_filtre_huile
-      - oem:filtron_oem_remplacement_filtre_huile
       - oem:filtron_oem_clapets_filtre_huile
+      - oem:hella_filtres_huile
       - oem:kia_programme_entretien_huile_filtre
-      - oem:mahle_oem_joint_filtre_huile
+      - oem:filtron_oem_remplacement_filtre_huile
       - oem:nissan_juke2024_remplacement_filtre_huile
+      - oem:mahle_oem_joint_filtre_huile
       - oem:ryco_joints_toriques_couvercle_filtre
+      - oem:mann_filter_qualite_origine
+      - oem:hella_filtration_premiere_monte
+      - oem:febi_filtration
+      - oem:filtron_choisir_bon_filtre
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:ryco_entretien_4x4
+      - oem:nissan_juke2024_vidange_huile
+      - oem:nissan_juke_hybride2023_huile_filtre
+      - oem:kia_remplacement_huile_filtre
       - oem:ademe_dechet_filtre_huile
+      - oem:ademe_dechet_huile_vidange
       truth_level: sourced
   media:
   - slot: hero
@@ -735,7 +1000,7 @@ Selon Filtron, on peut trouver trois types de clapets dans un filtre vissé ; le
 - **Conditions d'utilisation sévères** — *une seule source, à confirmer par le département 11 :* le programme d'entretien du Kia ProCeed 2021 prévoit, pour l'huile moteur et le filtre à huile, un calendrier plus rapproché quand le véhicule est utilisé dans l'une des conditions qu'il énumère : conduite fréquente sur de courtes distances (le programme fixe des distances selon la température) ; ralenti prolongé du moteur ou conduite à faible vitesse sur de longues distances ; conduite sur routes cahoteuses, poussiéreuses, boueuses, non asphaltées, recouvertes de gravier ou de sel ; conduite dans des zones utilisant du sel ou d'autres matériaux corrosifs ou par temps très froid ; conduite en conditions de poussière forte ; conduite dans une zone à forte circulation ; conduite répétée en côte, en descente ou sur des routes de montagne ; utilisation pour le remorquage ou le camping, et conduite avec chargement sur le toit ; utilisation comme voiture de patrouille, taxi ou autre usage commercial, ou pour le remorquage de véhicules ; conduite fréquente à haute vitesse ou accélération/décélération rapide ; conduite avec arrêts-démarrages fréquents ; utilisation d'une huile moteur qui n'est pas recommandée. Le même programme note : « Étant donné qu'il est normal que de l'huile moteur soit consommée pendant la conduite, le niveau d'huile moteur doit être contrôlé régulièrement » ; « Si l'huile moteur recommandée n'est pas utilisée, remplacez l'huile moteur conformément au calendrier d'entretien dans des conditions d'utilisation extrêmes ». Pour le moteur diesel : « Le niveau d'huile moteur doit être vérifié régulièrement et maintenu correctement. Le fonctionnement avec une quantité insuffisante d'huile peut endommager le moteur et de tels dégâts ne sont pas couverts par la garantie » ; son calendrier s'applique avec un carburant « EN590 ou équivalent ». La phrase suivante de la notice parle, elle, de « spécifications d'huile » qui ne respectent pas la norme EN590, auquel cas l'huile suit le planning d'utilisation rigoureuse : la source est incohérente sur ce point, la fiche ne tranche pas ([programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html)). Les seuils et les intervalles chiffrés de ce programme valent pour ce modèle et ne sont pas repris ici.
 - **Si l'échéance est dépassée** — un filtre gardé trop longtemps peut se colmater ; s'il comporte un clapet de dérivation, selon sa conception, le by-pass s'ouvre alors pour continuer d'alimenter le moteur, avec une huile qui n'est plus filtrée ([Filtron](https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html)). MAHLE confirme que ce clapet garantit l'alimentation en huile quand l'élément est très encrassé ou l'intervalle dépassé ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)). Le média vieillit aussi : la nitration de l'huile et l'accumulation de biodiesel le fragilisent ; à sa limite de fragilisation, il est fatigué et ne retient plus d'impuretés, même s'il n'est pas encore colmaté ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)).
 - **Ce que l'on remplace** — un filtre vissé se change en entier ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; avec une cartouche, seul l'élément filtrant est renouvelé ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)).
-- **Montage** — selon MAHLE, un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)). La préparation, la dépose, la pose, les erreurs et les contrôles sont dans les sections suivantes, une question par section. Elles valent pour un filtre vissé. La procédure de Filtron est donnée d'après le bulletin technique 93-3R1 du Filter Manufacturers Council.
+- **Montage** — selon MAHLE, un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement ([MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/)). La préparation, la dépose, la pose, les erreurs et les contrôles sont dans les sections suivantes, une question par section. Elles séparent le filtre vissé et la cartouche. La procédure de Filtron est donnée d'après le bulletin technique 93-3R1 du Filter Manufacturers Council.
 - **Pièces liées** — huile moteur : le filtre vissé se change toujours en même temps ([Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; bouchon de vidange : son étanchéité se contrôle pendant la même opération ([Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html)) ; filtres à air, à carburant et de climatisation : ils figurent dans le même programme d'entretien du Kia ProCeed 2021, avec leurs propres échéances ([programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html)). Aucune source active ne demande de les changer ensemble.
 - **Divergences déclarées** — les sources ne disent pas toutes la même chose ; la fiche les rapporte sans trancher. (1) Témoin de pression d'huile : la notice Renault Clio 5 traite un allumage en roulant, Filtron un témoin qui ne s'éteint pas après le remplacement du filtre ; ce sont deux situations et deux conduites distinctes (voir « Symptômes & diagnostic »). (2) Valeurs : Filtron (indications du filtre ou de l'emballage) et la notice Nissan Juke donnent des valeurs de serrage différentes ; les temps d'attente avant la lecture du niveau diffèrent aussi, mais pour deux situations distinctes : après un appoint (notice Renault Captur 2), après avoir fait tourner puis arrêté le moteur (notice Nissan Juke) ; aucune valeur n'est reprise ici, il faut suivre celles du constructeur du véhicule et du fabricant du filtre.
 
@@ -745,17 +1010,18 @@ Deux montages existent. Un filtre vissé se change en entier ; avec une cartouch
 
 À réunir avant de commencer :
 
-- Un filtre à huile neuf, prévu pour ce moteur, avec ses joints neufs.
+- Un filtre à huile neuf, prévu pour ce moteur.
+- Des joints neufs : vérifier s'ils sont livrés avec le filtre, sinon en prévoir.
 - Le document d'entretien du véhicule, pour l'intervalle, la quantité et le type d'huile.
 - De l'huile moteur neuve, pour le joint et pour le remplissage.
 - Une rondelle neuve pour le bouchon de vidange.
 - Un grand bac pour récupérer l'huile usagée.
 - Des chandelles, si le véhicule doit être levé.
 - Une clé à filtre à huile, si nécessaire.
-- Un chiffon propre pour la surface de fixation, et un chiffon non pelucheux pour la jauge.
-- Un entonnoir, ou de quoi protéger la zone de l'orifice de remplissage.
+- Des chiffons propres, pour la surface de fixation et pour la jauge.
+- Un entonnoir, pour ne pas renverser d'huile sur le moteur.
 
-Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips). *Précautions à confirmer par le département 11.*
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html).
 
 ## Précautions de sécurité
 
@@ -763,31 +1029,32 @@ Ne jamais se placer sous un véhicule tenu par un cric seul : le poser d'abord s
 
 Couper le contact avant toute intervention dans le compartiment moteur.
 
-Attention au moteur : il peut être chaud et son ventilateur peut démarrer à tout moment.
+Attention au moteur : il peut être chaud et son ventilateur peut démarrer même moteur arrêté.
 
-Ne pas faire couler d'huile sur une pièce chaude ou électrique : risque d'incendie.
+Selon Renault, une huile renversée sur une pièce chaude ou électrique peut provoquer un incendie.
 
 Ne jamais faire tourner le moteur dans un local fermé : les gaz d'échappement sont toxiques.
 
-Sources : [notice Nissan Juke, levage](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0). *Précautions à confirmer par le département 11.*
+Sources : [notice Nissan Juke, levage](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [notice Kia, levage](https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Kia, ventilateur](https://ownersmanual.kia.com/docview/webhelp/doc/dacd0df4-08d2-43db-a78f-508701913bca/topics/chapter7_7_1.html), [notice Kia, huile et filtre](https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html), [Wikipédia, monoxyde de carbone](https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone).
 
 ## Vérifier la pièce avant la pose
 
 - **Filtre prévu pour ce moteur** : ne pas se fier à l'aspect, car des filtres semblables peuvent être très différents à l'intérieur. Vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre. Les critères sont sur la [page des filtres à huile](/pieces/filtre-a-huile-7.html).
-- **Date limite d'utilisation** : suivre les indications du fabricant du filtre.
+- **Joints neufs** : vérifier qu'ils sont bien là avant de commencer. Changer le filtre, c'est changer ses joints.
+- **Date limite d'utilisation** : la contrôler avant la pose. Selon Filtron, un filtre dont la date est dépassée peut laisser le témoin de pression d'huile allumé.
 
-Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html), [Filtron, choix du filtre](https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html). *Précautions à confirmer par le département 11.*
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html), [Filtron, choix du filtre](https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips).
 
 ## Quand confier l'intervention à un professionnel
 
 Un garage peut remplacer le filtre à huile. Faire appel à un professionnel dans ces cas :
 
-- **Une clé spéciale à douille est nécessaire** : cela dépend du moteur. Se renseigner auprès d'un concessionnaire ou d'un atelier qualifié.
-- **Le niveau d'huile baisse de façon anormale ou répétée** : consulter aussitôt un concessionnaire agréé.
-- **Le niveau d'huile est trop haut** : ne pas démarrer.
-- **Le témoin de pression d'huile s'allume en roulant** : s'arrêter immédiatement, de façon compatible avec les conditions de circulation, et ne pas redémarrer.
+- **L'outil adapté manque** : selon le moteur, le filtre demande une clé ou une cloche spéciale.
+- **Le niveau d'huile baisse de façon anormale ou répétée** : un moteur en consomme un peu en temps normal, pas plus. Selon Renault, il faut consulter un garage.
+- **Le niveau d'huile est trop haut** : le moteur peut être endommagé. Selon Renault, il ne faut pas démarrer.
+- **Le témoin de pression d'huile s'allume en roulant** : s'arrêter dans un endroit sûr dès que la circulation le permet et couper le moteur. Si le niveau est bon ou si le témoin reste allumé, ne pas reprendre la route.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [Renault, révision](https://www.renault.fr/entretien/revision.html), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Renault Clio 5 phase 1](https://www.user-manual.renault.com/fr/chapitre1-faites-connaissance-avec-votre-v%C3%A9hicule/temoins-lumineux). *Précautions à confirmer par le département 11.*
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [Ryco, questions](https://rycofilters.com.au/faqs), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Renault Clio 5 phase 1](https://www.user-manual.renault.com/fr/chapitre1-faites-connaissance-avec-votre-v%C3%A9hicule/temoins-lumineux), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html), [notice Kia, témoins](https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html).
 
 ## Dépose de la pièce
 
@@ -796,96 +1063,96 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
 1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
+2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
 5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
-6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-7. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. S'il est bloqué, une cloche à la taille du filtre peut aider.
-9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint.
+6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+8. **Desserrer le filtre** : utiliser la clé si nécessaire, puis le dévisser à la main. Garder le bac dessous : il reste de l'huile dans le filtre.
+9. **Nettoyer la surface de fixation** : l'essuyer sur le moteur et retirer toute trace de l'ancien joint. Un joint resté collé ferait fuir l'huile.
 
 **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
 1. **Garer le véhicule** : choisir une surface plane, serrer le frein de stationnement et arrêter le moteur.
-2. **Couper le contact** : c'est impératif avant toute intervention dans le compartiment moteur.
-3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer à tout moment. Risque de blessure.
-4. **Dévisser le bouchon de remplissage** : le poser sur le couvercle du filtre à air ou une autre surface plane. Il rappelle qu'aucune huile neuve n'a encore été versée.
-5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous.
-6. **Accéder au boîtier du filtre** : il se trouve sur le dessus ou sous le moteur, selon le véhicule. Retirer les caches qui en gênent l'accès.
-7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Si la vidange se fait moteur chaud, veiller à ne pas se brûler si l'huile déborde.
-8. **Contrôler les bouchons de vidange** : vérifier leur étanchéité et les remplacer par des neufs s'ils sont endommagés.
-9. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté. Un outil inadapté peut abîmer définitivement le boîtier.
+2. **Couper le contact** : le faire avant toute intervention dans le compartiment moteur.
+3. **Ouvrir le capot** : attention près du moteur, il peut être chaud et son ventilateur peut démarrer même moteur arrêté. Risque de blessure.
+4. **Ouvrir le bouchon de remplissage** : le dévisser avant de vidanger l'huile.
+5. **Lever le véhicule si besoin** : le poser sur des chandelles avant de passer dessous. Retirer le cache sous le moteur, s'il y en a un.
+6. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+7. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Laisser d'abord tiédir l'huile : chaude, elle brûle. Éviter le contact de l'huile usagée avec la peau et se laver les mains ensuite.
+8. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
+9. **Ouvrir le boîtier** : dévisser le couvercle. Selon MAHLE, un outil inadapté peut abîmer définitivement le boîtier.
 10. **Retirer l'ancienne cartouche** : la sortir du boîtier, ou du couvercle si elle vient avec lui.
-11. **Repérer la place du joint** : bien noter la gorge où il est logé, puis retirer l'ancien joint.
-12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure, une cassure ou un filetage abîmé. Vérifier que le logement du joint est propre et intact.
+11. **Retirer les anciens joints** : bien regarder où ils sont logés, pour poser les neufs à la même place.
+12. **Nettoyer et inspecter** : nettoyer le boîtier et le couvercle, puis chercher une fissure ou une partie abîmée : le plastique vieillit.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [Ryco, questions fréquentes](https://rycofilters.com.au/faqs), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, Mercedes-Benz A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service), [Ryco, BMW X5](https://www.rycofilters.com.au/articles/how-to-bmw-x5-service), [MAHLE, module de filtre](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car). *Précautions à confirmer par le département 11.*
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, questions](https://rycofilters.com.au/faqs), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html), [notice Kia, ventilateur](https://ownersmanual.kia.com/docview/webhelp/doc/dacd0df4-08d2-43db-a78f-508701913bca/topics/chapter7_7_1.html), [notice Kia, levage](https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html), [notice Kia, huile et filtre](https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html), [notice Nissan Juke Hybrid](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/jukehybrid/hf16/e1/2023/remplacement-de-lhuile-moteur-et-du-filtre-huile-1.shtml), [MAHLE, couvercles](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, Mercedes A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service), [Ryco, BMW X5](https://www.rycofilters.com.au/articles/how-to-bmw-x5-service).
 
 ## Pose de la pièce
 
-Suivre la notice du véhicule pour le serrage et la quantité d'huile. Ne pas renverser d'huile sur une pièce chaude ou électrique : risque d'incendie.
+Suivre la notice du véhicule pour le serrage et la quantité d'huile. Ne pas renverser d'huile sur le moteur : elle peut prendre feu.
 
 **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
-1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne jamais utiliser de lubrifiant solide.
-2. **Remplir le filtre si le constructeur le demande** : sur un moteur turbocompressé, il peut être nécessaire de remplir le filtre d'huile propre avant de le visser. Consulter les recommandations du constructeur.
+1. **Huiler le joint** : enduire le joint du filtre neuf d'une fine couche d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+2. **Remplir le filtre si le constructeur le demande** : selon Filtron, cela peut être nécessaire sur un moteur turbocompressé, avec de l'huile propre, avant de visser le filtre.
 3. **Visser le filtre neuf** : le faire avec soin, en engageant bien le filetage et sans forcer.
-4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le carter moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
-5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-7. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+4. **Respecter le serrage** : visser jusqu'à ce que le joint touche le moteur, puis serrer sans forcer, selon les indications du fabricant du filtre. Ne pas les dépasser.
+5. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+6. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+7. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
 
 **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
-1. **Prendre les joints neufs** : remplacer tous les joints par des joints neufs. Vérifier que le joint du couvercle est à la taille de sa gorge.
-2. **Huiler le joint** : l'enduire d'un film d'huile moteur propre. Ne pas mettre de graisse, elle pourrait provoquer une fuite.
-3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Ne pas le placer dans le dernier filet du couvercle : il s'y abîmerait et le boîtier fuirait.
-4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule. Si d'autres pièces sont fournies avec elle, suivre leurs indications de montage.
-5. **Refermer le couvercle** : le serrer au couple indiqué dans le manuel du véhicule, avec un outil adapté.
-6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et le serrer fermement, sans excès. Remonter ensuite les protections retirées.
-7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir ou en protégeant la zone de l'orifice.
-8. **Serrer le bouchon de remplissage** : mal fermé, il peut laisser de l'huile se projeter sur le moteur chaud.
+1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
+2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
+3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé : un joint mal posé fait fuir l'huile. Selon Ryco, ne pas le placer dans le dernier filet du couvercle, où il s'abîmerait.
+4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
+5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
+6. **Remettre le bouchon de vidange** : le nettoyer, le poser avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
+7. **Verser l'huile neuve** : aller jusqu'au niveau recommandé par le constructeur, avec un entonnoir. Trop d'huile peut endommager le moteur.
+8. **Serrer le bouchon de remplissage** : bien le refermer. Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud.
 
 **Avant la remise en service**
 
-- **Bouchon de vidange** : il est remis en place avec une rondelle neuve et serré, sans excès.
+- **Bouchon de vidange** : il est remis en place avec une rondelle neuve et bien serré.
 - **Bouchon de remplissage** : il est bien fermé.
-- **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur.
+- **Huile neuve** : elle est versée jusqu'au niveau recommandé par le constructeur, sans le dépasser.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, Mercedes-Benz A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service), [Ryco, BMW X5](https://www.rycofilters.com.au/articles/how-to-bmw-x5-service), [MAHLE, module de filtre](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml). *Précautions à confirmer par le département 11.*
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, BMW X5](https://www.rycofilters.com.au/articles/how-to-bmw-x5-service), [Ryco, Mercedes A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html), [notice Kia, compartiment moteur](https://ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00769.html), [MAHLE, couvercles](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers).
 
 ## Erreurs à éviter
 
-- **Laisser l'ancien joint collé** : il peut provoquer une fuite → vérifier qu'il est retiré avant de poser le filtre neuf.
-- **Trop serrer le filtre** : ne pas forcer → suivre les indications du fabricant du filtre.
-- **Se fier au seul tableau de bord pour le niveau d'huile** : il peut n'alerter qu'au niveau minimum → lire le niveau à la jauge, selon la notice du véhicule.
+- **Laisser l'ancien joint collé** : l'huile peut fuir en grande quantité. → Vérifier qu'il est retiré avant de poser le filtre neuf.
+- **Trop serrer le filtre** : selon MAHLE, cela peut abîmer la surface et faire fuir le filtre. → Serrer sans forcer, en suivant les indications du fabricant du filtre.
+- **Attendre le témoin pour contrôler le niveau d'huile** : il ne s'allume que lorsque la pression d'huile est déjà trop basse. → Lire régulièrement le niveau à la jauge, selon la notice du véhicule.
 
-Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change). *Précautions à confirmer par le département 11.*
+Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [notice Kia, témoins](https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html), [HELLA, manocontact](https://www.hella.com/techworld/us/ti/oil-pressure-switch/index-2.jsp).
 
 ## Contrôles après la pose
 
-Faire ces contrôles dans l'ordre. Suivre la notice du véhicule pour lire le niveau et ajouter de l'huile. Ne pas faire couler d'huile sur le moteur : risque d'incendie.
+Faire ces contrôles dans l'ordre et suivre la notice du véhicule. Ne pas faire couler d'huile sur le moteur : elle peut prendre feu.
+
+Trop d'huile peut endommager le moteur. Selon Renault, si le niveau dépasse le maximum, il ne faut pas démarrer : faire appel à un garage.
 
 **Filtre vissé** : Le boîtier et l'élément filtrant forment un seul bloc, vissé sur le moteur et changé en entier.
 
-- **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-- **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+- **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
 - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-- **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+- **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
 - **Fuites** : regarder autour du joint du filtre et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
 - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
 
 **Cartouche** : Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
 
-- **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire.
-- **Niveau trop haut** : ne pas démarrer et faire appel à un garage. Le moteur peut être endommagé.
+- **Niveau d'huile, avant de démarrer** : reposer le véhicule au sol, à plat, contact coupé. Laisser à l'huile le temps de descendre, puis lire à la jauge : le niveau doit être entre le minimum et le maximum. S'il est trop bas, ajouter de l'huile et relire. Selon Renault, ne pas démarrer s'il dépasse le maximum.
 - **Jauge et bouchon** : remettre la jauge à fond et bien refermer le bouchon de remplissage.
-- **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre, ou le manomètre indiquer une pression normale. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
+- **Témoin de pression d'huile** : démarrer le moteur, jamais dans un local fermé. Le témoin doit s'éteindre. Sinon, couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire.
 - **Fuites** : regarder autour du couvercle du boîtier et des bouchons de vidange. S'il y a une fuite, arrêter le moteur et corriger.
 - **Niveau d'huile, après l'arrêt** : arrêter le moteur, couper le contact et laisser l'huile redescendre. Relire le niveau, remettre la jauge à fond et refermer le capot.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [MAHLE, module de filtre](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers), [Ryco, Mercedes A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service). *Précautions à confirmer par le département 11.*
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [Filtron, témoin de pression](https://filtron.eu/en/insights/filter-guide/oil-pressure-warning-light-meaning.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [notice Renault Captur 2](https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change), [notice Renault Talisman](https://www.user-manual.renault.com/en/chapitre4-entretien/niveau-huile-moteur-generalites-0), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [notice Kia, niveau d'huile](https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html), [notice Kia, témoins](https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html), [notice Kia, compartiment moteur](https://ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00769.html), [HELLA, manocontact](https://www.hella.com/techworld/us/ti/oil-pressure-switch/index-2.jsp), [Wikipédia, monoxyde de carbone](https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone), [MAHLE, couvercles](https://workshop-heroes.mahle.com/en/article/oil-filter-modules-oil-filter-covers), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips), [Ryco, Mercedes A200](https://www.rycofilters.com.au/articles/how-to-mercedes-benz-a200-service), [Ryco, BMW X5](https://www.rycofilters.com.au/articles/how-to-bmw-x5-service).
 
 ## Marques & qualité
 
@@ -895,33 +1162,45 @@ MAHLE cite trois caractéristiques importantes de qualité de ses filtres à hui
 
 ### Pourquoi changer le filtre à huile ?
 
-Parce qu'un filtre gardé trop longtemps peut se colmater : l'huile passe alors par le clapet de dérivation, s'il en a un, sans être filtrée.
+Parce qu'il se remplit de saletés avec le temps. S'il se bouche, l'huile passe moins bien, ou passe sans être filtrée. Le moteur est alors moins bien graissé et s'use plus vite.
 
-Sources : [Filtron](https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/).
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron](https://filtron.eu/en/insights/filter-guide/spin-on-oil-filter-valves.html), [HELLA, filtres](https://www.hella.com/techworld/au/passenger-car-parts/filters/oil-filters/).
 
 ### L'échéance est-elle la même en essence et en diesel ?
 
 Elle dépend du véhicule et de son moteur. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
 
-Sources : [programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html).
+Sources : [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [programme d'entretien Kia ProCeed 2021](https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/fr_FR/topics/chapter8_4_1.html).
 
 ### Peut-on changer le filtre à huile sans faire la vidange ?
 
-Un filtre vissé se remplace toujours en même temps que l'huile moteur. La vidange se fait avant de déposer le filtre. Pour un autre cas, demander la méthode à un garage.
+Ce n'est pas la bonne méthode : le filtre se change à chaque vidange, en même temps que l'huile. L'huile se vidange avant de déposer le filtre.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml).
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [HELLA, filtres](https://www.hella.com/techworld/au/passenger-car-parts/filters/oil-filters/), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml).
 
 ### Faut-il changer le joint du filtre à huile ?
 
 Oui : changer le filtre, c'est changer les joints. Retirer toute trace de l'ancien joint, puis enduire le neuf d'huile moteur propre avant de le poser.
 
-Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips).
+Sources : [MAHLE, changement du filtre](https://mpulse.mahle.com/en/do-and-get/changing-the-filter.jsp), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [Ryco, joints toriques](https://www.rycofilters.com.au/articles/ryco-o-ring-replacement-tips).
+
+### Filtre à huile OE ou adaptable : lequel choisir ?
+
+Les deux peuvent convenir, si le filtre est prévu pour ce moteur. OE désigne la qualité des pièces montées sur les voitures neuves. Des fabricants de filtres fournissent à la fois les constructeurs et la rechange. L'aspect et les dimensions ne suffisent pas : vérifier la référence dans la notice du véhicule ou auprès du fabricant du filtre.
+
+Sources : [MANN-FILTER, qualité OE](https://www.mann-filter.com/mea-fr/actualites/qualite-oe.html), [HELLA Hengst](https://www.hella.com/partnerworld/uk/Product-range/Filters/PC-Filters-9944/), [febi](https://www.febi.com/car/filtration), [MAHLE](https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/), [Filtron, choix du filtre](https://filtron.eu/en/insights/filter-guide/find-the-correct-filter.html).
+
+### Puis-je changer le filtre à huile moi-même ?
+
+Oui, si l'on est bien équipé et à l'aise avec ces gestes. Il faut pouvoir lever le véhicule en sécurité, récupérer l'huile usagée, puis contrôler le niveau et les fuites. Des constructeurs recommandent de confier l'opération à un atelier : c'est le bon choix s'il manque un outil ou en cas de doute.
+
+Sources : [Ryco, entretien](https://www.rycofilters.com.au/articles/how-to-service-your-car), [Ryco, entretien 4x4](https://www.rycofilters.com.au/articles/how-to-service-your-4wd), [notice Nissan Juke](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-du-filtre-huile-moteur-1.shtml), [notice Nissan Juke, vidange](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/remplacement-de-lhuile-moteur-2.shtml), [notice Nissan Juke Hybrid](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/jukehybrid/hf16/e1/2023/remplacement-de-lhuile-moteur-et-du-filtre-huile-1.shtml), [notice Kia, huile et filtre](https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html), [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html).
 
 ### Que faire du filtre et de l'huile usagés ?
 
-Le filtre déposé et l'huile usagée vont dans des conteneurs spéciaux pour déchets dangereux, afin d'être éliminés sans nuire à l'environnement. Ils ne vont pas dans les ordures ménagères.
+Le filtre déposé et l'huile usagée sont des déchets dangereux. Ils ne vont ni dans les ordures ménagères, ni dans la nature : les porter à la déchèterie. Les garder hors de portée des enfants. Se laver les mains après tout contact, car un contact long et répété avec l'huile usagée peut provoquer un cancer de la peau.
 
-Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [ADEME, filtre à huile](https://quefairedemesdechets.ademe.fr/dechet/filtres-a-huile/).
+Sources : [Filtron, remplacement](https://filtron.eu/en/insights/filter-guide/how-to-change-spin-on-oil-filters.html), [ADEME, filtre à huile](https://quefairedemesdechets.ademe.fr/dechet/filtres-a-huile/), [ADEME, huile de vidange](https://quefairedemesdechets.ademe.fr/dechet/huile-de-vidange/), [notice Nissan Juke Hybrid](https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/jukehybrid/hf16/e1/2023/remplacement-de-lhuile-moteur-et-du-filtre-huile-1.shtml), [notice Kia, huile et filtre](https://ownersmanual.kia.com/full_webhelp/CD/2021/fr_FR/topics/chapter8_7_2.html).
 
 ## Provenance & qualité
 
@@ -937,17 +1216,19 @@ Noms de sources retirés le 2026-12-24 (complément MO-3), à relire : le texte 
 
 Ordre et forme revus le 2026-12-24 (complément MO-4), à relire : dans `post_install_checks`, le niveau d'huile se lit avant de démarrer (ordre de la page Ryco sur la Mercedes A200) et se relit après l'arrêt (Filtron, Nissan) ; « niveau trop haut : ne pas démarrer » vient avant le démarrage. Un renvoi à la notice et le risque d'incendie sont dits une fois par bloc, dans `warning_md` pour la dépose, la pose et les contrôles. La dépose dit de lever le véhicule sur des chandelles et de retirer le cache du dessous ; la pose le fait remonter. « Aucun retour visuel ou sonore » (notice Renault Clio 5) n'est plus affiché, sur demande ; la consigne reste dans « Symptômes & diagnostic ». « Représentant de la marque » devient « garage » dans le texte affiché.
 
-**À confirmer par le département 11** (un seul éditeur, ou un seul groupe ; Renault et Nissan comptent pour un) :
+Sources et FAQ revues le 2026-12-24 (compléments MO-6 et MO-7), à relire. Règle suivie : un fait affiché a deux éditeurs indépendants et ne nomme personne ; une précaution à un seul éditeur reste, avec « Selon … » dans la phrase ; un autre fait à un seul éditeur sort du texte affiché et reste dans le dossier de la gamme. Filtron et MANN-FILTER comptent pour un éditeur, comme Renault, Nissan et Dacia. Vingt captures s'ajoutent aux références : Kia, HELLA, Ryco, Delphi, febi, MANN-FILTER, Nissan, ADEME et, pour les gaz d'échappement, Wikipédia. Quatorze ont été faites ce jour et attendent leur PR dans RAW. Aucune n'est au catalogue des sources. La FAQ est en paires question et réponse (`qa`).
 
-- Renault : contact coupé ; moteur chaud et ventilateur ; brûlure par l'huile à la vidange ; huile sur une pièce chaude ou électrique ; local fermé ; niveau trop haut ; jauge et bouchon refermés ; baisse anormale du niveau ; conduite quand le témoin s'allume en roulant, et quand le tableau de bord ne répond pas.
-- Nissan : véhicule sur surface plane, frein serré, moteur arrêté.
-- Ryco, cartouche : ouvrir le boîtier par son couvercle et sortir la cartouche (décrit sur deux véhicules) ; repérer la gorge du joint ; remplacer tous les joints ; contrôler la taille du joint ; huiler sans graisse ; loger le joint sans le vriller ni le pincer, jamais dans le dernier filet ; nettoyer et inspecter le boîtier ; serrer au couple du manuel ; contrôler les fuites au couvercle.
-- MAHLE, cartouche : un outil inadapté peut abîmer définitivement le module du filtre.
-- MAHLE : un joint resté collé peut allumer le témoin, et un serrage excessif abîme la surface (page écrite pour ses filtres OC 593/3 et OC 593/4). La fuite par un joint resté collé a deux éditeurs (MAHLE, Ryco).
-- Filtron : témoin qui ne s'éteint pas ; lubrifiant solide ; serrage selon le filtre ou l'emballage ; date de péremption ; déchets.
-- Ryco, filtre vissé bloqué : utiliser une cloche à la taille du filtre.
-- Levage : Nissan interdit de se placer sous un véhicule tenu par un cric ; Ryco demande des chandelles. Deux éditeurs, chacun pour une moitié de la consigne.
-- Bouchon de vidange : la rondelle neuve a deux éditeurs (Nissan, Ryco) ; « fermement, sans excès » n'a que Nissan.
+Désaccord, non affirmé dans le texte affiché : MAHLE interdit de serrer le filtre avec l'outil de dépose, Ryco explique comment le faire. Avant la vidange, Kia et Ryco laissent refroidir l'huile ; Nissan fait chauffer un moteur froid, puis attend après l'arrêt. Le texte dit seulement de la laisser tiédir.
+
+**À confirmer par le département 11**, précautions affichées avec « Selon … » (un seul éditeur) :
+
+- Renault : huile sur une pièce chaude ou électrique, risque d'incendie. Kia dit seulement que des huiles inflammables du compartiment moteur peuvent causer un feu et qu'il ne faut pas en renverser. Un document de Volkswagen dit la même chose que Renault ; il a été lu, mais RAW ne peut pas archiver son format.
+- Renault : niveau au-dessus du maximum, ne pas démarrer et appeler un garage. Le risque pour le moteur a deux éditeurs (Renault, Kia).
+- Renault : bouchon de remplissage mal fermé, projection d'huile sur le moteur chaud.
+- Renault : contrôle du niveau avant chaque grand voyage ; baisse anormale ou répétée, consulter un garage.
+- MAHLE : un serrage excessif abîme la surface et fait fuir le filtre ; un outil inadapté abîme le boîtier de la cartouche.
+- Filtron : date de péremption dépassée et témoin qui reste allumé ; bouchon de vidange abîmé à remplacer ; filtre à remplir avant la pose sur certains moteurs turbocompressés.
+- Ryco : joint du couvercle jamais dans le dernier filet.
 
 Ryco et MAHLE disent tous deux qu'un joint de couvercle mal posé fait fuir l'huile.
 

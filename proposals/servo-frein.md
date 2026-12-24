@@ -289,7 +289,7 @@ entity_data:
     variants:
       content_md: |-
         - **Simple ou tandem** : les deux versions existent, selon la voiture.
-        - **Avec ou sans capteur** : certains servofreins ont un capteur de pression, à rebrancher après la pose.
+        - **Avec ou sans capteur** : certains servofreins ont un capteur de pression, à rebrancher après le remontage.
         - **La source de dépression** : le moteur, ou une pompe à part.
       source_ids:
       - oem:zf_systemes_commande_freinage_20261222
@@ -401,7 +401,7 @@ entity_data:
         - Vous ne savez pas si la panne vient du servofrein, de la pompe ou d'un tuyau.
         - Il faut ouvrir le circuit de freinage et vous ne l'avez jamais purgé.
         - La purge demande un appareil de diagnostic, ce qui arrive avec l'ABS.
-        - La pédale reste dure ou molle après la pose.
+        - La pédale reste dure ou molle après le remontage.
       source_ids:
       - oem:brembo_notice_maitre_cylindre_20261222
       - oem:hella_pompe_depression_20261224
@@ -464,7 +464,7 @@ entity_data:
       content_md: |-
         - Vérifier que la pédale est ferme et ne descend pas peu à peu.
         - Voiture à l'arrêt, frein à main serré et moteur en marche, vérifier que la pédale n'est plus dure.
-        - Vérifier le niveau du liquide et l'absence de fuite.
+        - Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier que le voyant de frein est éteint.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
       source_ids:
@@ -605,7 +605,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 ### Formes et types
 
 - **Simple ou tandem** : les deux versions existent, selon la voiture.
-- **Avec ou sans capteur** : certains servofreins ont un capteur de pression, à rebrancher après la pose.
+- **Avec ou sans capteur** : certains servofreins ont un capteur de pression, à rebrancher après le remontage.
 - **La source de dépression** : le moteur, ou une pompe à part.
 
 ## Entretien & bonnes pratiques
@@ -654,7 +654,7 @@ Confier la voiture à un professionnel dans ces cas :
 - Vous ne savez pas si la panne vient du servofrein, de la pompe ou d'un tuyau.
 - Il faut ouvrir le circuit de freinage et vous ne l'avez jamais purgé.
 - La purge demande un appareil de diagnostic, ce qui arrive avec l'ABS.
-- La pédale reste dure ou molle après la pose.
+- La pédale reste dure ou molle après le remontage.
 
 ## Dépose de la pièce
 
@@ -688,7 +688,7 @@ Confier la voiture à un professionnel dans ces cas :
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
 - Voiture à l'arrêt, frein à main serré et moteur en marche, vérifier que la pédale n'est plus dure.
-- Vérifier le niveau du liquide et l'absence de fuite.
+- Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le voyant de frein est éteint.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -731,6 +731,8 @@ Seulement avec une vraie expérience des freins et le bon matériel. Sinon, conf
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MT)**, sans promotion. Aucune fiche n'existait sur main. Une ancienne proposition de juin, fabriquée à partir du RAG, est dans la PR #36 : elle n'a servi ni de source ni de base. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : sept dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
+
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

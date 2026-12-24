@@ -460,125 +460,85 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-maintenance-interval-058
   section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: mann_filter_filtre_habitacle_gamme_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
+  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-maintenance-interval-059
   section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: ryco_habitacle_emplacements_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-maintenance-interval-060
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: valeo_filtres_habitacle_20261115
+  text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
+  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-maintenance-interval-061
+- claim_id: fdh-maintenance-interval-060
   section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: mahle_filtre_habitacle_remplacement_20261222
-  evidence_type: oem_technical_page
+  text_anchor: Contrôler le filtre plus souvent
+  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: fdh-maintenance-interval-061
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Contrôler le filtre plus souvent
+  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
 - claim_id: fdh-maintenance-interval-062
   section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+  text_anchor: une fois par an ou tous les 15 000 km
+  source_slug: mann_filter_filtre_habitacle_gamme_20261115
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fdh-maintenance-interval-063
   section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: renault_climatisation_entretien_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-maintenance-interval-064
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: web_carglass_filtre_habitacle_20260612
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: captured
-- claim_id: fdh-maintenance-interval-065
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: En général, le filtre se change une fois par an
-  source_slug: renault_mag_climatisation_entretien_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-maintenance-interval-066
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: le filtre se change une fois par an
-  source_slug: mann_filter_filtre_habitacle_gamme_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-maintenance-interval-067
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: le filtre se change une fois par an
+  text_anchor: une fois par an ou tous les 15 000 km
   source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-maintenance-interval-068
+- claim_id: fdh-maintenance-interval-064
   section: '## Entretien & bonnes pratiques'
-  text_anchor: le filtre se change une fois par an
+  text_anchor: une fois par an ou tous les 15 000 km
   source_slug: valeo_filtres_habitacle_20261115
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-maintenance-interval-069
+- claim_id: fdh-maintenance-interval-065
   section: '## Entretien & bonnes pratiques'
-  text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
-  source_slug: kia_ceed2024_filtre_habitacle_20261223
-  evidence_type: oem_owner_manual_excerpt
+  text_anchor: une fois par an ou tous les 15 000 km
+  source_slug: mahle_filtre_habitacle_remplacement_20261222
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-maintenance-interval-070
+- claim_id: fdh-maintenance-interval-066
   section: '## Entretien & bonnes pratiques'
-  text_anchor: Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses
-  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+  text_anchor: Certains constructeurs vont jusqu'à deux ans
+  source_slug: mahle_filtre_habitacle_remplacement_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-maintenance-interval-067
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Certains constructeurs vont jusqu'à deux ans
+  source_slug: renault_mag_climatisation_entretien_20261115
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-maintenance-interval-071
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Contrôler le filtre plus souvent
-  source_slug: kia_ceed2024_filtre_habitacle_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-maintenance-interval-072
-  section: '## Entretien & bonnes pratiques'
-  text_anchor: Contrôler le filtre plus souvent
-  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-before-replacement-073
+- claim_id: fdh-before-replacement-068
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -586,7 +546,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-before-replacement-074
+- claim_id: fdh-before-replacement-069
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -594,7 +554,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-075
+- claim_id: fdh-before-replacement-070
   section: '## Avant de remplacer la pièce'
   text_anchor: Le filtre se trouve le plus souvent
   source_slug: ryco_habitacle_emplacements_20261223
@@ -602,7 +562,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-076
+- claim_id: fdh-before-replacement-071
   section: '## Avant de remplacer la pièce'
   text_anchor: Il est parfois au pied du pare-brise
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -610,7 +570,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-077
+- claim_id: fdh-before-replacement-072
   section: '## Avant de remplacer la pièce'
   text_anchor: Il est parfois au pied du pare-brise
   source_slug: ryco_habitacle_emplacements_20261223
@@ -618,7 +578,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-078
+- claim_id: fdh-before-replacement-073
   section: '## Avant de remplacer la pièce'
   text_anchor: La notice du véhicule montre
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -626,7 +586,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-079
+- claim_id: fdh-before-replacement-074
   section: '## Avant de remplacer la pièce'
   text_anchor: avec ses instructions de montage
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
@@ -634,7 +594,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-before-replacement-080
+- claim_id: fdh-before-replacement-075
   section: '## Avant de remplacer la pièce'
   text_anchor: avec ses instructions de montage
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -642,7 +602,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-081
+- claim_id: fdh-before-replacement-076
   section: '## Avant de remplacer la pièce'
   text_anchor: Des outils si l'accès en demande
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -650,7 +610,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-before-replacement-082
+- claim_id: fdh-before-replacement-077
   section: '## Avant de remplacer la pièce'
   text_anchor: Des outils si l'accès en demande
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -658,47 +618,95 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-safety-warnings-083
+- claim_id: fdh-safety-warnings-078
   section: '## Précautions de sécurité'
-  text_anchor: Confier tout travail sur ce circuit à un professionnel
+  text_anchor: En cas de doute
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-079
+  section: '## Précautions de sécurité'
+  text_anchor: En cas de doute
+  source_slug: hella_smart450_filtre_habitacle_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-080
+  section: '## Précautions de sécurité'
+  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser'
+  source_slug: nissan_climatisation_haute_pression_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-081
+  section: '## Précautions de sécurité'
+  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser'
+  source_slug: nissan_climatisation_haute_pression_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-082
+  section: '## Précautions de sécurité'
+  text_anchor: 'Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser'
   source_slug: renault_mag_climatisation_entretien_20261115
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-safety-warnings-083
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-084
   section: '## Précautions de sécurité'
-  text_anchor: Confier tout travail sur ce circuit à un professionnel
-  source_slug: renault_mag_climatisation_entretien_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-085
   section: '## Précautions de sécurité'
-  text_anchor: Suivre la notice du véhicule pour ne pas abîmer
-  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  text_anchor: Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur
+  source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-086
   section: '## Précautions de sécurité'
-  text_anchor: En cas de doute
-  source_slug: ryco_entretien_voiture_quatre_filtres
-  evidence_type: oem_technical_page
+  text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-safety-warnings-087
   section: '## Précautions de sécurité'
-  text_anchor: En cas de doute
-  source_slug: hella_smart450_filtre_habitacle_20261223
-  evidence_type: oem_technical_page
+  text_anchor: 'Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul'
+  source_slug: kia_cd2023_ventilateur_moteur_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-088
+- claim_id: fdh-safety-warnings-088
+  section: '## Précautions de sécurité'
+  text_anchor: 'Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures'
+  source_slug: renault_clio5p1_niveaux_filtres_20261115
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-pre-install-checks-089
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -706,7 +714,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-089
+- claim_id: fdh-pre-install-checks-090
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour ce véhicule
   source_slug: valeo_filtres_habitacle_20261115
@@ -714,7 +722,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-090
+- claim_id: fdh-pre-install-checks-091
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les lire avant la pose
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
@@ -722,7 +730,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-091
+- claim_id: fdh-pre-install-checks-092
   section: '## Vérifier la pièce avant la pose'
   text_anchor: les lire avant la pose
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -730,7 +738,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-092
+- claim_id: fdh-pre-install-checks-093
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le repérer sur le filtre neuf
   source_slug: ryco_habitacle_emplacements_20261223
@@ -738,7 +746,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-pre-install-checks-093
+- claim_id: fdh-pre-install-checks-094
   section: '## Vérifier la pièce avant la pose'
   text_anchor: le repérer sur le filtre neuf
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -746,7 +754,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-professional-help-094
+- claim_id: fdh-professional-help-095
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'accès au filtre est difficile
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -754,7 +762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-professional-help-095
+- claim_id: fdh-professional-help-096
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'accès au filtre est difficile
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -762,26 +770,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-removal-procedure-096
+- claim_id: fdh-removal-procedure-097
   section: '## Dépose de la pièce'
-  text_anchor: ouvrir la boîte à gants et la dégager
+  text_anchor: ouvrir la boîte à gants et l'abaisser
   source_slug: kia_ceed2024_filtre_habitacle_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-removal-procedure-097
-  section: '## Dépose de la pièce'
-  text_anchor: ouvrir la boîte à gants et la dégager
-  source_slug: ryco_habitacle_emplacements_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: fdh-removal-procedure-098
   section: '## Dépose de la pièce'
-  text_anchor: retirer les pièces qui cachent son logement
-  source_slug: hella_smart450_filtre_habitacle_20261223
+  text_anchor: ouvrir la boîte à gants et l'abaisser
+  source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -789,14 +789,14 @@ coverage_entries:
 - claim_id: fdh-removal-procedure-099
   section: '## Dépose de la pièce'
   text_anchor: retirer les pièces qui cachent son logement
-  source_slug: ryco_habitacle_emplacements_20261223
+  source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-removal-procedure-100
   section: '## Dépose de la pièce'
-  text_anchor: Retirer le couvercle du filtre s'il y en a un
+  text_anchor: retirer les pièces qui cachent son logement
   source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -805,14 +805,14 @@ coverage_entries:
 - claim_id: fdh-removal-procedure-101
   section: '## Dépose de la pièce'
   text_anchor: Retirer le couvercle du filtre s'il y en a un
-  source_slug: kia_ceed2024_filtre_habitacle_20261223
-  evidence_type: oem_owner_manual_excerpt
+  source_slug: ryco_habitacle_emplacements_20261223
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-removal-procedure-102
   section: '## Dépose de la pièce'
-  text_anchor: Retirer le couvercle du filtre
+  text_anchor: Retirer le couvercle du filtre s'il y en a un
   source_slug: kia_ceed2024_filtre_habitacle_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -821,15 +821,15 @@ coverage_entries:
 - claim_id: fdh-removal-procedure-103
   section: '## Dépose de la pièce'
   text_anchor: Retirer le couvercle du filtre
-  source_slug: hella_smart450_filtre_habitacle_20261223
-  evidence_type: oem_technical_page
+  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-removal-procedure-104
   section: '## Dépose de la pièce'
-  text_anchor: Repérer le sens de l'ancien filtre
-  source_slug: ryco_habitacle_emplacements_20261223
+  text_anchor: Retirer le couvercle du filtre
+  source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -837,15 +837,15 @@ coverage_entries:
 - claim_id: fdh-removal-procedure-105
   section: '## Dépose de la pièce'
   text_anchor: Repérer le sens de l'ancien filtre
-  source_slug: hella_smart450_filtre_habitacle_20261223
+  source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-installation-procedure-106
-  section: '## Pose de la pièce'
-  text_anchor: Placer le filtre neuf dans le bon sens
-  source_slug: ryco_habitacle_emplacements_20261223
+- claim_id: fdh-removal-procedure-106
+  section: '## Dépose de la pièce'
+  text_anchor: Repérer le sens de l'ancien filtre
+  source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -853,7 +853,7 @@ coverage_entries:
 - claim_id: fdh-installation-procedure-107
   section: '## Pose de la pièce'
   text_anchor: Placer le filtre neuf dans le bon sens
-  source_slug: mahle_filtre_habitacle_remplacement_20261222
+  source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -861,14 +861,14 @@ coverage_entries:
 - claim_id: fdh-installation-procedure-108
   section: '## Pose de la pièce'
   text_anchor: Placer le filtre neuf dans le bon sens
-  source_slug: hella_smart450_filtre_habitacle_20261223
+  source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-installation-procedure-109
   section: '## Pose de la pièce'
-  text_anchor: Remettre le couvercle du filtre s'il y en a un
+  text_anchor: Placer le filtre neuf dans le bon sens
   source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -876,7 +876,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-installation-procedure-110
   section: '## Pose de la pièce'
-  text_anchor: Remettre le couvercle du filtre
+  text_anchor: Remettre le couvercle du filtre s'il y en a un
   source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -885,14 +885,14 @@ coverage_entries:
 - claim_id: fdh-installation-procedure-111
   section: '## Pose de la pièce'
   text_anchor: Remettre le couvercle du filtre
-  source_slug: kia_ceed2024_filtre_habitacle_20261223
-  evidence_type: oem_owner_manual_excerpt
+  source_slug: hella_smart450_filtre_habitacle_20261223
+  evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-installation-procedure-112
   section: '## Pose de la pièce'
-  text_anchor: Remonter les autres pièces dans l'ordre inverse du démontage
+  text_anchor: Remettre le couvercle du filtre
   source_slug: kia_ceed2024_filtre_habitacle_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -901,14 +901,14 @@ coverage_entries:
 - claim_id: fdh-installation-procedure-113
   section: '## Pose de la pièce'
   text_anchor: Remonter les autres pièces dans l'ordre inverse du démontage
-  source_slug: hella_smart450_filtre_habitacle_20261223
-  evidence_type: oem_technical_page
+  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-installation-procedure-114
   section: '## Pose de la pièce'
-  text_anchor: dans l'ordre inverse du démontage
+  text_anchor: Remonter les autres pièces dans l'ordre inverse du démontage
   source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -917,12 +917,20 @@ coverage_entries:
 - claim_id: fdh-installation-procedure-115
   section: '## Pose de la pièce'
   text_anchor: dans l'ordre inverse du démontage
+  source_slug: hella_smart450_filtre_habitacle_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-installation-procedure-116
+  section: '## Pose de la pièce'
+  text_anchor: dans l'ordre inverse du démontage
   source_slug: kia_ceed2024_filtre_habitacle_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-116
+- claim_id: fdh-common-mistakes-117
   section: '## Erreurs à éviter'
   text_anchor: il filtre moins bien
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -930,7 +938,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-117
+- claim_id: fdh-common-mistakes-118
   section: '## Erreurs à éviter'
   text_anchor: il filtre moins bien
   source_slug: kia_ceed2024_filtre_habitacle_20261223
@@ -938,7 +946,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-118
+- claim_id: fdh-common-mistakes-119
   section: '## Erreurs à éviter'
   text_anchor: suivre la flèche
   source_slug: ryco_habitacle_emplacements_20261223
@@ -946,7 +954,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-119
+- claim_id: fdh-common-mistakes-120
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent, avec de mauvaises odeurs
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -954,7 +962,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-120
+- claim_id: fdh-common-mistakes-121
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent, avec de mauvaises odeurs
   source_slug: renault_mag_climatisation_entretien_20261115
@@ -962,7 +970,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-121
+- claim_id: fdh-common-mistakes-122
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -970,7 +978,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-common-mistakes-122
+- claim_id: fdh-common-mistakes-123
   section: '## Erreurs à éviter'
   text_anchor: des moisissures et des bactéries s'installent
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -978,7 +986,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-post-install-checks-123
+- claim_id: fdh-post-install-checks-124
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elles sont toutes remises en place
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -986,7 +994,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-post-install-checks-124
+- claim_id: fdh-post-install-checks-125
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elles sont toutes remises en place
   source_slug: kia_ceed2024_filtre_habitacle_20261223
@@ -994,7 +1002,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-post-install-checks-125
+- claim_id: fdh-post-install-checks-126
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elle fonctionne normalement
   source_slug: ryco_entretien_voiture_quatre_filtres
@@ -1002,7 +1010,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-post-install-checks-126
+- claim_id: fdh-post-install-checks-127
   section: '## Contrôles après la pose'
   text_anchor: vérifier qu'elle fonctionne normalement
   source_slug: kia_ceed2024_filtre_habitacle_20261223
@@ -1010,31 +1018,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-127
-  section: '### Quand changer le filtre d''habitacle ?'
-  text_anchor: En général, une fois par an
-  source_slug: mann_filter_filtre_habitacle_gamme_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: fdh-faq-128
-  section: '### Quand changer le filtre d''habitacle ?'
-  text_anchor: En général, une fois par an
-  source_slug: ryco_habitacle_emplacements_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-129
-  section: '### Quand changer le filtre d''habitacle ?'
-  text_anchor: En général, une fois par an
-  source_slug: valeo_filtres_habitacle_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-faq-130
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
   source_slug: kia_ceed2024_filtre_habitacle_20261223
@@ -1042,7 +1026,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-131
+- claim_id: fdh-faq-129
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1050,7 +1034,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-132
+- claim_id: fdh-faq-130
   section: '### Quand changer le filtre d''habitacle ?'
   text_anchor: Le programme d'entretien du véhicule donne
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
@@ -1058,7 +1042,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-133
+- claim_id: fdh-faq-131
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -1066,9 +1050,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-134
+- claim_id: fdh-faq-132
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
+  source_slug: mann_filter_filtre_habitacle_gamme_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-133
+  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
+  text_anchor: Les signes sont de mauvaises odeurs
+  source_slug: web_carglass_filtre_habitacle_20260612
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: fdh-faq-134
+  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
+  text_anchor: Les signes sont de mauvaises odeurs
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
   evidence_type: brochure_marketing
   confidence: medium
@@ -1077,15 +1077,15 @@ coverage_entries:
 - claim_id: fdh-faq-135
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
-  source_slug: web_carglass_filtre_habitacle_20260612
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: captured
+  source_slug: delphi_filtre_habitacle_role_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
 - claim_id: fdh-faq-136
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
-  source_slug: mann_filter_filtre_habitacle_gamme_20261115
+  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1101,30 +1101,30 @@ coverage_entries:
 - claim_id: fdh-faq-138
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
-  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-faq-139
-  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
-  text_anchor: Les signes sont de mauvaises odeurs
-  source_slug: delphi_filtre_habitacle_role_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-140
-  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
-  text_anchor: Les signes sont de mauvaises odeurs
   source_slug: web_carglass_filtre_habitacle_20260612
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
-- claim_id: fdh-faq-141
+- claim_id: fdh-faq-139
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les signes sont de mauvaises odeurs
+  source_slug: mann_filter_filtre_habitacle_gamme_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-140
+  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
+  text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
+  source_slug: delphi_filtre_habitacle_role_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-141
+  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
+  text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
   evidence_type: brochure_marketing
   confidence: medium
@@ -1132,29 +1132,13 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-142
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
-  text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
-  source_slug: delphi_filtre_habitacle_role_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-143
-  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
-  text_anchor: de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante
-  source_slug: mann_filter_filtre_habitacle_gamme_20261115
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-faq-144
-  section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-145
+- claim_id: fdh-faq-143
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -1162,7 +1146,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-146
+- claim_id: fdh-faq-144
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: Les vitres peuvent aussi s'embuer
   source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
@@ -1170,7 +1154,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-147
+- claim_id: fdh-faq-145
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: s'il est très sale, le changer
   source_slug: mahle_aftermarket_filtres_habitacle_20261223
@@ -1178,7 +1162,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-148
+- claim_id: fdh-faq-146
   section: '### Comment savoir s''il faut changer le filtre d''habitacle ?'
   text_anchor: s'il est très sale, le changer
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -1186,7 +1170,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-149
+- claim_id: fdh-faq-147
   section: '### Comment changer le filtre d''habitacle ?'
   text_anchor: poser le neuf dans le bon sens
   source_slug: ryco_habitacle_emplacements_20261223
@@ -1194,7 +1178,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-150
+- claim_id: fdh-faq-148
   section: '### Comment changer le filtre d''habitacle ?'
   text_anchor: poser le neuf dans le bon sens
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -1202,7 +1186,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-151
+- claim_id: fdh-faq-149
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre dans la voiture
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1210,7 +1194,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-152
+- claim_id: fdh-faq-150
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1218,7 +1202,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-153
+- claim_id: fdh-faq-151
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il nettoie l'air qui entre
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -1226,7 +1210,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-154
+- claim_id: fdh-faq-152
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière, le pollen et la suie
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1234,7 +1218,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-155
+- claim_id: fdh-faq-153
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1242,9 +1226,25 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-156
+- claim_id: fdh-faq-154
   section: '### À quoi sert le filtre d''habitacle ?'
   text_anchor: Il retient la poussière
+  source_slug: delphi_filtre_habitacle_role_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-155
+  section: '### Où se trouve le filtre d''habitacle ?'
+  text_anchor: Le plus souvent derrière
+  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-156
+  section: '### Où se trouve le filtre d''habitacle ?'
+  text_anchor: Le plus souvent derrière
   source_slug: delphi_filtre_habitacle_role_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1253,28 +1253,12 @@ coverage_entries:
 - claim_id: fdh-faq-157
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Le plus souvent derrière
-  source_slug: hella_techworld_filtres_habitacle_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fdh-faq-158
-  section: '### Où se trouve le filtre d''habitacle ?'
-  text_anchor: Le plus souvent derrière
-  source_slug: delphi_filtre_habitacle_role_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: fdh-faq-159
-  section: '### Où se trouve le filtre d''habitacle ?'
-  text_anchor: Le plus souvent derrière
   source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-160
+- claim_id: fdh-faq-158
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Il est parfois au pied du pare-brise
   source_slug: hella_smart450_filtre_habitacle_20261223
@@ -1282,7 +1266,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-161
+- claim_id: fdh-faq-159
   section: '### Où se trouve le filtre d''habitacle ?'
   text_anchor: Il est parfois au pied du pare-brise
   source_slug: ryco_habitacle_emplacements_20261223
@@ -1290,7 +1274,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-162
+- claim_id: fdh-faq-160
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Suivre la flèche du filtre
   source_slug: ryco_habitacle_emplacements_20261223
@@ -1298,7 +1282,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-163
+- claim_id: fdh-faq-161
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Suivre la flèche du filtre
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -1306,7 +1290,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-164
+- claim_id: fdh-faq-162
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Mal posé, il filtre moins bien
   source_slug: mahle_filtre_habitacle_remplacement_20261222
@@ -1314,7 +1298,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-165
+- claim_id: fdh-faq-163
   section: '### Dans quel sens monter le filtre d''habitacle ?'
   text_anchor: Mal posé, il filtre moins bien
   source_slug: kia_ceed2024_filtre_habitacle_20261223
@@ -1322,7 +1306,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-166
+- claim_id: fdh-faq-164
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Un filtre bouché laisse passer moins d'air
   source_slug: delphi_filtre_habitacle_role_20261223
@@ -1330,7 +1314,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-167
+- claim_id: fdh-faq-165
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Un filtre bouché laisse passer moins d'air
   source_slug: hella_techworld_filtres_habitacle_gamme_20261222
@@ -1338,7 +1322,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-168
+- claim_id: fdh-faq-166
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: laisse passer moins d'air
   source_slug: mahle_aftermarket_filtres_habitacle_20261223
@@ -1346,9 +1330,25 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fdh-faq-169
+- claim_id: fdh-faq-167
   section: '### Pourquoi changer le filtre d''habitacle ?'
   text_anchor: Des moisissures et des bactéries peuvent s'y développer
+  source_slug: mahle_filtre_habitacle_remplacement_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-168
+  section: '### Pourquoi changer le filtre d''habitacle ?'
+  text_anchor: Des moisissures et des bactéries peuvent s'y développer
+  source_slug: delphi_filtre_habitacle_role_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-169
+  section: '### Pourquoi changer le filtre d''habitacle ?'
+  text_anchor: Des moisissures et des bactéries peuvent
   source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1356,7 +1356,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-170
   section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Des moisissures et des bactéries peuvent s'y développer
+  text_anchor: Des moisissures et des bactéries peuvent
   source_slug: delphi_filtre_habitacle_role_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1364,7 +1364,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-171
   section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Des moisissures et des bactéries peuvent
+  text_anchor: Respirer un air pollué peut nuire à la santé
   source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1372,40 +1372,136 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-172
   section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Des moisissures et des bactéries peuvent
-  source_slug: delphi_filtre_habitacle_role_20261223
+  text_anchor: Respirer un air pollué peut nuire à la santé
+  source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-faq-173
   section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Respirer un air pollué peut nuire à la santé
-  source_slug: mahle_filtre_habitacle_remplacement_20261222
+  text_anchor: Respirer un air pollué
+  source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-faq-174
   section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Respirer un air pollué peut nuire à la santé
-  source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+  text_anchor: Respirer un air pollué
+  source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fdh-faq-175
-  section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Respirer un air pollué
-  source_slug: filtron_pourquoi_remplacer_filtre_habitacle_20261222
+  section: '### Quand changer le filtre d''habitacle ?'
+  text_anchor: une fois par an ou tous les 15 000 km
+  source_slug: mann_filter_filtre_habitacle_gamme_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-176
+  section: '### Quand changer le filtre d''habitacle ?'
+  text_anchor: une fois par an ou tous les 15 000 km
+  source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fdh-faq-176
-  section: '### Pourquoi changer le filtre d''habitacle ?'
-  text_anchor: Respirer un air pollué
+- claim_id: fdh-faq-177
+  section: '### Quand changer le filtre d''habitacle ?'
+  text_anchor: une fois par an ou tous les 15 000 km
+  source_slug: valeo_filtres_habitacle_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-178
+  section: '### Quand changer le filtre d''habitacle ?'
+  text_anchor: une fois par an ou tous les 15 000 km
   source_slug: mahle_filtre_habitacle_remplacement_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-179
+  section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
+  text_anchor: Les voitures récentes en ont un le plus souvent
+  source_slug: web_carglass_filtre_habitacle_20260612
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: fdh-faq-180
+  section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
+  text_anchor: Les voitures récentes en ont un le plus souvent
+  source_slug: valeo_filtres_habitacle_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-181
+  section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
+  text_anchor: Les voitures récentes en ont un le plus souvent
+  source_slug: ryco_habitacle_emplacements_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-182
+  section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
+  text_anchor: Certaines voitures plus anciennes n'en ont pas
+  source_slug: mahle_aftermarket_filtres_habitacle_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-183
+  section: '### Toutes les voitures ont-elles un filtre d''habitacle ?'
+  text_anchor: Certaines voitures plus anciennes n'en ont pas
+  source_slug: valeo_filtres_habitacle_20261115
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fdh-faq-184
+  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
+  text_anchor: quand la notice du véhicule décrit les gestes
+  source_slug: kia_ceed2024_filtre_habitacle_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-185
+  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
+  text_anchor: quand la notice du véhicule décrit les gestes
+  source_slug: ryco_habitacle_emplacements_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-186
+  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
+  text_anchor: confier ce travail à un mécanicien
+  source_slug: hella_smart450_filtre_habitacle_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-187
+  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
+  text_anchor: confier ce travail à un mécanicien
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fdh-faq-188
+  section: '### Peut-on changer le filtre d''habitacle soi-même ?'
+  text_anchor: confier ce travail à un mécanicien
+  source_slug: ryco_entretien_voiture_quatre_filtres
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

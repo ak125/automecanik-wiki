@@ -267,6 +267,63 @@ sources:
       capture RAW porte license: null, license_status: unknown. Valeur alignée
       sur les autres captures (revue interne).
 
+  - slug: nissan_precautions_entretien_20261224
+    title: 'Nissan Qashqai e-POWER 2024 — précautions d’entretien, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
+      expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+      Portée : précautions générales sous le capot ; les consignes haute tension valent pour le système e-POWER seulement.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: nissan_climatisation_haute_pression_20261224
+    title: 'Notice Nissan — entretien de la climatisation, réfrigérant sous haute pression'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-261eee51b4dc40e38e832913f12eb3b7f3251ef129e27ef4d5dd071493ed4a8a
+      expected_sha256: 'sha256:e5ac616d1885e1996120219d49477966e7a32709603408eaeeb91faca7b036de'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/nissan-fr-wl-mq-nissan-climatisation-20261224-261eee51.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/entretien-de-la-climatisation-1.shtml
+      Portée : notice d'un modèle Nissan ; consigne de sécurité sur le circuit de climatisation.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
+  - slug: kia_cd2023_ventilateur_moteur_20261224
+    title: 'Kia 2023 (code CD) — niveau du liquide de refroidissement et ventilateur, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bd8f9e2ea92c4124c4bdd008b2dbf1e37998138467a3b553926203174a9cddbe
+      expected_sha256: 'sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+      Portée : ventilateur qui peut tourner moteur arrêté ; attendre que le moteur refroidisse.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+
   - slug: wikipedia_fr_dacia
     title: 'Wikipedia FR — Dacia (constructeur)'
     type: wiki_externe

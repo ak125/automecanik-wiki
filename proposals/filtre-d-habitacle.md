@@ -38,11 +38,6 @@ source_refs:
   captured_at: '2026-12-22'
   confidence: high
 - kind: raw
-  path: sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-climatisation-20261-3618c53c.md
-  cid: sha256:97661f476e78769b9452b83dcab26307231dfecc6601661128dac1a3c6de52de
-  captured_at: '2026-11-15'
-  confidence: medium
-- kind: raw
   path: sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-mag-clim-20261115-2059fa62.md
   cid: sha256:7b962ebb7e33dab68e250720a1f1e9df246ad473fddbb43324d4d7ede081876c
   captured_at: '2026-11-15'
@@ -82,6 +77,26 @@ source_refs:
   cid: sha256:cb02b2547672a5476c2e5f34315ecc3a4a95ebae792a0b3da3bb2300771e3b5f
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/user-manual-renault-com-wl-filtre-a-air-renault-notice-filtr-02aebf07.md
+  cid: sha256:e8d1142018e75e730b775d2f908d2faf7aa7aa0ba77fcd84e21219a98a6f25cc
+  captured_at: '2026-11-15'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md
+  cid: sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-d-habitacle/nissan-fr-wl-mq-nissan-climatisation-20261224-261eee51.md
+  cid: sha256:e5ac616d1885e1996120219d49477966e7a32709603408eaeeb91faca7b036de
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md
+  cid: sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.mann-filter.com/fr-fr/produits/filtre-habitacle.html
   captured_at: '2026-11-15'
@@ -97,9 +112,6 @@ source_refs:
 - kind: external_url
   url: https://filtron.eu/en/insights/filter-guide/why-replace-cabin-air-filter.html
   captured_at: '2026-12-22'
-- kind: external_url
-  url: https://www.renault.fr/entretien/climatisation.html
-  captured_at: '2026-11-15'
 - kind: external_url
   url: https://www.renault.fr/renault-mag/thematique-conseils/climatisation-auto-comment-bien-l-entretenir.html
   captured_at: '2026-11-15'
@@ -124,14 +136,26 @@ source_refs:
 - kind: external_url
   url: https://www.hella.com/techworld/us/bi/replacement-of-cabin-air-filter-for-mcc-smart/
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.user-manual.renault.com/fr/chapitre4-entretien/niveaux-filtres
+  captured_at: '2026-11-15'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/entretien-de-la-climatisation-1.shtml
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+  captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: proposals/filtre-d-habitacle.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #165 (33c1b050), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en huit questions séparées. Remarques de la relecture #181 reprises en retirant ou en citant : alias « filtre de climatisation » retiré (sans source) ; « aucun signe ne désigne le filtre à lui seul » et « le plan du constructeur fait foi » retirés ; bruit de plus en plus fort attribué à Carglass seul ; avertissement de Renault cité en entier ; risques pour la santé ajoutés. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco, Kia Ceed 2024, Delphi, MAHLE Aftermarket, HELLA (Smart 450) ; une capture Ryco reprise de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL) ; les deux pages MAHLE, les deux pages HELLA et les deux pages Ryco comptent chacune pour un éditeur. Chiffres retenus, chacun à deux éditeurs indépendants au moins : un an ou 15 000 km (MANN-FILTER, Ryco, Valeo, MAHLE) ; 15 000 à 20 000 km (Renault, Carglass) ; deux ans (MAHLE, Renault). Divergence dite sans être tranchée : ces trois échéances. Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : circuit de climatisation sous pression (Renault), flèche de pose (Ryco), autres pièces à ne pas abîmer (Kia). Sans source, donc absents : contact coupé, couleurs des filtres, connecteur d''airbag, produit antibactérien à appliquer soi-même. Une seule source est active à cette date (Carglass). Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; consignes de sécurité à un seul éditeur changées en renvoi au professionnel ou à la notice ; gestes propres à la Kia Ceed 2024 et à la Smart 450 retirés ou renvoyés à la notice. Les échéances en kilomètres et celle de deux ans, qui divergent, ne sont plus affichées : le texte garde le programme d''entretien et une fois par an. À relire. Compléments MQ-1 et MQ-2 : chaque phrase affichée tient à deux éditeurs indépendants, ou renvoie à la notice ou au professionnel ; aucun nom de source hors de la liste des marques.'
+review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #165 (33c1b050), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en huit questions séparées. Remarques de la relecture #181 reprises en retirant ou en citant : alias « filtre de climatisation » retiré (sans source) ; « aucun signe ne désigne le filtre à lui seul » et « le plan du constructeur fait foi » retirés ; bruit de plus en plus fort attribué à Carglass seul ; avertissement de Renault cité en entier ; risques pour la santé ajoutés. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco, Kia Ceed 2024, Delphi, MAHLE Aftermarket, HELLA (Smart 450) ; une capture Ryco reprise de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL) ; les deux pages MAHLE, les deux pages HELLA et les deux pages Ryco comptent chacune pour un éditeur. Chiffres retenus, chacun à deux éditeurs indépendants au moins : un an ou 15 000 km (MANN-FILTER, Ryco, Valeo, MAHLE) ; 15 000 à 20 000 km (Renault, Carglass) ; deux ans (MAHLE, Renault). Divergence dite sans être tranchée : ces trois échéances. Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : circuit de climatisation sous pression (Renault), flèche de pose (Ryco), autres pièces à ne pas abîmer (Kia). Sans source, donc absents : contact coupé, couleurs des filtres, connecteur d''airbag, produit antibactérien à appliquer soi-même. Une seule source est active à cette date (Carglass). Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; consignes de sécurité à un seul éditeur changées en renvoi au professionnel ou à la notice ; gestes propres à la Kia Ceed 2024 et à la Smart 450 retirés ou renvoyés à la notice. Les échéances en kilomètres et celle de deux ans, qui divergent, ne sont plus affichées : le texte garde le programme d''entretien et une fois par an. À relire. Compléments MQ-1 et MQ-2 : chaque phrase affichée tient à deux éditeurs indépendants, ou renvoie à la notice ou au professionnel ; aucun nom de source hors de la liste des marques. Compléments MQ-3 à MQ-5 (2026-12-24) : faits et précautions retirés remis avec un deuxième éditeur (PR RAW 108, non fusionnée) ou, pour une précaution à un seul éditeur, avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
 no_disputed_claims: true
-confidence_score: 0.88
+confidence_score: 0.89
 exportable:
   rag: false
   seo: true
@@ -258,7 +282,7 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an. Le kilométrage conseillé change selon les véhicules.
+        Suivre le programme d'entretien du véhicule. Le repère le plus courant est une fois par an ou tous les 15 000 km. Certains constructeurs vont jusqu'à deux ans.
 
         Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses.
       source_ids:
@@ -268,8 +292,6 @@ entity_data:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:valeo_filtres_habitacle_20261115
       - oem:mahle_filtre_habitacle_remplacement_20261222
-      - oem:renault_climatisation_entretien_20261115
-      - web:web_carglass_filtre_habitacle_20260612
       - oem:renault_mag_climatisation_entretien_20261115
       truth_level: sourced
     before_replacement:
@@ -291,18 +313,23 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Ne pas toucher au circuit de climatisation.
+        Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser.
 
-        Confier tout travail sur ce circuit à un professionnel.
+        Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
-        Suivre la notice du véhicule pour ne pas abîmer d'autres pièces en dégageant l'accès.
+        Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
+
+        Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul.
 
         En cas de doute, confier le remplacement du filtre à un mécanicien.
       source_ids:
-      - oem:renault_mag_climatisation_entretien_20261115
-      - oem:kia_ceed2024_filtre_habitacle_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:hella_smart450_filtre_habitacle_20261223
+      - oem:nissan_climatisation_haute_pression_20261224
+      - oem:renault_mag_climatisation_entretien_20261115
+      - oem:renault_clio5p1_niveaux_filtres_20261115
+      - oem:nissan_precautions_entretien_20261224
+      - oem:kia_cd2023_ventilateur_moteur_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -325,7 +352,7 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Filtre derrière la boîte à gants : ouvrir la boîte à gants et la dégager, comme l'indique la notice du véhicule.
+        1. Filtre derrière la boîte à gants : ouvrir la boîte à gants et l'abaisser pour dégager l'accès, comme l'indique la notice du véhicule.
         2. Filtre à un autre endroit : retirer les pièces qui cachent son logement.
         3. Retirer le couvercle du filtre s'il y en a un.
         4. Repérer le sens de l'ancien filtre, puis le sortir.
@@ -369,7 +396,7 @@ entity_data:
       content_md: |-
         ## Quand changer le filtre d'habitacle ?
 
-        En général, une fois par an. Le programme d'entretien du véhicule donne l'échéance exacte.
+        Le repère le plus courant est une fois par an ou tous les 15 000 km. Le programme d'entretien du véhicule donne l'échéance exacte.
 
         ## Comment savoir s'il faut changer le filtre d'habitacle ?
 
@@ -397,19 +424,24 @@ entity_data:
 
         ## Toutes les voitures ont-elles un filtre d'habitacle ?
 
-        Cela dépend du véhicule : sa notice indique s'il en a un et où il se trouve.
+        Non, pas toutes. Les voitures récentes en ont un le plus souvent. Certaines voitures plus anciennes n'en ont pas : regarder la notice.
+
+        ## Peut-on changer le filtre d'habitacle soi-même ?
+
+        Oui, quand la notice du véhicule décrit les gestes. Si l'accès est difficile ou en cas de doute, confier ce travail à un mécanicien.
       source_ids:
-      - oem:mann_filter_filtre_habitacle_gamme_20261115
-      - oem:ryco_habitacle_emplacements_20261223
-      - oem:valeo_filtres_habitacle_20261115
       - oem:kia_ceed2024_filtre_habitacle_20261223
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
+      - oem:mann_filter_filtre_habitacle_gamme_20261115
       - oem:delphi_filtre_habitacle_role_20261223
       - web:web_carglass_filtre_habitacle_20260612
       - oem:mahle_filtre_habitacle_remplacement_20261222
       - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
       - oem:mahle_aftermarket_filtres_habitacle_20261223
+      - oem:ryco_habitacle_emplacements_20261223
       - oem:hella_smart450_filtre_habitacle_20261223
+      - oem:valeo_filtres_habitacle_20261115
+      - oem:ryco_entretien_voiture_quatre_filtres
       truth_level: sourced
 revision_of:
   path: wiki/gamme/filtre-d-habitacle.md
@@ -461,7 +493,7 @@ La liste de ces signes est à confirmer par le département 11.
 
 ## Entretien & bonnes pratiques
 
-Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an. Le kilométrage conseillé change selon les véhicules.
+Suivre le programme d'entretien du véhicule. Le repère le plus courant est une fois par an ou tous les 15 000 km. Certains constructeurs vont jusqu'à deux ans.
 
 Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses.
 
@@ -476,15 +508,17 @@ Le filtre se trouve le plus souvent derrière la boîte à gants ou sous la plan
 
 ## Précautions de sécurité
 
-Ne pas toucher au circuit de climatisation.
+Selon Renault et Nissan, seul un technicien doit toucher au circuit de climatisation : il est sous haute pression et peut blesser.
 
-Confier tout travail sur ce circuit à un professionnel.
+Selon Renault et Nissan, avant de travailler sous le capot, couper le contact et laisser refroidir le moteur.
 
-Suivre la notice du véhicule pour ne pas abîmer d'autres pièces en dégageant l'accès.
+Selon Renault, mettre aussi les essuie-vitres sur arrêt : risque de blessures.
+
+Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarrer seul.
 
 En cas de doute, confier le remplacement du filtre à un mécanicien.
 
-Ces consignes n'ont chacune qu'un éditeur : Renault pour le circuit de climatisation (sous pression, gaz nocif), Kia (Ceed 2024) pour les autres pièces. Le texte affiché renvoie donc au professionnel et à la notice. À confirmer par le département 11. Aucune source archivée ne parle du contact à couper ni de l'airbag : la fiche n'en dit rien.
+Précaution portée par deux éditeurs indépendants : ventilateur qui peut démarrer seul (Renault, Kia) ; doute confié à un mécanicien (Ryco, HELLA). Les phrases qui commencent par « Selon … » n'ont qu'un éditeur (Renault et Nissan, une seule alliance) : à confirmer par le département 11.
 
 ## Vérifier la pièce avant la pose
 
@@ -498,7 +532,7 @@ Sur certaines voitures, l'accès au filtre est difficile. Un mécanicien peut al
 
 ## Dépose de la pièce
 
-1. Filtre derrière la boîte à gants : ouvrir la boîte à gants et la dégager, comme l'indique la notice du véhicule.
+1. Filtre derrière la boîte à gants : ouvrir la boîte à gants et l'abaisser pour dégager l'accès, comme l'indique la notice du véhicule.
 2. Filtre à un autre endroit : retirer les pièces qui cachent son logement.
 3. Retirer le couvercle du filtre s'il y en a un.
 4. Repérer le sens de l'ancien filtre, puis le sortir.
@@ -527,7 +561,7 @@ Parmi les marques de filtres d'habitacle : MANN-FILTER, MAHLE, HELLA, Valeo, Del
 
 ### Quand changer le filtre d'habitacle ?
 
-En général, une fois par an. Le programme d'entretien du véhicule donne l'échéance exacte.
+Le repère le plus courant est une fois par an ou tous les 15 000 km. Le programme d'entretien du véhicule donne l'échéance exacte.
 
 ### Comment savoir s'il faut changer le filtre d'habitacle ?
 
@@ -555,7 +589,11 @@ Un filtre bouché laisse passer moins d'air. Des moisissures et des bactéries p
 
 ### Toutes les voitures ont-elles un filtre d'habitacle ?
 
-Cela dépend du véhicule : sa notice indique s'il en a un et où il se trouve.
+Non, pas toutes. Les voitures récentes en ont un le plus souvent. Certaines voitures plus anciennes n'en ont pas : regarder la notice.
+
+### Peut-on changer le filtre d'habitacle soi-même ?
+
+Oui, quand la notice du véhicule décrit les gestes. Si l'accès est difficile ou en cas de doute, confier ce travail à un mécanicien.
 
 ## Provenance & qualité
 
@@ -585,3 +623,11 @@ Complément MQ-1 (2026-12-24) : le texte affiché, résumé, types, critères et
 - Gestes : nettoyage du logement, trappe côté passager ou conducteur, cadre du filtre à garder (Ryco) ; façade avant à démonter (HELLA, Smart 450).
 - Atelier : contrôle du circuit et nettoyage antibactérien (Renault).
 - Voitures récentes toutes équipées (Carglass) ; voitures sans filtre d'origine : filtre et boîtier à ajouter (MAHLE).
+
+Compléments MQ-3 à MQ-5 (2026-12-24), règle P52 : un fait à deux éditeurs indépendants entre dans le texte sans nom de source ; un fait à un seul éditeur reste ici, « à confirmer » ; une précaution de sécurité à un seul éditeur reste dans le texte, avec « Selon … ». Cette liste remplace celle du complément MQ-1. Captures nouvelles : PR RAW #108, brouillon.
+
+Remis avec deux éditeurs : « une fois par an ou tous les 15 000 km » (MANN-FILTER, Ryco, Valeo, MAHLE) ; jusqu'à deux ans (MAHLE, Renault) ; boîte à gants à abaisser (Ryco, Kia) ; voitures anciennes sans filtre (MAHLE, Valeo). Renault et Carglass donnent aussi 15 000 à 20 000 km.
+
+Précautions à un seul éditeur, affichées, **à confirmer par le département 11** : circuit de climatisation sous haute pression, moteur arrêté et refroidi avant de travailler sous le capot (Renault et Nissan) ; essuie-vitres sur arrêt (Renault).
+
+Faits à un seul éditeur, à confirmer, hors du texte : nettoyage du logement, auvent et cadre du filtre sous le capot (Ryco) ; butées et sangle de la boîte à gants, autres pièces à ne pas abîmer, bruit d'un filtre mal posé (Kia) ; ajustement exact au logement, peu d'air avec le ventilateur au maximum, boîtier à ajouter sur certaines voitures anciennes, charbon actif à la place d'un filtre simple (MAHLE) ; numéro d'origine inscrit sur la pièce, pose du couvercle sur la Smart 450 (HELLA) ; revêtement contre les moisissures (MANN-FILTER) ; filtre écrasé ou abîmé (Delphi).

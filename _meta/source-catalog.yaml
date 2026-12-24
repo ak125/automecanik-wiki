@@ -4635,7 +4635,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-406b50367fadae8342b0bd96aedd53bf44dedbe6a6111e5f5dc7d716f9834127
+      manifest_id: src-auto-capture-406b50367fadae8342b0bd96aedd53bf44dedbe6a6111e5f5dc7d716f9834127
       expected_sha256: 'sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md'
     status: to_capture
@@ -4654,7 +4654,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-d63656167d57292492634b2b98344ae9e4718beaa84005eaf680d692fd9a521b
+      manifest_id: src-auto-capture-d63656167d57292492634b2b98344ae9e4718beaa84005eaf680d692fd9a521b
       expected_sha256: 'sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md'
     status: to_capture
@@ -4673,7 +4673,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-23b7a787ee938c4293f14490c7e8e092c63483ba66b429828a34a506f7eccedb
+      manifest_id: src-auto-capture-23b7a787ee938c4293f14490c7e8e092c63483ba66b429828a34a506f7eccedb
       expected_sha256: 'sha256:15eb4ecc491b559c1765c7215d9b255ae0f2771b1bec010870aed6ec9457ec2d'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-feux-stop-20261224-23b7a787.md'
     status: to_capture
@@ -4692,7 +4692,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-ee405aee45b2842c431fa2da80479ff9abde9bd7ee5f2ea0ba6efead5d8b8617
+      manifest_id: src-auto-capture-ee405aee45b2842c431fa2da80479ff9abde9bd7ee5f2ea0ba6efead5d8b8617
       expected_sha256: 'sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md'
     status: to_capture
@@ -4711,7 +4711,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-7708d256484acc68d5bdcb01868b14511ba83564bc01c7ec0c863dbb808ff4db
+      manifest_id: src-auto-capture-7708d256484acc68d5bdcb01868b14511ba83564bc01c7ec0c863dbb808ff4db
       expected_sha256: 'sha256:8cbe42d33c1c4431db1112e871e00ab74d42aaa663e8ff6bb455a10611f5015a'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-12-conseils-20261224-7708d256.md'
     status: to_capture
@@ -4730,7 +4730,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-0531bb495e5dcd312d2c88d6cd0399b6794bb8226468559ccf7f67090e604f4a
+      manifest_id: src-auto-capture-0531bb495e5dcd312d2c88d6cd0399b6794bb8226468559ccf7f67090e604f4a
       expected_sha256: 'sha256:341b801f900dec1abe92d8744133ac805c2147c70a8ff4edbad74fb0675a332d'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-pose-plaquettes-20261224-0531bb49.md'
     status: to_capture
@@ -4749,7 +4749,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-1ee0ab681f37a0814e095fe252fe292c1e5eee225fb4545180b362b6bd651ae7
+      manifest_id: src-auto-capture-1ee0ab681f37a0814e095fe252fe292c1e5eee225fb4545180b362b6bd651ae7
       expected_sha256: 'sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md'
     status: to_capture
@@ -4768,7 +4768,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-e7b580614c3083070008f2679d77bab2054cc2ce073a6de1848d5542fb6e52b4
+      manifest_id: src-auto-capture-e7b580614c3083070008f2679d77bab2054cc2ce073a6de1848d5542fb6e52b4
       expected_sha256: 'sha256:6f05378c0ef15b733d9e5074d7140edbf3c60c416cc16e1f4f3d12bbc157dcd4'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-rodage-20261224-e7b58061.md'
     status: to_capture
@@ -4787,7 +4787,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-a6eddb84bb87e69814f966241c358bda3ec35c1830c7c66bd242470b06f1b856
+      manifest_id: src-auto-capture-a6eddb84bb87e69814f966241c358bda3ec35c1830c7c66bd242470b06f1b856
       expected_sha256: 'sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md'
     status: to_capture
@@ -4807,7 +4807,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-ed0b52a0018de68f998c3d813d5fa156f533527ca7deb9ecd2c4995679bcd7ae
+      manifest_id: src-auto-capture-ed0b52a0018de68f998c3d813d5fa156f533527ca7deb9ecd2c4995679bcd7ae
       expected_sha256: 'sha256:baaddce50c79ea852e1b78c1b7767af80d2a86cddd7a29ddce4762de4358e1e9'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-mp4-delphi-disques-plaquettes-2026122-ed0b52a0.md'
     status: to_capture
@@ -4826,7 +4826,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-cd5a1a5e6588fa0607097e9fc73a071263e598bc445631a106c04b1587102b51
+      manifest_id: src-auto-capture-cd5a1a5e6588fa0607097e9fc73a071263e598bc445631a106c04b1587102b51
       expected_sha256: 'sha256:1a1f9a80bf2ebef9d5ddee786bb0cbd025fdc28602edcd407d59ebec6f462e79'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp8-jurid-pose-plaquettes-20261224-cd5a1a5e.md'
     status: to_capture
@@ -4845,7 +4845,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-417b669f23374e9b102ddb6f89b2135de27659bd81dfc344ca9581e14d68818f
+      manifest_id: src-auto-capture-417b669f23374e9b102ddb6f89b2135de27659bd81dfc344ca9581e14d68818f
       expected_sha256: 'sha256:d03b2b93d657f79de358caa0bdf9dad82bfb584183e26bfb589c1635bb2384ae'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-mn-ate-changer-disque-20261224-417b669f.md'
     status: to_capture
@@ -4865,7 +4865,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-e371e3c4fac19787d585bf8a2b91e4e4ab3ffeaaac9e2013563ac8a228483719
+      manifest_id: src-auto-capture-e371e3c4fac19787d585bf8a2b91e4e4ab3ffeaaac9e2013563ac8a228483719
       expected_sha256: 'sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md'
     status: to_capture
@@ -4885,7 +4885,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-2f950880d9860bcc08b3b7f30772279afc0d3f6e4441c370d2d0d9be807aabf5
+      manifest_id: src-auto-capture-2f950880d9860bcc08b3b7f30772279afc0d3f6e4441c370d2d0d9be807aabf5
       expected_sha256: 'sha256:5fc881288e929b1238ef6b72079255ccd88d2caf406da1df5a7a547d67d2f915'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-revetu-20261224-2f950880.md'
     status: to_capture
@@ -4905,7 +4905,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-9246372a050ed849e6c418d9d58c72003b76167ca2d999f7be74af9d3930e5bb
+      manifest_id: src-auto-capture-9246372a050ed849e6c418d9d58c72003b76167ca2d999f7be74af9d3930e5bb
       expected_sha256: 'sha256:01aee7ac0f4742867f3f3c4e644783f090e8b75fde6998e93be00ae6ddbcb537'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-deux-parties-20261224-9246372a.md'
     status: to_capture
@@ -4925,7 +4925,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-e28610dd6d1ad67950001e7595e8d4fea7111c876d8685892430b2f4ffdbdaa6
+      manifest_id: src-auto-capture-e28610dd6d1ad67950001e7595e8d4fea7111c876d8685892430b2f4ffdbdaa6
       expected_sha256: 'sha256:7ae2d050521af7c73cbc078476ba59416834bc9de53526b0771439165829bec4'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-mn-brembo-disque-deux-parties-20261224-e28610dd.md'
     status: to_capture
@@ -4945,7 +4945,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
+      manifest_id: src-auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
       expected_sha256: 'sha256:99570c297256b419842d9337aa5ba276a91d423c48a13a89dd9ef4d1c230118c'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/aftermarket-zf-com-wl-mn-zf-epb-plaquettes-20261224-7fea028d.md'
     status: to_capture
@@ -4965,7 +4965,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
+      manifest_id: src-auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
       expected_sha256: 'sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mn-delphi-epb-plaquettes-20261224-339fa1a2.md'
     status: to_capture
@@ -4985,7 +4985,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
+      manifest_id: src-auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
       expected_sha256: 'sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md'
     status: to_capture
@@ -5005,7 +5005,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
+      manifest_id: src-auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
       expected_sha256: 'sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md'
     status: to_capture
@@ -5025,7 +5025,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
+      manifest_id: src-auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
       expected_sha256: 'sha256:27468ae6a284e11263e7f4bba421ecfe99691af811a840d2b11718fe32644fca'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/hella-com-wl-mn-hella-plaquette-structure-20261224-992e1e0d.md'
     status: to_capture
@@ -5045,7 +5045,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-5c7bb64541e1b00851ad08e5290eacdc8fdc29d70d9802adabad90d0a2e2655d
+      manifest_id: src-auto-capture-5c7bb64541e1b00851ad08e5290eacdc8fdc29d70d9802adabad90d0a2e2655d
       expected_sha256: 'sha256:908380800db61550c9368f129e1faa2294f142a57fc70ac91811318a63423ddb'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-mp-brembo-remplacer-etrier-20261224-5c7bb645.md'
     status: to_capture
@@ -5065,7 +5065,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
+      manifest_id: src-auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
       expected_sha256: 'sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md'
     status: to_capture
@@ -5085,7 +5085,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
+      manifest_id: src-auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
       expected_sha256: 'sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md'
     status: to_capture
@@ -5105,7 +5105,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-25ebfc80b835ea13e2131e5ad3ddb0979c23bb14320eeb59b0162ab5e25b6f0e
+      manifest_id: src-auto-capture-25ebfc80b835ea13e2131e5ad3ddb0979c23bb14320eeb59b0162ab5e25b6f0e
       expected_sha256: 'sha256:a1ced67be517e43573fef729bb9912e369672112adefc1a753e78ab0ad80fbbd'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-colonnettes-20261224-25ebfc80.md'
     status: to_capture
@@ -5125,7 +5125,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-5378a31f6b03025c9f6a3102b29e21e535ca11d182ad9eb36aec719298c02534
+      manifest_id: src-auto-capture-5378a31f6b03025c9f6a3102b29e21e535ca11d182ad9eb36aec719298c02534
       expected_sha256: 'sha256:f5a4d6c37d8f6d985100a50778480ea42c6ad9a0f59ffd0a912f17291013411f'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-liquide-de-frein-20261224-5378a31f.md'
     status: to_capture
@@ -5145,7 +5145,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-1fcd2897874b663e0675cfd7227d272261cf17f7e08c7edbff21b20356310d61
+      manifest_id: src-auto-capture-1fcd2897874b663e0675cfd7227d272261cf17f7e08c7edbff21b20356310d61
       expected_sha256: 'sha256:81d3303812af73bd3d44674bb6ed921daa60533b90d8c532a17e866528e35267'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-frein-electrique-20261224-1fcd2897.md'
     status: to_capture
@@ -5165,7 +5165,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-148882ad44356f2192a7a6a84a30d43cbd1a934ac1a6f4133459b45a29622d36
+      manifest_id: src-auto-capture-148882ad44356f2192a7a6a84a30d43cbd1a934ac1a6f4133459b45a29622d36
       expected_sha256: 'sha256:fe51aeef29b99073f788e3b13f3802d7359f60b1c0e42a5edfff0a5dd3977c60'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-usure-20261224-148882ad.md'
     status: to_capture
@@ -5185,7 +5185,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-7fb89bc158a07b5ce1b9651920ddd5a44014c02902a3de949255e8bc3f88d1f8
+      manifest_id: src-auto-capture-7fb89bc158a07b5ce1b9651920ddd5a44014c02902a3de949255e8bc3f88d1f8
       expected_sha256: 'sha256:9e9c45de1e304c9357f1195c3b6c1319971acec4c13630dffd1dc7dcfda3dd40'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-mp-brembo-capteurs-usure-20261224-7fb89bc1.md'
     status: to_capture
@@ -5205,7 +5205,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-d99d583e7a01496ce119ced4ce2ba7f5b0b7a06836a3338161b918488c1e8df3
+      manifest_id: src-auto-capture-d99d583e7a01496ce119ced4ce2ba7f5b0b7a06836a3338161b918488c1e8df3
       expected_sha256: 'sha256:58764f489e2deaac62e7cd665962f584f54f77b085d81456fa17b0e3f1d93906'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-bmw-20261224-d99d583e.md'
     status: to_capture
@@ -5225,7 +5225,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-76847a6b37d5ed40259e70807041fdcd854aad9bc614000cd663f77879521c97
+      manifest_id: src-auto-capture-76847a6b37d5ed40259e70807041fdcd854aad9bc614000cd663f77879521c97
       expected_sha256: 'sha256:23991aa885e27cf4c9d8d5c7ad408a017db3afc637f00c3c741bcb7c5ea319fa'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-machoires-kits-20261224-76847a6b.md'
     status: to_capture
@@ -5245,7 +5245,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-884593160fac7cb0c40d9b6a75e39c3d4a287ee1e39921209b6f81d38dcecb46
+      manifest_id: src-auto-capture-884593160fac7cb0c40d9b6a75e39c3d4a287ee1e39921209b6f81d38dcecb46
       expected_sha256: 'sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-rattrapage-20261224-88459316.md'
     status: to_capture
@@ -5265,7 +5265,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-59116bfed609a591dae8ff930d142f5424e2a02300d64325ac7b862d9366c9ed
+      manifest_id: src-auto-capture-59116bfed609a591dae8ff930d142f5424e2a02300d64325ac7b862d9366c9ed
       expected_sha256: 'sha256:b44c055ab41445ea63bc72b8822bff33d0a92c6d6951b9cd728c7cec68233a7a'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-notes-garnitures-20261224-59116bfe.md'
     status: to_capture
@@ -5285,7 +5285,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-efc2e54fa7b67a648d34118d2e036f39796063c888e11a11d20ad4654dc0ec82
+      manifest_id: src-auto-capture-efc2e54fa7b67a648d34118d2e036f39796063c888e11a11d20ad4654dc0ec82
       expected_sha256: 'sha256:95110a6ddf469a63f8e81562ddab29b8676b91deaf3bfdeedbb8eaa0f8b57459'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-disques-types-20261224-efc2e54f.md'
     status: to_capture
@@ -5305,7 +5305,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-4be23731e74afed389ea9dc1c7d54626663dc19b407c1a7a33177979d5824224
+      manifest_id: src-auto-capture-4be23731e74afed389ea9dc1c7d54626663dc19b407c1a7a33177979d5824224
       expected_sha256: 'sha256:26e7ecd890e0f69070e1da9b966efef1bd4726d3998148d96442d7a012216e7a'
     archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/delphiautoparts-com-wl-mr-delphi-tambours-produits-20261224-4be23731.md'
     status: to_capture
@@ -5325,7 +5325,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-cf17c5e4d9d814f73b5cf86881f1f77895d77a5c8a4c0a93f7077d57a4e92849
+      manifest_id: src-auto-capture-cf17c5e4d9d814f73b5cf86881f1f77895d77a5c8a4c0a93f7077d57a4e92849
       expected_sha256: 'sha256:d12228bb2d39d7dcdf38b4aa164bc3e26b87c833cef5de36f35a6fc92ed37794'
     archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/hella-com-wl-mr-hella-retour-tambour-20261224-cf17c5e4.md'
     status: to_capture
@@ -5345,7 +5345,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-be9092d43ac6798f6275c27351c3ad1ce8e058b9efcb2e01958793cb069d509b
+      manifest_id: src-auto-capture-be9092d43ac6798f6275c27351c3ad1ce8e058b9efcb2e01958793cb069d509b
       expected_sha256: 'sha256:057615b4c5bbd91d984d5d2edd51dc8f2f3e092fa57ae5b68cfe1c2beb92ffc7'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/hella-com-wl-mr-hella-pieces-usure-roue-20261224-be9092d4.md'
     status: to_capture
@@ -5365,7 +5365,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-8a35396ffc3b4e120bf97f740b4ebfa5a2309a77a512ceef23d8f413aa96a22b
+      manifest_id: src-auto-capture-8a35396ffc3b4e120bf97f740b4ebfa5a2309a77a512ceef23d8f413aa96a22b
       expected_sha256: 'sha256:b11632e886dd34afa673fa5904b3a564241008fe3c0b1ed6d4a887f3aec54a31'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-flexibles-conduites-20261224-8a35396f.md'
     status: to_capture
@@ -5385,7 +5385,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-735457860afa53d0ea10af4338db50a3a361f0ff03fbdbb13716cd2b6bb9fc62
+      manifest_id: src-auto-capture-735457860afa53d0ea10af4338db50a3a361f0ff03fbdbb13716cd2b6bb9fc62
       expected_sha256: 'sha256:d6b194f85cb1b0d4d544e3e3bd26a68baf42492cd79fbead76b7ac58e95ca58a'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-conduites-cables-20261224-73545786.md'
     status: to_capture
@@ -5405,7 +5405,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-a8e4c651449a76ec011af7fedd91929ca887258646441da7354d56bd555dec73
+      manifest_id: src-auto-capture-a8e4c651449a76ec011af7fedd91929ca887258646441da7354d56bd555dec73
       expected_sha256: 'sha256:e0ae90769c599f5d7d3edc1e1c2dd9d089e31c5e3cee6f0061bbe287e4e62b13'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/ownersmanual-kia-com-wl-mr-kia-flexibles-20261224-a8e4c651.md'
     status: to_capture
@@ -5425,7 +5425,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-425ebf27b2eb2ff2cac39c8eb1366b06cc47c8b5b9b4005f97893224d6f2b466
+      manifest_id: src-auto-capture-425ebf27b2eb2ff2cac39c8eb1366b06cc47c8b5b9b4005f97893224d6f2b466
       expected_sha256: 'sha256:9e639d6c69041396eac29b77894f79dfa9e5f5f139baf8587ee9f34cc2fe0656'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/delphiautoparts-com-wl-mr-delphi-flexibles-20261224-425ebf27.md'
     status: to_capture
@@ -5445,7 +5445,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-95031d77f73fbbfe5f58e1352523744148b7841d4b064e552cc735a424919f7e
+      manifest_id: src-auto-capture-95031d77f73fbbfe5f58e1352523744148b7841d4b064e552cc735a424919f7e
       expected_sha256: 'sha256:d56e61ad5f8a6bb51f7fd44588f55fcb204253e707fe319948e90ef632f77c46'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/delphiautoparts-com-wl-mr-delphi-cylindres-20261224-95031d77.md'
     status: to_capture
@@ -5465,7 +5465,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-82bd62c6003ecc63c85a2b1562a42f928f3e22b823db5ea0bf3c9bcfd1bdf6ca
+      manifest_id: src-auto-capture-82bd62c6003ecc63c85a2b1562a42f928f3e22b823db5ea0bf3c9bcfd1bdf6ca
       expected_sha256: 'sha256:1f5b91b45786e1258515175fa54b4a571a169793b5b8f6686eb219e3e72910ee'
     archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/ate-freinage-fr-wl-mt-ate-maitres-cylindres-20261224-82bd62c6.md'
     status: to_capture
@@ -5485,7 +5485,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-81a643a555c1b27b89842a3e5072c8ef1cb56721116c2cbb6f587d9d224291e3
+      manifest_id: src-auto-capture-81a643a555c1b27b89842a3e5072c8ef1cb56721116c2cbb6f587d9d224291e3
       expected_sha256: 'sha256:b637f0f8dcadee92c76c25513ae3356f73542e3fc30d95b07f037daf98c33d5d'
     archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/hella-com-wl-mt-hella-maitres-cylindres-20261224-81a643a5.md'
     status: to_capture
@@ -5505,7 +5505,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-2cafe9e4bac9fc1437eb942a72fa166e3cf6579d0d709d555677e6a21e19a3c8
+      manifest_id: src-auto-capture-2cafe9e4bac9fc1437eb942a72fa166e3cf6579d0d709d555677e6a21e19a3c8
       expected_sha256: 'sha256:da4e9a0341b672b7a5644c55d5a2007dfd396afeb97a75615f61120fabb7550d'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-panne-freinage-20261224-2cafe9e4.md'
     status: to_capture
@@ -5525,7 +5525,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-d5b2e303ef1638cf7b1ed4fc68821a0a58684b52e4c8be623af3cdabff22c1ba
+      manifest_id: src-auto-capture-d5b2e303ef1638cf7b1ed4fc68821a0a58684b52e4c8be623af3cdabff22c1ba
       expected_sha256: 'sha256:a30b196a01ff4e6e6d0121156e86797a7205e9930e193d9ab7001d4fafbe672f'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-servofreins-20261224-d5b2e303.md'
     status: to_capture
@@ -5545,7 +5545,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-2097a6f1a544083c45ba30661e6dc9f8ee51333ab87920a7d6d2ba3d6e72b2e4
+      manifest_id: src-auto-capture-2097a6f1a544083c45ba30661e6dc9f8ee51333ab87920a7d6d2ba3d6e72b2e4
       expected_sha256: 'sha256:9c61657affab94f6a7d83458735f0dfc23b608dbbfed4da69e839e82e3e755ae'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/hella-com-wl-mt-hella-pompe-depression-20261224-2097a6f1.md'
     status: to_capture
@@ -5565,7 +5565,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-de95868bdd6dd52b33d02603465af5d953eeaa853c50bdddcdb18296d7fda5d6
+      manifest_id: src-auto-capture-de95868bdd6dd52b33d02603465af5d953eeaa853c50bdddcdb18296d7fda5d6
       expected_sha256: 'sha256:e1f3ed45d764ed94fe563cfb497631fa6122fe8895fc070037c803f0747aaf72'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/nissan-fr-wl-mt-nissan-juke-assistance-20261224-de95868b.md'
     status: to_capture
@@ -5585,7 +5585,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-a02cdd92f9ae5ff34caa1b9c5094ab1f926979b7a0e3cdf08314f9fb722af9ea
+      manifest_id: src-auto-capture-a02cdd92f9ae5ff34caa1b9c5094ab1f926979b7a0e3cdf08314f9fb722af9ea
       expected_sha256: 'sha256:91849e3812f4f2dac1bb2e834e341004fb79f9dc9374a85598c25d1c313d639c'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/ownersmanual-kia-com-wl-mp4-kia-freins-usure-20261224-a02cdd92.md'
     status: to_capture
@@ -5605,7 +5605,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-bf761a8f7a454eec56e832e5fd05c5f32783d3ae82e73ea766f6daa1c42d3f2a
+      manifest_id: src-auto-capture-bf761a8f7a454eec56e832e5fd05c5f32783d3ae82e73ea766f6daa1c42d3f2a
       expected_sha256: 'sha256:b6e567bf785fe2c9eeb5ee399f74779edf9033feac276787f39546987d2b15cf'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/hella-com-wl-mt-hella-cable-remplacement-20261224-bf761a8f.md'
     status: to_capture
@@ -5625,7 +5625,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-0fd23562ee22c07997864567843adf49736be58c088604579c2e3ad0846155b4
+      manifest_id: src-auto-capture-0fd23562ee22c07997864567843adf49736be58c088604579c2e3ad0846155b4
       expected_sha256: 'sha256:d61d1d273f73403e6d5058846f2441e07e9d552ab4908eb9042c4a547a998472'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ownersmanual-kia-com-wl-mt-kia-frein-stationnement-20261224-0fd23562.md'
     status: to_capture
@@ -5645,7 +5645,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-85fc7a3d6c775c9bf4bb5da2819f0b9f35f2cedf7d4604552d3c84409a26a6d5
+      manifest_id: src-auto-capture-85fc7a3d6c775c9bf4bb5da2819f0b9f35f2cedf7d4604552d3c84409a26a6d5
       expected_sha256: 'sha256:ef7a4271613d2c40cbce4bc48038ee4c7ceb777f472c0e598768d40b358c2a30'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/user-manual-renault-com-wl-mt-renault-frein-a-main-20261224-85fc7a3d.md'
     status: to_capture
@@ -5665,7 +5665,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-a9f47c6a2aa6bc23010ae2060509defd2c45a3c2679a82f9ae0b9237e151cf26
+      manifest_id: src-auto-capture-a9f47c6a2aa6bc23010ae2060509defd2c45a3c2679a82f9ae0b9237e151cf26
       expected_sha256: 'sha256:0ce9d3d8b3fd18d109dfdd55cda3bdac745708cf3578e7b1f861047ebb3afc73'
     archived_at: 'automecanik-raw/sources/auto-captures/pompe-a-vide-de-freinage/aftermarket-zf-com-wl-mu-zf-servofrein-panne-20261224-a9f47c6a.md'
     status: to_capture
@@ -5685,7 +5685,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-63c10cdd4a044e6227333e49ca56228ba1d40ba38c034415e199241041da3c02
+      manifest_id: src-auto-capture-63c10cdd4a044e6227333e49ca56228ba1d40ba38c034415e199241041da3c02
       expected_sha256: 'sha256:3fbdd35fec32184a7db1362e44c033f42b6082e35f049ff69110d8ce3304c03d'
     archived_at: 'automecanik-raw/sources/auto-captures/repartiteur-de-frein/bremboparts-com-wl-mu-brembo-correcteur-r61003-20261224-63c10cdd.md'
     status: to_capture
@@ -5705,7 +5705,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-9591d01eb4f188faf11935eff41ec1e6cb6a0efc638e35302a32363432c5bb38
+      manifest_id: src-auto-capture-9591d01eb4f188faf11935eff41ec1e6cb6a0efc638e35302a32363432c5bb38
       expected_sha256: 'sha256:5d1b7cef5d16d3549ab56e890fb24c8b8f2c703814caa85a69434c83b878b675'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/delphiautoparts-com-wl-mw-delphi-compresseur-courroie-202612-9591d01e.md'
     status: to_capture
@@ -5725,7 +5725,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-f7caad207d86a64d4013d2bb36c41d8374d77be63bca848867348360a70522fb
+      manifest_id: src-auto-capture-f7caad207d86a64d4013d2bb36c41d8374d77be63bca848867348360a70522fb
       expected_sha256: 'sha256:9019c3a130e0a0460fa0bea235c70a5946f6db44844c54caa741d919fdb127fd'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-voyant-charge-courroie-202612-f7caad20.md'
     status: to_capture
@@ -5745,7 +5745,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-85e0db6391d11ff6906e9844dd973bef8209beb03f7a83457c7e53f28b1e21d3
+      manifest_id: src-auto-capture-85e0db6391d11ff6906e9844dd973bef8209beb03f7a83457c7e53f28b1e21d3
       expected_sha256: 'sha256:7410dc0bdb8bd162274780ff8b6640e946a509cda71c67ca907532cfd38899cb'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-courroies-entrainement-202612-85e0db63.md'
     status: to_capture
@@ -5765,7 +5765,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-30605c685b7b8500159ded7d625f9793b54e09a2d66da604634fe2a2d4b36950
+      manifest_id: src-auto-capture-30605c685b7b8500159ded7d625f9793b54e09a2d66da604634fe2a2d4b36950
       expected_sha256: 'sha256:e63a600370532eef29392199fbb7f12c7a19618cabb6276b5bbeebc82df00790'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-soupape-cassee-distrib-30605c68.md'
     status: to_capture
@@ -5785,7 +5785,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-864595ad2607e165231d518a4b30becc3c7ee1cfbd540906d85b5b449f1f647f
+      manifest_id: src-auto-capture-864595ad2607e165231d518a4b30becc3c7ee1cfbd540906d85b5b449f1f647f
       expected_sha256: 'sha256:200d910f71968dd4d65da192d76dc885770f8195f2402a7fee9a6673b803aa0e'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-mw-febi-circuit-refroidissement-20261224-864595ad.md'
     status: to_capture
@@ -5805,7 +5805,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-ec30623534c32e082d0d8f6351f8fbc278ee1cd1a90583235ee53ddbeaa43029
+      manifest_id: src-auto-capture-ec30623534c32e082d0d8f6351f8fbc278ee1cd1a90583235ee53ddbeaa43029
       expected_sha256: 'sha256:bb7eb77ff4fe4fde0d8945ffafe29a4a46cded2ec7632ad0b15200ef518f4de0'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-entretien-refroidissem-ec306235.md'
     status: to_capture
@@ -5825,7 +5825,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-d5d7eee9cd03b1c8b8a956113d8a3a185a4000e8cf78a07f22129a1833accdcb
+      manifest_id: src-auto-capture-d5d7eee9cd03b1c8b8a956113d8a3a185a4000e8cf78a07f22129a1833accdcb
       expected_sha256: 'sha256:7840dade0f393b7285669b48320d79190c04bd4cc1def7b730403d6063256eef'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-purge-refroidissement--d5d7eee9.md'
     status: to_capture
@@ -5845,7 +5845,7 @@ sources:
     year: null
     raw_ref:
       repo: automecanik-raw
-      manifest_id: auto-capture-5afb8fd587419a9d4a0a3e05367473654bee02b12b763c30361b1f00a8b3b084
+      manifest_id: src-auto-capture-5afb8fd587419a9d4a0a3e05367473654bee02b12b763c30361b1f00a8b3b084
       expected_sha256: 'sha256:627dc3627e0061becaf72b7a076da2a6f02c8b39a5e454e748783969f74dcc64'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-joints-etancheite-2026-5afb8fd5.md'
     status: to_capture

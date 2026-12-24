@@ -181,3 +181,24 @@ notes: |
   et Renault (expected_sha256 + status active) et relecture de chaque claim
   contre sa capture. Question ouverte pour le vault : une page produit
   d'équipementier doit-elle rester typée oem_manual (plafond high) ?
+
+  Mandat MO (2026-12-24) : le texte affiché ne nomme plus ni notice ni véhicule.
+  Source de chaque consigne qui a perdu son nom, hors claims ci-dessus (rien ne
+  passe en captured, aucun claim ajouté) :
+  - cric et chandelles : nissan_juke2024_cric_levage, ryco_entretien_voiture_quatre_filtres ;
+  - contact coupé : renault_captur2_niveau_vidange_huile, renault_talisman_niveau_huile ;
+  - moteur chaud, ventilateur, brûlure à la vidange, local fermé, baisse anormale
+    du niveau : renault_captur2_niveau_vidange_huile ;
+  - huile sur une pièce chaude ou électrique, niveau trop haut, jauge et bouchon
+    refermés, entonnoir : renault_captur2_niveau_vidange_huile, renault_talisman_niveau_huile ;
+  - surface plane, frein, clé à filtre, clé à douille : nissan_juke2024_remplacement_filtre_huile ;
+  - bouchon de vidange et rondelle neuve : nissan_juke2024_vidange_huile,
+    ryco_bmw_x5_sdrive25d_entretien, ryco_mercedes_a200_entretien ;
+  - tableau de bord et niveau, vérification avant un grand voyage : renault_talisman_niveau_huile ;
+  - témoin allumé en roulant, tableau de bord sans retour : renault_clio5p1_alerte_pression_huile ;
+  - usages qui rapprochent les remplacements, essence et diesel : kia_programme_entretien_huile_filtre ;
+  - joint resté collé : mahle_oem_joint_filtre_huile (filtres OC 593/3 et OC 593/4),
+    ryco_entretien_voiture_quatre_filtres ; serrage excessif : mahle_oem_joint_filtre_huile,
+    filtron_oem_remplacement_filtre_huile ;
+  - filtre changé avec l'huile, vidange avant la dépose, déchets : filtron_oem_remplacement_filtre_huile ;
+  - témoin après un remplacement, causes possibles, date de péremption : filtron_oem_voyant_pression_huile.

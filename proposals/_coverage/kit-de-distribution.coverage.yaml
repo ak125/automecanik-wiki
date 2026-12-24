@@ -708,13 +708,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-removal-procedure-089
   section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-removal-procedure-090
+  section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-removal-procedure-091
+  section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: nissan_juke2024_cric_levage
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-removal-procedure-090
+- claim_id: kit-removal-procedure-092
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: ate_etriers_frein_20261222
@@ -722,7 +738,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-removal-procedure-091
+- claim_id: kit-removal-procedure-093
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: brembo_notice_cylindres_roue_20261222
@@ -730,7 +746,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-removal-procedure-092
+- claim_id: kit-removal-procedure-094
   section: '## Dépose de la pièce'
   text_anchor: mettre le moteur au calage avec les outils prévus
   source_slug: hella_kits_distribution_pompe_20261223
@@ -738,7 +754,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-093
+- claim_id: kit-installation-procedure-095
   section: '## Pose de la pièce'
   text_anchor: avec son joint neuf
   source_slug: hella_kits_distribution_pompe_20261223
@@ -746,7 +762,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-094
+- claim_id: kit-installation-procedure-096
   section: '## Pose de la pièce'
   text_anchor: avec son joint neuf
   source_slug: mahle_entretien_refroidissement_20261224
@@ -754,7 +770,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-095
+- claim_id: kit-installation-procedure-097
   section: '## Pose de la pièce'
   text_anchor: N'ajouter de la pâte à joint que si la notice le demande, et sans excès
   source_slug: hella_pompe_eau_defaillante_20261223
@@ -762,7 +778,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-096
+- claim_id: kit-installation-procedure-098
   section: '## Pose de la pièce'
   text_anchor: N'ajouter de la pâte à joint que si la notice le demande, et sans excès
   source_slug: mahle_joints_thermostat_20261224
@@ -770,7 +786,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-097
+- claim_id: kit-installation-procedure-099
   section: '## Pose de la pièce'
   text_anchor: Monter les galets neufs à la place des anciens
   source_slug: hella_kits_distribution_pompe_20261223
@@ -778,7 +794,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-098
+- claim_id: kit-installation-procedure-100
   section: '## Pose de la pièce'
   text_anchor: Monter les galets neufs à la place des anciens
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -786,7 +802,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: kit-installation-procedure-099
+- claim_id: kit-installation-procedure-101
   section: '## Pose de la pièce'
   text_anchor: Serrer chaque vis au couple indiqué par le constructeur
   source_slug: hella_poulie_alternateur_20261021
@@ -794,7 +810,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: kit-installation-procedure-100
+- claim_id: kit-installation-procedure-102
   section: '## Pose de la pièce'
   text_anchor: Serrer chaque vis au couple indiqué par le constructeur
   source_slug: brembo_epaisseur_disque_20261021
@@ -802,25 +818,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: kit-installation-procedure-101
-  section: '## Pose de la pièce'
-  text_anchor: vérifier le calage
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: kit-installation-procedure-102
-  section: '## Pose de la pièce'
-  text_anchor: vérifier le calage
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: kit-installation-procedure-103
   section: '## Pose de la pièce'
-  text_anchor: Remplir le circuit avec le liquide approuvé
+  text_anchor: vérifier le calage
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -828,13 +828,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-installation-procedure-104
   section: '## Pose de la pièce'
+  text_anchor: vérifier le calage
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: kit-installation-procedure-105
+  section: '## Pose de la pièce'
+  text_anchor: Remplir le circuit avec le liquide approuvé
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-installation-procedure-106
+  section: '## Pose de la pièce'
   text_anchor: Remplir le circuit avec le liquide approuvé
   source_slug: mahle_entretien_refroidissement_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-105
+- claim_id: kit-installation-procedure-107
   section: '## Pose de la pièce'
   text_anchor: chasser l'air selon la notice
   source_slug: hella_pompe_eau_defaillante_20261223
@@ -842,26 +858,10 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-installation-procedure-106
+- claim_id: kit-installation-procedure-108
   section: '## Pose de la pièce'
   text_anchor: chasser l'air selon la notice
   source_slug: mahle_purge_refroidissement_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: kit-common-mistakes-107
-  section: '## Erreurs à éviter'
-  text_anchor: elle peut manquer le jour du travail
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: kit-common-mistakes-108
-  section: '## Erreurs à éviter'
-  text_anchor: elle peut manquer le jour du travail
-  source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -884,13 +884,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-common-mistakes-111
   section: '## Erreurs à éviter'
+  text_anchor: elle peut manquer le jour du travail
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: kit-common-mistakes-112
+  section: '## Erreurs à éviter'
+  text_anchor: elle peut manquer le jour du travail
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-common-mistakes-113
+  section: '## Erreurs à éviter'
   text_anchor: un galet usé peut se bloquer et abîmer la courroie neuve
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-common-mistakes-112
+- claim_id: kit-common-mistakes-114
   section: '## Erreurs à éviter'
   text_anchor: un galet usé peut se bloquer et abîmer la courroie neuve
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -898,26 +914,10 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: kit-common-mistakes-113
-  section: '## Erreurs à éviter'
-  text_anchor: le surplus passe dans le circuit et peut causer une fuite
-  source_slug: hella_pompe_eau_defaillante_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: kit-common-mistakes-114
-  section: '## Erreurs à éviter'
-  text_anchor: le surplus passe dans le circuit et peut causer une fuite
-  source_slug: mahle_joints_thermostat_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: kit-common-mistakes-115
   section: '## Erreurs à éviter'
   text_anchor: le surplus passe dans le circuit et peut causer une fuite
-  source_slug: mahle_joints_thermostat_20261224
+  source_slug: hella_pompe_eau_defaillante_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -925,22 +925,22 @@ coverage_entries:
 - claim_id: kit-common-mistakes-116
   section: '## Erreurs à éviter'
   text_anchor: le surplus passe dans le circuit et peut causer une fuite
-  source_slug: hella_pompe_eau_defaillante_20261223
+  source_slug: mahle_joints_thermostat_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-common-mistakes-117
   section: '## Erreurs à éviter'
-  text_anchor: le moteur peut surchauffer et s'abîmer
-  source_slug: mahle_entretien_refroidissement_20261224
+  text_anchor: le surplus passe dans le circuit et peut causer une fuite
+  source_slug: mahle_joints_thermostat_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-common-mistakes-118
   section: '## Erreurs à éviter'
-  text_anchor: le moteur peut surchauffer et s'abîmer
+  text_anchor: le surplus passe dans le circuit et peut causer une fuite
   source_slug: hella_pompe_eau_defaillante_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -948,13 +948,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-common-mistakes-119
   section: '## Erreurs à éviter'
+  text_anchor: le moteur peut surchauffer et s'abîmer
+  source_slug: mahle_entretien_refroidissement_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-common-mistakes-120
+  section: '## Erreurs à éviter'
+  text_anchor: le moteur peut surchauffer et s'abîmer
+  source_slug: hella_pompe_eau_defaillante_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-common-mistakes-121
+  section: '## Erreurs à éviter'
   text_anchor: chasser l'air comme le demande le constructeur
   source_slug: hella_pompe_eau_defaillante_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-common-mistakes-120
+- claim_id: kit-common-mistakes-122
   section: '## Erreurs à éviter'
   text_anchor: chasser l'air comme le demande le constructeur
   source_slug: mahle_purge_refroidissement_20261224
@@ -962,25 +978,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-post-install-checks-121
-  section: '## Contrôles après la pose'
-  text_anchor: pas de trace de liquide autour de la pompe à eau
-  source_slug: hella_pompe_eau_defaillante_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: kit-post-install-checks-122
-  section: '## Contrôles après la pose'
-  text_anchor: pas de trace de liquide autour de la pompe à eau
-  source_slug: febi_circuit_refroidissement_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: kit-post-install-checks-123
   section: '## Contrôles après la pose'
-  text_anchor: elle reste à sa place habituelle pendant l'essai
+  text_anchor: pas de trace de liquide autour de la pompe à eau
   source_slug: hella_pompe_eau_defaillante_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -988,27 +988,27 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-post-install-checks-124
   section: '## Contrôles après la pose'
-  text_anchor: elle reste à sa place habituelle pendant l'essai
+  text_anchor: pas de trace de liquide autour de la pompe à eau
   source_slug: febi_circuit_refroidissement_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: kit-faq-125
-  section: '### La pompe à eau est-elle comprise dans le kit de distribution ?'
-  text_anchor: Les fabricants vendent des kits avec et sans pompe à eau
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: kit-faq-126
-  section: '### La pompe à eau est-elle comprise dans le kit de distribution ?'
-  text_anchor: Les fabricants vendent des kits avec et sans pompe à eau
-  source_slug: hella_kits_distribution_pompe_20261223
+- claim_id: kit-post-install-checks-125
+  section: '## Contrôles après la pose'
+  text_anchor: elle reste à sa place habituelle pendant l'essai
+  source_slug: hella_pompe_eau_defaillante_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-post-install-checks-126
+  section: '## Contrôles après la pose'
+  text_anchor: elle reste à sa place habituelle pendant l'essai
+  source_slug: febi_circuit_refroidissement_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: kit-faq-127
   section: '### La pompe à eau est-elle comprise dans le kit de distribution ?'
@@ -1027,16 +1027,16 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-faq-129
-  section: '### Quelle différence entre une courroie de distribution et un kit ?'
-  text_anchor: Le kit ajoute les galets qui la guident et la tendent
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  section: '### La pompe à eau est-elle comprise dans le kit de distribution ?'
+  text_anchor: Les fabricants vendent des kits avec et sans pompe à eau
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: kit-faq-130
-  section: '### Quelle différence entre une courroie de distribution et un kit ?'
-  text_anchor: Le kit ajoute les galets qui la guident et la tendent
+  section: '### La pompe à eau est-elle comprise dans le kit de distribution ?'
+  text_anchor: Les fabricants vendent des kits avec et sans pompe à eau
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1045,12 +1045,28 @@ coverage_entries:
 - claim_id: kit-faq-131
   section: '### Quelle différence entre une courroie de distribution et un kit ?'
   text_anchor: Le kit ajoute les galets qui la guident et la tendent
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-faq-132
+  section: '### Quelle différence entre une courroie de distribution et un kit ?'
+  text_anchor: Le kit ajoute les galets qui la guident et la tendent
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-faq-133
+  section: '### Quelle différence entre une courroie de distribution et un kit ?'
+  text_anchor: Le kit ajoute les galets qui la guident et la tendent
   source_slug: febi_circuit_refroidissement_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: kit-faq-132
+- claim_id: kit-faq-134
   section: '### Faut-il changer la pompe à eau en même temps ?'
   text_anchor: C'est conseillé quand la courroie l'entraîne
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -1058,7 +1074,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: kit-faq-133
+- claim_id: kit-faq-135
   section: '### Faut-il changer la pompe à eau en même temps ?'
   text_anchor: C'est conseillé quand la courroie l'entraîne
   source_slug: hella_kits_distribution_pompe_20261223
@@ -1066,7 +1082,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-faq-134
+- claim_id: kit-faq-136
   section: '### Quand changer le kit de distribution ?'
   text_anchor: Au moment prévu par le constructeur pour la courroie
   source_slug: hella_kits_distribution_pompe_20261223
@@ -1074,7 +1090,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-faq-135
+- claim_id: kit-faq-137
   section: '### Quand changer le kit de distribution ?'
   text_anchor: Au moment prévu par le constructeur pour la courroie
   source_slug: renault_entretien_distribution_20261223
@@ -1082,33 +1098,17 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: kit-faq-136
-  section: '### Peut-on changer seulement la courroie ?'
-  text_anchor: Le kit reste plus sûr, car ces pièces s'usent avec elle
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: kit-faq-137
-  section: '### Peut-on changer seulement la courroie ?'
-  text_anchor: Le kit reste plus sûr, car ces pièces s'usent avec elle
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: kit-faq-138
-  section: '### Peut-on monter un kit de distribution soi-même ?'
-  text_anchor: 'le moteur risque la casse : passez par un atelier'
+  section: '### Peut-on changer seulement la courroie ?'
+  text_anchor: Le kit reste plus sûr, car ces pièces s'usent avec elle
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-faq-139
-  section: '### Peut-on monter un kit de distribution soi-même ?'
-  text_anchor: 'le moteur risque la casse : passez par un atelier'
+  section: '### Peut-on changer seulement la courroie ?'
+  text_anchor: Le kit reste plus sûr, car ces pièces s'usent avec elle
   source_slug: febi_distribution_courroies_chaines_20261223
   evidence_type: brochure_marketing
   confidence: medium
@@ -1123,6 +1123,22 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: kit-faq-141
+  section: '### Peut-on monter un kit de distribution soi-même ?'
+  text_anchor: 'le moteur risque la casse : passez par un atelier'
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: kit-faq-142
+  section: '### Peut-on monter un kit de distribution soi-même ?'
+  text_anchor: 'le moteur risque la casse : passez par un atelier'
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: kit-faq-143
   section: '### Peut-on monter un kit de distribution soi-même ?'
   text_anchor: 'le moteur risque la casse : passez par un atelier'
   source_slug: renault_entretien_distribution_20261223

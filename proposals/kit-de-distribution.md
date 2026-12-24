@@ -99,6 +99,16 @@ source_refs:
   captured_at: '2026-12-24'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+  cid: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-joints-etancheite-2026-5afb8fd5.md
   cid: sha256:627dc3627e0061becaf72b7a076da2a6f02c8b39a5e454e748783969f74dcc64
   captured_at: '2026-12-24'
@@ -153,6 +163,12 @@ source_refs:
   captured_at: '2026-12-22'
 - kind: external_url
   url: https://workshop-heroes.mahle.com/en/article/relief-through-venting
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
   captured_at: '2026-12-24'
 - kind: external_url
   url: https://workshop-heroes.mahle.com/en/article/completly-sealed
@@ -335,7 +351,7 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Stationner sur un sol plat, arrêter le moteur, retirer la clé et attendre qu'il soit froid.
-        2. Si besoin, lever la voiture aux points prévus et la poser sur des chandelles.
+        2. Si besoin, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
         3. Si la pompe à eau est changée, vider le circuit de refroidissement dans un bac, selon la notice.
         4. Dégager l'accès à la distribution, puis mettre le moteur au calage avec les outils prévus.
         5. Relâcher le tendeur et retirer la courroie, selon la méthode du constructeur.
@@ -347,6 +363,8 @@ entity_data:
       - oem:kia_dl3kh_2024_surchauffe_courroie_20261223
       - oem:kia_sorento2024_cric_outils
       - oem:nissan_juke2024_cric_levage
+      - oem:brembo_notice_remplacement_disque_20261222
+      - oem:kia_cric_20261224
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:hella_kits_distribution_pompe_20261223
@@ -460,7 +478,7 @@ entity_data:
         - oem:hella_kits_distribution_pompe_20261223
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_purge_refroidissement_20261224
-content_hash: sha256:549bb74526a629866f758bad0facb65ee8d467300d1dc6ba84a250a7b300e367
+content_hash: sha256:d7729cb2fa52e91a1fdebc089fe17f53a606c516f7e477b23c87d5e0e6fac9ad
 ---
 
 ## Définition
@@ -564,7 +582,7 @@ Avant d'accepter un devis, demandez si la pompe à eau, les joints et le liquide
 ## Dépose de la pièce
 
 1. Stationner sur un sol plat, arrêter le moteur, retirer la clé et attendre qu'il soit froid.
-2. Si besoin, lever la voiture aux points prévus et la poser sur des chandelles.
+2. Si besoin, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
 3. Si la pompe à eau est changée, vider le circuit de refroidissement dans un bac, selon la notice.
 4. Dégager l'accès à la distribution, puis mettre le moteur au calage avec les outils prévus.
 5. Relâcher le tendeur et retirer la courroie, selon la méthode du constructeur.

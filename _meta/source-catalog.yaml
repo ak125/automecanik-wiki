@@ -1083,6 +1083,28 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Cylindre de roue, blocs R3 (mandat MR, 2026-12-24) ───
+  - slug: delphi_cylindres_20261224
+    title: 'Delphi — Master, slave and wheel cylinders'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-95031d77f73fbbfe5f58e1352523744148b7841d4b064e552cc735a424919f7e
+      expected_sha256: 'sha256:d56e61ad5f8a6bb51f7fd44588f55fcb204253e707fe319948e90ef632f77c46'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/delphiautoparts-com-wl-mr-delphi-cylindres-20261224-95031d77.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Master, Slave & Wheel Cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:d56e61ad…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/apac/products-and-technologies/braking-steering-suspension/braking/master-slave-wheel-cylinders
+      Passages retenus : rôle du cylindre de roue ; contrôle régulier ; joints et caches contre la saleté et l'eau.
+      Portée : maîtres-cylindres et cylindres de roue de rechange Delphi.
+      Ne fonde PAS : un diamètre ni une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

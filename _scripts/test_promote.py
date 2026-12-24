@@ -965,3 +965,240 @@ def test_cli_json_report_reads_back_a_high_low_surrogate_pair_as_its_character()
     mod = _load_promote()
     written = mod._encodable(json.dumps({'a\ud835\udc00': 1}, ensure_ascii=False))
     assert json.loads(written) == {'a\U0001d400': 1}
+
+
+# --- Lot nommé : les fiches d'une liste sont jugées ensemble (quality-gates.md §4) ---
+def _lot_world(tmp_path, links, *, fails=(), unreviewed=()):
+    """Un wiki minimal : `links` = {fiche: fiches citées}. Vrai score, vraies décisions et vrai
+    exécuteur ; seuls les contrôles sans rapport avec le lot sont fournis."""
+    import promotion_decision as core
+    import promotion_lot as lots
+    (tmp_path / "proposals").mkdir(exist_ok=True)
+    (tmp_path / "wiki/gamme").mkdir(parents=True, exist_ok=True)
+    explain = core._load_confidence_fn()
+
+    def scorer(fm, body, root, **kw):
+        # Sources et rubriques complètes : la note ne dépend plus que des liens (0,80 ou 1,00).
+        link = explain(fm, body, root, **kw)["components"]["internal_links"]["value"]
+        return {"score": round(0.80 + 0.20 * link, 2)}
+
+    def runner(path, root, raw, baseline, threshold, gates, compute):
+        fm, body = core._parse_markdown(path)
+        slug = fm["slug"]
+        substance = core.evaluate_tier(fm, body, path, root, core.AUTO_PROMOTE_THRESHOLD,
+                                       _gates(slug not in fails), compute)
+        substance["semantic_review"] = {"pass": slug not in unreviewed}
+        return substance, {"status": "PASS"}, {"verdict": "NEW"}, ([], []), True
+
+    def decide(*args, **kw):
+        return core.canonical_promotion_decision(*args, **kw, run_evaluators=runner)
+
+    def add(slug, cited):
+        import yaml
+        path = tmp_path / "proposals" / f"{slug}.md"
+        path.write_text("---\n" + yaml.safe_dump({**FM_OK, "slug": slug}) + "---\n"
+                        + "Voir " + ", ".join(f"[[{c}]]" for c in cited) + ".\n", encoding="utf-8")
+        return path.resolve()
+
+    files = {slug: add(slug, cited) for slug, cited in links.items()}
+
+    def judge(*slugs):
+        return lots.decide_lot("essai", [files[s] for s in slugs], tmp_path, compute_score=scorer,
+                               decide=decide)
+    return SimpleNamespace(root=tmp_path, files=files, judge=judge, lots=lots, core=core, add=add,
+                           decide=decide, scorer=scorer)
+
+
+def _kept(lot):
+    return sorted(Path(r["path"]).stem for r in lot["retained"])
+
+
+def _tree(root):
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in root.rglob("*") if p.is_file()}
+
+
+def test_lot_circle_of_two_good_fiches_is_promoted_together(tmp_path):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    alone = w.decide(w.files["piece-a"], w.root, compute_score=w.scorer)
+    assert alone["eligible"] is False and alone["evaluation"]["confidence_score"] == 0.80
+    lot = w.judge("piece-a", "piece-b")
+    assert _kept(lot) == ["piece-a", "piece-b"] and not lot["removed"]
+    outs = w.lots.apply_lot(lot, w.root)
+    assert sorted(p.stem for p in outs) == ["piece-a", "piece-b"]
+    assert not list((w.root / "proposals").glob("*.md"))
+    assert all(w.core._parse_markdown(p)[0]["review_status"] == "approved" for p in outs)
+
+
+def test_lot_decision_never_promotes_one_fiche_alone(tmp_path):
+    """La note vient d'une autre fiche du lot : l'exécuteur ordinaire refuse, avant toute écriture."""
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    lot, before = w.judge("piece-a", "piece-b"), _tree(w.root)
+    path = w.files["piece-a"]
+    with pytest.raises(w.core.PromotionInputError, match="lot entier"):
+        w.core.apply_promotion(path, w.root, lot["decisions"][str(path)])
+    assert _tree(w.root) == before
+
+
+def test_lot_circle_with_one_failure_retains_nobody(tmp_path):
+    """La fiche refusée ne donne plus de point : la bonne fiche tombe au tour suivant."""
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]}, fails=("piece-b",))
+    lot, before = w.judge("piece-a", "piece-b"), _tree(w.root)
+    assert _kept(lot) == [] and [(Path(r["path"]).stem, r["round"]) for r in lot["removed"]] == [
+        ("piece-b", 1), ("piece-a", 2)]
+    assert w.lots.apply_lot(lot, w.root) == [] and _tree(w.root) == before
+
+
+def test_lot_removal_reaches_the_end_of_a_chain_in_any_order(tmp_path):
+    links = {"piece-a": ["piece-b"], "piece-b": ["piece-c"], "piece-c": ["piece-a"],
+             "piece-d": ["piece-e"], "piece-e": ["piece-d"]}
+    w = _lot_world(tmp_path, links, fails=("piece-c",))
+    for order in (sorted(links), sorted(links, reverse=True)):
+        assert _kept(w.judge(*order)) == ["piece-d", "piece-e"]
+
+
+def test_lot_link_outside_the_lot_gives_no_point(tmp_path):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-c"], "piece-c": ["piece-b"]})
+    lot = w.judge("piece-a", "piece-b")  # piece-c est bonne et proposée, mais pas dans la liste
+    assert _kept(lot) == []
+    assert _kept(w.judge("piece-a", "piece-b", "piece-c")) == ["piece-a", "piece-b", "piece-c"]
+
+
+def test_lot_fiche_gives_no_point_to_itself(tmp_path):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-a"], "piece-b": ["piece-a"]})
+    assert _kept(w.judge("piece-a", "piece-b")) == []
+
+
+def test_lot_requires_the_independent_review_of_each_fiche(tmp_path):
+    """Même pour une fiche qui passerait seule sans elle : une autre va s'appuyer dessus."""
+    (tmp_path / "wiki/gamme").mkdir(parents=True)
+    _write_canon(tmp_path, "piece-z", "approved")
+    w = _lot_world(tmp_path, {"piece-a": ["piece-z"], "piece-b": ["piece-a"]}, unreviewed=("piece-a",))
+    assert w.decide(w.files["piece-a"], w.root, compute_score=w.scorer)["eligible"] is True
+    lot = w.judge("piece-a", "piece-b")
+    assert _kept(lot) == []
+    assert lot["removed"][0]["codes"] == ["LOT_INDEPENDENT_REVIEW_MISSING"]
+
+
+def test_lot_fiche_added_after_the_calculation_is_not_promoted(tmp_path):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    lot = w.judge("piece-a", "piece-b")
+    late = w.add("piece-c", ["piece-a"])
+    before = _tree(w.root)
+    forged = {**lot, "retained": lot["retained"] + [{"path": str(late), "sha256": w.lots._sha256(late)}]}
+    with pytest.raises(w.core.PromotionInputError, match="STALE_LOT"):
+        w.lots.apply_lot(forged, w.root)
+    forged["key"] = w.lots._lot_key(lot["name"], forged["retained"])
+    with pytest.raises(w.core.PromotionInputError, match="STALE_LOT"):
+        w.lots.apply_lot(forged, w.root)
+    with pytest.raises(w.core.PromotionInputError, match="STALE_LOT"):  # ni une fiche de moins
+        w.lots.apply_lot({**lot, "retained": lot["retained"][:1]}, w.root)
+    assert _tree(w.root) == before
+    w.lots.apply_lot(lot, w.root)
+    assert late.is_file() and not (w.root / "wiki/gamme/piece-c.md").exists()
+
+
+def test_lot_fiche_changed_after_the_calculation_blocks_the_whole_lot(tmp_path):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    lot = w.judge("piece-a", "piece-b")
+    w.add("piece-b", ["piece-a", "piece-x"])
+    before = _tree(w.root)
+    with pytest.raises(w.core.PromotionInputError, match="STALE_LOT"):
+        w.lots.apply_lot(lot, w.root)
+    assert _tree(w.root) == before
+
+
+@pytest.mark.parametrize("fail_at", [1, 2, 3])
+def test_lot_is_all_or_nothing_when_a_write_fails(tmp_path, monkeypatch, fail_at):
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-c"], "piece-c": ["piece-a"]})
+    lot, before, calls = w.judge("piece-a", "piece-b", "piece-c"), _tree(w.root), []
+    replace = w.core.os.replace
+
+    def failing(source, destination):
+        calls.append(destination)
+        if len(calls) == fail_at:
+            raise OSError("disque plein")
+        return replace(source, destination)
+    monkeypatch.setattr(w.core.os, "replace", failing)
+    with pytest.raises(OSError, match="disque plein"):
+        w.lots.apply_lot(lot, w.root)
+    assert len(calls) == fail_at and _tree(w.root) == before
+
+
+def test_lot_accepts_only_its_own_writes(tmp_path, monkeypatch):
+    """Une fiche citée, écrite par quelqu'un d'autre pendant la promotion, reste une dérive."""
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    lot, before, replace = w.judge("piece-a", "piece-b"), _tree(w.root), w.core.os.replace
+
+    def intruder(source, destination):
+        replace(source, destination)
+        if Path(destination).stem == "piece-a":
+            other = w.root / "wiki/autre/piece-a.md"
+            other.parent.mkdir()
+            other.write_text("---\nslug: piece-a\n---\n", encoding="utf-8")
+    monkeypatch.setattr(w.core.os, "replace", intruder)
+    with pytest.raises(w.core.PromotionInputError, match="STALE_DECISION"):
+        w.lots.apply_lot(lot, w.root)
+    after = _tree(w.root)
+    after.pop("wiki/autre/piece-a.md")
+    assert after == before
+
+
+def test_lot_writes_are_the_only_admitted_change_of_a_link_target():
+    """Lien vers une fiche du lot : créée, elle sort de la comparaison ; révisée, elle reprend
+    l'empreinte d'avant. D'autres octets, ou un autre rôle, restent une dérive."""
+    import promotion_decision as core
+    link = {"role": "canonical_link_target", "path": "wiki/gamme/a.md", "sha256": "new"}
+    written = {"path": "wiki/gamme/a.md", "sha256": "new"}
+    assert core._without_lot_writes([link], [{**written, "before": None}]) == []
+    assert core._without_lot_writes([link], [{**written, "before": "old"}]) == [{**link, "sha256": "old"}]
+    for other in ({**link, "sha256": "x"}, {**link, "role": "canon_target"}, {**link, "path": "wiki/gamme/b.md"}):
+        assert core._without_lot_writes([other], [{**written, "before": None}]) == [other]
+
+
+@pytest.mark.parametrize("text", ["", "# rien\n\n", "proposals/*.md\n", "proposals\n", "../x.md\n",
+                                  "proposals/absente.md\n", "wiki/gamme/piece-z.md\n",
+                                  "proposals/piece-a.md\nproposals/piece-a.md\n"])
+def test_lot_file_names_fiches_one_by_one(tmp_path, text):
+    from click.testing import CliRunner
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"]})
+    _write_canon(tmp_path, "piece-z", "approved")
+    (tmp_path / "lot.txt").write_text(text, encoding="utf-8")
+    before = _tree(w.root)
+    result = CliRunner().invoke(_load_promote().main, [
+        "--wiki-root", str(tmp_path), "--lot", str(tmp_path / "lot.txt"), "--apply"])
+    assert result.exit_code == 1 and "lot" in result.output
+    assert _tree(w.root) == before
+    with pytest.raises(w.core.PromotionInputError, match="lot vide"):
+        w.lots.decide_lot("vide", [], w.root)
+
+
+@pytest.mark.parametrize("apply", [False, True])
+def test_lot_cli_reports_and_promotes(tmp_path, monkeypatch, apply):
+    from click.testing import CliRunner
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"], "piece-c": []})
+    mod = _load_promote()
+    monkeypatch.setattr(mod, "canonical_promotion_decision", w.decide)
+    monkeypatch.setattr(mod, "_load_confidence_fn", lambda: w.scorer)
+    lot_file = tmp_path / "mon-lot.txt"
+    lot_file.write_text("# essai\nproposals/piece-a.md\nproposals/piece-b.md\n", encoding="utf-8")
+    result = CliRunner().invoke(mod.main, ["--wiki-root", str(tmp_path), "--lot", str(lot_file),
+                                           "--format", "json", "--apply" if apply else "--dry-run"])
+    assert result.exit_code == 0, result.output
+    data = json.loads(result.stdout)
+    assert data["lot"]["name"] == "mon-lot" and data["eligible"] == 2 and len(data["report"]) == 2
+    assert (tmp_path / "wiki/gamme/piece-a.md").is_file() is apply
+    assert (tmp_path / "proposals/piece-c.md").is_file()
+
+
+def test_lot_option_is_exclusive_and_absent_by_default(tmp_path):
+    from click.testing import CliRunner
+    w = _lot_world(tmp_path, {"piece-a": ["piece-b"], "piece-b": ["piece-a"]})
+    (tmp_path / "lot.txt").write_text("proposals/piece-a.md\n", encoding="utf-8")
+    mod = _load_promote()
+    result = CliRunner().invoke(mod.main, ["--wiki-root", str(tmp_path), "--all",
+                                           "--lot", str(tmp_path / "lot.txt")])
+    assert result.exit_code == 2
+    explain = w.core._load_confidence_fn()
+    fm, body = w.core._parse_markdown(w.files["piece-a"])
+    assert explain(fm, body, tmp_path / "wiki") == explain(fm, body, tmp_path / "wiki", lot_slugs=frozenset())
+    assert explain(fm, body, tmp_path / "wiki")["components"]["internal_links"]["resolved"] == 0

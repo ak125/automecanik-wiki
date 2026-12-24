@@ -67,6 +67,24 @@ confidence_score =
 - Idempotent : recalcul sur même contenu = même score.
 - Seuils par `risk_level` : low ≥ 0.70, medium ≥ 0.85, high ≥ 0.95.
 
+### Un lot nommé se juge ensemble
+
+Un lien interne compte dans la note quand la fiche citée est déjà promue. Deux fiches neuves qui se citent l'une l'autre s'attendaient donc sans fin. La formule, les poids et les seuils ne changent pas ; seul s'ajoute ce cas :
+
+1. **Un lot est une liste écrite.** On donne au décideur les fiches, une par une (`--lot <fichier>`). Ce n'est jamais « toutes les propositions ». Sans liste, rien ne change.
+1. **Dans un lot, un lien vers une autre fiche du lot compte**, si cette fiche passe tous les autres contrôles, relecture indépendante comprise. Un lien vers une fiche hors du lot et non promue ne compte pas. Une fiche ne se donne pas de point à elle-même.
+1. **On retire les fiches refusées, puis on recommence.** Une fiche retirée ne donne plus de point à personne : celles qui la citaient sont rejugées, jusqu'à ce que plus rien ne change.
+1. **Les fiches retenues sont promues toutes ensemble, ou aucune.** Si une fiche a changé depuis le calcul, ou si une écriture échoue, rien n'est promu. Une fiche ajoutée à la liste après le calcul demande un nouveau calcul.
+1. **La relecture indépendante est exigée de chaque fiche du lot**, même de celles qui pourraient être promues seules sans elle, puisque d'autres s'appuient dessus.
+1. **Une fiche déjà promue garde ses propres exigences** (P54, §7) : sa révision n'est pas facilitée par le lot, et les liens vers elle comptent déjà.
+
+Code : `_scripts/promotion_lot.py`. Chaque fiche y est jugée par le décideur ordinaire.
+
+```bash
+# mon-lot.txt : une fiche par ligne, par exemple proposals/courroie-de-distribution.md
+python3 _scripts/promote.py --wiki-root /chemin/wiki --raw-root /chemin/raw --lot mon-lot.txt --dry-run
+```
+
 ______________________________________________________________________
 
 ## §5 — `blocked_reasons` (vocabulaire fermé)

@@ -8,8 +8,6 @@ aliases:
 - cylindre de roue
 - cylindres de roue
 - cylindre de roue arrière
-- cylindre de frein de roue
-- cylindre récepteur de frein à tambour
 lang: fr
 created_at: '2026-12-22'
 updated_at: '2026-12-24'

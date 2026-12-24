@@ -1340,7 +1340,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-installation-procedure-168
   section: '## Pose de la pièce'
-  text_anchor: respecter le sens de pose
+  text_anchor: respecter le sens de montage
   source_slug: ryco_entretien_voiture_quatre_filtres
   evidence_type: oem_technical_page
   confidence: high
@@ -1348,7 +1348,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-installation-procedure-169
   section: '## Pose de la pièce'
-  text_anchor: respecter le sens de pose
+  text_anchor: respecter le sens de montage
   source_slug: ryco_cartouche_carburant_r2619p_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1844,7 +1844,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-faq-231
   section: '### Comment changer un filtre à carburant ?'
-  text_anchor: poser le neuf avec un joint neuf
+  text_anchor: monter le neuf avec un joint neuf
   source_slug: mahle_changer_filtre_carburant_proprete_20261115
   evidence_type: oem_technical_page
   confidence: high
@@ -1852,7 +1852,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fac-faq-232
   section: '### Comment changer un filtre à carburant ?'
-  text_anchor: poser le neuf avec un joint neuf
+  text_anchor: monter le neuf avec un joint neuf
   source_slug: ryco_joints_toriques_couvercle_filtre
   evidence_type: oem_technical_page
   confidence: high
@@ -1871,6 +1871,22 @@ coverage_entries:
   text_anchor: faire sortir l'air du circuit
   source_slug: ryco_entretien_4x4_filtre_carburant_20261223
   evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-removal-procedure-235
+  section: '## Dépose de la pièce'
+  text_anchor: peut blesser et prendre feu
+  source_slug: delphi_pompe_carburant_securite_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fac-removal-procedure-236
+  section: '## Dépose de la pièce'
+  text_anchor: peut blesser et prendre feu
+  source_slug: kia_nq52022_precautions_carburant_20261224
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture

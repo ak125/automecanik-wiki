@@ -1274,3 +1274,11 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: bobine-d-allumage-nh-001
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: sans fissure, connecteur entier
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured

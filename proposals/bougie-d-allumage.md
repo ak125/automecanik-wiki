@@ -374,7 +374,7 @@ entity_data:
         3. Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles.
         4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite, sans la tourner.
         5. Regarder dans le puits de la bougie : il ne doit y avoir ni eau, ni huile.
-        6. Dévisser la bougie avec la clé adaptée.
+        6. Dévisser la bougie.
       source_ids:
       - oem:nissan_juke2024_bougies_allumage_20261223
       - oem:hella_controle_bobine_allumage_20261223
@@ -515,7 +515,7 @@ entity_data:
         - oem:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
         - oem:kia_cd2022_bougies_allumage_20261223
-content_hash: sha256:c2c2e6fab5e1986eebb34c39d8094782917aca2c5d6d2217787adfdf26a0f3f2
+content_hash: sha256:d2f04a076a272e2b686a388fb633feaa87ffc8ffa6d29569a1d3fb43fa0d3768
 ---
 
 ## Définition
@@ -613,7 +613,7 @@ Confiez ce travail à un atelier si :
 3. Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles.
 4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite, sans la tourner.
 5. Regarder dans le puits de la bougie : il ne doit y avoir ni eau, ni huile.
-6. Dévisser la bougie avec la clé adaptée.
+6. Dévisser la bougie.
 
 ## Remontage de la pièce
 
@@ -667,6 +667,8 @@ Arrêtez-vous là et faites venir un professionnel, ou faites remorquer la voitu
 La bougie d'allumage fait une étincelle dans un moteur à essence. La bougie de préchauffage chauffe l'air d'un moteur diesel pour l'aider à démarrer à froid.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors de l'étape de démontage, une douille inadaptée peut abîmer la bougie (Nissan seul). L'outil reste dans la liste « À réunir ».
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

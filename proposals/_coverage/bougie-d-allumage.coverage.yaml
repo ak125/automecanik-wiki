@@ -756,7 +756,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-095
   section: '## Démontage de la pièce'
-  text_anchor: Dévisser la bougie avec la clé adaptée
+  text_anchor: Dévisser la bougie
   source_slug: nissan_juke2024_bougies_allumage_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high

@@ -32,6 +32,11 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md
+  cid: sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/plaquette-de-frein/fr-wikipedia-org-wl-plaquette-de-frein-wikipedia-fr-f3c3e816.md
   cid: sha256:9f3297f619c04853f548342a22f148c757e4373a28ed267eb471ecb54c0a7933
   captured_at: '2026-10-10'
@@ -77,8 +82,18 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: medium
 - kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-feux-stop-20261224-23b7a787.md
+  cid: sha256:15eb4ecc491b559c1765c7215d9b255ae0f2771b1bec010870aed6ec9457ec2d
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-blocage-adherence-202-12414bab.md
   cid: sha256:5352ec3e3149ea7db40740c087eb466937938b2b829a4aa5b83789a3a4480f95
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-montage-20261222-61137c52.md
+  cid: sha256:472bb13caba34980498f070e56fb5375c42fffca8197f5cce2645f1290bd4f80
   captured_at: '2026-12-22'
   confidence: high
 - kind: raw
@@ -92,8 +107,78 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
+  cid: sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md
+  cid: sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-pose-plaquettes-20261224-0531bb49.md
+  cid: sha256:341b801f900dec1abe92d8744133ac805c2147c70a8ff4edbad74fb0675a332d
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md
+  cid: sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md
+  cid: sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/etrier-de-frein/aftermarket-zf-com-wl-kv-etrier-zf-pannes-20261222-948d97fc.md
   cid: sha256:f3919746216545c55026d2e330eaa5285bcd7c6179251459d77261cb6ce62137
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-12-conseils-20261224-7708d256.md
+  cid: sha256:8cbe42d33c1c4431db1112e871e00ab74d42aaa663e8ff6bb455a10611f5015a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/ownersmanual-kia-com-wl-mp4-kia-changer-roue-20261224-20a19941.md
+  cid: sha256:b61f131e0fdc8d8b8f834ea9246c7e840022b18227b3a9ace5ff8292eed7f44f
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
+  cid: sha256:2fa3ed4f707c1b6016c0e6cf051f6f4009b5efcf147e597bf9087b95a3583121
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
+  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md
+  cid: sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-rodage-20261224-e7b58061.md
+  cid: sha256:6f05378c0ef15b733d9e5074d7140edbf3c60c416cc16e1f4f3d12bbc157dcd4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+  cid: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
   captured_at: '2026-12-22'
   confidence: high
 - kind: external_url
@@ -108,6 +193,9 @@ source_refs:
 - kind: external_url
   url: https://www.hella.com/techworld/us/ti/the-disc-brake-pad/
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+  captured_at: '2026-12-24'
 - kind: external_url
   url: https://fr.wikipedia.org/wiki/Plaquette_de_frein
   captured_at: '2026-10-10'
@@ -136,7 +224,13 @@ source_refs:
   url: https://www.ate-freinage.fr/changer-des-plaquettes-de-frein/
   captured_at: '2026-12-23'
 - kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/ON/2024/en_US/topics/t00338.html
+  captured_at: '2026-12-24'
+- kind: external_url
   url: https://www.bremboparts.com/europe/fr/support/car/entretien/comment-%C3%A9viter-le-blocage-par-adh%C3%A9rence-des-plaquettes-de-frein-les-conseils-de-brembo-252680
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://ate-freinage.fr/blog/montage-disque-frein/
   captured_at: '2026-12-22'
 - kind: external_url
   url: https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/remplacement-des-plaquettes-de-frein-trw-epb/
@@ -145,7 +239,49 @@ source_refs:
   url: https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-changer-une-plaquette-de-frein-arri%C3%A8re-sur-un-frein-de-stationnement-%C3%A9lectrique
   captured_at: '2026-12-23'
 - kind: external_url
+  url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.rycofilters.com.au/articles/how-to-service-your-car
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.jurid.com/zh-cn/technical-support/installation-guides/brake-pad-installation.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/listen-up!-top-tips-for-solving-brake-noise
+  captured_at: '2026-12-24'
+- kind: external_url
   url: https://aftermarket.zf.com/fr/portail-aftermarket/quoi-de-neuf/expert-blog/tous-les-articles/bon-a-savoir-deceler-pannes-etrier/
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.delphiautoparts.com/fr-fr/masters-of-motion/ce-que-vous-devez-savoir/article/12-conseils-essentiels-pour-l'entretien-des-freins
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/SP2I/2020/en_IN/topics/chapter7_7_3.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.jurid.com/blog/bedding-in-your-brakes-the-right-way.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446
   captured_at: '2026-12-22'
 provenance:
   ingested_by: skill:wiki-proposal-writer
@@ -154,9 +290,9 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #159 (556396dd), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles (branche RAW du mandat MN, non fusionnée) : ZF et Delphi (frein de stationnement électrique), ATE (guide de changement, montage), HELLA (structure). Complément MN-1 : les huit écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true et exportable.seo à true, comme dans #159 et la fiche promue. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions sont à qualifier par le département 11. related_parts : kit-de-frein-arriere, slug inexistant, remplacé par temoin-d-usure. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
-confidence_score: 0.7
+confidence_score: 0.71
 exportable:
   rag: false
   seo: true
@@ -168,7 +304,7 @@ diagnostic_relations:
 - symptom_slug: brake_noise_metallic
   system_slug: freinage
   relation_to_part: possible_cause
-  part_role: 'hypothèse — plaquette usée : grincement métallique au freinage (Brembo), languette sonore au contact du disque (ZF, Delphi), voyant d''usure allumé (Delphi) ; plaquettes ou accessoires mal montés : bruit au freinage (ZF)'
+  part_role: 'hypothèse — plaquette usée : grincement métallique au freinage, languette sonore au contact du disque, voyant d''usure allumé ; plaquettes ou accessoires mal montés : bruit au freinage'
   evidence:
     confidence: medium
     source_policy: 1_high
@@ -202,7 +338,7 @@ entity_data:
   - entretien_preventif
   - diagnostic_avant_achat
   maintenance:
-    educational_advice: Faire contrôler les plaquettes à chaque entretien (Brembo, ATE). Les remplacer sur les deux roues du même essieu (Brembo, ATE). Suivre d'abord les consignes du constructeur (ZF, Brembo).
+    educational_advice: Faire contrôler les plaquettes à chaque entretien. Les remplacer sur les deux roues du même essieu. Suivre d'abord les consignes du constructeur.
     related_pages:
     - disque-de-frein
     - etrier-de-frein
@@ -215,6 +351,7 @@ entity_data:
       - oem:bremboparts_technologie_etriers
       - oem:brembo_plaquettes_usees_20261222
       - oem:hella_plaquette_structure_20261224
+      - oem:kia_liquide_frein_20261224
       truth_level: sourced
     variants:
       content_md: |-
@@ -237,7 +374,7 @@ entity_data:
       content_md: |-
         - **Le véhicule** : la pièce doit convenir à la marque et au modèle.
         - **La garniture** : la choisir selon l'usage de la voiture et les préconisations du constructeur.
-        - **L'homologation ECE R90** : elle est obligatoire en Europe. Son marquage figure au dos de la plaquette.
+        - **L'homologation ECE R90** : elle est obligatoire en Europe.
         - **Le témoin d'usure** : selon le véhicule, toutes les plaquettes n'en portent pas un.
         - **Le disque** : des plaquettes neuves se montent seulement sur un disque plus épais que son minimum.
       source_ids:
@@ -260,7 +397,7 @@ entity_data:
         - **Garniture mince, fissurée ou très rayée**.
         - **Usure différente entre deux plaquettes** d'un même essieu.
 
-        Dès le premier signe, faire contrôler les freins. Rouler avec des plaquettes usées abîme les disques, fait surchauffer les freins et augmente le risque d'accident.
+        Dès le premier signe, faire contrôler les freins. Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave.
       source_ids:
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
@@ -269,16 +406,17 @@ entity_data:
       - oem:hella_disques_frein_20261021
       - oem:bremboparts_remplacement_kit
       - oem:ate_montage_plaquettes_20261224
+      - oem:kia_indicateur_usure_20261224
       truth_level: sourced
     quality_tiers:
       content_md: |-
-        Brembo, ATE et TRW (marque de ZF) proposent des plaquettes de rechange et publient des consignes de montage. ATE vend une gamme d'origine et une gamme Ceramic, qui fait moins de poussière. ZF fournit ses plaquettes TRW avec les accessoires de montage. Brembo indique l'homologation ECE R90 sur ses boîtes.
+        Choisir des plaquettes homologuées ECE R90 : c'est obligatoire en Europe.
 
-        Cette liste n'est pas un classement.
+        Préférer un jeu livré avec ses accessoires de montage, comme les ressorts et les clips.
       source_ids:
-      - oem:ate_plaquettes_frein_20261222
       - oem:zf_installation_plaquettes
       - oem:bremboparts_oe_vs_equivalent
+      - oem:hella_plaquette_structure_20261224
       truth_level: sourced
     maintenance_interval:
       content_md: |-
@@ -286,22 +424,24 @@ entity_data:
 
         Leur durée de vie n'est pas fixe : elle change avec la conduite, le trajet et la matière de la garniture. L'épaisseur minimale dépend du véhicule : suivre la limite du constructeur.
 
-        Après un long arrêt, la rouille peut coller les plaquettes aux disques, surtout frein à main serré, et allonger la distance d'arrêt. Pour l'éviter, démarrer, desserrer le frein à main, puis avancer et reculer un peu en appuyant légèrement sur la pédale.
+        Selon Brembo, après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale.
 
-        Surveiller aussi le niveau du liquide de frein. Sous le repère minimum, une fuite est possible : consulter tout de suite un spécialiste, sans ajouter de liquide.
+        Surveiller aussi le niveau du liquide de frein : il baisse un peu quand les plaquettes s'usent. S'il est très bas, une fuite est possible. Faire contrôler les freins tout de suite, sans se contenter d'en rajouter.
       source_ids:
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
       - oem:ate_montage_plaquettes_20261224
       - oem:brembo_blocage_adherence_plaquettes_20261222
+      - oem:kia_liquide_frein_20261224
+      - oem:ate_montage_disque_20261222
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Le travail change avec l'étrier. L'étrier flottant a ses pistons d'un seul côté, et son corps glisse sur des guides. L'étrier fixe a des pistons des deux côtés. À l'arrière, l'étrier contient souvent le frein à main, qui peut être électrique. Les plaquettes se remplacent toujours sur les deux roues d'un même essieu.
+        Le travail change avec l'étrier. L'étrier flottant, le plus courant, glisse sur des guides. L'étrier fixe a des pistons des deux côtés. À l'arrière, l'étrier peut aussi porter le frein à main, parfois électrique. Les plaquettes se remplacent toujours sur les deux roues d'un même essieu.
 
-        - Réunir un cric, des chandelles, un repousse-piston adapté à l'étrier et une clé dynamométrique.
-        - Prévoir le produit de nettoyage que demande la notice de la pièce, des gants et un masque.
-        - Regarder si la voiture a un témoin d'usure. Suivre la notice de la pièce pour savoir s'il se remplace en même temps.
+        - Réunir un cric, des chandelles, des cales pour les roues, un repousse-piston adapté à l'étrier, une clé dynamométrique et un crochet pour suspendre l'étrier.
+        - Lire la notice de la pièce : elle indique le produit de nettoyage et dit si le témoin d'usure se change en même temps.
+        - Prévoir des gants, un masque, un chiffon, de l'eau, de quoi retirer un peu de liquide de frein et du liquide neuf prévu pour la voiture.
         - Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
         - Chercher les couples de serrage dans la documentation du constructeur.
         - Contrôler les disques : l'épaisseur minimale est gravée dessus.
@@ -314,6 +454,12 @@ entity_data:
       - oem:delphi_epb_plaquettes_20261224
       - oem:bremboparts_remplacement_kit
       - oem:hella_disques_frein_20261021
+      - oem:ate_etriers_frein_20261222
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:kia_cric_20261224
+      - oem:jurid_pose_plaquettes_20261224
+      - oem:hella_montage_disque_20261224
+      - oem:nissan_juke2024_cric_levage
       truth_level: sourced
     safety_warnings:
       content_md: |-
@@ -334,11 +480,13 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:brembo_notice_plaquettes_20261222
       - oem:zf_epb_plaquettes_20261224
+      - oem:kia_cric_20261224
+      - oem:hella_montage_disque_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce. Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
-        - Prendre des plaquettes identiques, même marque et même type, pour les deux roues de l'essieu.
+        - Vérifier que les [plaquettes de frein](/pieces/plaquette-de-frein-402.html) sont prévues pour la marque et le modèle de la voiture.
+        - Prendre un jeu complet pour les deux roues de l'essieu.
         - Vérifier si le jeu contient les accessoires : ressorts, clips, vis, témoin d'usure.
         - Vérifier l'épaisseur du disque : sous le minimum gravé, le remplacer aussi.
       source_ids:
@@ -347,6 +495,8 @@ entity_data:
       - oem:zf_installation_plaquettes
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_disques_frein_20261021
+      - oem:delphi_bruit_freins_20261224
+      - oem:bremboparts_oe_vs_equivalent
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -367,22 +517,27 @@ entity_data:
       - oem:ate_montage_plaquettes_20261224
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:delphi_douze_conseils_freins_20261224
+      - oem:jurid_pose_plaquettes_20261224
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Frein de stationnement électrique : mettre d'abord les étriers arrière en position de montage avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever la voiture.
+        1. Frein de stationnement électrique : mettre d'abord les étriers arrière en position de montage avec l'outil de diagnostic.
         2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
         3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
-        4. Poser tout de suite la voiture sur des chandelles. Pendant le travail, ne pas appuyer sur la pédale ni serrer le frein de stationnement.
-        5. Déposer la roue, puis mettre des gants et un masque.
-        6. Travailler un côté à la fois : l'autre côté sert de modèle.
-        7. Débrancher le témoin d'usure avant de sortir l'étrier.
-        8. Noter la place et le sens des plaquettes, des ressorts et des clips.
-        9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
-        10. Démonter les vis de l'étrier, sans débrancher le flexible.
-        11. Suspendre aussitôt l'étrier avec un crochet.
-        12. Retirer les anciennes plaquettes sans outil pointu.
-        13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
+        4. Poser tout de suite la voiture sur des chandelles.
+        5. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+        6. Mettre des gants et un masque, puis déposer la roue. Attention aux bords coupants.
+        7. Travailler un côté à la fois : l'autre côté sert de modèle.
+        8. Débrancher le témoin d'usure avant de sortir l'étrier.
+        9. Noter la place et le sens des plaquettes, des ressorts et des clips.
+        10. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
+        11. Démonter les vis de l'étrier, sans débrancher le flexible.
+        12. Suspendre aussitôt l'étrier avec un crochet.
+        13. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
+        14. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
       source_ids:
       - oem:ate_montage_plaquettes_20261224
       - oem:brembo_notice_plaquettes_20261222
@@ -391,23 +546,31 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:brembo_plaquettes_usees_20261222
       - oem:zf_epb_plaquettes_20261224
+      - oem:kia_cric_20261224
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:hella_montage_disque_20261224
+      - oem:nissan_juke2024_cric_levage
+      - oem:kia_changer_roue_20261224
+      - oem:jurid_pose_plaquettes_20261224
+      - oem:delphi_douze_conseils_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
         1. Contrôler le disque : s'il est fissuré, profondément rayé ou sous son épaisseur minimale, le remplacer.
-        2. Nettoyer l'étrier et les portées des plaquettes. Pour le produit et la brosse, suivre la notice de la pièce.
+        2. Nettoyer l'étrier et les portées des plaquettes avec le produit et la brosse que demande la notice de la pièce.
         3. Contrôler le soufflet du piston et vérifier que l'étrier glisse librement sur ses guides. Remplacer les pièces abîmées.
-        4. Ouvrir le réservoir de liquide de frein, sans toucher le liquide : il irrite la peau et les yeux. Surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde. Essuyer tout de suite une projection et nettoyer à l'eau.
-        5. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : suivre la notice de l'étrier.
-        6. Étrier électrique TRW : repousser le piston tout droit, sans le visser.
-        7. Étrier à plusieurs pistons : quand un piston recule, un autre peut sortir. Suivre la notice de l'étrier.
+        4. Ouvrir le réservoir de liquide de frein et surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde.
+        5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
+        6. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
+        7. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous.
         8. Monter les ressorts et les clips neufs, à la même place que les anciens.
         9. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
-        10. Vérifier que les plaquettes bougent librement dans leur logement. Ne pas mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Pour les autres points, suivre la notice de la pièce.
-        11. Remonter l'étrier sans tordre ni tendre le flexible. Mettre des vis neuves si elles sont autobloquantes.
-        12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
-        13. Brancher le témoin d'usure, neuf ou ancien selon la notice de la pièce. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-        14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
+        10. Vérifier que les plaquettes bougent librement dans leur logement.
+        11. Ne jamais mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
+        12. Remonter l'étrier sans tordre ni tendre le flexible. Selon Brembo, remplacer les vis autobloquantes par des vis neuves du même type.
+        13. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
+        14. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
+        15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
       source_ids:
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_montage_plaquettes_20261224
@@ -416,6 +579,14 @@ entity_data:
       - oem:zf_epb_plaquettes_20261224
       - oem:bremboparts_remplacement_kit
       - oem:zf_installation_plaquettes
+      - oem:delphi_bruit_freins_20261224
+      - oem:delphi_douze_conseils_freins_20261224
+      - oem:kia_liquide_frein_20261224
+      - oem:brembo_notice_maitre_cylindre_20261222
+      - oem:hella_plaquette_structure_20261224
+      - oem:hella_montage_disque_20261224
+      - oem:brembo_notice_freins_tambour_20261222
+      - oem:jurid_pose_plaquettes_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -434,17 +605,20 @@ entity_data:
       - oem:zf_installation_plaquettes
       - oem:ate_montage_plaquettes_20261224
       - oem:bremboparts_remplacement_kit
+      - oem:jurid_pose_plaquettes_20261224
+      - oem:jurid_defauts_disques_20261224
+      - oem:hella_montage_disque_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
         - Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
+        - Vérifier qu'il n'y a aucune fuite.
         - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
-        - Vérifier qu'il n'y a aucune fuite et que les feux stop s'allument.
+        - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
         - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
-        - Faire un premier essai à basse vitesse, sans bruit ni vibration.
-        - Rodage : suivre les consignes du constructeur et éviter les freinages brusques au début.
-        - Pendant le rodage, garder plus de distance : les plaquettes neuves freinent moins bien au début.
+        - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
+        - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
       source_ids:
       - oem:ate_changer_plaquettes_20261224
       - oem:brembo_notice_plaquettes_20261222
@@ -453,6 +627,10 @@ entity_data:
       - oem:ate_montage_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
       - oem:delphi_epb_plaquettes_20261224
+      - oem:ate_montage_disque_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:jurid_rodage_freins_20261224
+      - oem:brembo_notice_remplacement_disque_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -484,11 +662,14 @@ entity_data:
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
       - oem:ate_montage_plaquettes_20261224
+      - oem:delphi_douze_conseils_freins_20261224
+      - oem:delphi_bruit_freins_20261224
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
 revision_of:
   path: wiki/gamme/plaquette-de-frein.md
   sha256: 64642c141f7ac36e6fad8bf1a7c8836568c70e17bda6329e92cdcada3aa62f01
-content_hash: sha256:a037590f0cc1eea24ab5300a003b4bd02e8101e95197829395b5d281cb5709ac
+content_hash: sha256:013e66e674b58b0bbe3c7de325f9285bb252061040a07fee48a2025695bffdc8
 ---
 
 ## Définition
@@ -522,7 +703,7 @@ La pédale pousse les pistons de l'étrier. Les pistons poussent les plaquettes 
 - **Garniture mince, fissurée ou très rayée**.
 - **Usure différente entre deux plaquettes** d'un même essieu.
 
-Dès le premier signe, faire contrôler les freins. Rouler avec des plaquettes usées abîme les disques, fait surchauffer les freins et augmente le risque d'accident.
+Dès le premier signe, faire contrôler les freins. Rouler avec des plaquettes usées abîme les freins et peut causer un accident grave.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -530,7 +711,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 - **Le véhicule** : la pièce doit convenir à la marque et au modèle.
 - **La garniture** : la choisir selon l'usage de la voiture et les préconisations du constructeur.
-- **L'homologation ECE R90** : elle est obligatoire en Europe. Son marquage figure au dos de la plaquette.
+- **L'homologation ECE R90** : elle est obligatoire en Europe.
 - **Le témoin d'usure** : selon le véhicule, toutes les plaquettes n'en portent pas un.
 - **Le disque** : des plaquettes neuves se montent seulement sur un disque plus épais que son minimum.
 
@@ -549,17 +730,17 @@ Faire contrôler les plaquettes à chaque entretien. Les contrôler plus souvent
 
 Leur durée de vie n'est pas fixe : elle change avec la conduite, le trajet et la matière de la garniture. L'épaisseur minimale dépend du véhicule : suivre la limite du constructeur.
 
-Après un long arrêt, la rouille peut coller les plaquettes aux disques, surtout frein à main serré, et allonger la distance d'arrêt. Pour l'éviter, démarrer, desserrer le frein à main, puis avancer et reculer un peu en appuyant légèrement sur la pédale.
+Selon Brembo, après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale.
 
-Surveiller aussi le niveau du liquide de frein. Sous le repère minimum, une fuite est possible : consulter tout de suite un spécialiste, sans ajouter de liquide.
+Surveiller aussi le niveau du liquide de frein : il baisse un peu quand les plaquettes s'usent. S'il est très bas, une fuite est possible. Faire contrôler les freins tout de suite, sans se contenter d'en rajouter.
 
 ## Avant de remplacer la pièce
 
-Le travail change avec l'étrier. L'étrier flottant a ses pistons d'un seul côté, et son corps glisse sur des guides. L'étrier fixe a des pistons des deux côtés. À l'arrière, l'étrier contient souvent le frein à main, qui peut être électrique. Les plaquettes se remplacent toujours sur les deux roues d'un même essieu.
+Le travail change avec l'étrier. L'étrier flottant, le plus courant, glisse sur des guides. L'étrier fixe a des pistons des deux côtés. À l'arrière, l'étrier peut aussi porter le frein à main, parfois électrique. Les plaquettes se remplacent toujours sur les deux roues d'un même essieu.
 
-- Réunir un cric, des chandelles, un repousse-piston adapté à l'étrier et une clé dynamométrique.
-- Prévoir le produit de nettoyage que demande la notice de la pièce, des gants et un masque.
-- Regarder si la voiture a un témoin d'usure. Suivre la notice de la pièce pour savoir s'il se remplace en même temps.
+- Réunir un cric, des chandelles, des cales pour les roues, un repousse-piston adapté à l'étrier, une clé dynamométrique et un crochet pour suspendre l'étrier.
+- Lire la notice de la pièce : elle indique le produit de nettoyage et dit si le témoin d'usure se change en même temps.
+- Prévoir des gants, un masque, un chiffon, de l'eau, de quoi retirer un peu de liquide de frein et du liquide neuf prévu pour la voiture.
 - Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
 - Chercher les couples de serrage dans la documentation du constructeur.
 - Contrôler les disques : l'épaisseur minimale est gravée dessus.
@@ -582,8 +763,8 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Vérifier la pièce avant la pose
 
-- Comparer la marque et le modèle de la voiture avec ceux indiqués pour la pièce. Les critères de choix sont sur la [page des plaquettes de frein](/pieces/plaquette-de-frein-402.html).
-- Prendre des plaquettes identiques, même marque et même type, pour les deux roues de l'essieu.
+- Vérifier que les [plaquettes de frein](/pieces/plaquette-de-frein-402.html) sont prévues pour la marque et le modèle de la voiture.
+- Prendre un jeu complet pour les deux roues de l'essieu.
 - Vérifier si le jeu contient les accessoires : ressorts, clips, vis, témoin d'usure.
 - Vérifier l'épaisseur du disque : sous le minimum gravé, le remplacer aussi.
 
@@ -601,36 +782,38 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Dépose de la pièce
 
-1. Frein de stationnement électrique : mettre d'abord les étriers arrière en position de montage avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever la voiture.
+1. Frein de stationnement électrique : mettre d'abord les étriers arrière en position de montage avec l'outil de diagnostic.
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
 3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
-4. Poser tout de suite la voiture sur des chandelles. Pendant le travail, ne pas appuyer sur la pédale ni serrer le frein de stationnement.
-5. Déposer la roue, puis mettre des gants et un masque.
-6. Travailler un côté à la fois : l'autre côté sert de modèle.
-7. Débrancher le témoin d'usure avant de sortir l'étrier.
-8. Noter la place et le sens des plaquettes, des ressorts et des clips.
-9. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
-10. Démonter les vis de l'étrier, sans débrancher le flexible.
-11. Suspendre aussitôt l'étrier avec un crochet.
-12. Retirer les anciennes plaquettes sans outil pointu.
-13. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
+4. Poser tout de suite la voiture sur des chandelles.
+5. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+6. Mettre des gants et un masque, puis déposer la roue. Attention aux bords coupants.
+7. Travailler un côté à la fois : l'autre côté sert de modèle.
+8. Débrancher le témoin d'usure avant de sortir l'étrier.
+9. Noter la place et le sens des plaquettes, des ressorts et des clips.
+10. Retirer les ressorts doucement : ils sont sous tension et peuvent blesser.
+11. Démonter les vis de l'étrier, sans débrancher le flexible.
+12. Suspendre aussitôt l'étrier avec un crochet.
+13. Retirer les anciennes plaquettes. Selon Brembo, ne pas utiliser d'outil pointu : il peut abîmer les pièces.
+14. Regarder si l'usure est la même partout : une usure inégale peut venir de l'étrier ou de ses guides.
 
 ## Pose de la pièce
 
 1. Contrôler le disque : s'il est fissuré, profondément rayé ou sous son épaisseur minimale, le remplacer.
-2. Nettoyer l'étrier et les portées des plaquettes. Pour le produit et la brosse, suivre la notice de la pièce.
+2. Nettoyer l'étrier et les portées des plaquettes avec le produit et la brosse que demande la notice de la pièce.
 3. Contrôler le soufflet du piston et vérifier que l'étrier glisse librement sur ses guides. Remplacer les pièces abîmées.
-4. Ouvrir le réservoir de liquide de frein, sans toucher le liquide : il irrite la peau et les yeux. Surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde. Essuyer tout de suite une projection et nettoyer à l'eau.
-5. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : suivre la notice de l'étrier.
-6. Étrier électrique TRW : repousser le piston tout droit, sans le visser.
-7. Étrier à plusieurs pistons : quand un piston recule, un autre peut sortir. Suivre la notice de l'étrier.
+4. Ouvrir le réservoir de liquide de frein et surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde.
+5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
+6. Repousser le piston lentement avec un repousse-piston. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
+7. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous.
 8. Monter les ressorts et les clips neufs, à la même place que les anciens.
 9. Poser les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
-10. Vérifier que les plaquettes bougent librement dans leur logement. Ne pas mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Pour les autres points, suivre la notice de la pièce.
-11. Remonter l'étrier sans tordre ni tendre le flexible. Mettre des vis neuves si elles sont autobloquantes.
-12. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
-13. Brancher le témoin d'usure, neuf ou ancien selon la notice de la pièce. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
-14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
+10. Vérifier que les plaquettes bougent librement dans leur logement.
+11. Ne jamais mettre de graisse sur la garniture ni sur le disque, et remplacer les plaquettes souillées. Ailleurs, graisser seulement les points indiqués par le fabricant.
+12. Remonter l'étrier sans tordre ni tendre le flexible. Selon Brembo, remplacer les vis autobloquantes par des vis neuves du même type.
+13. Serrer au couple donné par le constructeur, avec une clé dynamométrique.
+14. Brancher le témoin d'usure, s'il y en a un. Ensuite, refaire tout le travail sur l'autre roue de l'essieu.
+15. Remonter la roue, reposer la voiture au sol, puis serrer les écrous en croix.
 
 ## Erreurs à éviter
 
@@ -645,18 +828,18 @@ Confier le travail à un professionnel dans ces cas :
 
 - Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme. Pour la façon d'appuyer, suivre la notice du véhicule.
 - Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
+- Vérifier qu'il n'y a aucune fuite.
 - Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Compléter seulement avec du liquide neuf prévu pour la voiture.
-- Vérifier qu'il n'y a aucune fuite et que les feux stop s'allument.
+- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
-- Faire un premier essai à basse vitesse, sans bruit ni vibration.
-- Rodage : suivre les consignes du constructeur et éviter les freinages brusques au début.
-- Pendant le rodage, garder plus de distance : les plaquettes neuves freinent moins bien au début.
+- Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
+- Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
 
 ## Marques & qualité
 
-Brembo, ATE et TRW (marque de ZF) proposent des plaquettes de rechange et publient des consignes de montage. ATE vend une gamme d'origine et une gamme Ceramic, qui fait moins de poussière. ZF fournit ses plaquettes TRW avec les accessoires de montage. Brembo indique l'homologation ECE R90 sur ses boîtes.
+Choisir des plaquettes homologuées ECE R90 : c'est obligatoire en Europe.
 
-Cette liste n'est pas un classement.
+Préférer un jeu livré avec ses accessoires de montage, comme les ressorts et les clips.
 
 ## FAQ
 
@@ -682,9 +865,9 @@ Oui. Elles peuvent rayer ou déformer les disques, et la réparation coûte alor
 
 ## Provenance & qualité
 
-Révision **proposée le 2026-12-24 (mandat MN, complément MN-1)**, sans promotion. Elle remplacera la proposition #159 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, complément MP-4)**, sans promotion. Elle remplacera la proposition #159 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
-Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
+Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Jurid appartient à Tenneco, Delphi à PHINIA : deux éditeurs de plus. Kia parle pour ses voitures ; seules ses consignes générales sont retenues, comme seconde source.
 
 ### Écarts entre sources
 
@@ -692,21 +875,34 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 - **Graisse** : ZF n'en met pas sur le système électrique TRW. ATE conseille une graisse à haute température sur les points de contact. Brembo n'en met que si elle est fournie. Seule l'interdiction sur la garniture et le disque est commune. **Non repris dans le texte affiché.**
 - **Nettoyage** : ATE cite une brosse métallique et un nettoyant pour freins. Brembo refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
-- **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Non repris dans le texte affiché.**
+- **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Méthode non reprise dans le texte affiché**, qui dit seulement de surveiller les autres pistons.
 - **Témoin d'usure déposé** : HELLA et Delphi le remplacent. Une page Brembo permet de rebrancher l'ancien s'il est intact. **Non repris dans le texte affiché.**
 - **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE fait pomper jusqu'à ce que la pédale soit dure. **Non repris dans le texte affiché.**
 - **Qui peut faire le travail** : Brembo et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier équipé. **Non repris dans le texte affiché.**
 - **Seuil d'usure** : les éditeurs donnent des épaisseurs et des kilométrages différents. **Non repris dans le texte affiché.**
-- **Rodage** : 200 kilomètres pour ATE et une notice Brembo. Une autre page Brembo, citée par la fiche du disque, donne environ 300 kilomètres pour les plaquettes et les disques. **Non repris dans le texte affiché.**
+- **Rodage** : 200 kilomètres pour ATE et une notice Brembo ; 300 pour Jurid, Delphi et une autre page Brembo. La façon de freiner change aussi. **Non repris dans le texte affiché**, qui dit seulement « les premières centaines de kilomètres », sans freinage brusque.
+- **Niveau de liquide très bas** : ATE demande de ne rien ajouter et de consulter ; HELLA complète et contrôle le circuit ; Kia fait contrôler. **Le complément n'est pas repris** : le texte demande le contrôle, commun aux trois.
 
 ### Valeur chiffrée
 
 Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
-### Consignes à un seul éditeur
+### Précautions à un seul éditeur, à confirmer
 
-Plusieurs précautions n'ont qu'un éditeur, par exemple les chandelles (ATE) ou la pédale à ne pas toucher pendant le travail (Brembo). Elles restent dans le texte et sont à qualifier par le département 11, comme la liste des signes de panne.
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- ne pas toucher à la pédale ni au frein de stationnement pendant le travail (Brembo) ;
+- pas d'outil pointu pour sortir les plaquettes (Brembo) ;
+- un piston qui recule peut en faire sortir un autre (Brembo) ;
+- vis autobloquantes remplacées (Brembo) ;
+- feux stop contrôlés, ne pas rouler s'ils restent éteints (Brembo) ;
+- rouille après un long arrêt (Brembo) ;
+- yeux rincés à grande eau, puis médecin (Kia).
+
+### Précautions propres à un système, hors du texte
+
+Frein de stationnement électrique TRW (notice ZF) : activer le mode de changement de plaquettes avant de lever la voiture ; repousser le piston tout droit, sans le visser. À remettre au département 11.
 
 ### Absents, faute de source suffisante
 
-Comparer l'ancienne plaquette et la neuve côte à côte ; languette sonore cassée ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; choix d'une graisse ; type de piston par véhicule. Aucun fait ne vient d'une vidéo. Le levier pour dégager les plaquettes, vu en vidéo, n'est pas repris : Brembo refuse les outils pointus.
+À un seul éditeur, à confirmer : homologation marquée au dos de la plaquette (HELLA) ; même marque et même type sur l'essieu (ATE) ; plaquettes usées qui font surchauffer les freins (Brembo). Comparer l'ancienne plaquette et la neuve côte à côte ; languette sonore cassée ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; choix d'une graisse ; type de piston par véhicule. Aucun fait ne vient d'une vidéo. Le levier pour dégager les plaquettes, vu en vidéo, n'est pas repris : Brembo refuse les outils pointus.

@@ -1346,3 +1346,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: cable-installation-procedure-169
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cable-installation-procedure-170
+  section: '## Pose de la pièce'
+  text_anchor: la suspension doit pouvoir bouger
+  source_slug: hella_conduites_cables_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

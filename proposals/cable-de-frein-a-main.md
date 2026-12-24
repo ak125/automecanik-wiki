@@ -430,7 +430,7 @@ entity_data:
         5. Régler le câble seulement après, avec la méthode du constructeur.
         6. Tirer le levier : les roues arrière doivent être freinées. Le baisser : elles doivent tourner librement.
         7. Tirer et baisser le levier plusieurs fois, puis refaire ce contrôle.
-        8. Reposer la voiture au sol. Serrer les vis de roue à la valeur donnée par le constructeur.
+        8. Reposer la voiture au sol. Serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         9. Serrer le frein à main avant de retirer les cales.
       source_ids:
       - oem:hella_conduites_cables_20261224
@@ -440,6 +440,7 @@ entity_data:
       - oem:zf_systemes_commande_freinage_20261222
       - oem:renault_kangoo_changement_roue_cric
       - oem:brembo_notice_freins_tambour_20261222
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -666,7 +667,7 @@ Confier la voiture à un professionnel dans ces cas :
 5. Régler le câble seulement après, avec la méthode du constructeur.
 6. Tirer le levier : les roues arrière doivent être freinées. Le baisser : elles doivent tourner librement.
 7. Tirer et baisser le levier plusieurs fois, puis refaire ce contrôle.
-8. Reposer la voiture au sol. Serrer les vis de roue à la valeur donnée par le constructeur.
+8. Reposer la voiture au sol. Serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 9. Serrer le frein à main avant de retirer les cales.
 
 ## Erreurs à éviter
@@ -724,6 +725,8 @@ Fiche réécrite le **2026-12-24 (mandat MT)**, sans promotion. Elle remplacera 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : deux dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
 Dangers complétés (mandat MV, 2026-12-24) : la place à laisser à la suspension, notée dans le dossier, rejoint la consigne « Selon HELLA » sur le passage du câble. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; câble gelé (HELLA seul) : gardé au dossier, hors du texte. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

@@ -53,6 +53,7 @@ automecanik-wiki/wiki/<entity_type_singular>/<slug>.md (review_status: approved,
 - `wiki_path` pattern `^wiki/(gamme|vehicle|constructeur|diagnostic)/...\.md$` (singulier ADR-031 §148)
 - `roles_allowed.items.enum` enum canonique R-codes (R5 sunset, exclu)
 - `consumers_allowed.minItems: 1` + enum {seo, rag, support, diagnostic_tool}
+- `updated_at` et `reviewed_at` facultatifs : dates de la fiche recopiées telles quelles, absentes si la fiche n'en a pas
 - `additionalProperties: false` — refuse champs non-canon
 
 ## Usage

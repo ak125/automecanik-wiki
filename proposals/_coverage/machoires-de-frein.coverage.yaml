@@ -1,0 +1,1844 @@
+fiche: machoires-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: machoires-function-001
+  section: '## Rôle technique'
+  text_anchor: les pièces qui freinent dans un frein à tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-002
+  section: '## Rôle technique'
+  text_anchor: Leur garniture frotte contre l'intérieur du tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-003
+  section: '## Rôle technique'
+  text_anchor: Les mâchoires servent aussi au frein à main
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-004
+  section: '## Rôle technique'
+  text_anchor: Les mâchoires servent aussi au frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-005
+  section: '## Rôle technique'
+  text_anchor: Elles portent une garniture
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-006
+  section: '## Rôle technique'
+  text_anchor: Elles portent une garniture
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-007
+  section: '## Rôle technique'
+  text_anchor: un cylindre les pousse vers l'extérieur
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-008
+  section: '## Rôle technique'
+  text_anchor: un cylindre les pousse vers l'extérieur
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-009
+  section: '## Rôle technique'
+  text_anchor: Leur garniture frotte contre l'intérieur du tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-010
+  section: '## Rôle technique'
+  text_anchor: les pièces qui freinent dans un frein à tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-011
+  section: '## Rôle technique'
+  text_anchor: les pièces qui freinent dans un frein à tambour
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-function-012
+  section: '## Rôle technique'
+  text_anchor: les pièces qui freinent dans un frein à tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-013
+  section: '### Formes et types'
+  text_anchor: les mâchoires, les cylindres de roue et les accessoires
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-014
+  section: '### Formes et types'
+  text_anchor: les mâchoires, les cylindres de roue et les accessoires
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-015
+  section: '### Formes et types'
+  text_anchor: les pièces sont déjà assemblées
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-016
+  section: '### Formes et types'
+  text_anchor: les pièces sont déjà assemblées
+  source_slug: ate_topkits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-017
+  section: '### Formes et types'
+  text_anchor: les mâchoires avec leur garniture
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-018
+  section: '### Formes et types'
+  text_anchor: les mâchoires avec leur garniture
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-variants-019
+  section: '### Formes et types'
+  text_anchor: les mâchoires avec leur garniture
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-020
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la marque, le modèle et la période de fabrication
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-021
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la marque, le modèle et la période de fabrication
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-022
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il change d'une voiture à l'autre
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-023
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: il change d'une voiture à l'autre
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-024
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des mâchoires pour les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-025
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des mâchoires pour les deux roues, gauche et droite
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-026
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des mâchoires pour les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-selection-criteria-027
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: des mâchoires pour les deux roues, gauche et droite
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture ou un ressort peut être usé
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: les roues ne freinent plus autant
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'écart entre la garniture et le tambour est devenu trop grand
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: Frein à main moins ferme
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: Bruit au freinage
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-033
+  section: '## Symptômes & diagnostic'
+  text_anchor: Bruit au freinage
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-034
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture ou un ressort peut être usé
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-035
+  section: '## Symptômes & diagnostic'
+  text_anchor: une garniture ou un ressort peut être usé
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-036
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'écart entre la garniture et le tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-037
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'écart entre la garniture et le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-038
+  section: '## Symptômes & diagnostic'
+  text_anchor: les roues ne freinent plus autant
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-039
+  section: '## Symptômes & diagnostic'
+  text_anchor: les roues ne freinent plus autant
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-040
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'usure des mâchoires peut en être la cause
+  source_slug: delphi_douze_conseils_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-041
+  section: '## Symptômes & diagnostic'
+  text_anchor: l'usure des mâchoires peut en être la cause
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-failure-symptoms-042
+  section: '## Symptômes & diagnostic'
+  text_anchor: 'la voiture peut déraper : ne plus rouler et faire contrôler le frein'
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-quality-tiers-043
+  section: '## Marques & qualité'
+  text_anchor: homologuées ECE R90
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-quality-tiers-044
+  section: '## Marques & qualité'
+  text_anchor: homologuées ECE R90
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-quality-tiers-045
+  section: '## Marques & qualité'
+  text_anchor: mâchoires seules, ou kit avec les cylindres de roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-quality-tiers-046
+  section: '## Marques & qualité'
+  text_anchor: mâchoires seules, ou kit avec les cylindres de roue
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-maintenance-interval-047
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Les mâchoires sont cachées dans le tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-maintenance-interval-048
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Les mâchoires sont cachées dans le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-maintenance-interval-049
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Les faire contrôler
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-maintenance-interval-050
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: L'épaisseur minimale
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-051
+  section: '## Avant de remplacer la pièce'
+  text_anchor: La méthode change d'un frein à l'autre
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-052
+  section: '## Avant de remplacer la pièce'
+  text_anchor: un kit avec les cylindres de roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-053
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-054
+  section: '## Avant de remplacer la pièce'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-055
+  section: '## Avant de remplacer la pièce'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-056
+  section: '## Avant de remplacer la pièce'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-057
+  section: '## Avant de remplacer la pièce'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-058
+  section: '## Avant de remplacer la pièce'
+  text_anchor: La méthode change d'un frein à l'autre
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-059
+  section: '## Avant de remplacer la pièce'
+  text_anchor: La méthode change d'un frein à l'autre
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-060
+  section: '## Avant de remplacer la pièce'
+  text_anchor: un kit avec les cylindres de roue
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-061
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'outil pour démonter le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-062
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'outil pour démonter le tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-063
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'outil pour démonter le tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-064
+  section: '## Avant de remplacer la pièce'
+  text_anchor: du liquide de frein et du matériel de purge
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-065
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un tambour neuf si l'ancien
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-066
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un tambour neuf si l'ancien
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-067
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un tambour neuf si l'ancien
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-068
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-069
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-070
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-071
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-072
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-before-replacement-073
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-074
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-075
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-076
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-077
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-078
+  section: '## Précautions de sécurité'
+  text_anchor: ni graisse ni liquide de frein dessus
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-079
+  section: '## Précautions de sécurité'
+  text_anchor: ni graisse ni liquide de frein dessus
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-080
+  section: '## Précautions de sécurité'
+  text_anchor: ne jamais appuyer sur la pédale de frein quand un tambour est démonté
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-081
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas souffler les freins à l'air comprimé
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-082
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas souffler les freins à l'air comprimé
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-083
+  section: '## Précautions de sécurité'
+  text_anchor: leur poussière est nocive
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-084
+  section: '## Précautions de sécurité'
+  text_anchor: leur poussière est nocive
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-pre-install-checks-085
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: conviennent à la marque, au modèle et à la date
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-086
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: conviennent à la marque, au modèle et à la date
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-087
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les cylindres de roue
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-088
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les cylindres de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-089
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les ressorts
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-090
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les ressorts
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-091
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Contrôler les ressorts
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-092
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: diamètre maximal prévu
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-093
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: diamètre maximal prévu
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-094
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Garder les pièces neuves propres
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-095
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Remplacer ceux qui sont détendus ou abîmés
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-096
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Remplacer ceux qui sont détendus ou abîmés
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-097
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Remplacer ceux qui sont détendus ou abîmés
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-098
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: ils perdent de leur force
+  source_slug: delphi_douze_conseils_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-pre-install-checks-099
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: ils perdent de leur force
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-100
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-101
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
+  source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-102
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-103
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Une roue arrière s'est bloquée en roulant
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-104
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Un cylindre de roue fuit
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-105
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: vous ne pouvez pas purger le circuit
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-106
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale ne retrouve pas une course normale après le remontage
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-professional-help-107
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-108
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-109
+  section: '## Démontage de la pièce'
+  text_anchor: décrocher le câble du frein à main
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-110
+  section: '## Démontage de la pièce'
+  text_anchor: démonter l'ancien cylindre de roue
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-111
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-112
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-113
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-114
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-115
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-116
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher le frein à main et démonter le tambour sans forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-117
+  section: '## Démontage de la pièce'
+  text_anchor: le système qui rattrape l'usure peut retenir
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-118
+  section: '## Démontage de la pièce'
+  text_anchor: le système qui rattrape l'usure peut retenir
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-119
+  section: '## Démontage de la pièce'
+  text_anchor: Le ramener en position de départ
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-120
+  section: '## Démontage de la pièce'
+  text_anchor: Le ramener en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-121
+  section: '## Démontage de la pièce'
+  text_anchor: Noter la place des ressorts et des leviers
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-122
+  section: '## Démontage de la pièce'
+  text_anchor: Noter la place des ressorts et des leviers
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-123
+  section: '## Démontage de la pièce'
+  text_anchor: Noter la place des ressorts et des leviers
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-124
+  section: '## Démontage de la pièce'
+  text_anchor: Contrôler le câble du frein à main
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-125
+  section: '## Démontage de la pièce'
+  text_anchor: Contrôler le câble du frein à main
+  source_slug: zf_systemes_commande_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-126
+  section: '## Démontage de la pièce'
+  text_anchor: Nettoyer le tambour et le support
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-127
+  section: '## Démontage de la pièce'
+  text_anchor: Nettoyer le tambour et le support
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-128
+  section: '## Démontage de la pièce'
+  text_anchor: Contrôler le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-129
+  section: '## Démontage de la pièce'
+  text_anchor: Contrôler le tambour
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-130
+  section: '## Démontage de la pièce'
+  text_anchor: S'il est abîmé ou trop usé
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-131
+  section: '## Démontage de la pièce'
+  text_anchor: S'il est abîmé ou trop usé
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-132
+  section: '## Démontage de la pièce'
+  text_anchor: S'il est abîmé ou trop usé
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-133
+  section: '## Démontage de la pièce'
+  text_anchor: Contrôler le tambour
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-134
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-135
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-136
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-137
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-138
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-139
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-140
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-141
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-142
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-143
+  section: '## Remontage de la pièce'
+  text_anchor: monter le cylindre de roue neuf
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-144
+  section: '## Remontage de la pièce'
+  text_anchor: Raccrocher le câble du frein à main
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-145
+  section: '## Remontage de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-146
+  section: '## Remontage de la pièce'
+  text_anchor: l'autre roue, de l'autre côté
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-147
+  section: '## Remontage de la pièce'
+  text_anchor: l'autre roue, de l'autre côté
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-148
+  section: '## Remontage de la pièce'
+  text_anchor: l'autre roue, de l'autre côté
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-149
+  section: '## Remontage de la pièce'
+  text_anchor: l'autre roue, de l'autre côté
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-150
+  section: '## Remontage de la pièce'
+  text_anchor: Graisser seulement les points
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-151
+  section: '## Remontage de la pièce'
+  text_anchor: Graisser seulement les points
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-152
+  section: '## Remontage de la pièce'
+  text_anchor: Graisser seulement les points
+  source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-153
+  section: '## Remontage de la pièce'
+  text_anchor: Raccrocher le câble du frein à main
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-154
+  section: '## Remontage de la pièce'
+  text_anchor: Raccrocher le câble du frein à main
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-155
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-156
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-157
+  section: '## Remontage de la pièce'
+  text_anchor: Remonter le tambour en suivant
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-158
+  section: '## Remontage de la pièce'
+  text_anchor: Circuit de freinage ouvert
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-159
+  section: '## Remontage de la pièce'
+  text_anchor: Circuit de freinage ouvert
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-160
+  section: '## Remontage de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-161
+  section: '## Remontage de la pièce'
+  text_anchor: appuyer plusieurs fois sur la pédale
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-installation-procedure-162
+  section: '## Remontage de la pièce'
+  text_anchor: Régler le frein à main
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-163
+  section: '## Remontage de la pièce'
+  text_anchor: Régler le frein à main
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-164
+  section: '## Remontage de la pièce'
+  text_anchor: reposer la voiture au sol
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-165
+  section: '## Remontage de la pièce'
+  text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-166
+  section: '## Remontage de la pièce'
+  text_anchor: Éviter tout contact de ce liquide avec la peau et les yeux
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-167
+  section: '## Remontage de la pièce'
+  text_anchor: ne pas rouler et appeler un professionnel
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-168
+  section: '## Remontage de la pièce'
+  text_anchor: ne pas rouler et appeler un professionnel
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-169
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut tirer d'un côté au freinage
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-170
+  section: '## Erreurs à éviter'
+  text_anchor: changer les mâchoires
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-171
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer celles des deux roues
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-172
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer celles des deux roues
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-173
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer celles des deux roues
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-174
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer celles des deux roues
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-175
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut tirer d'un côté
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-176
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut tirer d'un côté
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-177
+  section: '## Erreurs à éviter'
+  text_anchor: des pièces peuvent s'abîmer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-178
+  section: '## Erreurs à éviter'
+  text_anchor: des pièces peuvent s'abîmer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-179
+  section: '## Erreurs à éviter'
+  text_anchor: Ramener d'abord en position de départ
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-180
+  section: '## Erreurs à éviter'
+  text_anchor: Ramener d'abord en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-181
+  section: '## Erreurs à éviter'
+  text_anchor: le freinage devient mauvais
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-182
+  section: '## Erreurs à éviter'
+  text_anchor: le freinage devient mauvais
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-183
+  section: '## Erreurs à éviter'
+  text_anchor: Trouver la fuite et changer les mâchoires
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-184
+  section: '## Erreurs à éviter'
+  text_anchor: le frein peut faire du bruit et freiner de travers
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-185
+  section: '## Erreurs à éviter'
+  text_anchor: le frein peut faire du bruit et freiner de travers
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-186
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les pièces abîmées
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-187
+  section: '## Erreurs à éviter'
+  text_anchor: ils perdent de leur force
+  source_slug: delphi_douze_conseils_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-common-mistakes-188
+  section: '## Erreurs à éviter'
+  text_anchor: ils perdent de leur force
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-189
+  section: '## Contrôles après le remontage'
+  text_anchor: une course normale
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-190
+  section: '## Contrôles après le remontage'
+  text_anchor: une course normale
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-post-install-checks-191
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-post-install-checks-192
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: hella_disques_frein_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-post-install-checks-193
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein et l'absence de fuite
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-194
+  section: '## Contrôles après le remontage'
+  text_anchor: sans freiner brusquement
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: machoires-post-install-checks-195
+  section: '## Contrôles après le remontage'
+  text_anchor: sans freiner brusquement
+  source_slug: ate_duree_vie_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-196
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide de frein
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-197
+  section: '## Contrôles après le remontage'
+  text_anchor: sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-198
+  section: '## Contrôles après le remontage'
+  text_anchor: sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-199
+  section: '## Contrôles après le remontage'
+  text_anchor: vérifier que le frein à main fonctionne correctement
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-200
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Il faut le ramener en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-201
+  section: '### Mâchoires seules ou kit complet ?'
+  text_anchor: il faut contrôler chaque ancienne pièce avant de la remonter
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-202
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-203
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-204
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-205
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: sur les deux roues, gauche et droite
+  source_slug: hella_kits_machoires_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-206
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: la voiture peut tirer d'un côté
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-207
+  section: '### Faut-il changer les mâchoires des deux côtés ?'
+  text_anchor: la voiture peut tirer d'un côté
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-208
+  section: '### Faut-il changer le tambour en même temps que les mâchoires ?'
+  text_anchor: Un tambour abîmé ou arrivé à sa limite
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-209
+  section: '### Faut-il changer le tambour en même temps que les mâchoires ?'
+  text_anchor: Un tambour abîmé ou arrivé à sa limite
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-210
+  section: '### Faut-il changer le tambour en même temps que les mâchoires ?'
+  text_anchor: Un tambour abîmé ou arrivé à sa limite
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-211
+  section: '### Comment savoir si les mâchoires de frein sont usées ?'
+  text_anchor: Un bruit au freinage ou une pédale
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-212
+  section: '### Comment savoir si les mâchoires de frein sont usées ?'
+  text_anchor: Un bruit au freinage ou une pédale
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-213
+  section: '### Comment savoir si les mâchoires de frein sont usées ?'
+  text_anchor: Seul un contrôle de la garniture
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-214
+  section: '### Comment savoir si les mâchoires de frein sont usées ?'
+  text_anchor: Seul un contrôle de la garniture
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-215
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Ne pas forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-216
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Ne pas forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-217
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Le système qui rattrape l'usure peut
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-218
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Le système qui rattrape l'usure peut
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-219
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Il faut le ramener en position de départ
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-220
+  section: '### Que faire si le tambour ne sort pas ?'
+  text_anchor: Il faut le ramener en position de départ
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-221
+  section: '### Mâchoires seules ou kit complet ?'
+  text_anchor: il faut contrôler chaque ancienne pièce
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-222
+  section: '### Mâchoires seules ou kit complet ?'
+  text_anchor: il faut contrôler chaque ancienne pièce
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-223
+  section: '### Peut-il y avoir des mâchoires avec des freins à disque ?'
+  text_anchor: quel système est monté pour le frein à main
+  source_slug: hella_disques_types_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-224
+  section: '### Peut-on changer les mâchoires de frein soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-faq-225
+  section: '### Peut-on changer les mâchoires de frein soi-même ?'
+  text_anchor: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
+  source_slug: hella_notes_garnitures_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-installation-procedure-226
+  section: '## Remontage de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-removal-procedure-227
+  section: '## Démontage de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-post-install-checks-228
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-229
+  section: '## Précautions de sécurité'
+  text_anchor: sinon la voiture freine mal
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: machoires-safety-warnings-230
+  section: '## Précautions de sécurité'
+  text_anchor: sinon la voiture freine mal
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

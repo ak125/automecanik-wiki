@@ -1,0 +1,1588 @@
+fiche: cylindre-de-roue
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: cylindre-function-001
+  section: '## Rôle technique'
+  text_anchor: le liquide de frein pousse ses pistons
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-function-002
+  section: '## Rôle technique'
+  text_anchor: le liquide de frein pousse ses pistons
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-function-003
+  section: '## Rôle technique'
+  text_anchor: Les pistons écartent alors les mâchoires contre le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-function-004
+  section: '## Rôle technique'
+  text_anchor: Les pistons écartent alors les mâchoires contre le tambour
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-variants-005
+  section: '### Formes et types'
+  text_anchor: Cylindre dans un kit de frein
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-variants-006
+  section: '### Formes et types'
+  text_anchor: Cylindre dans un kit de frein
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-variants-007
+  section: '### Formes et types'
+  text_anchor: aluminium ou fonte
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-variants-008
+  section: '### Formes et types'
+  text_anchor: aluminium ou fonte
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-selection-criteria-009
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: prévoir un cylindre pour chaque roue du même essieu
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-selection-criteria-010
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: prévoir un cylindre pour chaque roue du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-selection-criteria-011
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: prévoir un cylindre pour chaque roue du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-selection-criteria-012
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: si du liquide de frein les a salies
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-selection-criteria-013
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: si du liquide de frein les a salies
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-014
+  section: '## Symptômes & diagnostic'
+  text_anchor: Niveau du liquide qui baisse vite
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-015
+  section: '## Symptômes & diagnostic'
+  text_anchor: Niveau du liquide qui baisse vite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-016
+  section: '## Symptômes & diagnostic'
+  text_anchor: Pédale de frein molle
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: Pédale de frein molle
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-018
+  section: '## Symptômes & diagnostic'
+  text_anchor: Pistons bloqués dans le cylindre
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-019
+  section: '## Symptômes & diagnostic'
+  text_anchor: Pistons bloqués dans le cylindre
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-020
+  section: '## Symptômes & diagnostic'
+  text_anchor: Liquide dans le tambour ou sur les mâchoires
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-021
+  section: '## Symptômes & diagnostic'
+  text_anchor: Liquide dans le tambour ou sur les mâchoires
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-022
+  section: '## Symptômes & diagnostic'
+  text_anchor: Liquide dans le tambour ou sur les mâchoires
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-023
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne pas rouler et faire réparer le frein
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-failure-symptoms-024
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne pas rouler et faire réparer le frein
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-quality-tiers-025
+  section: '## Marques & qualité'
+  text_anchor: des joints et des caches conformes à la pièce d'origine
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-quality-tiers-026
+  section: '## Marques & qualité'
+  text_anchor: des joints et des caches conformes à la pièce d'origine
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-quality-tiers-027
+  section: '## Marques & qualité'
+  text_anchor: Les caches gardent la saleté hors du cylindre
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-quality-tiers-028
+  section: '## Marques & qualité'
+  text_anchor: Les caches gardent la saleté hors du cylindre
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-quality-tiers-029
+  section: '## Marques & qualité'
+  text_anchor: Certains protègent aussi les pistons par un traitement de surface
+  source_slug: zf_frein_tambour_produits_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-quality-tiers-030
+  section: '## Marques & qualité'
+  text_anchor: Certains protègent aussi les pistons par un traitement de surface
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-maintenance-interval-031
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire chercher les fuites
+  source_slug: ate_machoires_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-maintenance-interval-032
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire chercher les fuites
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-maintenance-interval-033
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire chercher les fuites
+  source_slug: delphi_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-034
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Changer un cylindre de roue ouvre le circuit de freinage
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-035
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Changer un cylindre de roue ouvre le circuit de freinage
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-036
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Changer un cylindre de roue ouvre le circuit de freinage
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-037
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un cylindre neuf pour chaque roue de l'essieu
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-038
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un cylindre neuf pour chaque roue de l'essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-039
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un cylindre neuf pour chaque roue de l'essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-040
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des mâchoires neuves si les anciennes sont usées ou salies par le liquide
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-041
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des mâchoires neuves si les anciennes sont usées ou salies par le liquide
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-042
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des mâchoires neuves si les anciennes sont usées ou salies par le liquide
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-043
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Du liquide de frein neuf, du type demandé par le constructeur
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-044
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Du liquide de frein neuf, du type demandé par le constructeur
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-045
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le matériel de purge et un récipient pour l'ancien liquide
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-046
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le matériel de purge et un récipient pour l'ancien liquide
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-047
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De quoi fermer le circuit pendant le travail
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-048
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De quoi fermer le circuit pendant le travail
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-049
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le produit de nettoyage demandé par le fabricant
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-050
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-051
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-052
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-053
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants, un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-054
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-055
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-056
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-057
+  section: '## Avant de remplacer la pièce'
+  text_anchor: des cales pour les roues
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-058
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-before-replacement-059
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-060
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-061
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-062
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-063
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-064
+  section: '## Précautions de sécurité'
+  text_anchor: La poussière des freins peut être nocive
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-065
+  section: '## Précautions de sécurité'
+  text_anchor: La poussière des freins peut être nocive
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-066
+  section: '## Précautions de sécurité'
+  text_anchor: ne jamais la souffler à l'air comprimé
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-067
+  section: '## Précautions de sécurité'
+  text_anchor: ne jamais la souffler à l'air comprimé
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-068
+  section: '## Précautions de sécurité'
+  text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-safety-warnings-069
+  section: '## Précautions de sécurité'
+  text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-070
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: usées ou salies par le liquide, elles se remplacent des deux côtés
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-071
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: usées ou salies par le liquide, elles se remplacent des deux côtés
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-072
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: usées ou salies par le liquide, elles se remplacent des deux côtés
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-073
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: usées ou salies par le liquide, elles se remplacent des deux côtés
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-074
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: marqué ou trop usé, il se remplace
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-075
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: marqué ou trop usé, il se remplace
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-076
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: il doit être sans rouille
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-pre-install-checks-077
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: il doit être sans rouille
+  source_slug: hella_flexibles_conduites_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-078
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Ce travail demande de l'expérience et le bon matériel
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-079
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Ce travail demande de l'expérience et le bon matériel
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-080
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-081
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tambour reste bloqué
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-082
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tuyau de frein en métal est rouillé
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-083
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Le tuyau de frein en métal est rouillé
+  source_slug: hella_flexibles_conduites_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-084
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la purge demande un appareil de diagnostic
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-085
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la purge demande un appareil de diagnostic
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-086
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste molle après la purge
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-professional-help-087
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste molle après la purge
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-088
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-089
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-090
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-091
+  section: '## Démontage de la pièce'
+  text_anchor: Mettre des gants et un masque
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-092
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-093
+  section: '## Démontage de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-094
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-095
+  section: '## Démontage de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-096
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-097
+  section: '## Démontage de la pièce'
+  text_anchor: Débloquer un peu les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-098
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-099
+  section: '## Démontage de la pièce'
+  text_anchor: lever la voiture aux points prévus
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-100
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-101
+  section: '## Démontage de la pièce'
+  text_anchor: La poser tout de suite sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-102
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher complètement le frein à main
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-103
+  section: '## Démontage de la pièce'
+  text_anchor: Relâcher complètement le frein à main
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-104
+  section: '## Démontage de la pièce'
+  text_anchor: démonter le tambour sans forcer
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-105
+  section: '## Démontage de la pièce'
+  text_anchor: démonter le tambour sans forcer
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-106
+  section: '## Démontage de la pièce'
+  text_anchor: Dégager les mâchoires avec la méthode du constructeur
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-107
+  section: '## Démontage de la pièce'
+  text_anchor: fermer le circuit avec la méthode du constructeur
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-108
+  section: '## Démontage de la pièce'
+  text_anchor: fermer le circuit avec la méthode du constructeur
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-109
+  section: '## Démontage de la pièce'
+  text_anchor: Dévisser le raccord du tuyau
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-110
+  section: '## Démontage de la pièce'
+  text_anchor: Dévisser le raccord du tuyau
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-111
+  section: '## Démontage de la pièce'
+  text_anchor: il abîme la peinture
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-112
+  section: '## Démontage de la pièce'
+  text_anchor: il abîme la peinture
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-113
+  section: '## Démontage de la pièce'
+  text_anchor: Nettoyer le support
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-114
+  section: '## Remontage de la pièce'
+  text_anchor: Placer le cylindre neuf avec ses joints et ses fixations
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-115
+  section: '## Remontage de la pièce'
+  text_anchor: serrer le raccord et les fixations à la valeur donnée par le constructeur
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-116
+  section: '## Remontage de la pièce'
+  text_anchor: serrer le raccord et les fixations à la valeur donnée par le constructeur
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-117
+  section: '## Remontage de la pièce'
+  text_anchor: Remonter les mâchoires et le tambour
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-118
+  section: '## Remontage de la pièce'
+  text_anchor: Refaire les mêmes gestes sur l'autre roue
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-119
+  section: '## Remontage de la pièce'
+  text_anchor: Refaire les mêmes gestes sur l'autre roue
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-120
+  section: '## Remontage de la pièce'
+  text_anchor: Refaire les mêmes gestes sur l'autre roue
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-121
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart entre les mâchoires et le tambour
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-122
+  section: '## Remontage de la pièce'
+  text_anchor: Régler l'écart entre les mâchoires et le tambour
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-123
+  section: '## Remontage de la pièce'
+  text_anchor: Rouvrir le circuit, puis le purger
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-124
+  section: '## Remontage de la pièce'
+  text_anchor: Rouvrir le circuit, puis le purger
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-125
+  section: '## Remontage de la pièce'
+  text_anchor: Rouvrir le circuit, puis le purger
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-126
+  section: '## Remontage de la pièce'
+  text_anchor: jusqu'à ne plus voir de bulles
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-127
+  section: '## Remontage de la pièce'
+  text_anchor: jusqu'à ne plus voir de bulles
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-128
+  section: '## Remontage de la pièce'
+  text_anchor: Commencer en général par la roue la plus éloignée du maître-cylindre
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-129
+  section: '## Remontage de la pièce'
+  text_anchor: Commencer en général par la roue la plus éloignée du maître-cylindre
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-130
+  section: '## Remontage de la pièce'
+  text_anchor: Suivre l'ordre exact donné par le constructeur
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-131
+  section: '## Remontage de la pièce'
+  text_anchor: Suivre l'ordre exact donné par le constructeur
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-132
+  section: '## Remontage de la pièce'
+  text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-133
+  section: '## Remontage de la pièce'
+  text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-134
+  section: '## Remontage de la pièce'
+  text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-135
+  section: '## Remontage de la pièce'
+  text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-136
+  section: '## Remontage de la pièce'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-137
+  section: '## Remontage de la pièce'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-installation-procedure-138
+  section: '## Remontage de la pièce'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-139
+  section: '## Remontage de la pièce'
+  text_anchor: reposer la voiture au sol, puis serrer les vis de roue
+  source_slug: renault_kangoo_changement_roue_cric
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-140
+  section: '## Remontage de la pièce'
+  text_anchor: reposer la voiture au sol, puis serrer les vis de roue
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-141
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut freiner de travers
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-142
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut freiner de travers
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-143
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les cylindres des deux roues du même essieu
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-144
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les cylindres des deux roues du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-145
+  section: '## Erreurs à éviter'
+  text_anchor: Remplacer les cylindres des deux roues du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-146
+  section: '## Erreurs à éviter'
+  text_anchor: la roue freine mal
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-147
+  section: '## Erreurs à éviter'
+  text_anchor: la roue freine mal
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-148
+  section: '## Erreurs à éviter'
+  text_anchor: l'air rend la pédale molle et la voiture freine mal
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-149
+  section: '## Erreurs à éviter'
+  text_anchor: l'air rend la pédale molle et la voiture freine mal
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-150
+  section: '## Erreurs à éviter'
+  text_anchor: Rajouter du liquide sans chercher la fuite
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-151
+  section: '## Erreurs à éviter'
+  text_anchor: Rajouter du liquide sans chercher la fuite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-152
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut perdre une partie de son freinage
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-common-mistakes-153
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut perdre une partie de son freinage
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-post-install-checks-154
+  section: '## Contrôles après le remontage'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-155
+  section: '## Contrôles après le remontage'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-156
+  section: '## Contrôles après le remontage'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-157
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide et l'absence de fuite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-158
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide et l'absence de fuite
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-159
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide et l'absence de fuite
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-post-install-checks-160
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide et l'absence de fuite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-161
+  section: '## Contrôles après le remontage'
+  text_anchor: le niveau du liquide et l'absence de fuite
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-162
+  section: '## Contrôles après le remontage'
+  text_anchor: puis le régler si besoin
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-163
+  section: '## Contrôles après le remontage'
+  text_anchor: puis le régler si besoin
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-164
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-165
+  section: '## Contrôles après le remontage'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: ate_duree_vie_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-166
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Le niveau du liquide baisse vite et la pédale peut devenir molle
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-167
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Le niveau du liquide baisse vite et la pédale peut devenir molle
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-168
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Le niveau du liquide baisse vite et la pédale peut devenir molle
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-169
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Le niveau du liquide baisse vite et la pédale peut devenir molle
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-170
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Du liquide peut aussi salir les mâchoires dans le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-171
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Du liquide peut aussi salir les mâchoires dans le tambour
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-172
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Du liquide peut aussi salir les mâchoires dans le tambour
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-173
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Du liquide peut aussi salir les mâchoires dans le tambour
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-174
+  section: '### Comment savoir si un cylindre de roue fuit ?'
+  text_anchor: Du liquide peut aussi salir les mâchoires dans le tambour
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-175
+  section: '### Peut-on rouler avec un cylindre de roue qui fuit ?'
+  text_anchor: Non. La voiture freine moins bien
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-176
+  section: '### Peut-on rouler avec un cylindre de roue qui fuit ?'
+  text_anchor: Non. La voiture freine moins bien
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: cylindre-faq-177
+  section: '### Peut-on rouler avec un cylindre de roue qui fuit ?'
+  text_anchor: Non. La voiture freine moins bien
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-178
+  section: '### Faut-il changer les deux cylindres de roue ?'
+  text_anchor: Oui, ceux des deux roues du même essieu
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-179
+  section: '### Faut-il changer les deux cylindres de roue ?'
+  text_anchor: Oui, ceux des deux roues du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-180
+  section: '### Faut-il changer les deux cylindres de roue ?'
+  text_anchor: Oui, ceux des deux roues du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-181
+  section: '### Faut-il changer les deux cylindres de roue ?'
+  text_anchor: Oui, ceux des deux roues du même essieu
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-182
+  section: '### Faut-il changer les deux cylindres de roue ?'
+  text_anchor: Oui, ceux des deux roues du même essieu
+  source_slug: hella_retour_tambour_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-183
+  section: '### Faut-il changer les mâchoires avec le cylindre ?'
+  text_anchor: si du liquide de frein les a salies ou si elles sont usées
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-184
+  section: '### Faut-il changer les mâchoires avec le cylindre ?'
+  text_anchor: si du liquide de frein les a salies ou si elles sont usées
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-185
+  section: '### Faut-il changer les mâchoires avec le cylindre ?'
+  text_anchor: si du liquide de frein les a salies ou si elles sont usées
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-186
+  section: '### Faut-il changer les mâchoires avec le cylindre ?'
+  text_anchor: si du liquide de frein les a salies ou si elles sont usées
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-187
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Quand le circuit est ouvert, de l'air y entre
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-188
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Quand le circuit est ouvert, de l'air y entre
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-189
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Quand le circuit est ouvert, de l'air y entre
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-190
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Quand le circuit est ouvert, de l'air y entre
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-191
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Quand le circuit est ouvert, de l'air y entre
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-192
+  section: '### Quel liquide de frein faut-il mettre ?'
+  text_anchor: Celui demandé par le constructeur de la voiture
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-193
+  section: '### Quel liquide de frein faut-il mettre ?'
+  text_anchor: Celui demandé par le constructeur de la voiture
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-194
+  section: '### Peut-on changer un cylindre de roue soi-même ?'
+  text_anchor: Seulement avec de l'expérience et le bon matériel
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-faq-195
+  section: '### Peut-on changer un cylindre de roue soi-même ?'
+  text_anchor: Seulement avec de l'expérience et le bon matériel
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-196
+  section: '## Remontage de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-197
+  section: '## Démontage de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-198
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

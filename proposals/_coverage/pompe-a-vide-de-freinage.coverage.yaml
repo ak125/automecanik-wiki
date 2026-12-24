@@ -954,3 +954,11 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: pompe-a-vide-de-freinage-nh-001
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Chercher la pièce avec les papiers de la voiture ou le numéro d'origine
+  source_slug: delphi_catalogue_recherche_20261224
+  source_status: pending_capture
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant

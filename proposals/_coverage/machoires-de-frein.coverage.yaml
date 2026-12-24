@@ -1842,3 +1842,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: machoires-de-frein-nh-001
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Une roue arrière s'est bloquée en roulant
+  source_slug: ate_freins_tambour_20261222
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: machoires-de-frein-nh-002
+  section: '## Remontage de la pièce'
+  text_anchor: serrer les vis de roue à la valeur donnée par le constructeur
+  source_slug: ate_changer_plaquettes_20261224
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high

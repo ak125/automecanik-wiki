@@ -202,14 +202,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-selection-criteria-026
-  section: '## Critères de choix selon le véhicule'
-  text_anchor: la courroie seule, ou un ensemble avec tendeur et galets
-  source_slug: febi_entrainement_auxiliaire_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: captured
 - claim_id: accessoire-failure-symptoms-027
   section: '## Symptômes & diagnostic'
   text_anchor: 'Coupures, fissures ou bords effilochés : la courroie est à remplacer'
@@ -1106,14 +1098,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: accessoire-faq-139
-  section: '### Faut-il changer le tendeur et les galets en même temps ?'
-  text_anchor: Certains ensembles réunissent la courroie, le tendeur et les galets
-  source_slug: febi_entrainement_auxiliaire_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: captured
 - claim_id: accessoire-faq-140
   section: '### Peut-on changer une courroie d''accessoire soi-même ?'
   text_anchor: Les fabricants recommandent un atelier qualifié
@@ -1130,3 +1114,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: courroie-d-accessoire-nh-001
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifiez le numéro d'origine
+  source_slug: delphi_catalogue_recherche_20261224
+  source_status: pending_capture
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+- claim_id: courroie-d-accessoire-nh-002
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: elle correspond à votre voiture et au numéro d'origine
+  source_slug: delphi_catalogue_recherche_20261224
+  source_status: pending_capture
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant

@@ -273,6 +273,7 @@ entity_data:
       - oem:brembo_correcteur_r61003_20261224
       - oem:brembo_notice_machoires_kit_20261222
       - oem:zf_tambour_bloque_20261222
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-

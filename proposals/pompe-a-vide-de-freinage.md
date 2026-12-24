@@ -257,6 +257,7 @@ entity_data:
       - oem:nissan_juke2024_freins_assistes_20261224
       - oem:zf_panne_servofrein_20261224
       - oem:hella_maitres_cylindres_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-

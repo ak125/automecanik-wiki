@@ -485,14 +485,14 @@ entity_data:
         - oem:hella_kits_distribution_pompe_20261223
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_purge_refroidissement_20261224
-content_hash: sha256:217aabcac3831b6c679fa557a9f73ffc0e8627dabac0fd7bdea493ad7b83f2d4
+content_hash: sha256:c6a8808bc43e226605e1d4227867357f13b30407ade7d2fda3ff07d2759723c7
 ---
 
 ## Définition
 
 Un kit de distribution est un ensemble de pièces vendues ensemble pour refaire la distribution d'un moteur à courroie. Il contient la courroie et les galets. La pompe à eau est comprise dans certains kits seulement.
 
-Pour la pièce seule : voir [[courroie-de-distribution]]. Pour la pompe : voir [[pompe-a-eau]].
+Pour la pièce seule : voir [[courroie-de-distribution]]. Pour la pompe seule : voir la page de la pompe à eau.
 
 ## Rôle technique
 

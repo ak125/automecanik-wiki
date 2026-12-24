@@ -155,6 +155,11 @@ source_refs:
   cid: sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4
   captured_at: '2026-12-24'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md
+  cid: sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0
+  captured_at: '2026-12-23'
+  confidence: medium
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/freins-a-tambour/machoires-de-frein-a-tambour/
   captured_at: '2026-12-22'
@@ -517,6 +522,7 @@ entity_data:
       - oem:kia_liquide_frein_20261224
       - oem:ate_freins_tambour_20261222
       - oem:kia_cric_20261224
+      - oem:ate_changer_plaquettes_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-

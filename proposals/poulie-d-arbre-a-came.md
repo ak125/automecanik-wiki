@@ -304,8 +304,6 @@ entity_data:
       content_md: |-
         - **Poulie simple** : elle entraîne l'arbre à cames, sans changer son réglage.
         - **Déphaseur d'arbre à cames**, aussi appelé poulie déphaseur : il décale l'arbre à cames pendant que le moteur tourne.
-
-        Un moteur à chaîne a un pignon à la place de la poulie.
       source_ids:
       - oem:hella_kits_distribution_pompe_20261223
       - web:wikipedia_fr_distribution_variable_20261224
@@ -537,7 +535,7 @@ entity_data:
         - oem:mahle_montage_arbre_a_cames_20261224
         - oem:mahle_soupapes_abimees_distribution_20261224
         - oem:febi_distribution_courroies_chaines_20261223
-content_hash: sha256:33cf31f58b5ed5e9fd8264ab8db70f2f479e9da09951ee10f46d1c36f23add10
+content_hash: sha256:6a98c3815dc9a5a41944eb6a846344186855e3d2a670bc418186517873111c66
 ---
 
 ## Définition
@@ -587,8 +585,6 @@ En cas de doute, demandez à un atelier de lire la référence sur la pièce ou 
 
 - **Poulie simple** : elle entraîne l'arbre à cames, sans changer son réglage.
 - **Déphaseur d'arbre à cames**, aussi appelé poulie déphaseur : il décale l'arbre à cames pendant que le moteur tourne.
-
-Un moteur à chaîne a un pignon à la place de la poulie.
 
 ## Entretien & bonnes pratiques
 
@@ -680,6 +676,8 @@ Quand un contrôle montre qu'elle est usée ou abîmée. Aucun kilométrage ne v
 C'est déconseillé. Il faut caler le moteur avec la méthode et les outils du constructeur. Une erreur peut casser le moteur.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché, un moteur à chaîne a un pignon à la place de la poulie (Wikipédia seul).
 
 Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 

@@ -466,7 +466,7 @@ entity_data:
 
         ## Pourquoi le voyant reste-t-il allumé après le changement ?
 
-        Le constructeur demande parfois une remise à zéro. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
+        Si le constructeur demande une remise à zéro, suivre sa méthode. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
       source_ids:
       - oem:bremboparts_remplacement_kit
       - oem:delphi_temoins_usure
@@ -508,13 +508,13 @@ entity_data:
         - oem:ate_plaquettes_frein_20261222
         - oem:bremboparts_remplacement_kit
       - question: Pourquoi le voyant reste-t-il allumé après le changement ?
-        answer_md: Le constructeur demande parfois une remise à zéro. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
+        answer_md: Si le constructeur demande une remise à zéro, suivre sa méthode. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
         source_ids:
         - oem:brembo_notice_plaquettes_20261222
         - oem:bremboparts_remplacement_kit
         - oem:hella_disques_frein_20261021
         - oem:hella_temoin_bmw_20261224
-content_hash: sha256:b50e7c8a79a787274ad019ca7d33f5ce817eaa9563bc30ee261d807322e0b295
+content_hash: sha256:6b1aaf88adc35f431ddae7bd467f73e7e3d2931bf464fc087d21696796ac16a3
 ---
 
 ## Définition
@@ -679,9 +679,11 @@ Mesurer d'abord la garniture des plaquettes. Si elle est encore bonne, faire con
 
 ### Pourquoi le voyant reste-t-il allumé après le changement ?
 
-Le constructeur demande parfois une remise à zéro. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
+Si le constructeur demande une remise à zéro, suivre sa méthode. Contrôler aussi que la prise est branchée. Si le voyant reste allumé, voir un professionnel.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché, le voyant reste parfois allumé faute de remise à zéro (HELLA seul). La réponse renvoie à la méthode du constructeur.
 
 Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sans promotion. Elle remplacera la proposition #172 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

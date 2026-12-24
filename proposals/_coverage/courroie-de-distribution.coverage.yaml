@@ -572,7 +572,7 @@ coverage_entries:
   source_status: captured
 - claim_id: courroie-pre-install-checks-072
   section: '## Vérifier la pièce avant le remontage'
-  text_anchor: elle est en bon état, sans pli ni fissure
+  text_anchor: elle est en bon état
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -938,14 +938,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: courroie-post-install-checks-118
-  section: '## Contrôles après le remontage'
-  text_anchor: si un bruit apparaît côté distribution, couper le moteur et faire contrôler le montage
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: courroie-post-install-checks-119
   section: '## Contrôles après le remontage'
   text_anchor: aucune fuite
@@ -1170,3 +1162,11 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: courroie-de-distribution-nh-001
+  section: '## Avant de remplacer la pièce'
+  text_anchor: le liquide de refroidissement prévu par le constructeur
+  source_slug: mahle_entretien_refroidissement_20261224
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high

@@ -176,6 +176,11 @@ source_refs:
   cid: sha256:1a1f9a80bf2ebef9d5ddee786bb0cbd025fdc28602edcd407d59ebec6f462e79
   captured_at: '2026-12-24'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md
+  cid: sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/plaquettes-de-frein/
   captured_at: '2026-12-22'
@@ -274,6 +279,9 @@ source_refs:
   captured_at: '2026-12-22'
 - kind: external_url
   url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/technical-tips/brake-noise.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/ti/legal-requirements-for-brake-pads-linings/
   captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer

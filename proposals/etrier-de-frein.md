@@ -135,6 +135,16 @@ source_refs:
   cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
   captured_at: '2026-12-24'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md
+  cid: sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd
+  captured_at: '2026-12-24'
+  confidence: medium
+- kind: raw
+  path: sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md
+  cid: sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -206,6 +216,12 @@ source_refs:
   captured_at: '2026-12-22'
 - kind: external_url
   url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/listen-up!-top-tips-for-solving-brake-noise
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://ate-freinage.fr/blog/fuite-liquide-frein/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.jurid.com/technical-support/light-vehicles/technical-tips/brake-efficiency.html
   captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer

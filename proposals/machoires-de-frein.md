@@ -145,6 +145,16 @@ source_refs:
   cid: sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201
   captured_at: '2026-12-24'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md
+  cid: sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-rattrapage-20261224-88459316.md
+  cid: sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/freins-a-tambour/machoires-de-frein-a-tambour/
   captured_at: '2026-12-22'
@@ -219,6 +229,12 @@ source_refs:
   captured_at: '2026-12-23'
 - kind: external_url
   url: https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/us/ti/legal-requirements-for-brake-pads-linings/
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/bi/renault-citroen-peugeot-freinage-insuffisant-du-frein-de-service-et-de-stationnement/
   captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer

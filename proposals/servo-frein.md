@@ -15,6 +15,11 @@ updated_at: '2026-12-24'
 truth_level: L2
 source_refs:
 - kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/maitre-cylindre-de-frein/aftermarket-zf-com-wl-kv-maitre-cylindre-zf-commande-2026122-b8fcecc2.md
   cid: sha256:a73a316afacc40abe10d8532dd89bb4ddd54b279e37b14d0516bd8730b680385
   captured_at: '2026-12-22'
@@ -413,7 +418,7 @@ entity_data:
         1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
         2. Dégager l'accès et débrancher les fils et le tuyau de dépression avec la méthode du constructeur.
         3. Si la notice demande d'ouvrir le circuit, protéger la carrosserie avec des chiffons, placer un récipient sous les raccords, puis dévisser les tuyaux de frein. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
-        4. Détacher le maître-cylindre du servofrein. Selon Brembo, ne pas plier ni déformer les tuyaux de frein.
+        4. Détacher le maître-cylindre du servofrein. Selon Brembo, ne pas plier ni déformer les tuyaux de frein. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
         5. Détacher le servofrein de la pédale, retirer ses fixations, puis le sortir avec la méthode du constructeur.
       source_ids:
       - oem:nissan_juke2024_remplacement_filtre_huile
@@ -424,6 +429,7 @@ entity_data:
       - oem:kia_liquide_frein_20261224
       - oem:brembo_notice_etrier_20261224
       - oem:hella_liquide_frein_20261224
+      - oem:delphi_bruit_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -661,7 +667,7 @@ Confier la voiture à un professionnel dans ces cas :
 1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
 2. Dégager l'accès et débrancher les fils et le tuyau de dépression avec la méthode du constructeur.
 3. Si la notice demande d'ouvrir le circuit, protéger la carrosserie avec des chiffons, placer un récipient sous les raccords, puis dévisser les tuyaux de frein. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
-4. Détacher le maître-cylindre du servofrein. Selon Brembo, ne pas plier ni déformer les tuyaux de frein.
+4. Détacher le maître-cylindre du servofrein. Selon Brembo, ne pas plier ni déformer les tuyaux de frein. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 5. Détacher le servofrein de la pédale, retirer ses fixations, puis le sortir avec la méthode du constructeur.
 
 ## Pose de la pièce
@@ -733,6 +739,8 @@ Fiche **nouvelle, proposée le 2026-12-24 (mandat MT)**, sans promotion. Aucune 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : sept dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
 Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

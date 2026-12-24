@@ -652,7 +652,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: servo-professional-help-082
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale reste dure ou molle après la pose
+  text_anchor: La pédale reste dure ou molle après le remontage
   source_slug: ate_fuite_liquide_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -660,7 +660,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: servo-professional-help-083
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale reste dure ou molle après la pose
+  text_anchor: La pédale reste dure ou molle après le remontage
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -668,7 +668,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: servo-professional-help-084
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: La pédale reste dure ou molle après la pose
+  text_anchor: La pédale reste dure ou molle après le remontage
   source_slug: hella_pompe_depression_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1318,6 +1318,22 @@ coverage_entries:
   section: '### Peut-on changer un servofrein soi-même ?'
   text_anchor: Seulement avec une vraie expérience des freins et le bon matériel
   source_slug: hella_pompe_depression_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: servo-removal-procedure-166
+  section: '## Dépose de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: servo-post-install-checks-167
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

@@ -227,7 +227,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #168 (a7b63053), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Une capture nouvelle propre à cette fiche : Delphi (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Sources citées et présentes seulement dans d''autres PR ouvertes : listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #168 (a7b63053), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Une capture nouvelle propre à cette fiche : Delphi (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Sources citées et présentes seulement dans d''autres PR ouvertes : listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MS : tuyau de frein à ne pas déformer (Brembo), fuite cachée dans le tambour et purge par dépression (ATE), revenus dans le texte. Préfixe oem: ajouté aux source_ids de la FAQ, demandé par le schéma d''export (#196).'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -308,7 +308,7 @@ entity_data:
         - **Niveau du liquide qui baisse vite** : le cylindre ou une autre pièce du circuit peut avoir une fuite.
         - **Pédale de frein molle** : du liquide s'échappe ou de l'air est entré dans le circuit.
         - **Pistons bloqués dans le cylindre** : le frein ne marche plus bien. Faire remplacer la pièce.
-        - **Liquide dans le tambour ou sur les mâchoires** : le cylindre peut fuir. Ne pas rouler et faire réparer le frein.
+        - **Liquide dans le tambour ou sur les mâchoires** : le cylindre peut fuir. Selon ATE, la fuite peut rester cachée dans le tambour, sans trace à l'extérieur. Ne pas rouler et faire réparer le frein.
       source_ids:
       - oem:ate_fuite_liquide_20261224
       - oem:hella_liquide_frein_20261224
@@ -417,7 +417,7 @@ entity_data:
         3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
         4. Dégager les mâchoires avec la méthode du constructeur.
         5. Placer le récipient sous le raccord, puis fermer le circuit avec la méthode du constructeur.
-        6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre.
+        6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau de frein.
         7. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
         8. Nettoyer le support avec le produit demandé par le fabricant.
       source_ids:
@@ -443,7 +443,7 @@ entity_data:
         3. Remonter les mâchoires et le tambour avec la méthode du constructeur.
         4. Refaire les mêmes gestes sur l'autre roue du même essieu.
         5. Régler l'écart entre les mâchoires et le tambour si le constructeur le demande.
-        6. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles.
+        6. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
         7. Commencer en général par la roue la plus éloignée du maître-cylindre, la pièce reliée à la pédale. Suivre l'ordre exact donné par le constructeur.
         8. Remettre le niveau du liquide entre les repères minimum et maximum.
         9. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
@@ -524,56 +524,56 @@ entity_data:
 
         Seulement avec de l'expérience et le bon matériel : il faut ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.
       source_ids:
-      - ate_fuite_liquide_20261224
-      - hella_liquide_frein_20261224
-      - ate_freins_tambour_20261222
-      - bremboparts_remplacement_kit
-      - brembo_notice_cylindres_roue_20261222
-      - hella_retour_tambour_20261224
-      - brembo_notice_machoires_20261222
-      - jurid_purge_freins_20261224
+      - oem:ate_fuite_liquide_20261224
+      - oem:hella_liquide_frein_20261224
+      - oem:ate_freins_tambour_20261222
+      - oem:bremboparts_remplacement_kit
+      - oem:brembo_notice_cylindres_roue_20261222
+      - oem:hella_retour_tambour_20261224
+      - oem:brembo_notice_machoires_20261222
+      - oem:jurid_purge_freins_20261224
       truth_level: sourced
       qa:
       - question: Comment savoir si un cylindre de roue fuit ?
         answer_md: Le niveau du liquide baisse vite et la pédale peut devenir molle. Du liquide peut aussi salir les mâchoires dans le tambour. Faire contrôler le frein sans attendre.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - hella_liquide_frein_20261224
-        - ate_freins_tambour_20261222
+        - oem:ate_fuite_liquide_20261224
+        - oem:hella_liquide_frein_20261224
+        - oem:ate_freins_tambour_20261222
       - question: Peut-on rouler avec un cylindre de roue qui fuit ?
         answer_md: Non. La voiture freine moins bien et peut perdre une partie de son freinage. Faire réparer le frein avant de reprendre la route.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - bremboparts_remplacement_kit
-        - hella_liquide_frein_20261224
+        - oem:ate_fuite_liquide_20261224
+        - oem:bremboparts_remplacement_kit
+        - oem:hella_liquide_frein_20261224
       - question: Faut-il changer les deux cylindres de roue ?
         answer_md: Oui, ceux des deux roues du même essieu. Le freinage reste ainsi le même à gauche et à droite.
         source_ids:
-        - brembo_notice_cylindres_roue_20261222
-        - ate_freins_tambour_20261222
-        - hella_retour_tambour_20261224
+        - oem:brembo_notice_cylindres_roue_20261222
+        - oem:ate_freins_tambour_20261222
+        - oem:hella_retour_tambour_20261224
       - question: Faut-il changer les mâchoires avec le cylindre ?
         answer_md: Oui, si du liquide de frein les a salies ou si elles sont usées. Les remplacer alors des deux côtés.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - brembo_notice_machoires_20261222
-        - brembo_notice_cylindres_roue_20261222
+        - oem:ate_fuite_liquide_20261224
+        - oem:brembo_notice_machoires_20261222
+        - oem:brembo_notice_cylindres_roue_20261222
       - question: Faut-il purger les freins après le changement ?
         answer_md: Oui. Quand le circuit est ouvert, de l'air y entre. La purge le chasse et rend une pédale ferme.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - hella_liquide_frein_20261224
-        - jurid_purge_freins_20261224
+        - oem:ate_fuite_liquide_20261224
+        - oem:hella_liquide_frein_20261224
+        - oem:jurid_purge_freins_20261224
       - question: Quel liquide de frein faut-il mettre ?
         answer_md: Celui demandé par le constructeur de la voiture. En cas de doute sur le type, demander à un professionnel.
         source_ids:
-        - brembo_notice_cylindres_roue_20261222
-        - jurid_purge_freins_20261224
+        - oem:brembo_notice_cylindres_roue_20261222
+        - oem:jurid_purge_freins_20261224
       - question: Peut-on changer un cylindre de roue soi-même ?
         answer_md: 'Seulement avec de l''expérience et le bon matériel : il faut ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.'
         source_ids:
-        - ate_fuite_liquide_20261224
-        - brembo_notice_cylindres_roue_20261222
+        - oem:ate_fuite_liquide_20261224
+        - oem:brembo_notice_cylindres_roue_20261222
 content_hash: sha256:5e23527b2cbfa5d1360465cc9f0af00e9ce23d3ca4b983ce574ff7c34faed1e2
 ---
 
@@ -605,7 +605,7 @@ La pédale met le liquide de frein sous pression. Cette pression pousse les pist
 - **Niveau du liquide qui baisse vite** : le cylindre ou une autre pièce du circuit peut avoir une fuite.
 - **Pédale de frein molle** : du liquide s'échappe ou de l'air est entré dans le circuit.
 - **Pistons bloqués dans le cylindre** : le frein ne marche plus bien. Faire remplacer la pièce.
-- **Liquide dans le tambour ou sur les mâchoires** : le cylindre peut fuir. Ne pas rouler et faire réparer le frein.
+- **Liquide dans le tambour ou sur les mâchoires** : le cylindre peut fuir. Selon ATE, la fuite peut rester cachée dans le tambour, sans trace à l'extérieur. Ne pas rouler et faire réparer le frein.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -675,7 +675,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
 4. Dégager les mâchoires avec la méthode du constructeur.
 5. Placer le récipient sous le raccord, puis fermer le circuit avec la méthode du constructeur.
-6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre.
+6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau de frein.
 7. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 8. Nettoyer le support avec le produit demandé par le fabricant.
 
@@ -686,7 +686,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Remonter les mâchoires et le tambour avec la méthode du constructeur.
 4. Refaire les mêmes gestes sur l'autre roue du même essieu.
 5. Régler l'écart entre les mâchoires et le tambour si le constructeur le demande.
-6. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles.
+6. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
 7. Commencer en général par la roue la plus éloignée du maître-cylindre, la pièce reliée à la pédale. Suivre l'ordre exact donné par le constructeur.
 8. Remettre le niveau du liquide entre les repères minimum et maximum.
 9. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
@@ -758,9 +758,17 @@ Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les so
 - **Nettoyage du support** : à sec ou au détergent selon les notices Brembo. Le texte renvoie au fabricant.
 - **Graissage** : les zones à graisser changent d'une notice Brembo à l'autre. **Non repris.**
 
+### Précautions à un seul éditeur, à confirmer
+
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- Selon Brembo, ne pas abîmer ni déformer le tuyau de frein ;
+- Selon ATE, la fuite peut rester cachée dans le tambour ;
+- Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
+
 ### Faits à un seul éditeur, hors du texte
 
-Vidange complète du liquide et réservoir lavé (Brembo) ; tambour usiné dans une limite (Brembo) ; tuyau à ne pas abîmer ni déformer (Brembo) ; repérer la place des pièces avant de démonter (Brembo) ; cylindre avec ou sans régulateur de pression (ATE) ; fuite pas toujours visible de l'extérieur, à confirmer tambour déposé (ATE) ; purge par dépression déconseillée (ATE). Diamètre du piston, geste sous le cache-poussière et propreté des raccords : aucune source.
+Vidange complète du liquide et réservoir lavé (Brembo) ; tambour usiné dans une limite (Brembo) ; repérer la place des pièces avant de démonter (Brembo) ; cylindre avec ou sans régulateur de pression (ATE). Diamètre du piston, geste sous le cache-poussière et propreté des raccords : aucune source.
 
 ### FAQ
 

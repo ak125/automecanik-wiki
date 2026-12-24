@@ -44,6 +44,11 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-elements-20261223-ee2d6b3d.md
+  cid: sha256:dd82d13bad424f7fc58e6595e7f52ed6d8f1325b9dce91695f89c60aa301df81
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/disque-de-frein/asia-bremboparts-com-wl-brembo-epaisseur-20261021-119a1c97.md
   cid: sha256:04d85d5782f1cf454f0d8e58eddf3b7665f697c83f57639f3a53533c52212c1b
   captured_at: '2026-10-20'
@@ -62,11 +67,6 @@ source_refs:
   path: sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-filtre-a-huile-niveau-captur2-ren-a1fff257.md
   cid: sha256:e49866bfd1729d3ccc2139853834cf69d84c10153780335f82fb632bc08f42c2
   captured_at: '2026-11-17'
-  confidence: high
-- kind: raw
-  path: sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-elements-20261223-ee2d6b3d.md
-  cid: sha256:dd82d13bad424f7fc58e6595e7f52ed6d8f1325b9dce91695f89c60aa301df81
-  captured_at: '2026-12-23'
   confidence: high
 - kind: raw
   path: sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md
@@ -107,6 +107,9 @@ source_refs:
   url: https://www.hella.com/techworld/us/technical/car-cooling-system/defective-water-pump/
   captured_at: '2026-12-23'
 - kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3KH/2024/fr_FR/topics/chapter8_5.html
+  captured_at: '2026-12-23'
+- kind: external_url
   url: https://asia.bremboparts.com/europe/fr/support/car/entretien/l%27%C3%A9paisseur-minimale-du-disque-de-frein-212337
   captured_at: '2026-10-20'
 - kind: external_url
@@ -118,9 +121,6 @@ source_refs:
 - kind: external_url
   url: https://www.user-manual.renault.com/en/section-4-maintenance/engine-oil-level-topping-filling-oil-change
   captured_at: '2026-11-17'
-- kind: external_url
-  url: https://ownersmanual.kia.com/full_webhelp/DL3KH/2024/fr_FR/topics/chapter8_5.html
-  captured_at: '2026-12-23'
 - kind: external_url
   url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml
   captured_at: '2026-12-23'
@@ -139,7 +139,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MW) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Sources nouvelles en to_capture. Aucune promotion demandée.
+review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MW) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Une précaution à une seule source, écrite « Selon Kia », remise au département 11. Sources nouvelles en to_capture. Aucune promotion demandée.
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -228,7 +228,7 @@ entity_data:
         N'attendez pas un signe : une courroie usée peut casser à tout moment. C'est l'échéance du constructeur qui compte.
 
         - **Courroie vieillie ou abîmée** : elle se voit seulement une fois le cache retiré. La remplacer sans attendre.
-        - **Liquide de refroidissement qui fuit** : la pompe à eau peut être en cause. Quand la courroie l'entraîne, faire contrôler les deux.
+        - **Liquide de refroidissement qui fuit** : la pompe à eau peut être en cause. Quand la courroie l'entraîne, faire contrôler les deux. Selon Kia, si le liquide fuit, il faut arrêter tout de suite le moteur et appeler un atelier.
         - **Courroie cassée ou décalée** : le moteur peut être gravement abîmé. Faire contrôler les soupapes et les pistons par un atelier avant toute remise en marche.
       source_ids:
       - oem:mahle_soupapes_abimees_distribution_20261224
@@ -236,6 +236,7 @@ entity_data:
       - oem:hella_kits_distribution_pompe_20261223
       - oem:febi_circuit_refroidissement_20261224
       - oem:hella_pompe_eau_defaillante_20261223
+      - oem:kia_dl3kh_2024_surchauffe_courroie_20261223
       - oem:febi_distribution_courroies_chaines_20261223
       truth_level: sourced
     maintenance_interval:
@@ -435,7 +436,7 @@ entity_data:
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_soupapes_abimees_distribution_20261224
         - oem:febi_distribution_courroies_chaines_20261223
-content_hash: sha256:e8706a84c9fa4898163f9ea42e4e04e8b6ad303b6b28c25de1a6057294b3b372
+content_hash: sha256:0035124e05ce6e19acb56771345265fb14f9dcd4f89bfef0f47df4046e0078c6
 ---
 
 ## Définition
@@ -468,7 +469,7 @@ Le vilebrequin entraîne la courroie. Celle-ci fait tourner l'arbre à cames, qu
 N'attendez pas un signe : une courroie usée peut casser à tout moment. C'est l'échéance du constructeur qui compte.
 
 - **Courroie vieillie ou abîmée** : elle se voit seulement une fois le cache retiré. La remplacer sans attendre.
-- **Liquide de refroidissement qui fuit** : la pompe à eau peut être en cause. Quand la courroie l'entraîne, faire contrôler les deux.
+- **Liquide de refroidissement qui fuit** : la pompe à eau peut être en cause. Quand la courroie l'entraîne, faire contrôler les deux. Selon Kia, si le liquide fuit, il faut arrêter tout de suite le moteur et appeler un atelier.
 - **Courroie cassée ou décalée** : le moteur peut être gravement abîmé. Faire contrôler les soupapes et les pistons par un atelier avant toute remise en marche.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
@@ -598,7 +599,7 @@ C'est déconseillé sans la méthode de calage et les outils du constructeur. Un
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MW)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Renault et Dacia appartiennent au même groupe et comptent pour un éditeur. Aucune phrase « Selon … » dans cette fiche.
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Renault et Dacia appartiennent au même groupe et comptent pour un éditeur. Une seule précaution à une seule source reste dans le texte, écrite « Selon Kia » : l'arrêt du moteur si le liquide de refroidissement fuit. Elle attend le département 11.
 
 ### Écarts entre sources
 

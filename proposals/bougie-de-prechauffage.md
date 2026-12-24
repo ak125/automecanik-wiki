@@ -115,7 +115,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MZ). Le démontage, le remontage, le couple, le contrôle et l''extraction d''une bougie cassée n''ont aucune source : la fiche renvoie au constructeur ou à un atelier. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.'
+review_notes: 'Fiche nouvelle et courte, proposée le 2026-12-24 (mandat MZ), corrigée le même jour après une relecture de sens (mandat NJ) ; texte corrigé non relu. Le démontage, le remontage, le couple, le contrôle, l''entretien, les critères de choix et l''extraction d''une bougie cassée n''ont aucune source, la fiche renvoie au constructeur ou à un atelier. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -152,7 +152,7 @@ entity_data:
   kw_top: []
   references: []
   maintenance:
-    educational_advice: Faire contrôler le préchauffage si le diesel démarre mal à froid ou si le voyant reste allumé.
+    educational_advice: Faire contrôler le préchauffage si le diesel démarre mal à froid ou si le voyant reste allumé moteur chaud ou en roulant.
     related_pages:
     - boitier-de-prechauffage
   editorial:
@@ -160,7 +160,7 @@ entity_data:
       content_md: |-
         La bougie de préchauffage aide un moteur diesel à démarrer quand il est froid. Son bout chauffe et crée un point chaud qui permet au gazole de s'enflammer.
 
-        Elle peut continuer à chauffer un moment après le démarrage, par temps froid. Ce n'est pas une bougie d'allumage : elle ne fait pas d'étincelle.
+        Elle peut continuer à chauffer un moment après le démarrage, par temps très froid. Ce n'est pas une bougie d'allumage : elle ne fait pas d'étincelle.
       source_ids:
       - web:wikipedia_fr_bougie_prechauffage_20261224
       - oem:delphi_conseils_bougies_prechauffage_20261223
@@ -175,7 +175,7 @@ entity_data:
         - comparez avec la référence de l'ancienne bougie ;
         - en cas de doute, demandez la référence au constructeur ou à un atelier.
       source_ids: []
-      truth_level: sourced
+      truth_level: inferred
     failure_symptoms:
       content_md: |-
         D'autres pannes peuvent donner les mêmes signes. Un atelier peut trier.
@@ -193,19 +193,22 @@ entity_data:
       content_md: |-
         Suivez le carnet d'entretien de votre voiture. S'il ne dit rien de ces bougies, faites-les contrôler quand le démarrage à froid devient difficile.
       source_ids: []
-      truth_level: sourced
+      truth_level: inferred
     before_replacement:
       content_md: |-
         Faites d'abord confirmer la panne : la bougie, son boîtier de commande ou le câblage peuvent être en cause.
 
         Demandez à l'atelier ou au constructeur la méthode prévue pour votre moteur : moteur froid ou tiède, outil et couple de serrage.
+
+        Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
       source_ids:
       - oem:delphi_conseils_bougies_prechauffage_20261223
       - web:wikipedia_fr_bougie_prechauffage_20261224
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Le bout d'une bougie de préchauffage devient assez chaud pour enflammer du gazole. Ne la touchez pas après une mise du contact. Ne la branchez jamais hors du moteur pour l'essayer : risque de brûlure et de feu. Coupez le contact avant de débrancher un connecteur. Un moteur qui vient de tourner brûle aussi : laissez-le refroidir avant d'y mettre les mains.
+        Le bout d'une bougie de préchauffage devient assez chaud pour enflammer du gazole. Ne la touchez pas après une mise du contact. Ne la branchez jamais hors du moteur pour l'essayer : risque de brûlure et de feu. Coupez le contact avant toute intervention sous le capot. Un moteur qui vient de tourner brûle aussi : laissez-le refroidir avant d'y mettre les mains.
       source_ids:
       - web:wikipedia_fr_bougie_prechauffage_20261224
       - oem:delphi_conseils_bougies_prechauffage_20261223
@@ -240,17 +243,18 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Demander la méthode du constructeur pour votre moteur, ou confier le démontage à un atelier.
-        2. Couper le contact avant de débrancher le connecteur.
+        2. Arrêter le moteur et couper le contact avant de débrancher le connecteur. Selon Nissan, serrer aussi le frein de stationnement.
         3. S'arrêter si la bougie résiste, sans forcer.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:nissan_juke2024_bougies_allumage_20261223
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     installation_procedure:
       content_md: |-
         1. Vérifier que la pièce neuve est bien une bougie de préchauffage, à la référence prévue.
         2. Suivre la méthode et le couple de serrage du constructeur. Sans eux, laisser l'atelier faire.
-        3. Mettre le contact, attendre que le voyant s'éteigne, puis démarrer.
+        3. Selon Kia, serrer le frein de stationnement et mettre la boîte au point mort ou sur P. Mettre le contact, attendre que le voyant s'éteigne, puis démarrer.
       source_ids:
       - web:wikipedia_fr_bougie_prechauffage_20261224
       - web:wikipedia_fr_bougie_allumage_20261224
@@ -273,7 +277,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - **Contact mis, moteur froid** : le voyant de préchauffage s'allume, puis s'éteint.
-        - **Démarrage à froid** : le moteur part normalement, sans accélérer.
+        - **Démarrage à froid** : le moteur part normalement, sans accélérer. Selon Renault, ne le faites jamais tourner dans un local fermé.
         - **En roulant** : si le voyant revient, faire contrôler le système.
       source_ids:
       - oem:renault_voyants_prechauffage_20261224
@@ -282,12 +286,13 @@ entity_data:
       - oem:renault_megane4_demarrage_cle_20261223
       - oem:kia_voyant_prechauffage_20261224
       - oem:nissan_qashqai_epower2024_remplacement_bougies_20261223
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     faq:
       content_md: |-
         ## Quels sont les signes d'une bougie de préchauffage HS ?
 
-        Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. Faites contrôler avant d'acheter.
+        Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. D'autres pannes peuvent donner les mêmes signes, alors faites contrôler avant d'acheter.
 
         ## Que faire si le voyant de préchauffage reste allumé en roulant ?
 
@@ -295,7 +300,7 @@ entity_data:
 
         ## Comment démarrer un diesel à froid ?
 
-        Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer.
+        Selon Kia, serrez d'abord le frein de stationnement et mettez la boîte au point mort ou sur P. Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer. Selon Kia, gardez le pied sur le frein tant que le moteur tourne vite. Selon Renault, ne démarrez jamais en roue libre dans une pente.
 
         ## Comment tester une bougie de préchauffage ?
 
@@ -313,20 +318,20 @@ entity_data:
 
         La bougie de préchauffage chauffe, dans un moteur diesel. La bougie d'allumage fait une étincelle, dans un moteur à essence.
       source_ids:
-      - oem:wikipedia_fr_bougie_prechauffage_20261224
+      - web:wikipedia_fr_bougie_prechauffage_20261224
       - oem:delphi_conseils_bougies_prechauffage_20261223
       - oem:kia_voyant_prechauffage_20261224
       - oem:renault_voyants_prechauffage_20261224
       - oem:renault_megane4_demarrage_cle_20261223
       - oem:kia_sp2i_2020_demarrage_diesel_20261223
       - oem:nissan_qashqai_epower2024_remplacement_bougies_20261223
-      - oem:wikipedia_fr_bougie_allumage_20261224
+      - web:wikipedia_fr_bougie_allumage_20261224
       truth_level: sourced
       qa:
       - question: Quels sont les signes d'une bougie de préchauffage HS ?
-        answer_md: Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. Faites contrôler avant d'acheter.
+        answer_md: Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. D'autres pannes peuvent donner les mêmes signes, alors faites contrôler avant d'acheter.
         source_ids:
-        - oem:wikipedia_fr_bougie_prechauffage_20261224
+        - web:wikipedia_fr_bougie_prechauffage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
         - oem:kia_voyant_prechauffage_20261224
         - oem:renault_voyants_prechauffage_20261224
@@ -336,14 +341,14 @@ entity_data:
         - oem:kia_voyant_prechauffage_20261224
         - oem:renault_voyants_prechauffage_20261224
       - question: Comment démarrer un diesel à froid ?
-        answer_md: Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer.
+        answer_md: Selon Kia, serrez d'abord le frein de stationnement et mettez la boîte au point mort ou sur P. Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer. Selon Kia, gardez le pied sur le frein tant que le moteur tourne vite. Selon Renault, ne démarrez jamais en roue libre dans une pente.
         source_ids:
         - oem:renault_megane4_demarrage_cle_20261223
         - oem:kia_sp2i_2020_demarrage_diesel_20261223
       - question: Comment tester une bougie de préchauffage ?
         answer_md: 'Confiez l''essai à un atelier : la méthode et la valeur attendue sont celles du constructeur. Ne branchez jamais la bougie hors du moteur, car son bout brûle.'
         source_ids:
-        - oem:wikipedia_fr_bougie_prechauffage_20261224
+        - web:wikipedia_fr_bougie_prechauffage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
       - question: Comment démonter une bougie de préchauffage sans la casser ?
         answer_md: 'Il n''existe pas de méthode valable pour tous les moteurs. Suivez celle du constructeur, et n''insistez pas si la bougie résiste : un atelier a les outils pour la sortir.'
@@ -358,15 +363,15 @@ entity_data:
       - question: Quelle différence avec une bougie d'allumage ?
         answer_md: La bougie de préchauffage chauffe, dans un moteur diesel. La bougie d'allumage fait une étincelle, dans un moteur à essence.
         source_ids:
-        - oem:wikipedia_fr_bougie_prechauffage_20261224
-        - oem:wikipedia_fr_bougie_allumage_20261224
+        - web:wikipedia_fr_bougie_prechauffage_20261224
+        - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
-content_hash: sha256:59e09d5d0222f2efd2f22268356450ad63a1ea8519dc4ac398724c5e15965f4e
+content_hash: sha256:a71a9a04905b81506fcc7ecb2f7001a2e5c1529e6c4b8bd2007cd36f3cec2d6d
 ---
 
 ## Définition
 
-La bougie de préchauffage est une petite résistance électrique en forme de crayon, vissée dans un moteur diesel. Elle chauffe avant et juste après le démarrage.
+La bougie de préchauffage est une petite résistance électrique en forme de crayon, placée dans un moteur diesel. Elle chauffe avant le démarrage, et parfois encore un peu après.
 
 Pour un moteur à essence : voir [[bougie-d-allumage]].
 
@@ -374,7 +379,7 @@ Pour un moteur à essence : voir [[bougie-d-allumage]].
 
 La bougie de préchauffage aide un moteur diesel à démarrer quand il est froid. Son bout chauffe et crée un point chaud qui permet au gazole de s'enflammer.
 
-Elle peut continuer à chauffer un moment après le démarrage, par temps froid. Ce n'est pas une bougie d'allumage : elle ne fait pas d'étincelle.
+Elle peut continuer à chauffer un moment après le démarrage, par temps très froid. Ce n'est pas une bougie d'allumage : elle ne fait pas d'étincelle.
 
 ## En bref (facettes décisionnelles)
 
@@ -385,7 +390,7 @@ Elle peut continuer à chauffer un moment après le démarrage, par temps froid.
 
 ## Fonctionnement
 
-Quand on met le contact, un boîtier alimente les bougies et allume le voyant de préchauffage. Le bout des bougies chauffe. Une fois le voyant éteint, le moteur peut démarrer.
+Quand on met le contact, moteur froid, les bougies sont alimentées et le voyant de préchauffage s'allume. Le bout des bougies chauffe. Une fois le voyant éteint, le moteur peut démarrer.
 
 ## Symptômes & diagnostic
 
@@ -414,9 +419,11 @@ Faites d'abord confirmer la panne : la bougie, son boîtier de commande ou le c�
 
 Demandez à l'atelier ou au constructeur la méthode prévue pour votre moteur : moteur froid ou tiède, outil et couple de serrage.
 
+Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
+
 ## Précautions de sécurité
 
-Le bout d'une bougie de préchauffage devient assez chaud pour enflammer du gazole. Ne la touchez pas après une mise du contact. Ne la branchez jamais hors du moteur pour l'essayer : risque de brûlure et de feu. Coupez le contact avant de débrancher un connecteur. Un moteur qui vient de tourner brûle aussi : laissez-le refroidir avant d'y mettre les mains.
+Le bout d'une bougie de préchauffage devient assez chaud pour enflammer du gazole. Ne la touchez pas après une mise du contact. Ne la branchez jamais hors du moteur pour l'essayer : risque de brûlure et de feu. Coupez le contact avant toute intervention sous le capot. Un moteur qui vient de tourner brûle aussi : laissez-le refroidir avant d'y mettre les mains.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -437,14 +444,14 @@ Nous conseillons un atelier pour ce remplacement. C'est indispensable si :
 ## Démontage de la pièce
 
 1. Demander la méthode du constructeur pour votre moteur, ou confier le démontage à un atelier.
-2. Couper le contact avant de débrancher le connecteur.
+2. Arrêter le moteur et couper le contact avant de débrancher le connecteur. Selon Nissan, serrer aussi le frein de stationnement.
 3. S'arrêter si la bougie résiste, sans forcer.
 
 ## Remontage de la pièce
 
 1. Vérifier que la pièce neuve est bien une bougie de préchauffage, à la référence prévue.
 2. Suivre la méthode et le couple de serrage du constructeur. Sans eux, laisser l'atelier faire.
-3. Mettre le contact, attendre que le voyant s'éteigne, puis démarrer.
+3. Selon Kia, serrer le frein de stationnement et mettre la boîte au point mort ou sur P. Mettre le contact, attendre que le voyant s'éteigne, puis démarrer.
 
 ## Erreurs à éviter
 
@@ -455,14 +462,14 @@ Nous conseillons un atelier pour ce remplacement. C'est indispensable si :
 ## Contrôles après le remontage
 
 - **Contact mis, moteur froid** : le voyant de préchauffage s'allume, puis s'éteint.
-- **Démarrage à froid** : le moteur part normalement, sans accélérer.
+- **Démarrage à froid** : le moteur part normalement, sans accélérer. Selon Renault, ne le faites jamais tourner dans un local fermé.
 - **En roulant** : si le voyant revient, faire contrôler le système.
 
 ## FAQ
 
 ### Quels sont les signes d'une bougie de préchauffage HS ?
 
-Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. Faites contrôler avant d'acheter.
+Un diesel qui démarre mal quand il est froid. Le voyant de préchauffage peut aussi rester allumé moteur chaud. D'autres pannes peuvent donner les mêmes signes, alors faites contrôler avant d'acheter.
 
 ### Que faire si le voyant de préchauffage reste allumé en roulant ?
 
@@ -470,7 +477,7 @@ Faites contrôler le système de préchauffage par un atelier. En temps normal, 
 
 ### Comment démarrer un diesel à froid ?
 
-Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer.
+Selon Kia, serrez d'abord le frein de stationnement et mettez la boîte au point mort ou sur P. Mettez le contact et attendez que le voyant de préchauffage s'éteigne. Démarrez ensuite sans accélérer. Selon Kia, gardez le pied sur le frein tant que le moteur tourne vite. Selon Renault, ne démarrez jamais en roue libre dans une pente.
 
 ### Comment tester une bougie de préchauffage ?
 
@@ -490,9 +497,13 @@ La bougie de préchauffage chauffe, dans un moteur diesel. La bougie d'allumage 
 
 ## Provenance & qualité
 
-Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, sauf pour les critères de choix et l'entretien, qui n'en ont pas, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Fiche **volontairement courte**. Le rôle, le voyant et le démarrage à froid ont deux éditeurs. Le démontage, le remontage, le couple, le contrôle au multimètre, l'intervalle et l'extraction d'une bougie cassée n'ont aucune source admise : la fiche renvoie au constructeur ou à un atelier.
+
+Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : ventilateur, essuie-glaces, local fermé, pente (Renault) ; frein de stationnement à l'intervention (Nissan) ; frein, boîte et régime au démarrage (Kia).
+
+Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens qui a échoué. Le texte corrigé n'a pas encore été relu.
 
 ### Limites
 

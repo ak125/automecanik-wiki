@@ -202,22 +202,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: bougie-prechauf-safety-warnings-026
-  section: '## Précautions de sécurité'
-  text_anchor: Coupez le contact avant de débrancher un connecteur
-  source_slug: hella_controle_bobine_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-prechauf-safety-warnings-027
-  section: '## Précautions de sécurité'
-  text_anchor: Coupez le contact avant de débrancher un connecteur
-  source_slug: nissan_juke2024_bougies_allumage_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: bougie-prechauf-safety-warnings-028
   section: '## Précautions de sécurité'
   text_anchor: Un moteur qui vient de tourner brûle aussi
@@ -276,7 +260,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-prechauf-removal-procedure-035
   section: '## Démontage de la pièce'
-  text_anchor: Couper le contact avant de débrancher le connecteur
+  text_anchor: couper le contact avant de débrancher le connecteur
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -284,7 +268,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-prechauf-removal-procedure-036
   section: '## Démontage de la pièce'
-  text_anchor: Couper le contact avant de débrancher le connecteur
+  text_anchor: couper le contact avant de débrancher le connecteur
   source_slug: nissan_juke2024_bougies_allumage_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -602,3 +586,83 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: bougie-de-prechauffage-nj-001
+  section: '## Avant de remplacer la pièce'
+  text_anchor: mettez la commande des essuie-glaces sur arrêt
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-002
+  section: '## Avant de remplacer la pièce'
+  text_anchor: 'gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment'
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-003
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le contact avant toute intervention sous le capot
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-004
+  section: '## Précautions de sécurité'
+  text_anchor: Coupez le contact avant toute intervention sous le capot
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-005
+  section: '## Démontage de la pièce'
+  text_anchor: Selon Nissan, serrer aussi le frein de stationnement
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-006
+  section: '## Remontage de la pièce'
+  text_anchor: Selon Kia, serrer le frein de stationnement et mettre la boîte au point mort ou sur P
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-007
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Renault, ne le faites jamais tourner dans un local fermé
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-008
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: Selon Kia, serrez d'abord le frein de stationnement et mettez la boîte au point mort ou sur P
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-009
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: gardez le pied sur le frein tant que le moteur tourne vite
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nj-010
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: Selon Renault, ne démarrez jamais en roue libre dans une pente
+  source_slug: renault_megane4_demarrage_cle_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high

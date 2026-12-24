@@ -163,7 +163,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Une précaution à une seule source, écrite « Selon HELLA » (choc électrique mortel), remise au département 11. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.
+review_notes: 'Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3, corrigée le même jour après une relecture de sens incomplète (mandat NJ) ; texte corrigé non relu. Une phrase a deux éditeurs indépendants ou renvoie au constructeur, à un atelier ou à un geste de rangement. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -200,7 +200,7 @@ entity_data:
   kw_top: []
   references: []
   maintenance:
-    educational_advice: 'Contrôler les fils d''allumage quand on change les bougies : gaine, plis, contacts, eau dans les embouts.'
+    educational_advice: 'Faire contrôler les fils d''allumage en cas de ratés : gaine, plis, contacts, eau dans les embouts.'
     related_pages:
     - bougie-d-allumage
     - bobine-d-allumage
@@ -241,10 +241,10 @@ entity_data:
       content_md: |-
         Une bougie ou une bobine en panne peut donner les mêmes signes : contrôlez les trois ensemble.
 
-        - **Ratés, surtout quand on accélère** : un fil abîmé n'apporte plus assez de tension à la bougie. N'insistez pas sur la route : le catalyseur peut surchauffer et s'abîmer.
-        - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut.
+        - **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
+        - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
         - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
-        - **Fil abîmé, plié ou contact oxydé** : le faisceau est à remplacer.
+        - **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier.
       source_ids:
       - oem:hella_getz_rates_allumage_20261223
       - oem:delphi_entretien_bobines_allumage_20261223
@@ -256,16 +256,16 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Suivez le carnet d'entretien de votre voiture : il dit si les fils ont une échéance. Contrôlez les fils quand vous changez les bougies.
+        Suivez le carnet d'entretien de votre voiture. En cas de ratés, faites contrôler les fils par un atelier.
 
-        Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique.
+        Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:renault_lavage_compartiment_moteur_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Chaque fil va à une bougie précise. Prenez une photo du montage et marquez les fils avant d'en débrancher un seul.
+        Chaque fil a sa place. Prenez une photo du montage et marquez les fils avant d'en débrancher un seul.
 
         À réunir :
 
@@ -273,13 +273,16 @@ entity_data:
         - de quoi marquer les fils : ruban ou étiquettes ;
         - le schéma de branchement de la voiture ;
         - une lampe pour regarder dans les puits de bougie.
+
+        Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
       source_ids:
       - web:wikipedia_fr_allumeur_20261224
       - oem:hella_controle_bobine_allumage_20261223
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés, arrêtez la voiture : l'essence non brûlée fait surchauffer le catalyseur.
+        Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : l'essence non brûlée peut surchauffer le catalyseur.
       source_ids:
       - web:wikipedia_fr_allumage_moteur_20261224
       - oem:hella_controle_bobine_allumage_20261223
@@ -303,7 +306,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Demandez un contrôle à un atelier si :
+        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
 
         - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
         - les ratés continuent avec un faisceau neuf ;
@@ -316,10 +319,10 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Couper le contact et laisser refroidir le moteur.
+        1. Couper le contact et laisser refroidir le moteur. Selon Nissan, serrer aussi le frein de stationnement.
         2. Retirer le cache du moteur, s'il y en a un.
         3. Photographier le passage des fils et marquer chacun d'eux.
-        4. Débrancher les fils côté bougies, puis côté bobine ou distributeur.
+        4. Débrancher les fils côté bougies et côté bobine ou distributeur.
         5. Regarder l'intérieur des embouts et les puits de bougie : eau, huile ou oxydation.
         6. Poser l'ancien faisceau à plat à côté du neuf pour comparer les longueurs.
       source_ids:
@@ -335,7 +338,7 @@ entity_data:
     installation_procedure:
       content_md: |-
         1. Faire suivre à chaque fil le même chemin que l'ancien, sans pli.
-        2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine, d'après les repères.
+        2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine ou de distributeur, d'après les repères.
         3. Pousser les embouts jusqu'au bout des deux côtés.
         4. Relire le branchement avec la photo ou le schéma.
         5. Remettre le cache, puis démarrer.
@@ -347,7 +350,7 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Mélanger les fils** : l'étincelle part dans le mauvais cylindre et le moteur tourne mal ou ne démarre pas → marquer chaque fil avant de le débrancher.
+        - **Mélanger les fils** : l'étincelle part dans le mauvais cylindre → marquer chaque fil avant de le débrancher.
         - **Laisser un embout à moitié enfoncé** : le contact est mauvais → pousser jusqu'au bout.
         - **Plier ou écraser un fil** : il s'abîme → reprendre le chemin d'origine.
         - **Remonter dans un puits humide** : l'eau gêne le passage du courant → trouver d'où elle vient avant de remonter.
@@ -360,27 +363,29 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Au ralenti** : le moteur tourne rond.
+        - **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé.
         - **Sur un court trajet** : pas de ratés à l'accélération.
         - **Tableau de bord** : le voyant moteur reste éteint. Un ancien défaut s'efface avec un outil de diagnostic.
       source_ids:
       - oem:hella_getz_rates_allumage_20261223
       - oem:delphi_entretien_bobines_allumage_20261223
       - oem:hella_aygo_rates_bougies_20261224
+      - oem:renault_captur2_niveau_vidange_huile
+      - oem:kia_cd_proceed2021_catalyseur_20261224
       truth_level: sourced
     faq:
       content_md: |-
         ## Quels sont les symptômes d'un faisceau d'allumage défectueux ?
 
-        Le moteur a des ratés, surtout à l'accélération, et manque de puissance. Le voyant moteur peut s'allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l'ensemble.
+        Le moteur peut avoir des ratés et manquer de puissance. Le voyant moteur peut s'allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l'ensemble.
 
         ## Ma voiture a-t-elle un faisceau d'allumage ?
 
-        Soulevez le cache du moteur, moteur arrêté. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
+        Moteur arrêté et froid, contact coupé, soulevez le cache du moteur. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
 
         ## Peut-on rouler avec un fil d'allumage abîmé ?
 
-        Pas si le moteur a des ratés. Arrêtez-vous et faites contrôler la voiture : le catalyseur peut surchauffer.
+        Faites d'abord contrôler la voiture. Avec des ratés ou une nette perte de puissance, arrêtez-vous : le catalyseur peut surchauffer.
 
         ## Peut-on inverser deux fils de bougie ?
 
@@ -388,7 +393,7 @@ entity_data:
 
         ## Comment contrôler des fils d'allumage ?
 
-        Moteur arrêté et contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
+        Moteur arrêté et froid, contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
 
         ## Le faisceau d'allumage est-il le même que le faisceau des bougies de préchauffage ?
 
@@ -397,39 +402,39 @@ entity_data:
       - oem:hella_getz_rates_allumage_20261223
       - oem:delphi_entretien_bobines_allumage_20261223
       - oem:delphi_diagnostic_allumage_20261223
-      - oem:wikipedia_fr_allumage_moteur_20261224
+      - web:wikipedia_fr_allumage_moteur_20261224
       - oem:hella_controle_bobine_allumage_20261223
       - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
       - oem:kia_cd_proceed2021_catalyseur_20261224
-      - oem:wikipedia_fr_allumeur_20261224
-      - oem:wikipedia_fr_bougie_allumage_20261224
+      - web:wikipedia_fr_allumeur_20261224
+      - web:wikipedia_fr_bougie_allumage_20261224
       - oem:delphi_conseils_bougies_prechauffage_20261223
       truth_level: sourced
       qa:
       - question: Quels sont les symptômes d'un faisceau d'allumage défectueux ?
-        answer_md: 'Le moteur a des ratés, surtout à l''accélération, et manque de puissance. Le voyant moteur peut s''allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l''ensemble.'
+        answer_md: 'Le moteur peut avoir des ratés et manquer de puissance. Le voyant moteur peut s''allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l''ensemble.'
         source_ids:
         - oem:hella_getz_rates_allumage_20261223
         - oem:delphi_entretien_bobines_allumage_20261223
         - oem:delphi_diagnostic_allumage_20261223
       - question: Ma voiture a-t-elle un faisceau d'allumage ?
-        answer_md: Soulevez le cache du moteur, moteur arrêté. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
+        answer_md: Moteur arrêté et froid, contact coupé, soulevez le cache du moteur. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
         source_ids:
-        - oem:wikipedia_fr_allumage_moteur_20261224
+        - web:wikipedia_fr_allumage_moteur_20261224
         - oem:hella_controle_bobine_allumage_20261223
         - oem:delphi_entretien_bobines_allumage_20261223
       - question: Peut-on rouler avec un fil d'allumage abîmé ?
-        answer_md: 'Pas si le moteur a des ratés. Arrêtez-vous et faites contrôler la voiture : le catalyseur peut surchauffer.'
+        answer_md: 'Faites d''abord contrôler la voiture. Avec des ratés ou une nette perte de puissance, arrêtez-vous : le catalyseur peut surchauffer.'
         source_ids:
         - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
         - oem:kia_cd_proceed2021_catalyseur_20261224
       - question: Peut-on inverser deux fils de bougie ?
         answer_md: Non. L'étincelle doit arriver dans le bon cylindre au bon moment. Suivez le schéma du constructeur, car l'ordre change selon le moteur.
         source_ids:
-        - oem:wikipedia_fr_allumeur_20261224
+        - web:wikipedia_fr_allumeur_20261224
         - oem:hella_controle_bobine_allumage_20261223
       - question: Comment contrôler des fils d'allumage ?
-        answer_md: Moteur arrêté et contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
+        answer_md: Moteur arrêté et froid, contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
         source_ids:
         - oem:delphi_diagnostic_allumage_20261223
         - oem:hella_controle_bobine_allumage_20261223
@@ -437,15 +442,15 @@ entity_data:
       - question: Le faisceau d'allumage est-il le même que le faisceau des bougies de préchauffage ?
         answer_md: 'Non. Le faisceau d''allumage porte la haute tension des bougies d''un moteur à essence. Un diesel n''en a pas : ses bougies de préchauffage chauffent, elles ne font pas d''étincelle.'
         source_ids:
-        - oem:wikipedia_fr_allumage_moteur_20261224
-        - oem:wikipedia_fr_bougie_allumage_20261224
+        - web:wikipedia_fr_allumage_moteur_20261224
+        - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
-content_hash: sha256:4913833a85aaa857f4fa8572f8216c5df53ad311b07fac3dfc32c91a18983ba6
+content_hash: sha256:29498f2f376f687147a783b398d5feaf7f3080f0a19e053e661228c4a8bbb4af
 ---
 
 ## Définition
 
-Le faisceau d'allumage regroupe les fils haute tension d'un moteur à essence. Chaque fil se termine par un embout qui se pousse sur la bougie.
+Le faisceau d'allumage regroupe les fils haute tension d'un moteur à essence. Les fils de bougie se terminent par un embout qui se pousse sur la bougie.
 
 Pour la pièce qui fournit la haute tension : voir [[bobine-d-allumage]]. Pour la pièce qui fait l'étincelle : voir [[bougie-d-allumage]].
 
@@ -460,7 +465,7 @@ Beaucoup de voitures récentes n'en ont pas : leurs bobines sont posées directe
 - **À quoi il sert** : porter la haute tension jusqu'aux bougies.
 - **À vérifier avant d'acheter** : que la voiture a bien des fils, leur nombre et leur longueur.
 - **Le geste à ne pas oublier** : marquer chaque fil avant de le débrancher.
-- **L'ennemi des fils** : l'eau dans les embouts et les puits de bougie.
+- **À surveiller** : l'eau dans les embouts et les puits de bougie.
 
 ## Fonctionnement
 
@@ -470,10 +475,10 @@ La haute tension sort de la bobine et suit un fil isolé jusqu'à la bougie. Sur
 
 Une bougie ou une bobine en panne peut donner les mêmes signes : contrôlez les trois ensemble.
 
-- **Ratés, surtout quand on accélère** : un fil abîmé n'apporte plus assez de tension à la bougie. N'insistez pas sur la route : le catalyseur peut surchauffer et s'abîmer.
-- **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut.
+- **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
+- **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
 - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
-- **Fil abîmé, plié ou contact oxydé** : le faisceau est à remplacer.
+- **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -493,13 +498,13 @@ Comparez avec le faisceau en place :
 
 ## Entretien & bonnes pratiques
 
-Suivez le carnet d'entretien de votre voiture : il dit si les fils ont une échéance. Contrôlez les fils quand vous changez les bougies.
+Suivez le carnet d'entretien de votre voiture. En cas de ratés, faites contrôler les fils par un atelier.
 
-Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique.
+Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
 
 ## Avant de remplacer la pièce
 
-Chaque fil va à une bougie précise. Prenez une photo du montage et marquez les fils avant d'en débrancher un seul.
+Chaque fil a sa place. Prenez une photo du montage et marquez les fils avant d'en débrancher un seul.
 
 À réunir :
 
@@ -508,9 +513,11 @@ Chaque fil va à une bougie précise. Prenez une photo du montage et marquez les
 - le schéma de branchement de la voiture ;
 - une lampe pour regarder dans les puits de bougie.
 
+Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
+
 ## Précautions de sécurité
 
-Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés, arrêtez la voiture : l'essence non brûlée fait surchauffer le catalyseur.
+Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : l'essence non brûlée peut surchauffer le catalyseur.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -523,7 +530,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Demandez un contrôle à un atelier si :
+Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
 
 - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
 - les ratés continuent avec un faisceau neuf ;
@@ -532,31 +539,31 @@ Demandez un contrôle à un atelier si :
 
 ## Démontage de la pièce
 
-1. Couper le contact et laisser refroidir le moteur.
+1. Couper le contact et laisser refroidir le moteur. Selon Nissan, serrer aussi le frein de stationnement.
 2. Retirer le cache du moteur, s'il y en a un.
 3. Photographier le passage des fils et marquer chacun d'eux.
-4. Débrancher les fils côté bougies, puis côté bobine ou distributeur.
+4. Débrancher les fils côté bougies et côté bobine ou distributeur.
 5. Regarder l'intérieur des embouts et les puits de bougie : eau, huile ou oxydation.
 6. Poser l'ancien faisceau à plat à côté du neuf pour comparer les longueurs.
 
 ## Remontage de la pièce
 
 1. Faire suivre à chaque fil le même chemin que l'ancien, sans pli.
-2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine, d'après les repères.
+2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine ou de distributeur, d'après les repères.
 3. Pousser les embouts jusqu'au bout des deux côtés.
 4. Relire le branchement avec la photo ou le schéma.
 5. Remettre le cache, puis démarrer.
 
 ## Erreurs à éviter
 
-- **Mélanger les fils** : l'étincelle part dans le mauvais cylindre et le moteur tourne mal ou ne démarre pas → marquer chaque fil avant de le débrancher.
+- **Mélanger les fils** : l'étincelle part dans le mauvais cylindre → marquer chaque fil avant de le débrancher.
 - **Laisser un embout à moitié enfoncé** : le contact est mauvais → pousser jusqu'au bout.
 - **Plier ou écraser un fil** : il s'abîme → reprendre le chemin d'origine.
 - **Remonter dans un puits humide** : l'eau gêne le passage du courant → trouver d'où elle vient avant de remonter.
 
 ## Contrôles après le remontage
 
-- **Au ralenti** : le moteur tourne rond.
+- **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé.
 - **Sur un court trajet** : pas de ratés à l'accélération.
 - **Tableau de bord** : le voyant moteur reste éteint. Un ancien défaut s'efface avec un outil de diagnostic.
 
@@ -564,15 +571,15 @@ Demandez un contrôle à un atelier si :
 
 ### Quels sont les symptômes d'un faisceau d'allumage défectueux ?
 
-Le moteur a des ratés, surtout à l'accélération, et manque de puissance. Le voyant moteur peut s'allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l'ensemble.
+Le moteur peut avoir des ratés et manquer de puissance. Le voyant moteur peut s'allumer. Les bougies et la bobine donnent les mêmes signes : faites contrôler l'ensemble.
 
 ### Ma voiture a-t-elle un faisceau d'allumage ?
 
-Soulevez le cache du moteur, moteur arrêté. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
+Moteur arrêté et froid, contact coupé, soulevez le cache du moteur. Si des fils épais relient une bobine ou un distributeur aux bougies, elle en a un. Si chaque bougie porte sa propre bobine, elle n'en a pas.
 
 ### Peut-on rouler avec un fil d'allumage abîmé ?
 
-Pas si le moteur a des ratés. Arrêtez-vous et faites contrôler la voiture : le catalyseur peut surchauffer.
+Faites d'abord contrôler la voiture. Avec des ratés ou une nette perte de puissance, arrêtez-vous : le catalyseur peut surchauffer.
 
 ### Peut-on inverser deux fils de bougie ?
 
@@ -580,7 +587,7 @@ Non. L'étincelle doit arriver dans le bon cylindre au bon moment. Suivez le sch
 
 ### Comment contrôler des fils d'allumage ?
 
-Moteur arrêté et contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
+Moteur arrêté et froid, contact coupé, cherchez une gaine abîmée, un pli, un contact oxydé ou de l'eau dans un embout. Un atelier peut mesurer la résistance et la comparer à la valeur du constructeur.
 
 ### Le faisceau d'allumage est-il le même que le faisceau des bougies de préchauffage ?
 
@@ -590,10 +597,12 @@ Non. Le faisceau d'allumage porte la haute tension des bougies d'un moteur à es
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie au constructeur, à un professionnel ou à un geste de rangement (photo, repères). Aucune source ne décrit pas à pas le remplacement d'un faisceau : les étapes viennent de pages sur la bobine et la bougie, qui parlent des mêmes fils et des mêmes embouts. Une précaution à une seule source reste dans le texte : le choc électrique mortel (HELLA). Elle attend le département 11.
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie au constructeur, à un professionnel ou à un geste de rangement (photo, repères). Aucune source ne décrit pas à pas le remplacement d'un faisceau : les étapes viennent de pages sur la bobine et la bougie, qui parlent des mêmes fils et des mêmes embouts. Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : choc mortel, embouts et tête de distributeur, professionnel formé, lavage du moteur (HELLA) ; ventilateur et essuie-glaces (Renault) ; frein de stationnement (Nissan).
+
+Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens incomplète qui a échoué. Le texte corrigé n'a pas encore été relu.
 
 ### Limites
 
-Le lien entre un fil abîmé et les ratés vient de HELLA (Hyundai Getz) et de Delphi (page générique).
+Le lien entre un fil abîmé et les ratés vient de Delphi (page générique). HELLA (Hyundai Getz) demande de contrôler les fils, mais la cause trouvée y est mécanique : un pignon de vilebrequin usé.
 
-Restent hors du texte, faute d'un second éditeur : les morsures de martre (HELLA), le démarrage difficile, l'interdiction du marteau, celle de laisser la bobine pendre aux fils et la mesure de résistance par le client (Delphi). Rien trouvé sur la résistance attendue, un intervalle de remplacement et la façon de tirer sur l'embout. L'ordre 1-3-4-2 cité par Wikipédia ne vaut que pour certains moteurs : il n'est pas écrit.
+Restent hors du texte, faute d'un second éditeur : les morsures de martre (HELLA), le démarrage difficile, l'interdiction du marteau, celle de laisser la bobine pendre aux fils et la mesure de résistance par le client (Delphi). Rien trouvé sur la résistance attendue, un intervalle de remplacement et la façon de tirer sur l'embout. L'ordre 1-3-4-2 cité par Wikipédia vaut pour un moteur à quatre cylindres : il n'est pas écrit, car l'ordre dépend du moteur.

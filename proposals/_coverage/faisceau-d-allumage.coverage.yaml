@@ -140,7 +140,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-failure-symptoms-018
   section: '## Symptômes & diagnostic'
-  text_anchor: Ratés, surtout quand on accélère
+  text_anchor: Ratés
   source_slug: hella_getz_rates_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -148,7 +148,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-failure-symptoms-019
   section: '## Symptômes & diagnostic'
-  text_anchor: Ratés, surtout quand on accélère
+  text_anchor: Ratés
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -156,7 +156,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-failure-symptoms-020
   section: '## Symptômes & diagnostic'
-  text_anchor: Ratés, surtout quand on accélère
+  text_anchor: Ratés
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -164,7 +164,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-failure-symptoms-021
   section: '## Symptômes & diagnostic'
-  text_anchor: N'insistez pas sur la route
+  text_anchor: Arrêtez de rouler
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -172,7 +172,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-failure-symptoms-022
   section: '## Symptômes & diagnostic'
-  text_anchor: N'insistez pas sur la route
+  text_anchor: Arrêtez de rouler
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -324,7 +324,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-before-replacement-041
   section: '## Avant de remplacer la pièce'
-  text_anchor: Chaque fil va à une bougie précise
+  text_anchor: Chaque fil a sa place
   source_slug: wikipedia_fr_allumeur_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -332,7 +332,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-before-replacement-042
   section: '## Avant de remplacer la pièce'
-  text_anchor: Chaque fil va à une bougie précise
+  text_anchor: Chaque fil a sa place
   source_slug: wikipedia_fr_allumeur_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -340,7 +340,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-before-replacement-043
   section: '## Avant de remplacer la pièce'
-  text_anchor: Chaque fil va à une bougie précise
+  text_anchor: Chaque fil a sa place
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -436,7 +436,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-055
   section: '## Précautions de sécurité'
-  text_anchor: l'essence non brûlée fait surchauffer le catalyseur
+  text_anchor: l'essence non brûlée peut surchauffer le catalyseur
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -444,7 +444,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-056
   section: '## Précautions de sécurité'
-  text_anchor: l'essence non brûlée fait surchauffer le catalyseur
+  text_anchor: l'essence non brûlée peut surchauffer le catalyseur
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -500,7 +500,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-professional-help-063
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Demandez un contrôle à un atelier
+  text_anchor: demandez un contrôle à un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -508,7 +508,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-professional-help-064
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Demandez un contrôle à un atelier
+  text_anchor: demandez un contrôle à un atelier
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -804,7 +804,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-faq-101
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
-  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  text_anchor: Le moteur peut avoir des ratés et manquer de puissance
   source_slug: hella_getz_rates_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -812,7 +812,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-faq-102
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
-  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  text_anchor: Le moteur peut avoir des ratés et manquer de puissance
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -820,7 +820,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-faq-103
   section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
-  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  text_anchor: Le moteur peut avoir des ratés et manquer de puissance
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -884,7 +884,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-faq-111
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
-  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  text_anchor: arrêtez-vous
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -892,7 +892,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-faq-112
   section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
-  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  text_anchor: arrêtez-vous
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1018,3 +1018,99 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
+- claim_id: faisceau-d-allumage-nj-001
+  section: '## Symptômes & diagnostic'
+  text_anchor: Si la perte est nette, arrêtez de rouler
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-002
+  section: '## Symptômes & diagnostic'
+  text_anchor: Si la perte est nette, arrêtez de rouler
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-003
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-004
+  section: '## Avant de remplacer la pièce'
+  text_anchor: mettez la commande des essuie-glaces sur arrêt
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-005
+  section: '## Avant de remplacer la pièce'
+  text_anchor: 'gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment'
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-006
+  section: '## Précautions de sécurité'
+  text_anchor: cela vaut aussi pour les embouts et la tête de distributeur
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-007
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance, arrêtez la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-008
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance, arrêtez la voiture
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-009
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-010
+  section: '## Démontage de la pièce'
+  text_anchor: Selon Nissan, serrer aussi le frein de stationnement
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-011
+  section: '## Contrôles après le remontage'
+  text_anchor: Ne le faites jamais tourner dans un local fermé
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nj-012
+  section: '## Contrôles après le remontage'
+  text_anchor: Ne le faites jamais tourner dans un local fermé
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high

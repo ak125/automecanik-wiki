@@ -16,6 +16,11 @@ updated_at: '2026-12-24'
 truth_level: L2
 source_refs:
 - kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md
+  cid: sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/cylindre-de-roue/delphiautoparts-com-wl-mr-delphi-cylindres-20261224-95031d77.md
   cid: sha256:d56e61ad5f8a6bb51f7fd44588f55fcb204253e707fe319948e90ef632f77c46
   captured_at: '2026-12-24'
@@ -411,7 +416,7 @@ entity_data:
         1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
         2. Dégager l'accès et débrancher les fils avec la méthode du constructeur.
         3. Placer des chiffons et un récipient sous la pièce pour recueillir le liquide.
-        4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon Brembo, écarter les tuyaux sans les plier ni les déformer.
+        4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon Brembo, écarter les tuyaux sans les plier ni les déformer. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
         5. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
         6. Retirer les fixations, puis sortir la pièce avec la méthode du constructeur.
       source_ids:
@@ -423,6 +428,7 @@ entity_data:
       - oem:brembo_notice_etrier_20261224
       - oem:ate_fuite_liquide_20261224
       - oem:kia_liquide_frein_20261224
+      - oem:delphi_bruit_freins_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
@@ -658,7 +664,7 @@ Lui confier la voiture dans ces cas :
 1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
 2. Dégager l'accès et débrancher les fils avec la méthode du constructeur.
 3. Placer des chiffons et un récipient sous la pièce pour recueillir le liquide.
-4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon Brembo, écarter les tuyaux sans les plier ni les déformer.
+4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon Brembo, écarter les tuyaux sans les plier ni les déformer. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 5. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 6. Retirer les fixations, puis sortir la pièce avec la méthode du constructeur.
 
@@ -730,6 +736,8 @@ Révision **proposée le 2026-12-24 (mandat MT)**, sans promotion. Elle remplace
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : dix dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
 Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

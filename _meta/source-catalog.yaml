@@ -130,6 +130,49 @@ sources:
       Source de référence sectorielle.
       STATUS to_capture (2026-04-30) : extrait à archiver. Plan P2 —
       `archived_at` legacy conservé pendant transition J+30.
+  # ─── Galet tendeur de courroie d'accessoire, blocs R3 (mandat MX, 2026-12-24) ───
+  - slug: hella_pompe_direction_20261224
+    title: 'HELLA — Pompe de direction assistée entraînée par courroie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-b49fce227abb23ec65bf75784c7d4ebc0625314edcba865f35cba7e1c6846bd6
+      expected_sha256: 'sha256:a9032b0e555fd99e40205e32ff16784a0d126b73698ed458da220ba366f9601d'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/hella-com-wl-mx-hella-pompe-direction-20261224-b49fce22.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur la pompe de direction assistée (capture RAW du 2026-12-24, sha256:a9032b0e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/hydraulic-steering-pump/
+      Passages retenus : pompe entraînée par courroie ; courroie abîmée ou mal tendue et défaut d'assistance ; tension selon le constructeur.
+      Portée : générique, pompes de direction hydrauliques.
+      Ne fonde PAS : une tension, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: wikipedia_fr_courroie_20261224
+    title: 'Wikipedia FR — Courroie'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-47362671bbaa6b51de2b53d58f4a40096b114d5dc747e07e9c9b3d9b39ba0a36
+      expected_sha256: 'sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/fr-wikipedia-org-wl-mx-wikipedia-courroie-20261224-47362671.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la courroie (capture RAW du 2026-12-24, sha256:f09370ee…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Courroie
+      Passages retenus : rôle du galet tendeur ; courroie détendue pour la mise en place, tendue en marche ; sifflement et rupture.
+      Portée : générique, toutes machines ; passages propres à l'automobile signalés.
+      Ne fonde PAS : une tension, un intervalle, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
 
   - slug: oem_zf_trw_brake_judder
     title: 'ZF Aftermarket (TRW) — Brake judder / DTV : tolérances disque & faux-rond (atelier)'
@@ -995,49 +1038,6 @@ sources:
       d'autres interventions. Ne fonde PAS : un intervalle de remplacement
       chiffré, ni la cause d'un voyant de frein allumé (relève de l'outil de
       diagnostic).
-
-  # ─── Galet tendeur de courroie d'accessoire, blocs R3 (mandat MX, 2026-12-24) ───
-  - slug: hella_pompe_direction_20261224
-    title: 'HELLA — Pompe de direction assistée entraînée par courroie'
-    type: oem_manual                     # → max confidence: high
-    publisher: 'HELLA Techworld'
-    publisher_class: equipementier
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: auto-capture-b49fce227abb23ec65bf75784c7d4ebc0625314edcba865f35cba7e1c6846bd6
-      expected_sha256: 'sha256:a9032b0e555fd99e40205e32ff16784a0d126b73698ed458da220ba366f9601d'
-    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/hella-com-wl-mx-hella-pompe-direction-20261224-b49fce22.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Page HELLA Techworld sur la pompe de direction assistée (capture RAW du 2026-12-24, sha256:a9032b0e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
-      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/hydraulic-steering-pump/
-      Passages retenus : pompe entraînée par courroie ; courroie abîmée ou mal tendue et défaut d'assistance ; tension selon le constructeur.
-      Portée : générique, pompes de direction hydrauliques.
-      Ne fonde PAS : une tension, un couple ni une compatibilité.
-      Licence unknown ; examen interne WIKI uniquement.
-
-  - slug: wikipedia_fr_courroie_20261224
-    title: 'Wikipedia FR — Courroie'
-    type: wiki_externe                     # → max confidence: medium
-    publisher: 'Wikipedia'
-    publisher_class: reference_externe
-    year: null
-    raw_ref:
-      repo: automecanik-raw
-      manifest_id: auto-capture-47362671bbaa6b51de2b53d58f4a40096b114d5dc747e07e9c9b3d9b39ba0a36
-      expected_sha256: 'sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6'
-    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/fr-wikipedia-org-wl-mx-wikipedia-courroie-20261224-47362671.md'
-    status: to_capture
-    license: captured_for_internal_review
-    notes: |
-      Article Wikipédia sur la courroie (capture RAW du 2026-12-24, sha256:f09370ee…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
-      URL canonique : https://fr.wikipedia.org/wiki/Courroie
-      Passages retenus : rôle du galet tendeur ; courroie détendue pour la mise en place, tendue en marche ; sifflement et rupture.
-      Portée : générique, toutes machines ; passages propres à l'automobile signalés.
-      Ne fonde PAS : une tension, un intervalle, une méthode de remplacement ni une compatibilité.
-      Licence unknown ; examen interne WIKI uniquement.
 
   - slug: hella_techworld_egr_20261021
     title: Recirculation des gaz d’échappement — structure et diagnostic

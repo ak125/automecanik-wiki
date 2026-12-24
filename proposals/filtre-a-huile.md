@@ -128,9 +128,9 @@ source_refs:
   captured_at: '2026-12-24'
   confidence: medium
 - kind: raw
-  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-entretien-4x4-20261224-e07abc2f.md
-  cid: sha256:69dab790a428eaa9ef88d1cd4efc63bf028a187022cf113c8f9cef5c43580073
-  captured_at: '2026-12-24'
+  path: sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-4x4-entretien-20261223-e07abc2f.md
+  cid: sha256:55aad2f934d9992e32cc398f6963ca6be5fffe8cbb06cc14d0cd3ff45de9af69
+  captured_at: '2026-12-23'
   confidence: medium
 - kind: raw
   path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-clapets-20261224-35a30068.md

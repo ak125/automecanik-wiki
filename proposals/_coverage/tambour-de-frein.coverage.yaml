@@ -548,7 +548,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: tambour-before-replacement-069
   section: '## Avant de remplacer la pièce'
-  text_anchor: L'outil de dépose du tambour
+  text_anchor: L'outil pour démonter le tambour
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high

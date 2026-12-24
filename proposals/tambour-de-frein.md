@@ -341,7 +341,7 @@ entity_data:
         - **Pédale qui descend plus bas** : l'écart entre les mâchoires et le tambour est peut-être trop grand.
         - **Frein à main moins ferme** : le frein à tambour peut être usé.
         - **Fuite de liquide de frein** : un cylindre de roue peut fuir. Faire réparer le frein sans attendre.
-        - **Roue arrière qui se bloque** : c'est dangereux. Ne plus rouler et faire contrôler le frein.
+        - **Roue arrière qui se bloque** : c'est dangereux. Selon ZF, la voiture peut déraper. Ne plus rouler et faire contrôler le frein.
       source_ids:
       - oem:ate_freins_tambour_20261222
       - oem:zf_frein_tambour_produits_20261222
@@ -378,7 +378,7 @@ entity_data:
         - Deux tambours neufs, avec les petites pièces à remplacer en même temps.
         - Des mâchoires neuves : les changer avec les tambours est conseillé.
         - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
-        - L'outil de dépose du tambour et le nettoyant demandés par le fabricant.
+        - L'outil pour démonter le tambour et le nettoyant demandés par le fabricant.
         - Si un cylindre de roue est changé : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
       source_ids:
       - oem:ate_freins_tambour_20261222
@@ -400,7 +400,7 @@ entity_data:
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
         Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -438,7 +438,7 @@ entity_data:
         - Une roue arrière s'est bloquée en roulant.
         - Un cylindre de roue fuit, ou vous ne pouvez pas purger le circuit.
         - Le roulement de roue est intégré au tambour et vous n'avez pas la méthode du constructeur.
-        - La pédale ne retrouve pas une course normale après la pose.
+        - La pédale ne retrouve pas une course normale après le remontage.
       source_ids:
       - oem:brembo_notice_freins_tambour_20261222
       - oem:hella_notes_garnitures_20261224
@@ -452,8 +452,8 @@ entity_data:
       content_md: |-
         1. Mettre des gants et un masque.
         2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
-        3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-        4. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+        3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+        4. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
         6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer. Selon ZF, ne pas réutiliser non plus un tambour trop proche de ce maximum.
         7. Nettoyer le support des mâchoires avec le produit demandé par le fabricant.
@@ -506,7 +506,7 @@ entity_data:
         - **Changer un seul tambour** : la voiture peut tirer d'un côté au freinage. → Remplacer les deux tambours du même essieu.
         - **Forcer sur un tambour bloqué** : d'autres pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
         - **Laisser un cylindre de roue qui fuit** : le liquide salit les garnitures et la roue freine mal. → Réparer la fuite avant de remonter le tambour.
-        - **Oublier de relâcher le frein à main** : le tambour reste bloqué. → Le relâcher complètement avant de déposer le tambour.
+        - **Oublier de relâcher le frein à main** : le tambour reste bloqué. → Le relâcher complètement avant de démonter le tambour.
       source_ids:
       - oem:ate_freins_tambour_20261222
       - oem:hella_retour_tambour_20261224
@@ -550,7 +550,7 @@ entity_data:
 
         ## Pourquoi un tambour neuf est-il parfois huilé ?
 
-        L'huile le protège de la rouille avant la pose. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
+        L'huile le protège de la rouille avant le montage. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
 
         ## Le roulement de roue est-il fourni avec le tambour ?
 
@@ -599,7 +599,7 @@ entity_data:
         - oem:zf_tambour_bloque_20261222
         - oem:brembo_notice_machoires_kit_20261222
       - question: Pourquoi un tambour neuf est-il parfois huilé ?
-        answer_md: L'huile le protège de la rouille avant la pose. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
+        answer_md: L'huile le protège de la rouille avant le montage. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
         source_ids:
         - oem:hella_stockage_freins_20261224
         - oem:brembo_notice_freins_tambour_20261222
@@ -648,7 +648,7 @@ Le cylindre de roue écarte les mâchoires. Elles frottent contre l'intérieur d
 - **Pédale qui descend plus bas** : l'écart entre les mâchoires et le tambour est peut-être trop grand.
 - **Frein à main moins ferme** : le frein à tambour peut être usé.
 - **Fuite de liquide de frein** : un cylindre de roue peut fuir. Faire réparer le frein sans attendre.
-- **Roue arrière qui se bloque** : c'est dangereux. Ne plus rouler et faire contrôler le frein.
+- **Roue arrière qui se bloque** : c'est dangereux. Selon ZF, la voiture peut déraper. Ne plus rouler et faire contrôler le frein.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -677,7 +677,7 @@ Les deux tambours du même essieu se remplacent ensemble. La méthode change d'u
 - Deux tambours neufs, avec les petites pièces à remplacer en même temps.
 - Des mâchoires neuves : les changer avec les tambours est conseillé.
 - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
-- L'outil de dépose du tambour et le nettoyant demandés par le fabricant.
+- L'outil pour démonter le tambour et le nettoyant demandés par le fabricant.
 - Si un cylindre de roue est changé : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
 
 ## Précautions de sécurité
@@ -686,7 +686,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -712,14 +712,14 @@ Confier le travail à un professionnel dans ces cas :
 - Une roue arrière s'est bloquée en roulant.
 - Un cylindre de roue fuit, ou vous ne pouvez pas purger le circuit.
 - Le roulement de roue est intégré au tambour et vous n'avez pas la méthode du constructeur.
-- La pédale ne retrouve pas une course normale après la pose.
+- La pédale ne retrouve pas une course normale après le remontage.
 
 ## Dépose de la pièce
 
 1. Mettre des gants et un masque.
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
-3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-4. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+4. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
 6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer. Selon ZF, ne pas réutiliser non plus un tambour trop proche de ce maximum.
 7. Nettoyer le support des mâchoires avec le produit demandé par le fabricant.
@@ -742,7 +742,7 @@ Confier le travail à un professionnel dans ces cas :
 - **Changer un seul tambour** : la voiture peut tirer d'un côté au freinage. → Remplacer les deux tambours du même essieu.
 - **Forcer sur un tambour bloqué** : d'autres pièces peuvent s'abîmer. → Ramener d'abord en position de départ le système qui rattrape l'usure.
 - **Laisser un cylindre de roue qui fuit** : le liquide salit les garnitures et la roue freine mal. → Réparer la fuite avant de remonter le tambour.
-- **Oublier de relâcher le frein à main** : le tambour reste bloqué. → Le relâcher complètement avant de déposer le tambour.
+- **Oublier de relâcher le frein à main** : le tambour reste bloqué. → Le relâcher complètement avant de démonter le tambour.
 
 ## Contrôles après la pose
 
@@ -776,7 +776,7 @@ Ne pas forcer. Vérifier que le frein à main est bien relâché. Le système qu
 
 ### Pourquoi un tambour neuf est-il parfois huilé ?
 
-L'huile le protège de la rouille avant la pose. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
+L'huile le protège de la rouille avant le montage. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
 
 ### Le roulement de roue est-il fourni avec le tambour ?
 
@@ -791,6 +791,8 @@ Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
 Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplacera la proposition #162 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les notices Brembo comptent pour un, les pages ATE aussi.
+
+Dangers complétés (mandat MV, 2026-12-24) : le blocage d'une roue arrière peut faire déraper la voiture (« Selon ZF », seul éditeur à nommer ce risque). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

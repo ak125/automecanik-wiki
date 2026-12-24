@@ -5,8 +5,8 @@ coverage_entries:
   # --- Filtron (clapets du filtre vissé) — source ACTIVE ---
   # Deux claims déjà contrôlés contre la capture (captured) — inchangés.
   - claim_id: filtre-huile-anti-retour-orientation
-    section: "## Fonctionnement"
-    text_anchor: "il est requis dans un filtre vissé sur le côté ou sur le dessus du bloc moteur"
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "le clapet anti-retour, nécessaire selon la position du filtre sur le moteur"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -14,8 +14,8 @@ coverage_entries:
     source_status: captured
 
   - claim_id: filtre-huile-bypass-huile-non-filtree
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "le by-pass s'ouvre alors pour continuer d'alimenter le moteur, avec une huile qui n'est plus filtrée"
+    section: "## Fonctionnement"
+    text_anchor: "Le moteur reçoit alors une huile non filtrée"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -25,7 +25,7 @@ coverage_entries:
   # Nouveaux claims Filtron — à relire contre la capture avant passage en captured.
   - claim_id: filtre-huile-clapets-selon-conception
     section: "## Fonctionnement"
-    text_anchor: "Leur présence dépend de la conception du filtre, fixée par le constructeur du moteur ou du véhicule"
+    text_anchor: "Leur présence dépend du moteur"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -34,7 +34,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-anti-retour-arret-moteur
     section: "## Fonctionnement"
-    text_anchor: "Il empêche l'huile de s'échapper du filtre quand le moteur est arrêté"
+    text_anchor: "il garde l'huile dans le filtre quand le moteur est arrêté"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -43,7 +43,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-bypass-colmatage-froid
     section: "## Fonctionnement"
-    text_anchor: "il sert quand le filtre est colmaté, par exemple après un trop long délai entre deux remplacements, ou quand l'huile est froide et épaisse"
+    text_anchor: "il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -52,7 +52,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-anti-siphon
     section: "## Fonctionnement"
-    text_anchor: "Le filtre reste plein : au démarrage, l'huile arrive vite au moteur, ce qui réduit fortement le frottement à sec"
+    text_anchor: "sur certains filtres, il retient aussi l'huile du côté de la sortie"
     source_slug: filtron_oem_clapets_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -62,7 +62,7 @@ coverage_entries:
   # --- MAHLE Aftermarket (conception, entretien, qualité) — source to_capture ---
   - claim_id: filtre-huile-definition-visse-bloc
     section: "## Définition"
-    text_anchor: "le boîtier et l'élément filtrant forment un seul bloc, qui se change en entier"
+    text_anchor: "il se visse sur le moteur et se change en entier"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -71,7 +71,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-definition-cartouche-element
     section: "## Définition"
-    text_anchor: "au lieu de remplacer tout le filtre, on ne renouvelle que l'élément filtrant sale"
+    text_anchor: "Seul l'élément filtrant est renouvelé"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -80,7 +80,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-role-contaminants
     section: "## Rôle technique"
-    text_anchor: "ses filtres à huile empêchent de façon fiable les impuretés d'entrer dans le circuit de lubrification"
+    text_anchor: "Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -90,8 +90,8 @@ coverage_entries:
   # Id historique conservé, ré-pointé de Filtron vers MAHLE (passage « differ in
   # the oil pressure of the bypass valve … depending on the engine »).
   - claim_id: filtre-huile-bypass-pression-engine-tied
-    section: "## Fonctionnement"
-    text_anchor: "La pression à laquelle il s'ouvre peut différer d'un filtre à l'autre selon le moteur"
+    section: "## Critères de choix selon le véhicule"
+    text_anchor: "la présence de clapets et leur pression d'ouverture"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -100,7 +100,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-apparence-identique-interieur-different
     section: "## Critères de choix selon le véhicule"
-    text_anchor: "beaucoup de filtres se ressemblent mais sont très différents à l'intérieur selon le moteur"
+    text_anchor: "Des filtres qui se ressemblent peuvent être très différents à l'intérieur"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -109,7 +109,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-qualite-selon-intervalle
     section: "## Critères de choix selon le véhicule"
-    text_anchor: "plus l'intervalle de remplacement est long, plus la qualité du filtre à huile compte"
+    text_anchor: "Plus l'intervalle entre deux vidanges est long, plus la qualité du filtre compte"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -118,7 +118,7 @@ coverage_entries:
 
   - claim_id: filtre-huile-remplacement-echeances-constructeur
     section: "## Entretien & bonnes pratiques"
-    text_anchor: "dans les intervalles d'entretien fixés par les constructeurs automobiles"
+    text_anchor: "Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
     confidence: high
@@ -126,7 +126,7 @@ coverage_entries:
     source_status: captured
 
   - claim_id: filtre-huile-montage-correct
-    section: "## Entretien & bonnes pratiques"
+    section: "### Preuves détaillées, par ancienne section du corps"
     text_anchor: "un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
@@ -135,7 +135,7 @@ coverage_entries:
     source_status: captured
 
   - claim_id: filtre-huile-criteres-qualite-media-clapets
-    section: "## Marques & qualité"
+    section: "### Sources des sections publiques"
     text_anchor: "son papier filtrant MICROSTAR, le clapet de dérivation (by-pass) et le clapet anti-retour"
     source_slug: mahle_oem_conception_filtre_huile
     evidence_type: oem_technical_page
@@ -145,7 +145,7 @@ coverage_entries:
 
   # --- Notice Renault Clio 5 phase 1 (témoin de pression d'huile) — source to_capture ---
   - claim_id: filtre-huile-alerte-pression-clio5-consigne
-    section: "## Symptômes & diagnostic"
+    section: "### Preuves détaillées, par ancienne section du corps"
     text_anchor: "arrêtez-vous impérativement et coupez le contact. Vérifiez le niveau d'huile"
     source_slug: renault_clio5p1_alerte_pression_huile
     evidence_type: oem_owner_manual_excerpt
@@ -154,7 +154,7 @@ coverage_entries:
     source_status: captured
 
   - claim_id: filtre-huile-alerte-niveau-normal-autre-cause
-    section: "## Symptômes & diagnostic"
+    section: "### Preuves détaillées, par ancienne section du corps"
     text_anchor: "Si le niveau est normal, cela provient d'une autre cause"
     source_slug: renault_clio5p1_alerte_pression_huile
     evidence_type: oem_owner_manual_excerpt

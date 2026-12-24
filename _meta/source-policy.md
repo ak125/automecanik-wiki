@@ -226,17 +226,17 @@ Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` 
 | `safety_warnings`        | Les dangers de l'intervention et la conduite à tenir                                  | phrases, sans liste                       |
 | `pre_install_checks`     | Ce qu'on vérifie sur la pièce reçue ; bref, avec un lien vers la page de la gamme     | liste `- `                                |
 | `professional_help`      | Ce qui doit faire renoncer à intervenir soi-même, et quoi demander à l'atelier ; bref | phrases, puis liste `- `                  |
-| `removal_procedure`      | Accès, puis dépose de l'ancienne pièce, dans l'ordre                                  | `1. `, `2. `, …                           |
-| `installation_procedure` | Pose de la pièce neuve, dans l'ordre, jusqu'à la remise en service                    | `1. `, `2. `, …                           |
+| `removal_procedure`      | Accès, puis démontage de l'ancienne pièce, dans l'ordre                               | `1. `, `2. `, …                           |
+| `installation_procedure` | Remontage de la pièce neuve, dans l'ordre, jusqu'à la remise en service               | `1. `, `2. `, …                           |
 | `common_mistakes`        | Une erreur, sa conséquence, le bon geste                                              | liste `- **Erreur** : risque → bon geste` |
-| `post_install_checks`    | Ce qu'on vérifie une fois la pièce posée, et ce qui impose d'arrêter                  | liste `- `                                |
+| `post_install_checks`    | Ce qu'on vérifie une fois la pièce remontée, et ce qui impose d'arrêter               | liste `- `                                |
 
 - **Une étape ou une idée par ligne**, sans ligne vide dans une liste. Ni titre, ni tableau, ni sous-liste, ni HTML : la page ne les affiche pas. `truth_level` vaut `sourced`. `_scripts/quality-gates.py` refuse la fiche sinon (`schema_invalid`, avec le champ et la ligne), car un seul champ mal formé écarte la page entière.
 - **Une précaution de sécurité s'écrit deux fois** : dans `safety_warnings` et dans l'étape concernée. C'est la seule répétition admise ; tout autre fait n'est écrit que dans un champ.
-- **Sans dépose ni pose, `safety_warnings` n'est pas affiché** (état du site au 23 décembre 2026) : la précaution s'écrit alors aussi dans une section affichée, par exemple `maintenance_interval` ou `failure_symptoms`.
+- **Sans démontage ni remontage, `safety_warnings` n'est pas affiché** (état du site au 23 décembre 2026) : la précaution s'écrit alors aussi dans une section affichée, par exemple `maintenance_interval` ou `failure_symptoms`.
 - **Aucun chiffre sans source.** Couple, cote, pression, température, délai et kilométrage citent leur source et le véhicule ou la référence concernés ; sinon, renvoyer à la notice.
 - **Une source seule** : le journal des principes du monorepo (P52) s'applique. Un fait général ou un chiffre reste hors du texte ; une précaution de sécurité reste, attribuée à sa source.
-- **Champ sans objet : ne pas l'écrire.** Un consommable, un faisceau ou un pneu peut n'avoir ni dépose ni pose. Un champ absent n'affiche rien et ne bloque rien ; ne pas le remplir pour le score.
+- **Champ sans objet : ne pas l'écrire.** Un consommable, un faisceau ou un pneu peut n'avoir ni démontage ni remontage. Un champ absent n'affiche rien et ne bloque rien ; ne pas le remplir pour le score.
 - `replacement_guidance`, l'ancienne section commune, reste acceptée. Une fiche nouvelle emploie les champs ci-dessus.
 
 **Étapes par montage.** Quand une pièce existe en plusieurs montages (« Filtre vissé », « Cartouche »), `removal_procedure`, `installation_procedure` et `post_install_checks` acceptent en plus :
@@ -247,7 +247,7 @@ Valable pour toutes les gammes. Les champs sont ceux de `entity_data.editorial` 
 | `warning_md`   | Une consigne de sécurité sourcée, pour tous      | phrases, sans liste                                     |
 | `checklist_md` | « Avant la remise en service », pour tous        | liste `- **Point** : contrôle`                          |
 
-- Le `content_md` d'un montage est une seule liste, numérotée pour la dépose et la pose, à puces pour les contrôles. Chaque ligne s'écrit `**Geste court** : explication`.
+- Le `content_md` d'un montage est une seule liste, numérotée pour le démontage et le remontage, à puces pour les contrôles. Chaque ligne s'écrit `**Geste court** : explication`.
 - `name` est unique dans le bloc et s'écrit pareil dans tous les blocs. Un montage peut manquer dans un bloc ; ne jamais créer d'entrée vide ni recopier les étapes d'un autre montage.
 - Les `source_ids` d'un montage figurent aussi dans ceux du bloc. Une consigne de `warning_md` ou de `checklist_md` a sa source dans ceux du bloc.
 - Le `content_md` du bloc reste obligatoire : c'est exactement le texte que rend `render_mountings_content_md` (`_scripts/editorial_sections.py`), que l'export refabrique. Tout écart est refusé.

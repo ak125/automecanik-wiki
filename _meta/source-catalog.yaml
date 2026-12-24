@@ -1083,6 +1083,70 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Maître-cylindre de frein, blocs R3 (mandat MT, 2026-12-24) ───
+  - slug: ate_maitres_cylindres_20261224
+    title: 'ATE — Maîtres-cylindres'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-82bd62c6003ecc63c85a2b1562a42f928f3e22b823db5ea0bf3c9bcfd1bdf6ca
+      expected_sha256: 'sha256:1f5b91b45786e1258515175fa54b4a571a169793b5b8f6686eb219e3e72910ee'
+    archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/ate-freinage-fr-wl-mt-ate-maitres-cylindres-20261224-82bd62c6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Maîtres-cylindres » (capture RAW du 2026-12-24, sha256:1f5b91b4…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/produits/pieces-hydrauliques/maitres-cylindres/
+      Passages retenus : variantes de la pièce, avec ou sans vase d'expansion ; versions adaptées à l'ABS.
+      Portée : maîtres-cylindres de rechange ATE.
+      Ne fonde PAS : une méthode de pose ni un diamètre à choisir.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_maitres_cylindres_20261224
+    title: 'HELLA — Brake master cylinders'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-81a643a555c1b27b89842a3e5072c8ef1cb56721116c2cbb6f587d9d224291e3
+      expected_sha256: 'sha256:b637f0f8dcadee92c76c25513ae3356f73542e3fc30d95b07f037daf98c33d5d'
+    archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/hella-com-wl-mt-hella-maitres-cylindres-20261224-81a643a5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Brake master cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:b637f0f8…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/passenger-car-parts/brake-systems/brake-master-cylinders/
+      Passages retenus : qualité d'origine annoncée ; recherche de la pièce par le numéro d'origine ou les papiers du véhicule.
+      Portée : maîtres-cylindres de rechange HELLA.
+      Ne fonde PAS : une méthode de pose ni un signe de panne.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: ate_panne_freinage_20261224
+    title: 'ATE — Panne du système de freinage'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-2cafe9e4bac9fc1437eb942a72fa166e3cf6579d0d709d555677e6a21e19a3c8
+      expected_sha256: 'sha256:da4e9a0341b672b7a5644c55d5a2007dfd396afeb97a75615f61120fabb7550d'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-panne-freinage-20261224-2cafe9e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Panne du système de freinage » (capture RAW du 2026-12-24, sha256:da4e9a03…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/blog/panne-systeme-freinage/
+      Passages retenus : fuite interne du maître-cylindre ; essai de la pédale moteur éteint ; voyant rouge.
+      Portée : signes d'une panne de freinage, toutes voitures.
+      Ne fonde PAS : une méthode de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

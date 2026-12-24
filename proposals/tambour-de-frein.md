@@ -228,7 +228,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #162 (fb58d7eb), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Trois captures nouvelles, deux de HELLA et une de Delphi (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Les précautions à un seul éditeur, affichées « Selon … », sont à qualifier par le département 11. Sources citées et présentes seulement dans d''autres PR ouvertes : #197 et suivantes, listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #162 (fb58d7eb), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Trois captures nouvelles, deux de HELLA et une de Delphi (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Les précautions à un seul éditeur, affichées « Selon … », sont à qualifier par le département 11. Sources citées et présentes seulement dans d''autres PR ouvertes : #197 et suivantes, listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MS : tambour trop proche du diamètre maximal (ZF), revenu dans le texte. Préfixe oem: ajouté aux source_ids de la FAQ, demandé par le schéma d''export (#196).'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -455,7 +455,7 @@ entity_data:
         3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
         4. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-        6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer.
+        6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer. Selon ZF, ne pas réutiliser non plus un tambour trop proche de ce maximum.
         7. Nettoyer le support des mâchoires avec le produit demandé par le fabricant.
       source_ids:
       - oem:brembo_notice_freins_tambour_20261222
@@ -560,61 +560,61 @@ entity_data:
 
         Les fabricants réservent ce travail à un atelier ou à une personne qualifiée.
       source_ids:
-      - ate_freins_tambour_20261222
-      - brembo_notice_freins_tambour_20261222
-      - hella_retour_tambour_20261224
-      - zf_remplacer_frein_tambour_20261222
-      - brembo_notice_cylindres_roue_20261222
-      - zf_frein_tambour_produits_20261222
-      - delphi_tambours_produits_20261224
-      - zf_tambour_bloque_20261222
-      - brembo_notice_machoires_kit_20261222
-      - hella_stockage_freins_20261224
-      - hella_notes_garnitures_20261224
+      - oem:ate_freins_tambour_20261222
+      - oem:brembo_notice_freins_tambour_20261222
+      - oem:hella_retour_tambour_20261224
+      - oem:zf_remplacer_frein_tambour_20261222
+      - oem:brembo_notice_cylindres_roue_20261222
+      - oem:zf_frein_tambour_produits_20261222
+      - oem:delphi_tambours_produits_20261224
+      - oem:zf_tambour_bloque_20261222
+      - oem:brembo_notice_machoires_kit_20261222
+      - oem:hella_stockage_freins_20261224
+      - oem:hella_notes_garnitures_20261224
       truth_level: sourced
       qa:
       - question: Faut-il changer les deux tambours en même temps ?
         answer_md: Oui. Les tambours se remplacent sur les deux roues du même essieu. Sinon, la voiture peut tirer d'un côté au freinage.
         source_ids:
-        - ate_freins_tambour_20261222
-        - brembo_notice_freins_tambour_20261222
-        - hella_retour_tambour_20261224
+        - oem:ate_freins_tambour_20261222
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:hella_retour_tambour_20261224
       - question: Faut-il changer les mâchoires avec les tambours ?
         answer_md: C'est conseillé par des fabricants. À l'inverse, si vous changez seulement les mâchoires, un tambour en bon état peut rester en place.
         source_ids:
-        - brembo_notice_freins_tambour_20261222
-        - zf_remplacer_frein_tambour_20261222
-        - ate_freins_tambour_20261222
-        - brembo_notice_cylindres_roue_20261222
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:zf_remplacer_frein_tambour_20261222
+        - oem:ate_freins_tambour_20261222
+        - oem:brembo_notice_cylindres_roue_20261222
       - question: Comment savoir si un tambour est trop usé ?
         answer_md: Son diamètre maximal est souvent marqué sur la pièce. Un professionnel mesure l'intérieur du tambour et compare. Au-delà de cette valeur, le tambour se remplace.
         source_ids:
-        - zf_frein_tambour_produits_20261222
-        - delphi_tambours_produits_20261224
-        - ate_freins_tambour_20261222
+        - oem:zf_frein_tambour_produits_20261222
+        - oem:delphi_tambours_produits_20261224
+        - oem:ate_freins_tambour_20261222
       - question: Que faire si le tambour ne sort pas ?
         answer_md: 'Ne pas forcer. Vérifier que le frein à main est bien relâché. Le système qui rattrape l''usure peut retenir les mâchoires : il faut le ramener en position de départ avec la méthode du constructeur.'
         source_ids:
-        - brembo_notice_freins_tambour_20261222
-        - zf_tambour_bloque_20261222
-        - brembo_notice_machoires_kit_20261222
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:zf_tambour_bloque_20261222
+        - oem:brembo_notice_machoires_kit_20261222
       - question: Pourquoi un tambour neuf est-il parfois huilé ?
         answer_md: L'huile le protège de la rouille avant la pose. D'autres tambours ont un revêtement. La notice de la pièce dit ce qu'il faut nettoyer.
         source_ids:
-        - hella_stockage_freins_20261224
-        - brembo_notice_freins_tambour_20261222
-        - ate_freins_tambour_20261222
+        - oem:hella_stockage_freins_20261224
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:ate_freins_tambour_20261222
       - question: Le roulement de roue est-il fourni avec le tambour ?
         answer_md: Pas toujours. Certains tambours ont un roulement déjà monté, d'autres non. Vérifier la description de la pièce avant l'achat.
         source_ids:
-        - ate_freins_tambour_20261222
-        - zf_frein_tambour_produits_20261222
-        - hella_retour_tambour_20261224
+        - oem:ate_freins_tambour_20261222
+        - oem:zf_frein_tambour_produits_20261222
+        - oem:hella_retour_tambour_20261224
       - question: Peut-on changer les tambours soi-même ?
         answer_md: Les fabricants réservent ce travail à un atelier ou à une personne qualifiée.
         source_ids:
-        - brembo_notice_freins_tambour_20261222
-        - hella_notes_garnitures_20261224
+        - oem:brembo_notice_freins_tambour_20261222
+        - oem:hella_notes_garnitures_20261224
 content_hash: sha256:5486a8930cf9134eea09398ee26b2a6444799eb385b7777688cf442a5ff545af
 ---
 
@@ -721,7 +721,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
 4. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer.
+6. Contrôler l'intérieur du tambour : des marques, de la rouille ou un diamètre au-delà du maximum imposent de le remplacer. Selon ZF, ne pas réutiliser non plus un tambour trop proche de ce maximum.
 7. Nettoyer le support des mâchoires avec le produit demandé par le fabricant.
 
 ## Pose de la pièce
@@ -811,6 +811,7 @@ Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les so
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
+- Selon ZF, ne pas réutiliser un tambour trop proche du diamètre maximal ;
 - Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
 - Selon Brembo, enlever la protection du tambour neuf là où frottent les mâchoires, sauf indication contraire ;
 - Selon Brembo, vérifier que le frein à main fonctionne correctement.

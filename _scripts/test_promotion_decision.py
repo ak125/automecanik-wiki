@@ -3544,6 +3544,10 @@ def test_safety_projection_reads_the_fiche_apply_writes(tmp_path, entity_type):
     def unhashed(doc):  # `content_hash` : empreinte des octets de la fiche, qui portent SHA et horodatage
         return None if doc is None else {k: v for k, v in doc.items() if k != "content_hash"}
 
+    # Date de relecture : valeur de promotion, recopiée dans l'export (mandat MO-5).
+    if published_seo is not None:
+        assert published_seo.pop("reviewed_at") == now
+        assert gate_seo.pop("reviewed_at") == "1970-01-01T00:00:00+00:00"
     assert unhashed(published_seo) == unhashed(gate_seo)
     git = ["git", "-c", "user.name=t", "-c", "user.email=t@t", "-C", str(tmp_path)]
     subprocess.run(git + ["init", "-q"], check=True)

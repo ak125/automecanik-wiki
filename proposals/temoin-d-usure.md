@@ -96,6 +96,31 @@ source_refs:
   cid: sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6
   captured_at: '2026-12-23'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-feux-stop-20261224-23b7a787.md
+  cid: sha256:15eb4ecc491b559c1765c7215d9b255ae0f2771b1bec010870aed6ec9457ec2d
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md
+  cid: sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md
+  cid: sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
+  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
+  captured_at: '2026-12-22'
+  confidence: high
 - kind: external_url
   url: https://www.delphiautoparts.com/fra/fr/article/ce-quil-faut-savoir-sur-les-temoins-dusure-des-plaquettes-de-frein
   captured_at: '2026-10-10'
@@ -144,13 +169,28 @@ source_refs:
 - kind: external_url
   url: https://www.user-manual.renault.com/fr/content/renault-kangoo-3/conseils-pratiques-0/pneumatiques/changement-de-roue
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/ON/2024/en_US/topics/t00338.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
+  captured_at: '2026-12-22'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #172 (277f2ce5), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Trois captures nouvelles (branche RAW du mandat MP, non fusionnée) : HELLA (témoin d''usure ; BMW F10 et F11), Brembo (capteurs). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MP, session Claude Code autrice, pour le département 06), à partir de la proposition #172 (277f2ce5), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en six questions. Trois captures nouvelles (branche RAW du mandat MP, non fusionnée) : HELLA (témoin d''usure ; BMW F10 et F11), Brembo (capteurs). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false, valeur imposée par le schéma tant qu''une fiche nouvelle n''est pas approuvée. Compléments MP-2 et MP-3 appliqués : aucun nom de source dans les champs exportés ; une consigne à un seul éditeur est devenue un renvoi à la notice, au constructeur, au fabricant ou à un professionnel, ou a été retirée. Aucune valeur chiffrée. Deux sources citées, zf_epb_plaquettes_20261224 et ate_changer_plaquettes_20261224, sont au catalogue de la PR #197 et pas encore sur main. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
 confidence_score: 0.905
 exportable:
@@ -240,11 +280,11 @@ entity_data:
       content_md: |-
         - **Voyant d'usure allumé** : les plaquettes sont à remplacer.
         - **Bruit strident au freinage** : la languette du témoin mécanique touche le disque.
-        - **Câble ou attache abîmé** : faire contrôler le témoin par un professionnel.
+        - **Câble ou attache abîmé** : la chaleur des freins peut les abîmer avec le temps.
 
-        Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer.
+        Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer. Contrôler ensuite le câble et ses attaches.
 
-        Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Quand l'alerte apparaît, les faire contrôler par un professionnel sans attendre.
+        Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Ne pas continuer à rouler avec des plaquettes usées : les faire contrôler sans attendre.
       source_ids:
       - oem:delphi_temoins_usure
       - oem:bremboparts_remplacement_kit
@@ -252,6 +292,8 @@ entity_data:
       - oem:hella_temoin_usure_20261224
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
+      - oem:brembo_capteurs_usure_20261224
+      - oem:kia_indicateur_usure_20261224
       truth_level: sourced
     quality_tiers:
       content_md: |-
@@ -262,31 +304,36 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Faire contrôler les plaquettes au rythme donné par le constructeur, même si aucun voyant n'est allumé. Faire regarder aussi le câble et les attaches du témoin par un professionnel.
+        Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin : la chaleur des freins peut les abîmer.
 
         Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notice du véhicule ou du fabricant de la pièce.
       source_ids:
       - oem:bremboparts_remplacement_kit
       - oem:delphi_temoins_usure
+      - oem:jurid_defauts_disques_20261224
+      - oem:ate_plaquettes_frein_20261222
+      - oem:brembo_capteurs_usure_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
         Le témoin est monté sur la plaquette de frein. Pour le changer, il faut déposer la roue et accéder aux plaquettes.
 
         - Le bon nombre de témoins pour la voiture.
-        - Des plaquettes neuves si les anciennes sont usées, et de quoi mesurer leur épaisseur.
-        - Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+        - De quoi mesurer l'épaisseur des plaquettes. Si elles sont usées, des plaquettes neuves pour les deux roues du même essieu.
+        - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
         - De quoi accrocher l'étrier, pour qu'il ne tire pas sur le flexible.
         - Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la remise à zéro.
         - La notice du véhicule : elle donne les serrages et la méthode de remise à zéro, s'il y en a une.
       source_ids:
       - oem:delphi_temoins_usure
       - oem:hella_temoin_usure_20261224
-      - oem:brembo_notice_plaquettes_20261222
-      - oem:ate_changer_plaquettes_20261224
       - oem:zf_epb_plaquettes_20261224
+      - oem:ate_changer_plaquettes_20261224
       - oem:hella_disques_frein_20261021
       - oem:bremboparts_remplacement_kit
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:hella_montage_disque_20261224
+      - oem:kia_cric_20261224
       - oem:nissan_juke2024_cric_levage
       - oem:brembo_capteurs_usure_20261224
       - oem:ate_plaquettes_frein_20261222
@@ -301,9 +348,7 @@ entity_data:
 
         Ne jamais laisser l'étrier pendre au bout du flexible.
 
-        Pédale de frein pendant le travail : suivre la notice de la pièce.
-
-        Voyant allumé : faire contrôler les plaquettes par un professionnel.
+        Voyant allumé : ne pas continuer à rouler avec des plaquettes usées.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:hella_disques_frein_20261021
@@ -311,18 +356,18 @@ entity_data:
       - oem:zf_epb_plaquettes_20261224
       - oem:nissan_juke2024_cric_levage
       - oem:brembo_notice_plaquettes_20261222
-      - oem:brembo_notice_remplacement_disque_20261222
       - oem:ate_plaquettes_frein_20261222
       - oem:brembo_capteurs_usure_20261224
       - oem:bremboparts_remplacement_kit
       - oem:delphi_temoins_usure
+      - oem:kia_indicateur_usure_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
         - Vérifier que le [témoin d'usure](/pieces/temoin-d-usure-407.html) convient à la marque et au modèle de la voiture.
         - Vérifier que le nombre de témoins est le bon.
-        - Mesurer la garniture des plaquettes et remplacer les plaquettes si elles sont usées.
-        - Contrôler le câble, la prise et les attaches, comme le demande la notice.
+        - Mesurer la garniture des plaquettes. Si elles sont usées, remplacer celles des deux roues du même essieu.
+        - Contrôler le câble, la prise et les attaches : la chaleur des freins peut les abîmer.
       source_ids:
       - oem:delphi_temoins_usure
       - oem:hella_temoin_usure_20261224
@@ -330,6 +375,8 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:brembo_notice_plaquettes_20261222
       - oem:hella_disques_frein_20261021
+      - oem:hella_montage_disque_20261224
+      - oem:brembo_capteurs_usure_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -351,13 +398,14 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+        1. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
         2. Frein à main électrique : mettre d'abord les étriers arrière en mode entretien avec l'outil de diagnostic.
         3. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
-        4. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
-        5. Débrancher la prise du témoin et libérer son câble.
-        6. Démonter l'étrier selon la notice du véhicule et l'accrocher, sans tirer sur le flexible.
-        7. Noter la place du témoin, puis le retirer de la plaquette.
+        4. Poser tout de suite la voiture sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+        5. Mettre des gants et un masque, puis déposer la roue.
+        6. Débrancher la prise du témoin et libérer son câble.
+        7. Démonter l'étrier selon la notice du véhicule et l'accrocher, sans tirer sur le flexible.
+        8. Noter la place du témoin, puis le retirer de la plaquette.
       source_ids:
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_plaquettes_20261224
@@ -367,13 +415,15 @@ entity_data:
       - oem:brembo_notice_remplacement_disque_20261222
       - oem:nissan_juke2024_cric_levage
       - oem:renault_kangoo_changement_roue_cric
+      - oem:kia_cric_20261224
+      - oem:hella_montage_disque_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
+        1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce. Selon HELLA, vérifier qu'il est bien fixé.
         2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
         3. Remettre le câble du témoin dans ses supports et brancher sa prise.
-        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
         5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
         6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale.
         7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
@@ -385,6 +435,8 @@ entity_data:
       - oem:ate_changer_plaquettes_20261224
       - oem:renault_kangoo_changement_roue_cric
       - oem:hella_temoin_bmw_20261224
+      - oem:brembo_notice_freins_tambour_20261222
+      - oem:delphi_temoins_usure
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -393,6 +445,7 @@ entity_data:
         - **Poser le témoin au hasard** : il doit retrouver sa place → la noter avant de le retirer.
         - **Oublier de brancher la prise** : le témoin électrique a besoin de son circuit → vérifier la prise avant de remonter la roue.
         - **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge → faire contrôler les plaquettes.
+        - **Laisser le câble libre** : la chaleur des freins peut l'abîmer → le raccrocher dans ses supports.
       source_ids:
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
@@ -402,12 +455,14 @@ entity_data:
       - oem:delphi_temoins_usure
       - oem:ate_changer_plaquettes_20261224
       - oem:zf_installation_plaquettes
+      - oem:brembo_capteurs_usure_20261224
+      - oem:hella_disques_frein_20261021
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale de frein a retrouvé une course normale. Sinon, ne pas rouler et appeler un professionnel.
         - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
-        - Vérifier que la prise du témoin est branchée.
+        - Vérifier que la prise du témoin est branchée et que le câble tient dans ses supports.
         - Remise à zéro : la contrôler comme le demande la notice du véhicule.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
@@ -416,6 +471,7 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_temoin_bmw_20261224
+      - oem:delphi_temoins_usure
       truth_level: sourced
     faq:
       content_md: |-
@@ -425,7 +481,7 @@ entity_data:
 
         ### Peut-on rouler avec le voyant d'usure allumé ?
 
-        Le voyant indique que les plaquettes sont à remplacer. Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Faire contrôler la voiture par un professionnel sans attendre.
+        Le voyant indique que les plaquettes sont à remplacer. Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Ne pas continuer à rouler avec des plaquettes usées : les faire contrôler sans attendre.
 
         ### Quelle différence entre un témoin électrique et un témoin mécanique ?
 
@@ -452,8 +508,9 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:hella_disques_frein_20261021
       - oem:hella_temoin_bmw_20261224
+      - oem:kia_indicateur_usure_20261224
       truth_level: sourced
-content_hash: sha256:f45f618be1085676d9e592e845da04858a6af5dc300a43655b9f0da27d3bf7c2
+content_hash: sha256:1c119181abb7f4d3c8cf0c69944094b68cb24f73c923488e779b7dc8e5b56bc4
 ---
 
 ## Définition
@@ -485,11 +542,11 @@ La plaquette s'amincit en frottant. Quand elle est usée, le disque touche le t�
 
 - **Voyant d'usure allumé** : les plaquettes sont à remplacer.
 - **Bruit strident au freinage** : la languette du témoin mécanique touche le disque.
-- **Câble ou attache abîmé** : faire contrôler le témoin par un professionnel.
+- **Câble ou attache abîmé** : la chaleur des freins peut les abîmer avec le temps.
 
-Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer.
+Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer. Contrôler ensuite le câble et ses attaches.
 
-Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Quand l'alerte apparaît, les faire contrôler par un professionnel sans attendre.
+Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Ne pas continuer à rouler avec des plaquettes usées : les faire contrôler sans attendre.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -511,7 +568,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Entretien & bonnes pratiques
 
-Faire contrôler les plaquettes au rythme donné par le constructeur, même si aucun voyant n'est allumé. Faire regarder aussi le câble et les attaches du témoin par un professionnel.
+Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin : la chaleur des freins peut les abîmer.
 
 Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notice du véhicule ou du fabricant de la pièce.
 
@@ -520,8 +577,8 @@ Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notic
 Le témoin est monté sur la plaquette de frein. Pour le changer, il faut déposer la roue et accéder aux plaquettes.
 
 - Le bon nombre de témoins pour la voiture.
-- Des plaquettes neuves si les anciennes sont usées, et de quoi mesurer leur épaisseur.
-- Un cric, des chandelles et une clé dynamométrique, qui serre à la valeur voulue.
+- De quoi mesurer l'épaisseur des plaquettes. Si elles sont usées, des plaquettes neuves pour les deux roues du même essieu.
+- Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
 - De quoi accrocher l'étrier, pour qu'il ne tire pas sur le flexible.
 - Un outil de diagnostic si le frein à main est électrique, ou si le constructeur le demande pour la remise à zéro.
 - La notice du véhicule : elle donne les serrages et la méthode de remise à zéro, s'il y en a une.
@@ -536,9 +593,7 @@ Ne jamais travailler sous une voiture tenue par un cric seul.
 
 Ne jamais laisser l'étrier pendre au bout du flexible.
 
-Pédale de frein pendant le travail : suivre la notice de la pièce.
-
-Voyant allumé : faire contrôler les plaquettes par un professionnel.
+Voyant allumé : ne pas continuer à rouler avec des plaquettes usées.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -546,8 +601,8 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 - Vérifier que le [témoin d'usure](/pieces/temoin-d-usure-407.html) convient à la marque et au modèle de la voiture.
 - Vérifier que le nombre de témoins est le bon.
-- Mesurer la garniture des plaquettes et remplacer les plaquettes si elles sont usées.
-- Contrôler le câble, la prise et les attaches, comme le demande la notice.
+- Mesurer la garniture des plaquettes. Si elles sont usées, remplacer celles des deux roues du même essieu.
+- Contrôler le câble, la prise et les attaches : la chaleur des freins peut les abîmer.
 
 ## Quand confier l'intervention à un professionnel
 
@@ -562,20 +617,21 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Dépose de la pièce
 
-1. Garer la voiture sur un sol plat et stable, et l'empêcher de rouler.
+1. Garer la voiture sur un sol plat et stable, et caler les roues qui restent au sol.
 2. Frein à main électrique : mettre d'abord les étriers arrière en mode entretien avec l'outil de diagnostic.
 3. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
-4. Poser tout de suite la voiture sur des chandelles, puis déposer la roue.
-5. Débrancher la prise du témoin et libérer son câble.
-6. Démonter l'étrier selon la notice du véhicule et l'accrocher, sans tirer sur le flexible.
-7. Noter la place du témoin, puis le retirer de la plaquette.
+4. Poser tout de suite la voiture sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+5. Mettre des gants et un masque, puis déposer la roue.
+6. Débrancher la prise du témoin et libérer son câble.
+7. Démonter l'étrier selon la notice du véhicule et l'accrocher, sans tirer sur le flexible.
+8. Noter la place du témoin, puis le retirer de la plaquette.
 
 ## Pose de la pièce
 
-1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
+1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce. Selon HELLA, vérifier qu'il est bien fixé.
 2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
 3. Remettre le câble du témoin dans ses supports et brancher sa prise.
-4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
 5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
 6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale.
 7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
@@ -587,12 +643,13 @@ Confier le travail à un professionnel dans ces cas :
 - **Poser le témoin au hasard** : il doit retrouver sa place → la noter avant de le retirer.
 - **Oublier de brancher la prise** : le témoin électrique a besoin de son circuit → vérifier la prise avant de remonter la roue.
 - **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge → faire contrôler les plaquettes.
+- **Laisser le câble libre** : la chaleur des freins peut l'abîmer → le raccrocher dans ses supports.
 
 ## Contrôles après la pose
 
 - Vérifier que la pédale de frein a retrouvé une course normale. Sinon, ne pas rouler et appeler un professionnel.
 - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
-- Vérifier que la prise du témoin est branchée.
+- Vérifier que la prise du témoin est branchée et que le câble tient dans ses supports.
 - Remise à zéro : la contrôler comme le demande la notice du véhicule.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
@@ -608,7 +665,7 @@ Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notic
 
 ### Peut-on rouler avec le voyant d'usure allumé ?
 
-Le voyant indique que les plaquettes sont à remplacer. Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Faire contrôler la voiture par un professionnel sans attendre.
+Le voyant indique que les plaquettes sont à remplacer. Des plaquettes usées allongent la distance d'arrêt et abîment les disques. Ne pas continuer à rouler avec des plaquettes usées : les faire contrôler sans attendre.
 
 ### Quelle différence entre un témoin électrique et un témoin mécanique ?
 
@@ -630,7 +687,7 @@ Le constructeur demande parfois une remise à zéro. Contrôler aussi que la pri
 
 Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sans promotion. Elle remplacera la proposition #172 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme pas ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Compléments MP-2 et MP-3 (24 décembre 2026) : aucun nom de source ne figure dans les champs exportés, niveaux de qualité compris. Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur, au fabricant de la pièce ou à un professionnel. Le mot « notice » figure une fois par bloc au plus.
+Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
@@ -646,3 +703,20 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 ### Rien trouvé dans les sources captées
 
 Interdiction de ponter ou de supprimer le témoin ; extinction du voyant sur une voiture sans remise à zéro ; valeurs électriques. Ces sujets ne sont pas dans la fiche.
+
+### Précautions à un seul éditeur, à confirmer
+
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- ne pas toucher à la pédale ni au frein de stationnement pendant le travail (Brembo) ;
+- témoin bien fixé dans la plaquette (HELLA).
+
+### Précautions propres à un véhicule ou à un système, hors du texte
+
+Certaines BMW : remettre l'affichage d'entretien à zéro avec un appareil de diagnostic (HELLA) ; surveillance des plaquettes avant et arrière (HELLA). À remettre au département 11.
+
+### Faits à un seul éditeur, hors du texte
+
+À confirmer : contrôle des plaquettes à chaque entretien (ATE ; Jurid et Delphi disent « régulièrement ») ; témoin intégré qui ne se démonte pas (Delphi) ; deux ou quatre témoins selon la voiture (HELLA).
+
+Rien trouvé sur l'interdiction de ponter le témoin, après lecture d'ATE, Brembo, Delphi, HELLA, Jurid, Kia et ZF. La question reste ouverte et la fiche n'en parle pas.

@@ -5857,3 +5857,249 @@ sources:
       Portée : générique, écrit à propos du thermostat.
       Ne fonde PAS : une règle propre au joint de la pompe à eau ni une compatibilité.
       Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_manque_huile_turbo
+    title: 'Delphi — pannes liées à un manque d’huile (turbo)'
+    type: oem_workshop
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0b9e8a89d4f5f1be92baf6ebb76180d7c41f0d23c428950992f6ab6d818a65ec
+      expected_sha256: 'sha256:13285ca9358b1db5ca50690e027a95f257d9cd26db2b4deab86b88b0289206da'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-mo-delphi-manque-huile-20261224-0b9e8a89.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://delphiautoparts.com/fra/fr/toolbox/pannes-liees-un-manque-dhuile
+      Gammes servies : filtre-a-huile.
+      Portée : page en français, turbo privé d’huile : reconnaître la panne, conséquences, contrôles.
+      Passage : « suite à une défaillance due à un manque d'huile, veillez à effectuer un test de pression d'huile dès que possible »
+  - slug: wikipedia_monoxyde_carbone
+    title: 'Wikipédia (fr) — Intoxication au monoxyde de carbone'
+    type: wiki_externe
+    publisher: 'Wikipedia'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a682405c5a66f6d4c73ac328aa6c4eb7ccac5c0537d84e5611a258caa3383910
+      expected_sha256: 'sha256:f0d02053ec341986ff5516149c4b9de573b3787e07a5fe6b3c0aa859e0d0a281'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/fr-wikipedia-org-wl-mo-wikipedia-monoxyde-20261224-a682405c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone
+      Gammes servies : filtre-a-huile.
+      Portée : encyclopédie générale, à contenu modifiable. Page médicale, pas une source automobile.
+      Passage : « Le monoxyde de carbone est incolore, inodore, insipide et non irritant »
+  - slug: hella_filtres_huile
+    title: 'HELLA — Oil Filters'
+    type: marketing
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-8bb95f51b345b884b2ee64f835bb904316e32361aea9a3e588ec1088b328be80
+      expected_sha256: 'sha256:7dc3944b682e0c05d974e74d91882dcd3bb8df1fa95caaaf923dab972e365dbb'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-20261224-8bb95f51.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/au/passenger-car-parts/filters/oil-filters/
+      Gammes servies : filtre-a-huile.
+      Portée : page produit en anglais, filtres à huile HELLA. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « filters become saturated with debris and contaminants, reducing their effectiveness »
+  - slug: hella_filtration_premiere_monte
+    title: 'HELLA — PC Filters, HELLA Hengst Filtration Systems (Royaume-Uni)'
+    type: brochure
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2e8666921f0bf4405693f0313b512ddf372f37a61de0065340b41e5c221c6936
+      expected_sha256: 'sha256:88f97ea96eb00e61a6ded42f31a9a4296f2aa57734333878820c180300a8f020'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-uk-20261224-2e866692.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/partnerworld/uk/Product-range/Filters/PC-Filters-9944/
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme en anglais, filtres HELLA Hengst pour voitures. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « Mercedes-Benz, BMW, VW, GM, Porsche and many more trust our original filtration equipment. »
+  - slug: hella_manocontact_huile
+    title: 'HELLA — Oil pressure switch'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2368e1e86064f682b1463bea097ed7af5d0645312c633b746f977f46a2326814
+      expected_sha256: 'sha256:ed560f4a0b32b201133f44e700a89b9e128c2c0ce684c8b351116bae60b442c4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-manocontact-20261224-2368e1e8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/us/ti/oil-pressure-switch/index-2.jsp
+      Gammes servies : filtre-a-huile.
+      Portée : page technique en anglais, manocontact d’huile : rôle, causes de panne, contrôles.
+      Passage : « It monitors the oil pressure and turns off or on a warning light or controls an oil pressure indicator. »
+  - slug: hella_temoin_pompe_huile
+    title: 'HELLA — Suzuki Alto (GF), témoin de pression d’huile allumé pendant la marche'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f0724c056b895cdcf82df225434af42df72e950a396f4513e174e6794cdf13c1
+      expected_sha256: 'sha256:ce98c0bf6c81057559fd7e9e279bf79f84ea95d8d37c636ca9d95daa5d5df91d'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-suzuki-20261224-f0724c05.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/be-fr/bi/suzuki-alto-gf-le-temoin-davertissement-de-pression-dhuile-sallume-pendant-la-marche-le-niveau-dhuile-est-correct/
+      Gammes servies : filtre-a-huile.
+      Portée : Suzuki Alto (GF) 2009-2015, moteur 1.0 K10B seulement. Ne vaut pas pour un autre modèle.
+      Passage : « Si aucun défaut n'est alors détecté, la pompe à huile moteur doit être remplacée. »
+  - slug: mann_filter_qualite_origine
+    title: 'MANN-FILTER — première monte et rechange indépendante (qualité OE)'
+    type: marketing
+    publisher: 'MANN-FILTER'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0b6ae1f2b5772cf05f79e6c6c0191f396ed9f061104d3013af700a444c726253
+      expected_sha256: 'sha256:bd4a9ba597d95f735a1d6cbd03054c408c0c83421228c4ad290558394f438987'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-mo-mann-qualite-oe-20261224-0b6ae1f2.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mann-filter.com/mea-fr/actualites/qualite-oe.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de marque en français. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « MANN-FILTER – pour la première monte et la rechange indépendante. »
+  - slug: kia_precautions_compartiment_moteur
+    title: 'Kia, notice TK1 2026 — Maintenance services, précautions d’entretien'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a1ceaf13ca088d0a8cee5000e3b65537de529913b60b17a35621139ade42fed
+      expected_sha256: 'sha256:78807d4d8cc2029c962d16c7c795641d172a1ae3e78058354c1de0ba27974e27'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-entretien-precautions-2026122-7a1ceaf1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00769.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, code TK1 et année 2026 lus dans l’adresse (nom commercial non lu dans la page). Précautions diesel comprises.
+      Passage : « Never work on the injection system with the engine running or within 30 seconds after shutting off the engine. »
+  - slug: kia_niveau_huile_moteur
+    title: 'Kia, notice CK 2021 — Checking the engine oil level'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ef47a5649a3ea255e2710d617f07943315800d9bfc75b376cf3badcf92dae55a
+      expected_sha256: 'sha256:86c62bbb9ab43dd78fe280a7a037d62f44b03fde729915cd213d7cf694afd08e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-niveau-20261224-ef47a564.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, code CK et année 2021 lus dans l’adresse (nom commercial non lu dans la page). Moteurs essence 2.5 T-GDi et 3.3 T-GDi : le temps d’attente ne vaut que pour eux.
+      Passage : « Do not overfill the engine oil. »
+  - slug: kia_temoin_pression_huile
+    title: 'Kia, notice en ligne — Warning lights, témoin de pression d’huile'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d8a42841f7aacc51f73bde1337d550d1482c2cdb10ec90665a9897bae92d9067
+      expected_sha256: 'sha256:be312a07db77fec155eb67c21fe858b0839e19e4c8dd7b88c0313da6c0fa36ca'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-temoin-pression-20261224-d8a42841.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, modèle et année non lus dans la page ni dans l’adresse.
+      Passage : « When engine oil pressure decreases due to insufficient engine oil, etc., the Engine Oil Pressure warning light will illuminate. »
+  - slug: kia_ventilateur_moteur
+    title: 'Kia, notice en ligne — Checking the coolant level, ventilateur électrique'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6c6d64511ed44b43c714bf37677b04fd2e6becfd763e6d0ea8e044c4a8a9abf9
+      expected_sha256: 'sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/dacd0df4-08d2-43db-a78f-508701913bca/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, modèle et année non lus dans la page ni dans l’adresse.
+      Passage : « Use extreme caution when working near the blades of the cooling fan »
+  - slug: ryco_clapets_filtre_huile
+    title: 'Ryco — What Are The Different Valves, Their Purpose and Operation'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-35a300683d69eebadd4586f18f397ca35659abf30bc071a81cdb6a3b8bb6dcc9
+      expected_sha256: 'sha256:bebe3eb9a2b036f9310e45d1ea18772edc058dc00dedeca6cd798766b7ec1c09'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-clapets-20261224-35a30068.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/oil-filter-valves
+      Gammes servies : filtre-a-huile.
+      Portée : page générale en anglais, datée du 15 février 2024 : clapet anti-retour et clapet de décharge.
+      Passage : « Allows oil to bypass the filter if it is blocked »
+  - slug: ryco_syntec_filtre_huile
+    title: 'Ryco — Why You Need Ryco SynTec for your Performance Car'
+    type: marketing
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-dea05e2e3318222380358089ec77c0b50736348270e99754c4bd61f028803c43
+      expected_sha256: 'sha256:f4b30e39092e432db5ff707557c719cb9a878c5cf9b7d19d74edac87e22a7d7b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-syntec-20261224-dea05e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/why-you-need-ryco-syntec-for-your-performance-car
+      Gammes servies : filtre-a-huile.
+      Portée : article de vente en anglais, daté du 21 octobre 2024. Chiffre de filtration à ne pas reprendre.
+      Passage : « includes a silicone anti-drain valve that keeps the oil filter full of oil between start-ups »

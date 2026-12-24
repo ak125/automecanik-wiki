@@ -752,7 +752,7 @@ Faire contrôler les plaquettes à chaque entretien. Les contrôler plus souvent
 
 Leur durée de vie n'est pas fixe : elle change avec la conduite, le trajet et la matière de la garniture. L'épaisseur minimale dépend du véhicule : suivre la limite du constructeur.
 
-Selon Brembo, après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/entretien/comment-%C3%A9viter-le-blocage-par-adh%C3%A9rence-des-plaquettes-de-frein-les-conseils-de-brembo-252680), après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale.
 
 Surveiller aussi le niveau du liquide de frein : il baisse un peu quand les plaquettes s'usent. S'il est très bas, une fuite est possible. Faire contrôler les freins tout de suite, sans se contenter d'en rajouter.
 
@@ -773,7 +773,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -804,7 +804,7 @@ Confier le travail à un professionnel dans ces cas :
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
 3. Desserrer un peu les écrous de roue, puis lever la voiture aux points de levage prévus.
 4. Poser tout de suite la voiture sur des chandelles.
-5. Mettre des gants et un masque, puis démonter la roue. Selon Brembo, certaines pièces ont des bords coupants.
+5. Mettre des gants et un masque, puis démonter la roue. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), certaines pièces ont des bords coupants.
 6. Travailler un côté à la fois : l'autre côté sert de modèle.
 7. Débrancher le témoin d'usure avant de sortir l'étrier.
 8. Noter la place et le sens des plaquettes, des ressorts et des clips.
@@ -821,7 +821,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Contrôler le soufflet du piston et vérifier que l'étrier glisse librement sur ses guides. Remplacer les pièces abîmées.
 4. Ouvrir le réservoir de liquide de frein et surveiller le niveau : il monte quand le piston recule. Retirer un peu de liquide avant qu'il déborde.
 5. Éviter tout contact de ce liquide avec la peau et les yeux. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin. Sur la peinture, laver aussitôt à l'eau : il l'abîme.
-6. Repousser le piston lentement avec un repousse-piston. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
+6. Repousser le piston lentement avec un repousse-piston. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501), sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. À l'arrière, certains pistons se poussent et d'autres se vissent : vérifier d'abord le type de l'étrier.
 7. Monter les ressorts et les clips neufs, à la même place que les anciens.
 8. Monter les plaquettes, garniture contre le disque. Respecter la flèche ou le sens noté au démontage.
 9. Vérifier que les plaquettes bougent librement dans leur logement.
@@ -832,7 +832,7 @@ Confier le travail à un professionnel dans ces cas :
 14. Remonter la roue, reposer la voiture au sol, puis serrer les écrous au couple donné par le constructeur. Selon Kia, la roue doit être bien plaquée et ses écrous sans huile ni graisse, sinon elle peut se détacher.
 15. Avant de démarrer le moteur, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle devienne ferme : selon ATE, sans cela, le premier freinage ne marche pas. Pour la façon d'appuyer, suivre la consigne du constructeur.
 16. Si la pédale reste molle ou change sous le pied, ne pas rouler : faire contrôler les freins.
-17. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+17. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
@@ -843,7 +843,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier qu'il n'y a aucune fuite.
-- Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage. Compléter seulement avec du liquide neuf prévu pour la voiture.
+- Vérifier le niveau du liquide de frein, sans dépasser le repère maximum. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage. Compléter seulement avec du liquide neuf prévu pour la voiture.
 - Frein de stationnement électrique : terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
 - Faire un premier essai à basse vitesse, sans bruit ni vibration, en gardant plus de distance : les plaquettes neuves freinent un peu moins bien au début.
 - Rodage : pendant les premières centaines de kilomètres, éviter les freinages brusques.
@@ -886,7 +886,7 @@ Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, co
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Jurid appartient à Tenneco, Delphi à PHINIA : deux éditeurs de plus. Kia parle pour ses voitures ; seules ses consignes générales sont retenues, comme seconde source.
 
-Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
@@ -894,14 +894,14 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice ou à un professionnel quand le geste le demande. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7). Aucune source captée ne tranche ces écarts.
 
-- **Graisse** : ZF n'en met pas sur le système électrique TRW. ATE conseille une graisse à haute température sur les points de contact. Brembo n'en met que si elle est fournie. Seule l'interdiction sur la garniture et le disque est commune. **Non repris dans le texte affiché.**
-- **Nettoyage** : ATE cite une brosse métallique et un nettoyant pour freins. Brembo refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
-- **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Méthode non reprise dans le texte affiché**, qui dit seulement de surveiller les autres pistons.
-- **Témoin d'usure déposé** : HELLA et Delphi le remplacent. Une page Brembo permet de rebrancher l'ancien s'il est intact. **Non repris dans le texte affiché.**
+- **Graisse** : ZF n'en met pas sur le système électrique TRW. ATE conseille une graisse à haute température sur les points de contact. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) n'en met que si elle est fournie. Seule l'interdiction sur la garniture et le disque est commune. **Non repris dans le texte affiché.**
+- **Nettoyage** : ATE cite une brosse métallique et un nettoyant pour freins. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
+- **Étrier à plusieurs pistons** : une page [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501) recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Méthode non reprise dans le texte affiché**, qui dit seulement de surveiller les autres pistons.
+- **Témoin d'usure déposé** : HELLA et Delphi le remplacent. Une page [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) permet de rebrancher l'ancien s'il est intact. **Non repris dans le texte affiché.**
 - **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE fait pomper jusqu'à ce que la pédale soit dure. **Non repris dans le texte affiché.**
-- **Qui peut faire le travail** : Brembo et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier équipé. **Non repris dans le texte affiché.**
+- **Qui peut faire le travail** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier équipé. **Non repris dans le texte affiché.**
 - **Seuil d'usure** : les éditeurs donnent des épaisseurs et des kilométrages différents. **Non repris dans le texte affiché.**
-- **Rodage** : 200 kilomètres pour ATE et une notice Brembo ; 300 pour Jurid, Delphi et une autre page Brembo. La façon de freiner change aussi. **Non repris dans le texte affiché**, qui dit seulement « les premières centaines de kilomètres », sans freinage brusque.
+- **Rodage** : 200 kilomètres pour ATE et une notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) ; 300 pour Jurid, Delphi et une autre page Brembo. La façon de freiner change aussi. **Non repris dans le texte affiché**, qui dit seulement « les premières centaines de kilomètres », sans freinage brusque.
 - **Niveau de liquide très bas** : ATE demande de ne rien ajouter et de consulter ; HELLA complète et contrôle le circuit ; Kia fait contrôler. **Le complément n'est pas repris** : le texte demande le contrôle, commun aux trois.
 
 ### Valeur chiffrée
@@ -912,13 +912,13 @@ Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- Selon Brembo, après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale ;
-- Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/entretien/comment-%C3%A9viter-le-blocage-par-adh%C3%A9rence-des-plaquettes-de-frein-les-conseils-de-brembo-252680), après un long arrêt, la rouille peut coller les plaquettes aux disques et allonger la distance d'arrêt : avant de prendre la route, avancer et reculer un peu en appuyant légèrement sur la pédale ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
 - Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin ;
 - selon ATE, sans cela, le premier freinage ne marche pas ;
-- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints ;
-- Selon Brembo, certaines pièces ont des bords coupants : mettre des gants ;
-- Selon Brembo, reculer un piston peut faire sortir les autres : les surveiller tous ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), certaines pièces ont des bords coupants : mettre des gants ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501), reculer un piston peut faire sortir les autres : les surveiller tous ;
 - selon ATE, le freinage n'est plus équilibré.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
@@ -927,7 +927,7 @@ Aucune.
 
 ### Faits à un seul éditeur, hors du texte
 
-Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins (Brembo) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE) ; Un outil pointu peut abîmer les pièces quand on retire les plaquettes (Brembo).
+Homologation marquée au dos de la plaquette (HELLA) ; Même marque et même type sur l'essieu (ATE) ; Des plaquettes usées font surchauffer les freins ([Brembo](https://www.bremboparts.com/europe/fr/support/car/entretien/comment-puis-je-savoir-si-mes-plaquettes-de-frein-sont-us%C3%A9es-335458)) ; Se renseigner sur l'assurance avant de faire soi-même les freins (ATE) ; Témoin d'usure toujours neuf (Delphi, HELLA) ; Rodage de 200 kilomètres (ATE, Brembo) ; Nettoyant pour freins, brosse métallique (ATE, HELLA) ; Serrage des roues « en croix » (ATE) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE) ; Un outil pointu peut abîmer les pièces quand on retire les plaquettes (Brembo).
 
 ### FAQ
 

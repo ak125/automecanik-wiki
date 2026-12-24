@@ -683,7 +683,7 @@ Remplacer un étrier oblige à ouvrir le circuit de freinage, puis à le purger,
 
 ## Précautions de sécurité
 
-Selon Brembo, un étrier mal monté peut provoquer un accident : au moindre doute, confier le travail à un professionnel.
+Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un étrier mal monté peut provoquer un accident : au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
@@ -723,7 +723,7 @@ Confier le travail à un professionnel dans ces cas :
 8. Tenir le ressort de maintien pendant qu'on le retire : il est tendu et peut blesser.
 9. Avant de repousser un piston, contrôler le niveau du liquide dans le bocal : il monte et peut déborder. À l'arrière, certains pistons se poussent et d'autres se vissent.
 10. Fermer le circuit avec la méthode du constructeur, pour que le liquide ne s'écoule pas. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
-11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide.
+11. Desserrer le raccord du flexible avant de retirer les vis de l'étrier, puis suivre l'ordre donné par le constructeur. Tenir l'étrier : s'il pend, le flexible peut être abîmé. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), garder le flexible en hauteur pour limiter la fuite de liquide.
 12. Essuyer aussitôt le liquide qui coule, puis laver à l'eau : il abîme la peinture. Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin.
 13. Contrôler le flexible et le remplacer s'il est abîmé.
 
@@ -744,7 +744,7 @@ Confier le travail à un professionnel dans ces cas :
 13. Frein à main électrique : le remettre en service avec l'outil de diagnostic.
 14. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 15. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale, selon la méthode du constructeur. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
-16. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+16. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
@@ -755,8 +755,8 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale est ferme.
-- Vérifier que le niveau du liquide est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
-- Vérifier que l'étrier ne fuit pas : selon Brembo, le faire aussi moteur en marche.
+- Vérifier que le niveau du liquide est entre les repères minimum et maximum. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier que l'étrier ne fuit pas : selon [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501), le faire aussi moteur en marche.
 - Si tout est bon, faire un premier essai à basse vitesse.
 
 ## Marques & qualité
@@ -797,7 +797,7 @@ Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux édi
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
-Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : la graisse sur la garniture ou le disque peut faire mal freiner la voiture ([Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) et HELLA, donc sans nom) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
@@ -805,14 +805,14 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice du véhicule ou du fabricant de la pièce. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Purge d'un étrier livré rempli de liquide** : la même page ATE dit qu'il ne demande pas de purge supplémentaire, puis qu'il est recommandé de purger. La page ATE sur les flexibles et la notice Brembo demandent une purge après toute ouverture du circuit. Le texte demande la purge en règle générale et renvoie à la notice pour l'étrier prérempli. **Non repris dans le texte affiché.**
-- **Graissage des guides** : HELLA cite un lubrifiant à base de silicone, Brembo une graisse propre à chaque élément. ATE vend des étriers électriques aux manchons de guidage sans lubrification. **Non repris dans le texte affiché.**
-- **Nettoyage du support** : HELLA cite une brosse métallique, Brembo écarte les outils durs. **Non repris dans le texte affiché.**
-- **Fermeture du circuit** : ATE obture la conduite avec un outil, Brembo cale la pédale. **Non repris dans le texte affiché.**
-- **Ordre entre le flexible et les vis** : ATE déconnecte le flexible puis retire les vis ; Brembo desserre le raccord, retire les vis, puis détache le flexible. Commun aux deux : le raccord est desserré avant de retirer les vis. **Le reste n'est pas repris dans le texte affiché.**
+- **Purge d'un étrier livré rempli de liquide** : la même page ATE dit qu'il ne demande pas de purge supplémentaire, puis qu'il est recommandé de purger. La page ATE sur les flexibles et la notice [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) demandent une purge après toute ouverture du circuit. Le texte demande la purge en règle générale et renvoie à la notice pour l'étrier prérempli. **Non repris dans le texte affiché.**
+- **Graissage des guides** : HELLA cite un lubrifiant à base de silicone, [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) une graisse propre à chaque élément. ATE vend des étriers électriques aux manchons de guidage sans lubrification. **Non repris dans le texte affiché.**
+- **Nettoyage du support** : HELLA cite une brosse métallique, [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) écarte les outils durs. **Non repris dans le texte affiché.**
+- **Fermeture du circuit** : ATE obture la conduite avec un outil, [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) cale la pédale. **Non repris dans le texte affiché.**
+- **Ordre entre le flexible et les vis** : ATE déconnecte le flexible puis retire les vis ; [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) desserre le raccord, retire les vis, puis détache le flexible. Commun aux deux : le raccord est desserré avant de retirer les vis. **Le reste n'est pas repris dans le texte affiché.**
 - **Ordre des roues à la purge** : seul HELLA en donne un, et précise qu'il change selon le véhicule. **Non repris dans le texte affiché.**
-- **Appui sur la pédale après la pose** : HELLA limite la course, Brembo demande un appui fort moteur en marche. **Non repris dans le texte affiché.**
-- **Ressorts et accessoires** : Brembo les remplace à chaque fois, HELLA selon leur état ou leur âge. **Non repris dans le texte affiché.**
+- **Appui sur la pédale après la pose** : HELLA limite la course, [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) demande un appui fort moteur en marche. **Non repris dans le texte affiché.**
+- **Ressorts et accessoires** : [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) les remplace à chaque fois, HELLA selon leur état ou leur âge. **Non repris dans le texte affiché.**
 
 ### Rien trouvé dans les sources captées
 
@@ -823,12 +823,12 @@ Tuyau plongé dans le liquide pour ne pas réaspirer d'air pendant la purge. Rec
 Elles sont affichées « Selon … » et remises au département 11 :
 
 - Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit ;
-- Selon Brembo, garder le flexible en hauteur pour limiter la fuite de liquide ;
-- Selon Brembo, chercher les fuites aussi moteur en marche ;
+- Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), garder le flexible en hauteur pour limiter la fuite de liquide ;
+- Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), chercher les fuites aussi moteur en marche ;
 - Selon ATE, la voiture peut devenir difficile à maîtriser dans un freinage d'urgence : ne pas rouler et faire réparer ;
-- Selon Brembo, un étrier mal monté peut provoquer un accident : au moindre doute, confier le travail à un professionnel ;
+- Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un étrier mal monté peut provoquer un accident : au moindre doute, confier le travail à un professionnel ;
 - Selon Kia, en cas de projection dans les yeux, rincer tout de suite à grande eau et voir un médecin ;
-- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+- Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 

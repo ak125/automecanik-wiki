@@ -593,7 +593,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -646,7 +646,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale de frein a retrouvé une course normale.
-- Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que la prise du témoin est branchée.
 - Remise à zéro : la contrôler comme le demande la notice du véhicule.
 - Si tout est bon, faire un premier essai à basse vitesse.
@@ -689,7 +689,7 @@ Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux édi
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
-Dangers complétés (mandat MV, 2026-12-24) : le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
@@ -697,10 +697,10 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice du véhicule ou du fabricant de la pièce. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7). Aucune source captée ne tranche ces écarts.
 
-- **Réemploi d'un témoin intact** : HELLA demande toujours un témoin neuf avec des plaquettes neuves. Delphi et la page Brembo des capteurs le conseillent. Une notice Brembo de montage admet de rebrancher l'ancien s'il n'est pas endommagé. **Non repris dans le texte affiché.**
+- **Réemploi d'un témoin intact** : HELLA demande toujours un témoin neuf avec des plaquettes neuves. Delphi et la page [Brembo](https://bremboparts.com/america/en/products/prime/wear-sensors) des capteurs le conseillent. Une notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) de montage admet de rebrancher l'ancien s'il n'est pas endommagé. **Non repris dans le texte affiché.**
 - **Nombre de témoins** : Delphi écrit entre un et quatre, HELLA deux ou quatre, ZF deux plaquettes sur quatre en règle générale. **Non repris dans le texte affiché**, qui dit seulement que le nombre change selon la voiture.
 - **Circuit électrique** : pour Delphi, le contact avec le disque ouvre le circuit ; pour HELLA, il le ferme. **Non repris dans le texte affiché**, qui dit seulement que le contact allume le voyant.
-- **Course de la pédale après la pose** : HELLA la limite, Brembo demande d'appuyer jusqu'à une course correcte. **Non repris dans le texte affiché.**
+- **Course de la pédale après la pose** : HELLA la limite, [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) demande d'appuyer jusqu'à une course correcte. **Non repris dans le texte affiché.**
 
 ### Rien trouvé dans les sources captées
 
@@ -710,7 +710,7 @@ Interdiction de ponter ou de supprimer le témoin ; extinction du voyant sur une
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 
@@ -718,7 +718,7 @@ Certaines BMW : remettre l'affichage d'entretien à zéro avec un appareil de di
 
 ### Faits à un seul éditeur, hors du texte
 
-Contrôle des plaquettes à chaque entretien (ATE) ; Un témoin intégré ne se démonte pas (Delphi) ; Deux ou quatre témoins selon la voiture (HELLA) ; Témoin neuf à chaque changement de plaquettes (HELLA, Delphi, Brembo) ; Remise à zéro avec un appareil de diagnostic (HELLA) ; Ne jamais ponter ni supprimer le témoin (aucune source) ; La chaleur des freins abîme le câble et les attaches du témoin (Delphi) ; Contrôler que le témoin est bien fixé (HELLA) ; Serrage des roues « en croix » (ATE) ; Risque d'une prise oubliée ou d'un témoin posé au hasard (aucune source) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
+Contrôle des plaquettes à chaque entretien (ATE) ; Un témoin intégré ne se démonte pas (Delphi) ; Deux ou quatre témoins selon la voiture (HELLA) ; Témoin neuf à chaque changement de plaquettes (HELLA, Delphi, [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496)) ; Remise à zéro avec un appareil de diagnostic (HELLA) ; Ne jamais ponter ni supprimer le témoin (aucune source) ; La chaleur des freins abîme le câble et les attaches du témoin (Delphi) ; Contrôler que le témoin est bien fixé (HELLA) ; Serrage des roues « en croix » (ATE) ; Risque d'une prise oubliée ou d'un témoin posé au hasard (aucune source) ; Un étrier électrique peut être abîmé si on le démonte sans outil de diagnostic (ATE).
 
 ### FAQ
 

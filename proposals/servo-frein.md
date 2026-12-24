@@ -667,15 +667,15 @@ Confier la voiture à un professionnel dans ces cas :
 1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
 2. Dégager l'accès et débrancher les fils et le tuyau de dépression avec la méthode du constructeur.
 3. Si la notice demande d'ouvrir le circuit, protéger la carrosserie avec des chiffons, placer un récipient sous les raccords, puis dévisser les tuyaux de frein. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
-4. Détacher le maître-cylindre du servofrein. Selon Brembo, ne pas plier ni déformer les tuyaux de frein. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
+4. Détacher le maître-cylindre du servofrein. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), ne pas plier ni déformer les tuyaux de frein. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 5. Détacher le servofrein de la pédale, retirer ses fixations, puis le sortir avec la méthode du constructeur.
 
 ## Remontage de la pièce
 
 1. Préparer la pièce neuve et ses joints comme le demande sa notice.
 2. Fixer le servofrein et le relier à la pédale avec la méthode du constructeur.
-3. Contrôler le joint entre le servofrein et le maître-cylindre : selon Brembo, il doit être bien placé et en bon état.
-4. Remettre le maître-cylindre. Selon Brembo, la tige du servofrein qui le pousse doit être bien en place.
+3. Contrôler le joint entre le servofrein et le maître-cylindre : selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), il doit être bien placé et en bon état.
+4. Remettre le maître-cylindre. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), la tige du servofrein qui le pousse doit être bien en place.
 5. Revisser les tuyaux de frein s'ils ont été défaits. Serrer les fixations et les raccords à la valeur donnée par le constructeur.
 6. Rebrancher le tuyau de dépression et les fils avec la méthode du constructeur.
 7. Si le circuit a été ouvert, remplir avec le liquide neuf, puis purger jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
@@ -694,7 +694,7 @@ Confier la voiture à un professionnel dans ces cas :
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
 - Voiture à l'arrêt, frein à main serré et moteur en marche, vérifier que la pédale n'est plus dure.
-- Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier le niveau du liquide et l'absence de fuite. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le voyant de frein est éteint.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -738,7 +738,7 @@ Fiche **nouvelle, proposée le 2026-12-24 (mandat MT)**, sans promotion. Aucune 
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : sept dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
-Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
@@ -746,11 +746,11 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexi
 
 Aucun de ces points n'est affirmé dans le texte affiché. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Difficulté de la pose** : ATE et ZF disent leurs servofreins simples à monter ; Brembo et HELLA réservent le travail sur ces pièces à des personnes qualifiées. Le texte demande une vraie expérience, sinon un professionnel.
+- **Difficulté de la pose** : ATE et ZF disent leurs servofreins simples à monter ; [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) et HELLA réservent le travail sur ces pièces à des personnes qualifiées. Le texte demande une vraie expérience, sinon un professionnel.
 
 ### Limites
 
-Aucune source admise ne déroule le remplacement du servofrein. Les étapes sourcées viennent de la notice Brembo du maître-cylindre, qui se fixe dessus ; les autres renvoient à la méthode du constructeur.
+Aucune source admise ne déroule le remplacement du servofrein. Les étapes sourcées viennent de la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) du maître-cylindre, qui se fixe dessus ; les autres renvoient à la méthode du constructeur.
 
 ### Faits à un seul éditeur, hors du texte
 

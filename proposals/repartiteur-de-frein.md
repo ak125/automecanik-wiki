@@ -616,7 +616,7 @@ Ce travail touche directement au freinage. Confier la voiture à un professionne
 2. Caler les roues restées au sol. Lever la voiture au point prévu par le constructeur, puis la poser sur des chandelles.
 3. Repérer la place de chaque tuyau, pour le remettre au même endroit.
 4. Protéger la carrosserie avec des chiffons et placer un récipient sous les raccords.
-5. Dévisser les tuyaux de frein. Selon Brembo, ne pas les abîmer ni les déformer.
+5. Dévisser les tuyaux de frein. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), ne pas les abîmer ni les déformer.
 6. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 7. Retirer les fixations et sortir le répartiteur avec la méthode du constructeur.
 
@@ -681,21 +681,21 @@ Seulement avec une vraie expérience des freins et de la purge. Sinon, confier l
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MU)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : trois dans cette fiche (ZF, Brembo, ATE), à confirmer par le département 11. Les pages d'une même marque comptent pour un éditeur.
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : trois dans cette fiche (ZF, [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), ATE), à confirmer par le département 11. Les pages d'une même marque comptent pour un éditeur.
 
 ### Écarts entre sources
 
 Aucun de ces points n'est affirmé dans le texte affiché. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Qui peut faire le travail** : amateur bien équipé (ATE, à propos des fuites) ou technicien qualifié (Brembo, à propos du maître-cylindre). Le texte demande une vraie expérience, sinon un professionnel.
+- **Qui peut faire le travail** : amateur bien équipé (ATE, à propos des fuites) ou technicien qualifié ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), à propos du maître-cylindre). Le texte demande une vraie expérience, sinon un professionnel.
 
 ### Limites
 
-Deux pages parlent de la pièce, ATE et Brembo, et seulement de son rôle, de sa qualité et de ses raccords. Aucune ne décrit ses pannes, son réglage ni son remplacement. Les signes, le démontage, le remontage et la purge viennent de sources sur le circuit de freinage en général.
+Deux pages parlent de la pièce, ATE et [Brembo](https://www.bremboparts.com/europe/fr/catalogue/hydraulic/R_61_003), et seulement de son rôle, de sa qualité et de ses raccords. Aucune ne décrit ses pannes, son réglage ni son remplacement. Les signes, le démontage, le remontage et la purge viennent de sources sur le circuit de freinage en général.
 
 ### Faits à un seul éditeur, hors du texte
 
-Correcteur asservi à la charge à commande hydraulique, corps en aluminium plus léger, structure commune aux variantes (ATE) ; corps en fonte, filetages chiffrés (Brembo) ; répartiteur électronique lié à l'ABS, qui remplace la pièce mécanique (Wikipédia, qui ne sert qu'à corroborer).
+Correcteur asservi à la charge à commande hydraulique, corps en aluminium plus léger, structure commune aux variantes (ATE) ; corps en fonte, filetages chiffrés ([Brembo](https://www.bremboparts.com/europe/fr/catalogue/hydraulic/R_61_003)) ; répartiteur électronique lié à l'ABS, qui remplace la pièce mécanique (Wikipédia, qui ne sert qu'à corroborer).
 
 ### FAQ
 

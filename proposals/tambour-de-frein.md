@@ -688,7 +688,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -699,7 +699,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 ## Vérifier la pièce avant le remontage
 
 - Vérifier que les [tambours de frein](/pieces/tambour-de-frein-123.html) conviennent à la marque et au modèle de la voiture, avec la notice de la pièce.
-- Regarder si le tambour neuf porte une protection contre la rouille : un film d'huile, par exemple. Selon Brembo, l'enlever là où frottent les mâchoires, sauf indication contraire.
+- Regarder si le tambour neuf porte une protection contre la rouille : un film d'huile, par exemple. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), l'enlever là où frottent les mâchoires, sauf indication contraire.
 - Contrôler la partie du tambour qui s'appuie sur le moyeu, au centre de la roue : elle doit être sans rouille.
 - Contrôler les cylindres de roue : aucune fuite.
 - Contrôler les mâchoires et leurs ressorts. Remplacer les pièces usées ou abîmées.
@@ -749,8 +749,8 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale de frein a une course normale.
-- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
-- Selon Brembo, vérifier que le frein à main fonctionne correctement.
+- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), vérifier que le frein à main fonctionne correctement.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
 
@@ -792,39 +792,39 @@ Les fabricants réservent ce travail à un atelier ou à une personne qualifiée
 
 Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplacera la proposition #162 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les notices Brembo comptent pour un, les pages ATE aussi.
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les notices [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) comptent pour un, les pages ATE aussi.
 
 Dangers complétés (mandat MV, 2026-12-24) : le blocage d'une roue arrière peut faire déraper la voiture (« Selon ZF », seul éditeur à nommer ce risque). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
-Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; le risque d'un mauvais niveau de liquide est écrit avec « Selon Brembo » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; le risque d'un mauvais niveau de liquide est écrit avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 
 Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les sources ont en commun, puis renvoie à la notice. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Mâchoires et tambour** : Brembo recommande de changer les mâchoires à chaque remplacement des tambours ; ZF demande de changer le système complet quand le frein est défectueux ; ATE ne rend le tambour obligatoire que s'il a atteint sa cote d'usure ou s'il est ovalisé. Le texte dit que changer les mâchoires avec les tambours est conseillé.
-- **Tambour marqué** : Brembo admet de l'usiner dans une limite chiffrée ; ZF déconseille un tambour proche du diamètre maximal. **Usinage non repris.**
-- **Protection du tambour neuf** : Brembo demande de l'enlever sur les surfaces de travail et d'appui, sauf indication contraire ; ATE vend des tambours revêtus à montage rapide. Le texte renvoie à la notice.
+- **Mâchoires et tambour** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) recommande de changer les mâchoires à chaque remplacement des tambours ; ZF demande de changer le système complet quand le frein est défectueux ; ATE ne rend le tambour obligatoire que s'il a atteint sa cote d'usure ou s'il est ovalisé. Le texte dit que changer les mâchoires avec les tambours est conseillé.
+- **Tambour marqué** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) admet de l'usiner dans une limite chiffrée ; ZF déconseille un tambour proche du diamètre maximal. **Usinage non repris.**
+- **Protection du tambour neuf** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) demande de l'enlever sur les surfaces de travail et d'appui, sauf indication contraire ; ATE vend des tambours revêtus à montage rapide. Le texte renvoie à la notice.
 - **Rouille légère sur la surface de freinage d'un tambour neuf** : HELLA la dit sans gravité ; ATE demande de contrôler la corrosion d'un tambour en service. Ce ne sont pas les mêmes situations.
-- **Rodage** : ATE annonce un rodage rapide ; Brembo donne une distance. **Non repris**, le texte renvoie au fabricant.
-- **Réglage du rattrapage de l'usure** : à zéro avec des mâchoires neuves (notice Brembo des tambours), à ne pas toucher (notice Brembo des mâchoires). **Non repris.**
+- **Rodage** : ATE annonce un rodage rapide ; [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) donne une distance. **Non repris**, le texte renvoie au fabricant.
+- **Réglage du rattrapage de l'usure** : à zéro avec des mâchoires neuves (notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) des tambours), à ne pas toucher (notice Brembo des mâchoires). **Non repris.**
 
 ### Une seule source, non repris
 
-- Limite d'usinage et distance de rodage (Brembo), durée de vie et rythme de contrôle en kilomètres (ATE), épaisseur minimale des garnitures (ZF).
+- Limite d'usinage et distance de rodage ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494)), durée de vie et rythme de contrôle en kilomètres (ATE), épaisseur minimale des garnitures (ZF).
 
 ### Précautions à un seul éditeur, à confirmer
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
 - Selon ZF, ne pas réutiliser un tambour trop proche du diamètre maximal ;
-- Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
-- Selon Brembo, enlever la protection du tambour neuf là où frottent les mâchoires, sauf indication contraire ;
-- Selon Brembo, vérifier que le frein à main fonctionne correctement.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), enlever la protection du tambour neuf là où frottent les mâchoires, sauf indication contraire ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494), vérifier que le frein à main fonctionne correctement.
 
 ### Faits à un seul éditeur, hors du texte
 
-Tambour ovalisé et vibrations dans la pédale (ATE) ; déplacement régulier d'un véhicule longtemps immobilisé (Brembo) ; garniture détachée qui bloque la roue (ZF) ; un côté à la fois, l'autre servant de modèle (Brembo) ; joints de roulement neufs (Brembo). Vis d'extraction du tambour, tambour fissuré et réglage par le trou du support : aucune source.
+Tambour ovalisé et vibrations dans la pédale (ATE) ; déplacement régulier d'un véhicule longtemps immobilisé ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494)) ; garniture détachée qui bloque la roue (ZF) ; un côté à la fois, l'autre servant de modèle (Brembo) ; joints de roulement neufs (Brembo). Vis d'extraction du tambour, tambour fissuré et réglage par le trou du support : aucune source.
 
 ### FAQ
 

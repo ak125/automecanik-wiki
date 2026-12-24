@@ -687,7 +687,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -751,8 +751,8 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale de frein a une course normale.
-- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
-- Selon Brembo, vérifier que le frein à main fonctionne correctement.
+- Vérifier le niveau du liquide de frein et l'absence de fuite. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), vérifier que le frein à main fonctionne correctement.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 - Pour les premiers kilomètres, suivre les consignes du fabricant de la pièce.
 
@@ -796,26 +796,26 @@ Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sa
 
 Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
-Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Les trois notices Brembo comptent pour un éditeur, les pages ATE aussi.
+Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Les trois notices [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498) comptent pour un éditeur, les pages ATE aussi.
 
-Dangers complétés (mandat MV, 2026-12-24) : l'encadré dit maintenant que de la graisse ou du liquide sur les garnitures fait mal freiner la voiture (ATE et Brembo, donc sans nom). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : l'encadré dit maintenant que de la graisse ou du liquide sur les garnitures fait mal freiner la voiture (ATE et [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), donc sans nom). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
-Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire ; le risque d'un mauvais niveau de liquide est écrit avec « Selon Brembo » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire ; le risque d'un mauvais niveau de liquide est écrit avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498) » (notice des plaquettes). La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice du véhicule ou du fabricant de la pièce. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Nettoyage du plateau et du tambour** : la notice Brembo des mâchoires demande un chiffon et un détergent sans huile minérale ; sa notice des kits demande un nettoyage à sec, au pinceau. **Non repris dans le texte affiché**, qui dit de ne pas souffler les freins.
-- **Réglage du rattrapage avant la pose du tambour** : la notice Brembo des tambours demande de le mettre à zéro avec des mâchoires neuves ; sa notice des mâchoires demande de ne pas toucher au réglage automatique. **Non repris dans le texte affiché.**
-- **Câble du frein à main** : décroché avant ou après la dépose des mâchoires, selon la notice Brembo. **Non repris dans le texte affiché.**
+- **Nettoyage du plateau et du tambour** : la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498) des mâchoires demande un chiffon et un détergent sans huile minérale ; sa notice des kits demande un nettoyage à sec, au pinceau. **Non repris dans le texte affiché**, qui dit de ne pas souffler les freins.
+- **Réglage du rattrapage avant la pose du tambour** : la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494) des tambours demande de le mettre à zéro avec des mâchoires neuves ; sa notice des mâchoires demande de ne pas toucher au réglage automatique. **Non repris dans le texte affiché.**
+- **Câble du frein à main** : décroché avant ou après la dépose des mâchoires, selon la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498). **Non repris dans le texte affiché.**
 - **Tambour changé avec les mâchoires** : ATE ne le demande pas à chaque fois ; ZF conseille de changer l'ensemble quand le frein est défectueux. **Non repris dans le texte affiché**, qui dit seulement qu'un tambour abîmé ou trop usé se remplace.
-- **Ressorts** : Brembo admet de remonter un ressort contrôlé et en bon état ; ZF conseille de changer toutes les pièces ensemble. **Non repris dans le texte affiché**, qui demande de changer les ressorts abîmés ou détendus.
-- **Rodage** : ATE annonce une efficacité immédiate ; Brembo demande un rodage. **Non repris dans le texte affiché.**
+- **Ressorts** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498) admet de remonter un ressort contrôlé et en bon état ; ZF conseille de changer toutes les pièces ensemble. **Non repris dans le texte affiché**, qui demande de changer les ressorts abîmés ou détendus.
+- **Rodage** : ATE annonce une efficacité immédiate ; [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498) demande un rodage. **Non repris dans le texte affiché.**
 
 ### Une seule source, non repris
 
-- Épaisseur minimale chiffrée de la garniture et perte de tension des ressorts (ZF), durée de vie et rythme de contrôle en kilomètres (ATE), distance de rodage (Brembo).
+- Épaisseur minimale chiffrée de la garniture et perte de tension des ressorts (ZF), durée de vie et rythme de contrôle en kilomètres (ATE), distance de rodage ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498)).
 
 ### Précautions à un seul éditeur, à confirmer
 
@@ -824,8 +824,8 @@ Elles sont affichées « Selon … » et remises au département 11 :
 - Selon ZF, ne pas remonter un tambour trop proche du diamètre maximal ;
 - Selon HELLA, une agrafe d'arrêt montée à la verticale peut rendre le freinage trop faible ;
 - Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein ;
-- Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
-- Selon Brembo, vérifier que le frein à main fonctionne correctement.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), ne jamais appuyer sur la pédale de frein quand un tambour est déposé ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), vérifier que le frein à main fonctionne correctement.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 
@@ -833,7 +833,7 @@ Certaines Renault, Citroën et Peugeot : bien placer l'agrafe d'arrêt du rattra
 
 ### Faits à un seul éditeur, hors du texte
 
-L'autre côté sert de modèle pendant le montage (Brembo) ; Ouverture au dos du frein pour voir la garniture (ZF) ; Graisse haute température sur les points d'appui du support (Brembo (HELLA parle de graisse pour freins, sans la température ni l'endroit)) ; Garniture décollée, cause d'une roue bloquée (ZF) ; Tambour ovalisé, pédale qui tremble (ATE) ; Diamètre maximal inscrit sur le tambour (ZF) ; Dates de montage du kit, image du catalogue (Brembo, ZF (chacun un des deux faits)) ; Usure selon la charge et la conduite (ATE) ; Frein à main actionné légèrement avant la pose du tambour (Brembo) ; Petit tambour logé au centre du disque (HELLA) ; Autoréglage à garder libre et lubrifié (Delphi) ; Mâchoires grippées (ATE) ; Pièces en caoutchouc contrôlées à la fin (Brembo) ; Travailler une roue à la fois (Brembo) ; Serrage des roues « en croix » (ATE).
+L'autre côté sert de modèle pendant le montage ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498)) ; Ouverture au dos du frein pour voir la garniture (ZF) ; Graisse haute température sur les points d'appui du support (Brembo (HELLA parle de graisse pour freins, sans la température ni l'endroit)) ; Garniture décollée, cause d'une roue bloquée (ZF) ; Tambour ovalisé, pédale qui tremble (ATE) ; Diamètre maximal inscrit sur le tambour (ZF) ; Dates de montage du kit, image du catalogue (Brembo, ZF (chacun un des deux faits)) ; Usure selon la charge et la conduite (ATE) ; Frein à main actionné légèrement avant la pose du tambour (Brembo) ; Petit tambour logé au centre du disque (HELLA) ; Autoréglage à garder libre et lubrifié (Delphi) ; Mâchoires grippées (ATE) ; Pièces en caoutchouc contrôlées à la fin (Brembo) ; Travailler une roue à la fois (Brembo) ; Serrage des roues « en croix » (ATE).
 
 ### FAQ
 

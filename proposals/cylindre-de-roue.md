@@ -682,7 +682,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
 4. Dégager les mâchoires avec la méthode du constructeur.
 5. Placer le récipient sous le raccord, puis fermer le circuit avec la méthode du constructeur. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
-6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau de frein.
+6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), ne pas abîmer ni déformer le tuyau de frein.
 7. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 8. Nettoyer le support avec le produit demandé par le fabricant.
 
@@ -710,7 +710,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier le niveau du liquide et l'absence de fuite. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le frein à main retient bien la voiture, puis le régler si besoin.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -754,7 +754,7 @@ Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplace
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Aucune phrase de cette fiche n'est affichée « Selon … ».
 
-Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
@@ -762,24 +762,24 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les sources ont en commun, puis renvoie à la notice. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Les deux côtés** : ATE le dit impératif, Brembo et HELLA le recommandent. Le texte conseille les deux côtés.
-- **Qui peut faire le travail** : ATE admet un amateur bien équipé ; Brembo et HELLA demandent un technicien qualifié. Le texte demande de l'expérience et le bon matériel, sinon un professionnel.
-- **Ordre du démontage** : la notice Brembo des cylindres dépose les mâchoires d'abord ; sa notice de kit change le cylindre dans un autre ordre. Le texte renvoie au constructeur.
-- **Mâchoires neuves avec le cylindre** : conseillées par Brembo dans tous les cas ; ATE vise celles que le liquide a salies. Le texte dit : usées ou salies.
-- **Nettoyage du support** : à sec ou au détergent selon les notices Brembo. Le texte renvoie au fabricant.
-- **Graissage** : les zones à graisser changent d'une notice Brembo à l'autre. **Non repris.**
+- **Les deux côtés** : ATE le dit impératif, [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) et HELLA le recommandent. Le texte conseille les deux côtés.
+- **Qui peut faire le travail** : ATE admet un amateur bien équipé ; [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) et HELLA demandent un technicien qualifié. Le texte demande de l'expérience et le bon matériel, sinon un professionnel.
+- **Ordre du démontage** : la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) des cylindres dépose les mâchoires d'abord ; sa notice de kit change le cylindre dans un autre ordre. Le texte renvoie au constructeur.
+- **Mâchoires neuves avec le cylindre** : conseillées par [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) dans tous les cas ; ATE vise celles que le liquide a salies. Le texte dit : usées ou salies.
+- **Nettoyage du support** : à sec ou au détergent selon les notices [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519). Le texte renvoie au fabricant.
+- **Graissage** : les zones à graisser changent d'une notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519) à l'autre. **Non repris.**
 
 ### Précautions à un seul éditeur, à confirmer
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- Selon Brembo, ne pas abîmer ni déformer le tuyau de frein ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), ne pas abîmer ni déformer le tuyau de frein ;
 - Selon ATE, la fuite peut rester cachée dans le tambour ;
 - Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
 
 ### Faits à un seul éditeur, hors du texte
 
-Vidange complète du liquide et réservoir lavé (Brembo) ; tambour usiné dans une limite (Brembo) ; repérer la place des pièces avant de démonter (Brembo) ; cylindre avec ou sans régulateur de pression (ATE). Diamètre du piston, geste sous le cache-poussière et propreté des raccords : aucune source.
+Vidange complète du liquide et réservoir lavé ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519)) ; tambour usiné dans une limite (Brembo) ; repérer la place des pièces avant de démonter (Brembo) ; cylindre avec ou sans régulateur de pression (ATE). Diamètre du piston, geste sous le cache-poussière et propreté des raccords : aucune source.
 
 ### FAQ
 

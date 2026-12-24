@@ -807,7 +807,7 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 La poussière des freins peut être nocive : ne jamais la souffler à l'air comprimé.
 
@@ -843,7 +843,7 @@ Confier le travail à un professionnel dans ces cas :
 4. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
 5. Contrôler le tambour : abîmé ou trop usé, il se remplace.
 6. Démonter les ressorts et les mâchoires, et décrocher le câble du frein à main, dans l'ordre donné par la notice.
-7. Kit avec cylindre : placer le récipient sous le raccord et fermer le circuit avec la méthode du constructeur. Dévisser le tuyau, puis retirer l'ancien cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau.
+7. Kit avec cylindre : placer le récipient sous le raccord et fermer le circuit avec la méthode du constructeur. Dévisser le tuyau, puis retirer l'ancien cylindre. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-cylindres-des-roues-280519), ne pas abîmer ni déformer le tuyau.
 8. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
 
@@ -915,7 +915,7 @@ Seulement avec de l'expérience et le bon outillage, car il faut souvent ouvrir 
 
 Révision **proposée le 2026-12-24 (mandat MU)**, sans promotion. Elle remplacera la proposition #174 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Six précautions à un seul éditeur, qui touchent au freinage ou à une fuite, sont affichées « Selon … », à confirmer par le département 11 : pédale et tambour démonté (Brembo), tuyau à ne pas déformer (Brembo), fuite cachée dans le tambour (ATE), purge par dépression (ATE), dérapage quand une roue se bloque (ZF), tambour trop proche du diamètre maximal (ZF).
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Six précautions à un seul éditeur, qui touchent au freinage ou à une fuite, sont affichées « Selon … », à confirmer par le département 11 : pédale et tambour démonté ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499)), tuyau à ne pas déformer (Brembo), fuite cachée dans le tambour (ATE), purge par dépression (ATE), dérapage quand une roue se bloque (ZF), tambour trop proche du diamètre maximal (ZF).
 
 La fiche décrit le kit du frein à tambour. Aucune source lue ne décrit un kit arrière pour frein à disque.
 
@@ -925,12 +925,12 @@ Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les so
 
 - **Tambour neuf avec le kit** : ATE ne le demande que si le tambour est trop usé ou ovalisé ; ZF conseille de remplacer le système complet quand le frein est défectueux. Le texte demande de contrôler, puis de remplacer si besoin.
 - **Contenu du kit** : tous citent les mâchoires et des accessoires ; ZF vend aussi des kits de mâchoires distincts de ses kits de frein. Le texte demande de vérifier la boîte.
-- **Qui peut faire le travail** : ATE admet un amateur bien équipé pour les fuites ; Brembo et HELLA demandent un personnel qualifié. Le texte demande de l'expérience et le bon outillage, sinon un professionnel.
-- **Ordre du démontage** : dans la notice Brembo du kit, il change selon le frein (cylindre avant ou après les mâchoires). Le texte renvoie à la notice.
+- **Qui peut faire le travail** : ATE admet un amateur bien équipé pour les fuites ; [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499) et HELLA demandent un personnel qualifié. Le texte demande de l'expérience et le bon outillage, sinon un professionnel.
+- **Ordre du démontage** : dans la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499) du kit, il change selon le frein (cylindre avant ou après les mâchoires). Le texte renvoie à la notice.
 
 ### Faits à un seul éditeur, hors du texte
 
-Travailler une roue à la fois en gardant l'autre comme modèle (Brembo) ; joints neufs à protéger de la saleté (Brembo) ; levier du frein à main à repousser par un trou du tambour, selon le frein (Brembo) ; agrafe d'arrêt à la verticale sur certaines voitures (HELLA) ; temps gagné en minutes (ATE) ou en pourcentage (ZF) ; épaisseur minimale chiffrée (ZF). Durée de vie du kit en kilomètres et écart de prix avec les pièces séparées, écrits sur la page actuelle : aucune source.
+Travailler une roue à la fois en gardant l'autre comme modèle ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-en-kit-280499)) ; joints neufs à protéger de la saleté (Brembo) ; levier du frein à main à repousser par un trou du tambour, selon le frein (Brembo) ; agrafe d'arrêt à la verticale sur certaines voitures (HELLA) ; temps gagné en minutes (ATE) ou en pourcentage (ZF) ; épaisseur minimale chiffrée (ZF). Durée de vie du kit en kilomètres et écart de prix avec les pièces séparées, écrits sur la page actuelle : aucune source.
 
 ### FAQ
 

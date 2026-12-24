@@ -776,7 +776,7 @@ Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pa
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
@@ -821,13 +821,13 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 4. Monter le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
 5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
 6. Remonter le support d'étrier et vérifier que les guides coulissent.
-7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501), sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
 8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, sinon la voiture peut mal freiner. Remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
 11. Remettre la roue et serrer au couple du constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement : selon ATE, sans cela, le premier freinage ne marche pas. Si elle reste molle, ne pas rouler.
-13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+13. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ## Erreurs à éviter
 
@@ -839,7 +839,7 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 ## Contrôles après le remontage
 
 - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
-- Vérifier le niveau du liquide de frein, entre le minimum et le maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier le niveau du liquide de frein, entre le minimum et le maximum. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier qu'il n'y a pas de fuite.
 - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
 - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
@@ -883,7 +883,7 @@ Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, co
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
-Dangers complétés (mandat MV, 2026-12-24) : la graisse ou l'huile sur les plaquettes et le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : la graisse ou l'huile sur les plaquettes et le disque peut faire mal freiner la voiture ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) et HELLA, donc sans nom) ; le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
@@ -891,18 +891,18 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice ou à un professionnel quand le geste le demande. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7). Aucune source captée ne tranche ces écarts.
 
-- **Graisse sur le moyeu** : une page HELLA, Delphi et Jurid conseillent d'en mettre un peu. Une autre page HELLA, ATE, Brembo et ZF l'interdisent. Le texte renvoie à la notice. **Non repris dans le texte affiché.**
-- **Huile contre la rouille sur le moyeu** : HELLA fait huiler puis essuyer. Brembo refuse toute huile à cet endroit. **Non repris dans le texte affiché.**
-- **Disque grippé** : HELLA et ATE admettent quelques coups légers de maillet, en caoutchouc pour HELLA ; Delphi fait frapper la surface de frottement au marteau. Brembo refuse la force mécanique au démontage. **Non repris dans le texte affiché.**
-- **Nettoyage** : ATE dégraisse le disque nu et brosse le moyeu avec une brosse métallique. Brembo refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
-- **Seuil de remplacement** : ATE remplace dès que l'épaisseur approche du minimum. HELLA et Brembo remplacent au minimum ou en dessous. Seul ce dernier point est commun. **Non repris dans le texte affiché.**
+- **Graisse sur le moyeu** : une page HELLA, Delphi et Jurid conseillent d'en mettre un peu. Une autre page HELLA, ATE, [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) et ZF l'interdisent. Le texte renvoie à la notice. **Non repris dans le texte affiché.**
+- **Huile contre la rouille sur le moyeu** : HELLA fait huiler puis essuyer. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) refuse toute huile à cet endroit. **Non repris dans le texte affiché.**
+- **Disque grippé** : HELLA et ATE admettent quelques coups légers de maillet, en caoutchouc pour HELLA ; Delphi fait frapper la surface de frottement au marteau. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) refuse la force mécanique au démontage. **Non repris dans le texte affiché.**
+- **Nettoyage** : ATE dégraisse le disque nu et brosse le moyeu avec une brosse métallique. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
+- **Seuil de remplacement** : ATE remplace dès que l'épaisseur approche du minimum. HELLA et [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) remplacent au minimum ou en dessous. Seul ce dernier point est commun. **Non repris dans le texte affiché.**
 - **Vibrations** : pour ATE, elles signalent un disque probablement voilé. Delphi et ZF distinguent le voile de l'épaisseur irrégulière. **Non repris dans le texte affiché.**
-- **Moyeu qui n'est plus plan** : ZF le remplace aussitôt. Brembo admet une remise en état. **Non repris dans le texte affiché.**
-- **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Non repris dans le texte affiché.**
+- **Moyeu qui n'est plus plan** : ZF le remplace aussitôt. [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) admet une remise en état. **Non repris dans le texte affiché.**
+- **Étrier à plusieurs pistons** : une page [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501) recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Non repris dans le texte affiché.**
 - **Mesures** : le nombre de points de mesure, le voile admis et la façon de le mesurer changent d'un éditeur à l'autre. **Non repris dans le texte affiché.**
-- **Rodage** : 200 kilomètres pour ATE et une notice Brembo, 200 à 300 pour HELLA, 300 pour Jurid et Delphi, environ 300 pour une autre page Brembo. Le texte dit « les premières centaines de kilomètres ». **Non repris dans le texte affiché.**
-- **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE et Brembo font pomper sans donner de limite. **Non repris dans le texte affiché.**
-- **Qui peut faire le travail** : Brembo et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier. **Non repris dans le texte affiché.**
+- **Rodage** : 200 kilomètres pour ATE et une notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), 200 à 300 pour HELLA, 300 pour Jurid et Delphi, environ 300 pour une autre page Brembo. Le texte dit « les premières centaines de kilomètres ». **Non repris dans le texte affiché.**
+- **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE et [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) font pomper sans donner de limite. **Non repris dans le texte affiché.**
+- **Qui peut faire le travail** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446) et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier. **Non repris dans le texte affiché.**
 
 ### Valeur chiffrée
 
@@ -912,11 +912,11 @@ Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
-- Selon Brembo, reculer un piston peut faire sortir les autres : les surveiller tous ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501), reculer un piston peut faire sortir les autres : les surveiller tous ;
 - Selon ATE, avec les anciennes plaquettes sur un disque neuf, le freinage peut perdre beaucoup d'efficacité ;
 - Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec ;
-- Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
-- Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
+- Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446), vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
 ### Précautions propres à un véhicule ou à un système, hors du texte
 
@@ -924,7 +924,7 @@ Aucune.
 
 ### Faits à un seul éditeur, hors du texte
 
-Faire équilibrer la roue après la pose (Brembo) ; Passer au banc de freinage (HELLA) ; Purger si la pédale reste molle (ATE) ; Remplacer dès que l'épaisseur approche du minimum (ATE) ; Graisse entre le disque et le moyeu (interdite par ATE, Brembo, ZF et une page HELLA) ; Décoller un disque grippé au maillet ou au marteau (HELLA, ATE, Delphi) ; Rodage de 200 ou 300 kilomètres (ATE, Brembo, HELLA, Jurid, Delphi) ; Contrôler l'anneau ABS du disque avant le montage (HELLA) ; Un mauvais montage ou un marteau abîme le roulement intégré (HELLA).
+Faire équilibrer la roue après la pose ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446)) ; Passer au banc de freinage (HELLA) ; Purger si la pédale reste molle (ATE) ; Remplacer dès que l'épaisseur approche du minimum (ATE) ; Graisse entre le disque et le moyeu (interdite par ATE, Brembo, ZF et une page HELLA) ; Décoller un disque grippé au maillet ou au marteau (HELLA, ATE, Delphi) ; Rodage de 200 ou 300 kilomètres (ATE, Brembo, HELLA, Jurid, Delphi) ; Contrôler l'anneau ABS du disque avant le montage (HELLA) ; Un mauvais montage ou un marteau abîme le roulement intégré (HELLA).
 
 ### FAQ
 

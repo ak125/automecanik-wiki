@@ -654,7 +654,7 @@ Confier la voiture à un professionnel dans ces cas :
 2. Caler les roues avant. Débloquer les vis des roues arrière, si ces roues doivent être retirées.
 3. Lever l'arrière aux endroits prévus par le constructeur, puis poser la voiture sur des chandelles.
 4. Baisser le levier, puis détendre le câble avec la méthode du constructeur.
-5. Retirer les roues et ouvrir les freins arrière, si la notice le demande. Selon Brembo, ne plus appuyer sur la pédale une fois le tambour retiré.
+5. Retirer les roues et ouvrir les freins arrière, si la notice le demande. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498), ne plus appuyer sur la pédale une fois le tambour retiré.
 6. Décrocher le câble côté roues, sur les mâchoires ou sur le levier de l'étrier.
 7. Repérer le passage du câble et ses attaches. Le détacher du levier, puis le sortir avec la méthode du constructeur.
 
@@ -732,12 +732,12 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue m
 
 Aucun de ces points n'est affirmé dans le texte affiché. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Toucher au frein à main quand les freins sont ouverts** : la notice Brembo des plaquettes l'interdit ; sa notice des mâchoires demande de l'actionner légèrement pour vérifier le mécanisme, et ZF actionne le levier tambours retirés. Le texte affiché ne fait essayer le levier qu'une fois les freins refermés.
+- **Toucher au frein à main quand les freins sont ouverts** : la notice [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-le-d%C3%A9montage-et-l'installation-des-plaquettes-de-frein-pour-voitures-et-utilitaires-280496) des plaquettes l'interdit ; sa notice des mâchoires demande de l'actionner légèrement pour vérifier le mécanisme, et ZF actionne le levier tambours retirés. Le texte affiché ne fait essayer le levier qu'une fois les freins refermés.
 - **Nombre de crans du levier** : il change avec la voiture, chez Kia comme chez HELLA. Le texte renvoie à la notice.
 
 ### Faits à un seul éditeur, hors du texte
 
-Câble gelé par temps froid (HELLA) ; graisse sur les parties mobiles et place à laisser à la suspension (HELLA) ; premier cran sans effet de freinage (HELLA) ; réglage automatique à ne pas manipuler (Brembo) ; longueur du câble (ATE) ; certains freins à main électriques qui tirent encore des câbles (HELLA). Dépose de l'échappement et détail de l'écrou de réglage : décrits par HELLA sur une Mazda 6 seulement. Câbles gauche et droit différents, remplacement par paire, contrôle à refaire après quelques jours : aucune source.
+Câble gelé par temps froid (HELLA) ; graisse sur les parties mobiles et place à laisser à la suspension (HELLA) ; premier cran sans effet de freinage (HELLA) ; réglage automatique à ne pas manipuler ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-m%C3%A2choires-de-frein-280498)) ; longueur du câble (ATE) ; certains freins à main électriques qui tirent encore des câbles (HELLA). Dépose de l'échappement et détail de l'écrou de réglage : décrits par HELLA sur une Mazda 6 seulement. Câbles gauche et droit différents, remplacement par paire, contrôle à refaire après quelques jours : aucune source.
 
 ### FAQ
 

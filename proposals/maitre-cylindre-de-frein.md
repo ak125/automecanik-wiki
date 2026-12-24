@@ -644,9 +644,9 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 ## Vérifier la pièce avant le remontage
 
 - Vérifier que les [maîtres-cylindres de frein](/pieces/maitre-cylindre-de-frein-258.html) conviennent à la voiture, avec la notice de la pièce.
-- Comparer les raccords : selon Brembo, le filetage des tuyaux et celui de la pièce doivent être les mêmes.
+- Comparer les raccords : selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), le filetage des tuyaux et celui de la pièce doivent être les mêmes.
 - Contrôler les tuyaux de frein en métal : ils doivent être sans rouille.
-- Contrôler les vis de fixation : selon Brembo, il faut remplacer celles qui sont abîmées.
+- Contrôler les vis de fixation : selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), il faut remplacer celles qui sont abîmées.
 
 ## Quand confier l'intervention à un professionnel
 
@@ -664,15 +664,15 @@ Lui confier la voiture dans ces cas :
 1. Garer la voiture sur un sol plat, serrer le frein à main et couper le moteur. Mettre des gants.
 2. Dégager l'accès et débrancher les fils avec la méthode du constructeur.
 3. Placer des chiffons et un récipient sous la pièce pour recueillir le liquide.
-4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon Brembo, écarter les tuyaux sans les plier ni les déformer. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
+4. Dévisser les raccords des tuyaux avec une clé adaptée. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), écarter les tuyaux sans les plier ni les déformer. Selon Delphi, ne jamais mettre de pince sur un flexible de frein : écrasé, il peut se boucher ou fuir.
 5. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
 6. Retirer les fixations, puis sortir la pièce avec la méthode du constructeur.
 
 ## Remontage de la pièce
 
 1. Préparer la pièce neuve et ses joints comme le demande sa notice.
-2. Si la voiture a un servofrein, contrôler le joint entre les deux pièces : selon Brembo, il doit être bien placé et en bon état.
-3. Placer la pièce. Selon Brembo, la tige du servofrein doit être bien en place ; sans servofrein, la tige de la pédale doit bouger librement.
+2. Si la voiture a un servofrein, contrôler le joint entre les deux pièces : selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), il doit être bien placé et en bon état.
+3. Placer la pièce. Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518), la tige du servofrein doit être bien en place ; sans servofrein, la tige de la pédale doit bouger librement.
 4. Rebrancher les tuyaux, puis serrer les raccords et les fixations à la valeur donnée par le constructeur.
 5. Remettre le réservoir et rebrancher les fils avec la méthode du constructeur.
 6. Remplir avec le liquide neuf, puis purger le circuit jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
@@ -691,7 +691,7 @@ Lui confier la voiture dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale reste ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite autour des raccords. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier le niveau du liquide et l'absence de fuite autour des raccords. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le voyant de frein est éteint.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -735,7 +735,7 @@ Révision **proposée le 2026-12-24 (mandat MT)**, sans promotion. Elle remplace
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution de sécurité à une seule source est affichée avec « Selon … » : dix dans cette fiche. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
-Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi.
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) », seul éditeur à le dire ainsi.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
@@ -743,14 +743,14 @@ Second passage (mandat MV, complément MV-2, 2026-12-24) : la pince sur un flexi
 
 Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les sources ont en commun, puis renvoie à la notice. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7).
 
-- **Type de liquide** : Brembo limite son maître-cylindre au DOT 3 et au DOT 4, sauf voitures au liquide à base de silicone ; HELLA et ZF citent aussi le DOT 5.1. Le texte renvoie au type demandé par le constructeur.
+- **Type de liquide** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) limite son maître-cylindre au DOT 3 et au DOT 4, sauf voitures au liquide à base de silicone ; HELLA et ZF citent aussi le DOT 5.1. Le texte renvoie au type demandé par le constructeur.
 - **Course de la pédale pendant la purge** : Jurid demande des appuis complets ; HELLA prévient qu'une pédale enfoncée jusqu'en butée peut abîmer le maître-cylindre. Le texte n'en dit rien et renvoie à la notice.
-- **Qui peut faire le travail** : Brembo demande un technicien qualifié ; ATE oriente plutôt vers l'atelier. Le texte dit que des fabricants le réservent à un professionnel.
+- **Qui peut faire le travail** : [Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518) demande un technicien qualifié ; ATE oriente plutôt vers l'atelier. Le texte dit que des fabricants le réservent à un professionnel.
 - **Pédale qui descend lentement** : ATE cite aussi les valves du bloc hydraulique comme cause. Le texte dit donc « peut fuir ».
 
 ### Faits à un seul éditeur, hors du texte
 
-Réservoir lavé à l'alcool dénaturé (Brembo) ; bouchons de protection à retirer (Brembo) ; pièce posée avec son réservoir si possible (Brembo) ; mesure de la fuite interne au manomètre (Jurid) ; réservoir partagé avec l'embrayage (ATE) ; double circuit (ATE) ; peinture cloquée autour du réservoir (ATE). Amorçage de la pièce avant la pose, capteur de niveau débranché, raccords faciles à arrondir : aucune source.
+Réservoir lavé à l'alcool dénaturé ([Brembo](https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-ma%C3%AEtres-cylindres-de-frein-ou-les-cylindres-des-ma%C3%AEtres-cylindres-de-frein-280518)) ; bouchons de protection à retirer (Brembo) ; pièce posée avec son réservoir si possible (Brembo) ; mesure de la fuite interne au manomètre (Jurid) ; réservoir partagé avec l'embrayage (ATE) ; double circuit (ATE) ; peinture cloquée autour du réservoir (ATE). Amorçage de la pièce avant la pose, capteur de niveau débranché, raccords faciles à arrondir : aucune source.
 
 ### FAQ
 

@@ -672,7 +672,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après le remontage
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
+- Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible. Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503), un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Tourner le volant à fond à gauche, puis à droite : le flexible ne doit ni se tendre ni toucher une pièce.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -716,7 +716,7 @@ Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplace
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
 
-Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale ; la pince sur un flexible de frein est écrite avec « Selon Delphi », seul éditeur à le dire. La couverture cite chaque phrase ajoutée.
 
@@ -726,7 +726,7 @@ Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les so
 
 - **Âge de remplacement** : ATE et ZF donnent des durées différentes, et ZF y ajoute un kilométrage. **Non repris**, le texte renvoie au constructeur.
 - **Rythme de contrôle** : à chaque entretien pour HELLA et ATE ; ZF donne un kilométrage. Le texte dit à chaque entretien.
-- **Qui peut faire le travail** : ATE admet un amateur bien équipé ; HELLA et Brembo réservent ce travail à du personnel qualifié. Le texte demande de l'expérience et le bon matériel, sinon un professionnel.
+- **Qui peut faire le travail** : ATE admet un amateur bien équipé ; HELLA et [Brembo](https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503) réservent ce travail à du personnel qualifié. Le texte demande de l'expérience et le bon matériel, sinon un professionnel.
 - **Contrôle à l'œil** : ZF le dit seul moyen de contrôle ; ATE dit qu'un flexible peut être abîmé à l'intérieur sans signe visible. Le texte dit que le contrôle montre « souvent » les défauts.
 - **Contact avec l'huile** : HELLA demande de l'éviter ; ATE dit ses flexibles insensibles aux huiles. **Non repris.**
 

@@ -1,0 +1,1100 @@
+fiche: repartiteur-de-frein
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: repartiteur-function-001
+  section: '## Rôle technique'
+  text_anchor: adapte la force de freinage entre l'avant et l'arrière de la voiture
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-function-002
+  section: '## Rôle technique'
+  text_anchor: adapte la force de freinage entre l'avant et l'arrière de la voiture
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-function-003
+  section: '## Rôle technique'
+  text_anchor: Le répartiteur tient compte de cette charge
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-function-004
+  section: '## Rôle technique'
+  text_anchor: Le répartiteur tient compte de cette charge
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-selection-criteria-005
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: chercher la pièce avec les papiers de la voiture ou le numéro d'origine
+  source_slug: hella_maitres_cylindres_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-selection-criteria-006
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: leur filetage
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-selection-criteria-007
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier dans la notice que la pièce convient à celui de la voiture
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-selection-criteria-008
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier dans la notice que la pièce convient à celui de la voiture
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-selection-criteria-009
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: vérifier dans la notice que la pièce convient à celui de la voiture
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-010
+  section: '## Symptômes & diagnostic'
+  text_anchor: le circuit peut fuir
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-011
+  section: '## Symptômes & diagnostic'
+  text_anchor: le circuit peut fuir
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-012
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne pas rouler et faire réparer
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-013
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne pas rouler et faire réparer
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-failure-symptoms-014
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne pas rouler et faire réparer
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-015
+  section: '## Symptômes & diagnostic'
+  text_anchor: il peut y avoir de l'air ou une fuite dans le circuit
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-016
+  section: '## Symptômes & diagnostic'
+  text_anchor: il peut y avoir de l'air ou une fuite dans le circuit
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: il peut y avoir de l'air ou une fuite dans le circuit
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-018
+  section: '## Symptômes & diagnostic'
+  text_anchor: Roue arrière qui se bloque
+  source_slug: ate_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-019
+  section: '## Symptômes & diagnostic'
+  text_anchor: Roue arrière qui se bloque
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-failure-symptoms-020
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon ZF, la voiture peut déraper
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-quality-tiers-021
+  section: '## Marques & qualité'
+  text_anchor: une pièce équivalente à celle montée d'origine
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-quality-tiers-022
+  section: '## Marques & qualité'
+  text_anchor: une pièce équivalente à celle montée d'origine
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-maintenance-interval-023
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire chercher une fuite dès que le niveau du liquide baisse vite
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-maintenance-interval-024
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faire chercher une fuite dès que le niveau du liquide baisse vite
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-025
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De l'air y entre alors, et il faut le chasser
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-026
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De l'air y entre alors, et il faut le chasser
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-027
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De l'air y entre alors, et il faut le chasser
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-028
+  section: '## Avant de remplacer la pièce'
+  text_anchor: du type demandé par le constructeur
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-029
+  section: '## Avant de remplacer la pièce'
+  text_anchor: du type demandé par le constructeur
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-030
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le matériel de purge et un récipient
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-031
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le matériel de purge et un récipient
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-032
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'appareil de diagnostic
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-033
+  section: '## Avant de remplacer la pièce'
+  text_anchor: L'appareil de diagnostic
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-034
+  section: '## Avant de remplacer la pièce'
+  text_anchor: pour protéger la peinture
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-035
+  section: '## Avant de remplacer la pièce'
+  text_anchor: pour protéger la peinture
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-036
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé pour les raccords des tuyaux et une clé dynamométrique
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-037
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé pour les raccords des tuyaux et une clé dynamométrique
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-038
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-before-replacement-039
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des gants
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-040
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-041
+  section: '## Précautions de sécurité'
+  text_anchor: Au moindre doute, confier le travail à un professionnel
+  source_slug: brembo_notice_machoires_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-042
+  section: '## Précautions de sécurité'
+  text_anchor: Caler les roues restées au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-043
+  section: '## Précautions de sécurité'
+  text_anchor: Caler les roues restées au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-044
+  section: '## Précautions de sécurité'
+  text_anchor: poser la voiture sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-045
+  section: '## Précautions de sécurité'
+  text_anchor: poser la voiture sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-046
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-047
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais travailler sous une voiture tenue par un cric seul
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-048
+  section: '## Précautions de sécurité'
+  text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-049
+  section: '## Précautions de sécurité'
+  text_anchor: Éviter tout contact du liquide de frein avec la peau et les yeux
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-050
+  section: '## Précautions de sécurité'
+  text_anchor: contrôler la pédale et le niveau
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-051
+  section: '## Précautions de sécurité'
+  text_anchor: contrôler la pédale et le niveau
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-052
+  section: '## Précautions de sécurité'
+  text_anchor: contrôler la pédale et le niveau
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-053
+  section: '## Précautions de sécurité'
+  text_anchor: contrôler la pédale et le niveau
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-054
+  section: '## Précautions de sécurité'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-safety-warnings-055
+  section: '## Précautions de sécurité'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-safety-warnings-056
+  section: '## Précautions de sécurité'
+  text_anchor: 'Pédale molle ou fuite : ne pas rouler'
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-pre-install-checks-057
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: rouillés, ils peuvent fuir
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-pre-install-checks-058
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: rouillés, ils peuvent fuir
+  source_slug: hella_flexibles_conduites_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-pre-install-checks-059
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: Chercher une fuite aux raccords et sur le reste du circuit
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-pre-install-checks-060
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: Chercher une fuite aux raccords et sur le reste du circuit
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-pre-install-checks-061
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: Chercher une fuite aux raccords et sur le reste du circuit
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-professional-help-062
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La purge demande un appareil de diagnostic
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-professional-help-063
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La purge demande un appareil de diagnostic
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-professional-help-064
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste molle après la purge
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-professional-help-065
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: La pédale reste molle après la purge
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-066
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat, serrer le frein à main
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-removal-procedure-067
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat, serrer le frein à main
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-068
+  section: '## Dépose de la pièce'
+  text_anchor: Mettre des gants
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-069
+  section: '## Dépose de la pièce'
+  text_anchor: Mettre des gants
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-070
+  section: '## Dépose de la pièce'
+  text_anchor: Caler les roues restées au sol
+  source_slug: brembo_notice_plaquettes_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-071
+  section: '## Dépose de la pièce'
+  text_anchor: Caler les roues restées au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-072
+  section: '## Dépose de la pièce'
+  text_anchor: Lever la voiture au point prévu par le constructeur
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-073
+  section: '## Dépose de la pièce'
+  text_anchor: Lever la voiture au point prévu par le constructeur
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-074
+  section: '## Dépose de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-075
+  section: '## Dépose de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-076
+  section: '## Dépose de la pièce'
+  text_anchor: Protéger la carrosserie avec des chiffons
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-077
+  section: '## Dépose de la pièce'
+  text_anchor: Protéger la carrosserie avec des chiffons
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-078
+  section: '## Dépose de la pièce'
+  text_anchor: placer un récipient sous les raccords
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-079
+  section: '## Dépose de la pièce'
+  text_anchor: placer un récipient sous les raccords
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-080
+  section: '## Dépose de la pièce'
+  text_anchor: ne pas les abîmer ni les déformer
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-081
+  section: '## Dépose de la pièce'
+  text_anchor: il abîme la peinture
+  source_slug: kia_liquide_frein_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-removal-procedure-082
+  section: '## Dépose de la pièce'
+  text_anchor: il abîme la peinture
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-083
+  section: '## Pose de la pièce'
+  text_anchor: Serrer les raccords et les fixations à la valeur donnée par le constructeur
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-084
+  section: '## Pose de la pièce'
+  text_anchor: Serrer les raccords et les fixations à la valeur donnée par le constructeur
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-085
+  section: '## Pose de la pièce'
+  text_anchor: Remplir avec le liquide neuf
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-086
+  section: '## Pose de la pièce'
+  text_anchor: Remplir avec le liquide neuf
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-087
+  section: '## Pose de la pièce'
+  text_anchor: purger jusqu'à ne plus voir de bulles
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-088
+  section: '## Pose de la pièce'
+  text_anchor: purger jusqu'à ne plus voir de bulles
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-089
+  section: '## Pose de la pièce'
+  text_anchor: purger jusqu'à ne plus voir de bulles
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-090
+  section: '## Pose de la pièce'
+  text_anchor: purger jusqu'à ne plus voir de bulles
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-091
+  section: '## Pose de la pièce'
+  text_anchor: purger jusqu'à ne plus voir de bulles
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-092
+  section: '## Pose de la pièce'
+  text_anchor: éviter la purge par dépression
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-093
+  section: '## Pose de la pièce'
+  text_anchor: par la roue la plus éloignée du maître-cylindre
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-094
+  section: '## Pose de la pièce'
+  text_anchor: par la roue la plus éloignée du maître-cylindre
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-095
+  section: '## Pose de la pièce'
+  text_anchor: Suivre l'ordre exact donné par le constructeur
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-096
+  section: '## Pose de la pièce'
+  text_anchor: Suivre l'ordre exact donné par le constructeur
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-097
+  section: '## Pose de la pièce'
+  text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-098
+  section: '## Pose de la pièce'
+  text_anchor: Remettre le niveau du liquide entre les repères minimum et maximum
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-099
+  section: '## Pose de la pièce'
+  text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-installation-procedure-100
+  section: '## Pose de la pièce'
+  text_anchor: 'appuyer plusieurs fois sur la pédale : elle doit être ferme'
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-101
+  section: '## Erreurs à éviter'
+  text_anchor: l'air rend la pédale molle et la voiture freine mal
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-102
+  section: '## Erreurs à éviter'
+  text_anchor: l'air rend la pédale molle et la voiture freine mal
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-103
+  section: '## Erreurs à éviter'
+  text_anchor: cette pièce agit sur la force de freinage de chaque essieu
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-104
+  section: '## Erreurs à éviter'
+  text_anchor: cette pièce agit sur la force de freinage de chaque essieu
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-105
+  section: '## Erreurs à éviter'
+  text_anchor: cette pièce agit sur la force de freinage de chaque essieu
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-106
+  section: '## Erreurs à éviter'
+  text_anchor: cette pièce agit sur la force de freinage de chaque essieu
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-107
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut perdre une partie de son freinage
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-common-mistakes-108
+  section: '## Erreurs à éviter'
+  text_anchor: la voiture peut perdre une partie de son freinage
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-post-install-checks-109
+  section: '## Contrôles après la pose'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-110
+  section: '## Contrôles après la pose'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: jurid_purge_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-111
+  section: '## Contrôles après la pose'
+  text_anchor: la pédale est ferme et ne descend pas peu à peu
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-112
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier le niveau du liquide et l'absence de fuite aux raccords
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-113
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier le niveau du liquide et l'absence de fuite aux raccords
+  source_slug: brembo_notice_etrier_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-114
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier le niveau du liquide et l'absence de fuite aux raccords
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-post-install-checks-115
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier le niveau du liquide et l'absence de fuite aux raccords
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-116
+  section: '## Contrôles après la pose'
+  text_anchor: Vérifier le niveau du liquide et l'absence de fuite aux raccords
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-117
+  section: '## Contrôles après la pose'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: brembo_notice_freins_tambour_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-post-install-checks-118
+  section: '## Contrôles après la pose'
+  text_anchor: faire un premier essai sans freiner brusquement
+  source_slug: ate_duree_vie_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-119
+  section: '### À quoi sert le répartiteur de frein ?'
+  text_anchor: Il adapte la force de freinage entre l'avant et l'arrière
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-120
+  section: '### À quoi sert le répartiteur de frein ?'
+  text_anchor: Il adapte la force de freinage entre l'avant et l'arrière
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-121
+  section: '### À quoi sert le répartiteur de frein ?'
+  text_anchor: Il adapte la force de freinage entre l'avant et l'arrière
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-122
+  section: '### À quoi sert le répartiteur de frein ?'
+  text_anchor: Il adapte la force de freinage entre l'avant et l'arrière
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-123
+  section: '### Répartiteur de frein et correcteur de freinage, est-ce la même pièce ?'
+  text_anchor: Les fabricants parlent surtout de correcteur de freinage
+  source_slug: ate_correcteur_freinage_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-124
+  section: '### Répartiteur de frein et correcteur de freinage, est-ce la même pièce ?'
+  text_anchor: Les fabricants parlent surtout de correcteur de freinage
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-125
+  section: '### Peut-on rouler si le circuit de frein fuit ?'
+  text_anchor: La voiture peut perdre une partie de son freinage
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-126
+  section: '### Peut-on rouler si le circuit de frein fuit ?'
+  text_anchor: La voiture peut perdre une partie de son freinage
+  source_slug: bremboparts_remplacement_kit
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: repartiteur-faq-127
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Le circuit a été ouvert et de l'air y est entré
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-128
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Le circuit a été ouvert et de l'air y est entré
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-129
+  section: '### Faut-il purger les freins après le changement ?'
+  text_anchor: Le circuit a été ouvert et de l'air y est entré
+  source_slug: ate_flexibles_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-130
+  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  text_anchor: il reste de l'air dans le circuit ou un raccord fuit
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-131
+  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  text_anchor: il reste de l'air dans le circuit ou un raccord fuit
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-132
+  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  text_anchor: il reste de l'air dans le circuit ou un raccord fuit
+  source_slug: hella_liquide_frein_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-133
+  section: '### Comment choisir un répartiteur de frein ?'
+  text_anchor: Selon la voiture et son système de freinage
+  source_slug: brembo_correcteur_r61003_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-134
+  section: '### Comment choisir un répartiteur de frein ?'
+  text_anchor: Selon la voiture et son système de freinage
+  source_slug: brembo_notice_machoires_kit_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-135
+  section: '### Comment choisir un répartiteur de frein ?'
+  text_anchor: Selon la voiture et son système de freinage
+  source_slug: zf_tambour_bloque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-136
+  section: '### Peut-on changer un répartiteur soi-même ?'
+  text_anchor: Seulement avec une vraie expérience des freins et de la purge
+  source_slug: brembo_notice_maitre_cylindre_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: repartiteur-faq-137
+  section: '### Peut-on changer un répartiteur soi-même ?'
+  text_anchor: Seulement avec une vraie expérience des freins et de la purge
+  source_slug: ate_fuite_liquide_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

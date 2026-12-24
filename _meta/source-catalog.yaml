@@ -1083,6 +1083,28 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Répartiteur de frein, blocs R3 (mandat MU, 2026-12-24) ───
+  - slug: brembo_correcteur_r61003_20261224
+    title: 'Brembo — Correcteur de freinage, page produit'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-63c10cdd4a044e6227333e49ca56228ba1d40ba38c034415e199241041da3c02
+      expected_sha256: 'sha256:3fbdd35fec32184a7db1362e44c033f42b6082e35f049ff69110d8ce3304c03d'
+    archived_at: 'automecanik-raw/sources/auto-captures/repartiteur-de-frein/bremboparts-com-wl-mu-brembo-correcteur-r61003-20261224-63c10cdd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page produit Brembo « Correcteur de freinage R 61 003 » (capture RAW du 2026-12-24, sha256:3fbdd35f…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.bremboparts.com/europe/fr/catalogue/hydraulic/R_61_003
+      Passages retenus : rôle : adapter les forces de freinage quand la charge passe d'un essieu à l'autre ; équivalent à l'origine ; filetages et système de freinage dans les caractéristiques.
+      Portée : correcteurs de freinage Brembo de rechange, circuit hydraulique.
+      Ne fonde PAS : un signe de panne, un réglage ni une méthode de remplacement ; aucune cote n'est retenue.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

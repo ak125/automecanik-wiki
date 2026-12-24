@@ -1,0 +1,868 @@
+fiche: poulie-d-arbre-a-came
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: aac-function-001
+  section: '## Rôle technique'
+  text_anchor: une roue dentée fixée au bout de l'arbre à cames
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-002
+  section: '## Rôle technique'
+  text_anchor: une roue dentée fixée au bout de l'arbre à cames
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-003
+  section: '## Rôle technique'
+  text_anchor: La courroie de distribution la fait tourner
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-004
+  section: '## Rôle technique'
+  text_anchor: La courroie de distribution la fait tourner
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-005
+  section: '## Rôle technique'
+  text_anchor: l'arbre à cames ouvre et ferme les soupapes
+  source_slug: febi_composants_moteur_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-function-006
+  section: '## Rôle technique'
+  text_anchor: l'arbre à cames ouvre et ferme les soupapes
+  source_slug: wikipedia_fr_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-007
+  section: '## Rôle technique'
+  text_anchor: Il avance ou retarde l'arbre à cames selon les besoins du moteur
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-008
+  section: '## Rôle technique'
+  text_anchor: Il avance ou retarde l'arbre à cames selon les besoins du moteur
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-009
+  section: '## Rôle technique'
+  text_anchor: Il avance ou retarde l'arbre à cames selon les besoins du moteur
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-010
+  section: '## Rôle technique'
+  text_anchor: C'est l'huile du moteur, sous pression, qui le commande
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-function-011
+  section: '## Rôle technique'
+  text_anchor: C'est l'huile du moteur, sous pression, qui le commande
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-012
+  section: '### Formes et types'
+  text_anchor: elle entraîne l'arbre à cames
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-013
+  section: '### Formes et types'
+  text_anchor: elle entraîne l'arbre à cames
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-014
+  section: '### Formes et types'
+  text_anchor: il décale l'arbre à cames pendant que le moteur tourne
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-015
+  section: '### Formes et types'
+  text_anchor: il décale l'arbre à cames pendant que le moteur tourne
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-016
+  section: '### Formes et types'
+  text_anchor: il décale l'arbre à cames pendant que le moteur tourne
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-017
+  section: '### Formes et types'
+  text_anchor: Un moteur à chaîne a un pignon à la place de la poulie
+  source_slug: wikipedia_fr_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-variants-018
+  section: '### Formes et types'
+  text_anchor: Un moteur à chaîne a un pignon à la place de la poulie
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-019
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le moteur exact de la voiture
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-020
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le moteur exact de la voiture
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-021
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: poulie simple ou déphaseur
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-022
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: poulie simple ou déphaseur
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-023
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: poulie simple ou déphaseur
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-024
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: admission ou échappement, si le moteur en a deux
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-025
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: admission ou échappement, si le moteur en a deux
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-selection-criteria-026
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: lire la référence sur la pièce ou dans les documents de la voiture
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: D'autres pannes donnent les mêmes effets
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: D'autres pannes donnent les mêmes effets
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: faire lire les codes défaut par un atelier
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: faire lire les codes défaut par un atelier
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: un piston peut heurter une soupape
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: un piston peut heurter une soupape
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-033
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faites contrôler la poulie quand la courroie ou la chaîne de distribution est changée
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-034
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Faites contrôler la poulie quand la courroie ou la chaîne de distribution est changée
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-035
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des dépôts peuvent boucher les canaux qui l'alimentent
+  source_slug: hella_vw_up_puissance_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-036
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: des dépôts peuvent boucher les canaux qui l'alimentent
+  source_slug: mahle_circuit_huile_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-037
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Changez l'huile aux dates du carnet d'entretien
+  source_slug: mahle_circuit_huile_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-038
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Changez l'huile aux dates du carnet d'entretien
+  source_slug: delphi_quand_changer_huile_moteur
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-039
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: avec l'huile demandée par la notice
+  source_slug: delphi_huile_moteur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-maintenance-interval-040
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: avec l'huile demandée par la notice
+  source_slug: dacia_entretien_revision_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-before-replacement-041
+  section: '## Avant de remplacer la pièce'
+  text_anchor: il faut ouvrir la distribution du moteur et la caler
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-before-replacement-042
+  section: '## Avant de remplacer la pièce'
+  text_anchor: il faut ouvrir la distribution du moteur et la caler
+  source_slug: mahle_montage_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-before-replacement-043
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-before-replacement-044
+  section: '## Avant de remplacer la pièce'
+  text_anchor: une clé dynamométrique
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-safety-warnings-045
+  section: '## Précautions de sécurité'
+  text_anchor: Attendez que le moteur soit froid, car il peut brûler
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-safety-warnings-046
+  section: '## Précautions de sécurité'
+  text_anchor: Attendez que le moteur soit froid, car il peut brûler
+  source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-safety-warnings-047
+  section: '## Précautions de sécurité'
+  text_anchor: le ventilateur peut tourner tout seul
+  source_slug: nissan_qashqai2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-safety-warnings-048
+  section: '## Précautions de sécurité'
+  text_anchor: le ventilateur peut tourner tout seul
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-safety-warnings-049
+  section: '## Précautions de sécurité'
+  text_anchor: 'Une voiture tenue par un cric seul peut tomber : ne passez jamais dessous'
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-safety-warnings-050
+  section: '## Précautions de sécurité'
+  text_anchor: 'Une voiture tenue par un cric seul peut tomber : ne passez jamais dessous'
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-safety-warnings-051
+  section: '## Précautions de sécurité'
+  text_anchor: Une erreur de calage peut casser le moteur au démarrage
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-safety-warnings-052
+  section: '## Précautions de sécurité'
+  text_anchor: Une erreur de calage peut casser le moteur au démarrage
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-pre-install-checks-053
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: il correspond au moteur
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-pre-install-checks-054
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: il correspond au moteur
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-pre-install-checks-055
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: la courroie, les galets et le tendeur ont été contrôlés
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-pre-install-checks-056
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: la courroie, les galets et le tendeur ont été contrôlés
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-professional-help-057
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la courroie ou la chaîne s'est décalée
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-professional-help-058
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la courroie ou la chaîne s'est décalée
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-059
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-060
+  section: '## Dépose de la pièce'
+  text_anchor: Garer la voiture sur un sol plat
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-061
+  section: '## Dépose de la pièce'
+  text_anchor: couper le contact et retirer la clé
+  source_slug: nissan_xtrail2024_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-062
+  section: '## Dépose de la pièce'
+  text_anchor: couper le contact et retirer la clé
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-removal-procedure-063
+  section: '## Dépose de la pièce'
+  text_anchor: Laisser refroidir le moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-removal-procedure-064
+  section: '## Dépose de la pièce'
+  text_anchor: Laisser refroidir le moteur
+  source_slug: kia_dl3kh_2024_surchauffe_courroie_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-065
+  section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-066
+  section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-067
+  section: '## Dépose de la pièce'
+  text_anchor: Lever la voiture aux points prévus
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-068
+  section: '## Dépose de la pièce'
+  text_anchor: Lever la voiture aux points prévus
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-069
+  section: '## Dépose de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: ate_etriers_frein_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-070
+  section: '## Dépose de la pièce'
+  text_anchor: la poser sur des chandelles
+  source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-071
+  section: '## Dépose de la pièce'
+  text_anchor: Caler le moteur sur ses repères, avec la méthode et les outils du constructeur
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-removal-procedure-072
+  section: '## Dépose de la pièce'
+  text_anchor: Caler le moteur sur ses repères, avec la méthode et les outils du constructeur
+  source_slug: mahle_montage_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-installation-procedure-073
+  section: '## Pose de la pièce'
+  text_anchor: dans la position donnée par le constructeur
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-installation-procedure-074
+  section: '## Pose de la pièce'
+  text_anchor: dans la position donnée par le constructeur
+  source_slug: mahle_montage_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-installation-procedure-075
+  section: '## Pose de la pièce'
+  text_anchor: Serrer à la clé dynamométrique, au couple demandé
+  source_slug: hella_poulie_alternateur_20261021
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-installation-procedure-076
+  section: '## Pose de la pièce'
+  text_anchor: Serrer à la clé dynamométrique, au couple demandé
+  source_slug: delphi_compresseur_climatisation_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-installation-procedure-077
+  section: '## Pose de la pièce'
+  text_anchor: Contrôler le calage avant tout démarrage
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-installation-procedure-078
+  section: '## Pose de la pièce'
+  text_anchor: Contrôler le calage avant tout démarrage
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-079
+  section: '## Erreurs à éviter'
+  text_anchor: la panne peut venir de l'huile, d'un capteur ou de la commande
+  source_slug: hella_vw_up_puissance_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-080
+  section: '## Erreurs à éviter'
+  text_anchor: la panne peut venir de l'huile, d'un capteur ou de la commande
+  source_slug: mahle_circuit_huile_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-081
+  section: '## Erreurs à éviter'
+  text_anchor: la panne peut venir de l'huile, d'un capteur ou de la commande
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-082
+  section: '## Erreurs à éviter'
+  text_anchor: faire lire les codes défaut d'abord
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-083
+  section: '## Erreurs à éviter'
+  text_anchor: faire lire les codes défaut d'abord
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-084
+  section: '## Erreurs à éviter'
+  text_anchor: un piston peut heurter une soupape
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-085
+  section: '## Erreurs à éviter'
+  text_anchor: un piston peut heurter une soupape
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-086
+  section: '## Erreurs à éviter'
+  text_anchor: elle peut ne pas convenir au moteur
+  source_slug: delphi_huile_moteur_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-common-mistakes-087
+  section: '## Erreurs à éviter'
+  text_anchor: elle peut ne pas convenir au moteur
+  source_slug: dacia_entretien_revision_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: aac-post-install-checks-088
+  section: '## Contrôles après la pose'
+  text_anchor: 'Codes défaut : aucun n''est revenu'
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-post-install-checks-089
+  section: '## Contrôles après la pose'
+  text_anchor: 'Codes défaut : aucun n''est revenu'
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-090
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Il avance ou retarde l'arbre à cames pendant que le moteur tourne
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-091
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Il avance ou retarde l'arbre à cames pendant que le moteur tourne
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-092
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Il avance ou retarde l'arbre à cames pendant que le moteur tourne
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-093
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Les soupapes s'ouvrent alors plus tôt ou plus tard
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-094
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Les soupapes s'ouvrent alors plus tôt ou plus tard
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-095
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Le moteur gagne en souplesse et consomme moins
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-096
+  section: '### À quoi sert un déphaseur d''arbre à cames ?'
+  text_anchor: Le moteur gagne en souplesse et consomme moins
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-097
+  section: '### Quelle différence entre une poulie d''arbre à cames et un déphaseur ?'
+  text_anchor: La poulie simple entraîne l'arbre à cames
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-098
+  section: '### Quelle différence entre une poulie d''arbre à cames et un déphaseur ?'
+  text_anchor: La poulie simple entraîne l'arbre à cames
+  source_slug: wikipedia_fr_distribution_variable_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-099
+  section: '### Quelle différence entre une poulie d''arbre à cames et un déphaseur ?'
+  text_anchor: il peut le décaler grâce à la pression d'huile
+  source_slug: hella_electrovanne_calage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-100
+  section: '### Quelle différence entre une poulie d''arbre à cames et un déphaseur ?'
+  text_anchor: il peut le décaler grâce à la pression d'huile
+  source_slug: delphi_dephaseurs_arbre_a_cames_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-101
+  section: '### Comment savoir si le déphaseur est en panne ?'
+  text_anchor: Un voyant moteur allumé peut aussi venir d'un capteur
+  source_slug: hella_capteur_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-102
+  section: '### Comment savoir si le déphaseur est en panne ?'
+  text_anchor: Un voyant moteur allumé peut aussi venir d'un capteur
+  source_slug: kia_sp2_2024_voyants_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-103
+  section: '### Quand faut-il changer la poulie d''arbre à cames ?'
+  text_anchor: Faites-la regarder au changement de la courroie de distribution
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: aac-faq-104
+  section: '### Quand faut-il changer la poulie d''arbre à cames ?'
+  text_anchor: Faites-la regarder au changement de la courroie de distribution
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-105
+  section: '### Peut-on changer une poulie d''arbre à cames soi-même ?'
+  text_anchor: Il faut caler le moteur avec la méthode et les outils du constructeur
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-106
+  section: '### Peut-on changer une poulie d''arbre à cames soi-même ?'
+  text_anchor: Il faut caler le moteur avec la méthode et les outils du constructeur
+  source_slug: mahle_montage_arbre_a_cames_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-107
+  section: '### Peut-on changer une poulie d''arbre à cames soi-même ?'
+  text_anchor: Une erreur peut casser le moteur
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: aac-faq-108
+  section: '### Peut-on changer une poulie d''arbre à cames soi-même ?'
+  text_anchor: Une erreur peut casser le moteur
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture

@@ -41,6 +41,7 @@ Usage :
     promote.py --wiki-root /opt/automecanik/automecanik-wiki --all --dry-run
     promote.py --wiki-root ... --target proposals/colonne-de-direction.md --apply
     promote.py --wiki-root ... --raw-root ... --all --apply
+    promote.py --wiki-root ... --raw-root ... --lot mon-lot.txt --dry-run   # fiches nommées, jugées ensemble
 
 Exit : 0 — diagnostic ou application réussie/skipped · 1 — application bloquée/échouée · 2 — usage/config invalide.
 """
@@ -78,8 +79,44 @@ from promotion_decision import (  # noqa: E402 — import après sys.path (adapt
     canonical_promotion_decision,
     evaluate_tier,  # noqa: F401 — ré-exporté (contrat test_promote / test_promotion_decision)
 )
+from promotion_lot import apply_lot, decide_lot, read_lot  # noqa: E402 — import après sys.path
+
 
 # --- CLI ----------------------------------------------------------------------
+def _report_entry(file: Path, decision: dict) -> dict:
+    # rétro-compat report : le pilote (SENSOR) lit `tier` (∈ {A,S}) et confidence_score.
+    evaluation = decision.get("evaluation") or {}
+    return {"file": str(file), **decision, "tier": evaluation.get("tier"),
+            "confidence_score": evaluation.get("confidence_score")}
+
+
+def _lot_report(lot_file: Path, wiki_root: Path, raw_root, threshold, gates, compute_score,
+                do_apply: bool) -> tuple[dict, list[dict]]:
+    """Juge le lot et, sur demande, le promeut en entier ou pas du tout."""
+    try:
+        files = read_lot(lot_file, wiki_root)
+        lot = decide_lot(lot_file.stem, files, wiki_root, raw_root=raw_root, threshold=threshold,
+                         gates=gates, compute_score=compute_score,
+                         decide=canonical_promotion_decision)
+    except (OSError, UnicodeError, ValueError, PromotionInputError) as exc:
+        raise click.ClickException(str(exc)) from exc
+    entries = {path: _report_entry(Path(path), decision) for path, decision in lot["decisions"].items()}
+    codes = {r["path"]: r["codes"] for r in lot["removed"]}
+    for path, why in codes.items():  # retirée du lot : non éligible ici, même si elle l'est seule
+        entries[path].update(eligible=False, lot_removed=why)
+        if entries[path].get("promotion_status") == "ELIGIBLE":
+            entries[path]["promotion_status"] = "BLOCKED"
+    if do_apply:
+        kept = [r["path"] for r in lot["retained"]]
+        try:
+            for path, out in zip(kept, apply_lot(lot, wiki_root, raw_root=raw_root)):
+                entries[path]["promoted_to"] = str(out)
+        except Exception as exc:  # fail-closed : aucune fiche du lot n'est promue
+            for path in kept:
+                entries[path].update(tier="B", apply_error=str(exc))
+    return {k: v for k, v in lot.items() if k != "decisions"}, list(entries.values())
+
+
 def _candidate_files(wiki_root: Path, target: str | None, entity_id: str | None) -> list[Path]:
     proposals = wiki_root / "proposals"
     if target:
@@ -98,6 +135,9 @@ def _candidate_files(wiki_root: Path, target: str | None, entity_id: str | None)
 @click.option("--target", default=None, help="Une proposal précise (relatif au wiki-root).")
 @click.option("--entity-id", default=None, help="Identité exacte (type:slug, ou slug seul pour compatibilité).")
 @click.option("--all", "scan_all", is_flag=True, help="Scanner toutes les proposals/.")
+@click.option("--lot", "lot_file", type=click.Path(exists=True, dir_okay=False, path_type=Path), default=None,
+              help="Lot nommé : fichier texte, une fiche de proposals/ par ligne. Les fiches sont jugées "
+                   "ensemble et promues toutes ou aucune.")
 @click.option("--threshold", type=click.FloatRange(min=AUTO_PROMOTE_THRESHOLD, max=1.0),
               default=AUTO_PROMOTE_THRESHOLD, show_default=True,
               help="Seuil qualité automatique, au moins 0.85. Utiliser --dry-run pour ne rien écrire.")
@@ -107,11 +147,13 @@ def _candidate_files(wiki_root: Path, target: str | None, entity_id: str | None)
 @click.option("--apply", "do_apply", is_flag=True, help="Écrit les promotions éligibles (sinon dry-run).")
 @click.option("--dry-run", "dry_run", is_flag=True, help="Force le dry-run (défaut si --apply absent).")
 @click.option("--format", "output_format", type=click.Choice(["text", "json"]), default="text")
-def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: bool,
+def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: bool, lot_file: Path | None,
          threshold: float, raw_root: Path | None, do_apply: bool, dry_run: bool,
          output_format: str) -> None:
-    if not (target or scan_all or entity_id):
-        raise click.UsageError("préciser --target, --entity-id ou --all")
+    if not (target or scan_all or entity_id or lot_file):
+        raise click.UsageError("préciser --target, --entity-id, --lot ou --all")
+    if lot_file and (target or scan_all or entity_id):
+        raise click.UsageError("--lot s'emploie seul : la liste nomme déjà les fiches")
     if dry_run:
         do_apply = False
 
@@ -127,9 +169,12 @@ def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: b
     # --raw-root sans écraser un override explicite. Absent ⇒ provenance UNAVAILABLE.
     if raw_root and not os.environ.get("AUTOMECANIK_RAW_PATH"):
         os.environ["AUTOMECANIK_RAW_PATH"] = str(Path(raw_root).resolve())
-    files = _candidate_files(wiki_root, target, entity_id)
-
     report: list[dict] = []
+    lot = None
+    if lot_file:
+        lot, report = _lot_report(lot_file, wiki_root, raw_root, threshold, gates, compute_score, do_apply)
+    files = [] if lot_file else _candidate_files(wiki_root, target, entity_id)
+
     for f in files:
         try:
             fm, body = _parse_markdown(f)
@@ -171,10 +216,7 @@ def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: b
                                                  "evidence": {"detail": str(exc)}}]})
             continue
 
-        evaluation = decision.get("evaluation") or {}
-        # rétro-compat report : le pilote (SENSOR) lit `tier` (∈ {A,S}) et confidence_score.
-        entry = {"file": str(f), **decision, "tier": evaluation.get("tier"),
-                 "confidence_score": evaluation.get("confidence_score")}
+        entry = _report_entry(f, decision)
 
         if do_apply:
             ok, refusal = authorize_apply(decision, f, wiki_root, raw_root=raw_root)
@@ -206,7 +248,8 @@ def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: b
                                           "apply_failures": apply_failures,
                                           "tier_A": auto, "tier_B": human,
                                           "eligible": eligible, "blocked": blocked,
-                                          "unknown_fail_closed": unknown, "report": report},
+                                          "unknown_fail_closed": unknown, "report": report,
+                                          **({"lot": lot} if lot else {})},
                                          ensure_ascii=False, indent=2)))
     else:
         for r in report:
@@ -215,6 +258,9 @@ def main(wiki_root: Path, target: str | None, entity_id: str | None, scan_all: b
             click.echo(_encodable(f"[{r.get('promotion_status', r.get('tier'))}] "
                                   f"{Path(r['file']).name} tier={r.get('substance_tier', '-')} "
                                   f"eligible={r.get('eligible')} {details}"))
+        if lot:
+            click.echo(f"\nlot « {lot['name']} » : {len(lot['retained'])} fiches retenues sur "
+                       f"{len(lot['members'])}, en {lot['rounds']} tours")
         click.echo(f"\néligibles={eligible}  bloqués={blocked}  unknown={unknown}  "
                    f"(TIER A legacy={auto})  seuil={threshold}  apply={do_apply}  erreurs_apply={apply_failures}")
     sys.exit(1 if do_apply and apply_failures else 0)

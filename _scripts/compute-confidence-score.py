@@ -143,22 +143,23 @@ def count_filled_sections(body: str, required: list[str]) -> int:
     return len(filled_section_names(body, required))
 
 
-def count_links(body: str, wiki_root: Path) -> tuple[int, int]:
-    """Returns (resolved, total)."""
+def count_links(body: str, wiki_root: Path, lot_slugs=frozenset()) -> tuple[int, int]:
+    """Returns (resolved, total). `lot_slugs` : fiches retenues du même lot nommé
+    (`promotion_lot.py`) ; vide hors lot, donc sans effet."""
     matches = WIKILINK_RE.findall(body)
     if not matches:
         return 0, 0
     resolved = 0
     if not wiki_root.exists():
         return 0, len(matches)
-    existing_slugs = {p.stem for p in wiki_root.rglob("*.md")}
+    existing_slugs = {p.stem for p in wiki_root.rglob("*.md")} | set(lot_slugs)
     for slug in matches:
         if slug.strip() in existing_slugs:
             resolved += 1
     return resolved, len(matches)
 
 
-def explain_score(fm: dict, body: str, wiki_root: Path) -> dict:
+def explain_score(fm: dict, body: str, wiki_root: Path, lot_slugs=frozenset()) -> dict:
     """Single arithmetic implementation for scoring and read-only diagnostics.
 
     This legacy formula counts kinds, not independent publishers, and section
@@ -182,7 +183,7 @@ def explain_score(fm: dict, body: str, wiki_root: Path) -> dict:
     sec_ratio = len(filled) / len(required) if required else 0.0
 
     # Component 3: internal links resolved ratio
-    resolved, total = count_links(body, wiki_root)
+    resolved, total = count_links(body, wiki_root, lot_slugs)
     link_ratio = resolved / max(total, 1)
 
     # Component 4: source diversity bonus

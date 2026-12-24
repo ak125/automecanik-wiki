@@ -523,6 +523,8 @@ _EVALUATION_ENGINE_FILES = (
     "gates/contradiction_gate.py", "gates/risk_gate.py", "gates/confidence_gate.py",
     # Auto-review de sens (ADR-119) : clé, découpage et verdict recalculé des exécutions.
     "semantic_review.py",
+    # Lot nommé : liens entre fiches du lot, retrait et promotion d'ensemble.
+    "promotion_lot.py",
 )
 
 
@@ -3468,7 +3470,7 @@ def _render_fiche(fm: dict, body: str) -> str:
 
 
 def apply_promotion(target: Path, wiki_root: Path, decision: dict, *,
-                    raw_root=None, baseline_path=None) -> Path:
+                    raw_root=None, baseline_path=None, lot_written=None) -> Path:
     """Déplace la proposal vers le canon wiki approved (TIER A uniquement). 0 enrichissement.
 
     Move-semantics (invariant `check-slug-uniqueness`) : une gamme promue ne peut
@@ -3476,6 +3478,9 @@ def apply_promotion(target: Path, wiki_root: Path, decision: dict, *,
     source. Traçabilité conservée : `promotion_evidence` + `provenance.promoted_from`
     + l'historique git. Fail-safe : la proposal n'est supprimée qu'APRÈS écriture d'un
     canon non-vide, et seulement si elle vit bien sous `proposals/`.
+
+    `lot_written` (voir `authorize_apply`) : appel par `promotion_lot.apply_lot`, qui tient déjà
+    le verrou du checkout pour tout le lot.
     """
     # POSIX runtime, as for the existing flock-based synchronization scripts.
     # Lock the checkout directory inode: no extra lockfile, registry or scheduler.
@@ -3488,7 +3493,8 @@ def apply_promotion(target: Path, wiki_root: Path, decision: dict, *,
     lock_fd = os.open(wiki_root, os.O_RDONLY | os.O_DIRECTORY)
     try:
         try:
-            fcntl.flock(lock_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            if lot_written is None:
+                fcntl.flock(lock_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError as exc:
             raise PromotionInputError("PROMOTION_BUSY: another promoter holds this checkout") from exc
         # The executor accepts the full canonical decision, never caller-cached
@@ -3498,8 +3504,8 @@ def apply_promotion(target: Path, wiki_root: Path, decision: dict, *,
         # vrai ; l'empreinte du canon est revérifiée sous le verrou, avant et après le staging.
         revision = _admitted_revision(decision)
         revised_path = _verify_revision_base(wiki_root, revision) if revision is not None else None
-        ok, refusal = authorize_apply(decision, target, wiki_root,
-                                      raw_root=raw_root, baseline_path=baseline_path)
+        ok, refusal = authorize_apply(decision, target, wiki_root, raw_root=raw_root,
+                                      baseline_path=baseline_path, lot_written=lot_written)
         if not ok:
             raise PromotionInputError(f"refus application: {refusal}")
         source_bytes = target.read_bytes()
@@ -3543,8 +3549,8 @@ def apply_promotion(target: Path, wiki_root: Path, decision: dict, *,
                 os.fsync(stream.fileno())
             if revision is not None:
                 _verify_revision_base(wiki_root, revision)
-            ok, refusal = authorize_apply(decision, target, wiki_root,
-                                          raw_root=raw_root, baseline_path=baseline_path)
+            ok, refusal = authorize_apply(decision, target, wiki_root, raw_root=raw_root,
+                                          baseline_path=baseline_path, lot_written=lot_written)
             if not ok:
                 raise PromotionInputError(f"refus application avant écriture: {refusal}")
             os.replace(temporary, out_path)
@@ -3735,8 +3741,24 @@ def canonical_promotion_decision(candidate_path, wiki_root, *, raw_root=None,
 
 
 # --- A3-v : porte du DUMB EXECUTOR (dry-run ≡ apply, anti-TOCTOU) --------------
+def _without_lot_writes(entries, lot_written) -> list:
+    """Manifeste relu, sans les fiches que le lot en cours vient d'écrire : une fiche du lot
+    écrite avant celle-ci est une cible de lien attendue. Octets écrits par le lot seulement :
+    toute autre version du même fichier reste une dérive."""
+    before = {(w["path"], w["sha256"]): w["before"] for w in lot_written or ()}
+    out = []
+    for entry in entries or []:
+        key = (entry.get("path"), entry.get("sha256"))
+        if entry.get("role") == "canonical_link_target" and key in before:
+            if before[key] is None:
+                continue
+            entry = {**entry, "sha256": before[key]}
+        out.append(entry)
+    return out
+
+
 def reverify_inputs(decision, candidate_path, wiki_root, *, raw_root=None,
-                    baseline_path=None):
+                    baseline_path=None, lot_written=None):
     """Anti-TOCTOU au moment de l'apply : recompute le manifeste CANONIQUE COMPLET +
     les DEUX engine revisions et compare à `decision.inputs`. Retourne None si toujours
     courant, sinon une BlockingReason STALE_DECISION.
@@ -3752,9 +3774,12 @@ def reverify_inputs(decision, candidate_path, wiki_root, *, raw_root=None,
         return blocking_reason("STALE_DECISION", "SNAPSHOT", _APPLY_GUARD,
                                {"recapture_error": str(exc)})
     drift: dict = {}
-    if captured.get("input_manifest") != fresh.get("input_manifest"):
+    fresh_manifest = fresh.get("input_manifest")
+    if lot_written:
+        fresh_manifest = _without_lot_writes(fresh_manifest, lot_written)
+    if captured.get("input_manifest") != fresh_manifest:
         drift["input_manifest"] = {"before": captured.get("input_manifest"),
-                                   "after": fresh.get("input_manifest")}
+                                   "after": fresh_manifest}
     for k in ("evaluation_engine_revision", "decision_engine_revision"):
         if captured.get(k) != fresh.get(k):
             drift[k] = {"before": captured.get(k), "after": fresh.get(k)}
@@ -3764,21 +3789,29 @@ def reverify_inputs(decision, candidate_path, wiki_root, *, raw_root=None,
 
 
 def authorize_apply(decision, candidate_path, wiki_root, *, raw_root=None,
-                    baseline_path=None):
+                    baseline_path=None, lot_written=None):
     """Porte du DUMB EXECUTOR : retourne (ok: bool, refusal: dict|None).
 
     Exige `eligible=true` + `promotion_status=ELIGIBLE` + anti-TOCTOU (manifeste complet
     + engine revisions inchangés). Le `--apply` n'est JAMAIS un 2ᵉ décideur : cette
     fonction ne rescore/redécide RIEN, elle autorise (ou refuse) la décision déjà rendue.
+
+    `lot_written` : fiches déjà écrites par le lot en cours (`promotion_lot.apply_lot` seul le
+    fournit, liste vide comprise). Une décision rendue dans un lot peut devoir sa note à une autre
+    fiche du lot : sans lui, elle est refusée.
     """
     decision = decision or {}
+    if decision.get("lot") is not None and lot_written is None:
+        return False, blocking_reason("APPLY_NOT_ELIGIBLE", "PROMOTION", _APPLY_GUARD,
+                                      {"lot": decision["lot"],
+                                       "detail": "décision de lot : promotion du lot entier seulement"})
     if not (decision.get("eligible") and decision.get("promotion_status") == STATUS_ELIGIBLE):
         return False, blocking_reason(
             "APPLY_NOT_ELIGIBLE", "PROMOTION", _APPLY_GUARD,
             {"promotion_status": decision.get("promotion_status"),
              "eligible": decision.get("eligible")})
-    stale = reverify_inputs(decision, candidate_path, wiki_root,
-                            raw_root=raw_root, baseline_path=baseline_path)
+    stale = reverify_inputs(decision, candidate_path, wiki_root, raw_root=raw_root,
+                            baseline_path=baseline_path, lot_written=lot_written)
     if stale is not None:
         return False, stale
     return True, None

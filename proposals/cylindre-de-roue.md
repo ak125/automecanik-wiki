@@ -413,8 +413,8 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Mettre des gants et un masque. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-        3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+        3. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
         4. Dégager les mâchoires avec la méthode du constructeur.
         5. Placer le récipient sous le raccord, puis fermer le circuit avec la méthode du constructeur.
         6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau de frein.
@@ -480,7 +480,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-        - Vérifier le niveau du liquide et l'absence de fuite.
+        - Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier que le frein à main retient bien la voiture, puis le régler si besoin.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
       source_ids:
@@ -671,8 +671,8 @@ Confier le travail à un professionnel dans ces cas :
 ## Dépose de la pièce
 
 1. Mettre des gants et un masque. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-3. Relâcher complètement le frein à main, puis déposer le tambour sans forcer.
+2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+3. Relâcher complètement le frein à main, puis démonter le tambour sans forcer.
 4. Dégager les mâchoires avec la méthode du constructeur.
 5. Placer le récipient sous le raccord, puis fermer le circuit avec la méthode du constructeur.
 6. Dévisser le raccord du tuyau, puis les fixations du cylindre, et retirer le cylindre. Selon Brembo, ne pas abîmer ni déformer le tuyau de frein.
@@ -703,7 +703,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite.
+- Vérifier le niveau du liquide et l'absence de fuite. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que le frein à main retient bien la voiture, puis le régler si besoin.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -746,6 +746,8 @@ Seulement avec de l'expérience et le bon matériel : il faut ouvrir puis purger
 Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplacera la proposition #168 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un. Aucune phrase de cette fiche n'est affichée « Selon … ».
+
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

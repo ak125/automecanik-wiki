@@ -79,6 +79,16 @@ source_refs:
   captured_at: '2026-12-23'
   confidence: high
 - kind: raw
+  path: sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
+  cid: sha256:3b64cc5193912fb017e7e001a2bed9ec1e9850a263242e033bf8dff7fc773c5d
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
   path: sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
   cid: sha256:1489fdb3410b3a4084e6a0d4299b4b587caf2edaa80134436eb33823cf80bd53
   captured_at: '2026-12-22'
@@ -127,6 +137,12 @@ source_refs:
 - kind: external_url
   url: https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/fr_FR/topics/chapter7_7_1.html
   captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-de-remplacement-du-disque-de-frein-278446
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
 - kind: external_url
   url: https://www.ate-freinage.fr/produits/pieces-hydrauliques/etriers-de-frein/
   captured_at: '2026-12-22'
@@ -309,7 +325,7 @@ entity_data:
       content_md: |-
         1. Garer la voiture sur un sol plat, couper le moteur et retirer la clé.
         2. Laisser refroidir le moteur.
-        3. Si l'accès se fait par-dessous, lever la voiture aux points prévus et la poser sur des chandelles.
+        3. Si l'accès se fait par-dessous, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
         4. Retirer les pièces qui gênent et le cache de la distribution, dans l'ordre donné par le constructeur.
         5. Caler le moteur sur ses repères avec les outils du constructeur.
         6. Détendre la courroie comme l'indique la méthode, puis la retirer. Ensuite, ne tourner aucune poulie sans consigne du constructeur.
@@ -320,6 +336,8 @@ entity_data:
       - oem:nissan_qashqai2024_courroie_20261223
       - oem:renault_captur2_niveau_vidange_huile
       - oem:kia_dl3kh_2024_surchauffe_courroie_20261223
+      - oem:brembo_notice_remplacement_disque_20261222
+      - oem:kia_cric_20261224
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_cylindres_roue_20261222
       - oem:hella_kits_distribution_pompe_20261223
@@ -436,7 +454,7 @@ entity_data:
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_soupapes_abimees_distribution_20261224
         - oem:febi_distribution_courroies_chaines_20261223
-content_hash: sha256:0035124e05ce6e19acb56771345265fb14f9dcd4f89bfef0f47df4046e0078c6
+content_hash: sha256:21c9fb7c89afcca009c1e864cbbd47d1b5f6a222c7c434667571c59562c2e71d
 ---
 
 ## Définition
@@ -538,7 +556,7 @@ Demandez le contrôle des galets et de la pompe à eau. Faites noter la date et 
 
 1. Garer la voiture sur un sol plat, couper le moteur et retirer la clé.
 2. Laisser refroidir le moteur.
-3. Si l'accès se fait par-dessous, lever la voiture aux points prévus et la poser sur des chandelles.
+3. Si l'accès se fait par-dessous, caler les roues qui restent au sol, puis lever la voiture aux points prévus et la poser sur des chandelles.
 4. Retirer les pièces qui gênent et le cache de la distribution, dans l'ordre donné par le constructeur.
 5. Caler le moteur sur ses repères avec les outils du constructeur.
 6. Détendre la courroie comme l'indique la méthode, puis la retirer. Ensuite, ne tourner aucune poulie sans consigne du constructeur.

@@ -676,13 +676,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: courroie-removal-procedure-085
   section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-removal-procedure-086
+  section: '## Dépose de la pièce'
+  text_anchor: caler les roues qui restent au sol
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-removal-procedure-087
+  section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: nissan_juke2024_cric_levage
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-removal-procedure-086
+- claim_id: courroie-removal-procedure-088
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: ate_etriers_frein_20261222
@@ -690,7 +706,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-removal-procedure-087
+- claim_id: courroie-removal-procedure-089
   section: '## Dépose de la pièce'
   text_anchor: lever la voiture aux points prévus et la poser sur des chandelles
   source_slug: brembo_notice_cylindres_roue_20261222
@@ -698,7 +714,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-removal-procedure-088
+- claim_id: courroie-removal-procedure-090
   section: '## Dépose de la pièce'
   text_anchor: Caler le moteur sur ses repères avec les outils du constructeur
   source_slug: hella_kits_distribution_pompe_20261223
@@ -706,7 +722,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-removal-procedure-089
+- claim_id: courroie-removal-procedure-091
   section: '## Dépose de la pièce'
   text_anchor: Contrôler les galets, la pompe à eau et les poulies
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -714,25 +730,9 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-removal-procedure-090
+- claim_id: courroie-removal-procedure-092
   section: '## Dépose de la pièce'
   text_anchor: Contrôler les galets, la pompe à eau et les poulies
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-installation-procedure-091
-  section: '## Pose de la pièce'
-  text_anchor: Remplacer les galets et la pompe à eau s'ils sont usés
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: courroie-installation-procedure-092
-  section: '## Pose de la pièce'
-  text_anchor: Remplacer les galets et la pompe à eau s'ils sont usés
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -740,13 +740,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: courroie-installation-procedure-093
   section: '## Pose de la pièce'
+  text_anchor: Remplacer les galets et la pompe à eau s'ils sont usés
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: courroie-installation-procedure-094
+  section: '## Pose de la pièce'
+  text_anchor: Remplacer les galets et la pompe à eau s'ils sont usés
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-installation-procedure-095
+  section: '## Pose de la pièce'
   text_anchor: Serrer les vis au couple donné par le constructeur
   source_slug: hella_poulie_alternateur_20261021
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: courroie-installation-procedure-094
+- claim_id: courroie-installation-procedure-096
   section: '## Pose de la pièce'
   text_anchor: Serrer les vis au couple donné par le constructeur
   source_slug: brembo_epaisseur_disque_20261021
@@ -754,7 +770,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: courroie-installation-procedure-095
+- claim_id: courroie-installation-procedure-097
   section: '## Pose de la pièce'
   text_anchor: Régler la tension avec la méthode du constructeur
   source_slug: hella_kits_distribution_pompe_20261223
@@ -762,7 +778,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-installation-procedure-096
+- claim_id: courroie-installation-procedure-098
   section: '## Pose de la pièce'
   text_anchor: Contrôler à nouveau le calage comme il le demande, avant de démarrer le moteur
   source_slug: mahle_soupapes_abimees_distribution_20261224
@@ -770,7 +786,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-installation-procedure-097
+- claim_id: courroie-installation-procedure-099
   section: '## Pose de la pièce'
   text_anchor: Contrôler à nouveau le calage comme il le demande, avant de démarrer le moteur
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -778,7 +794,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-installation-procedure-098
+- claim_id: courroie-installation-procedure-100
   section: '## Pose de la pièce'
   text_anchor: le remplir et en chasser l'air
   source_slug: hella_pompe_eau_defaillante_20261223
@@ -786,7 +802,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-installation-procedure-099
+- claim_id: courroie-installation-procedure-101
   section: '## Pose de la pièce'
   text_anchor: le remplir et en chasser l'air
   source_slug: febi_circuit_refroidissement_20261224
@@ -794,39 +810,39 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-100
+- claim_id: courroie-common-mistakes-102
   section: '## Erreurs à éviter'
   text_anchor: elle peut casser et abîmer le moteur
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-common-mistakes-101
-  section: '## Erreurs à éviter'
-  text_anchor: elle peut casser et abîmer le moteur
-  source_slug: renault_entretien_distribution_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-common-mistakes-102
-  section: '## Erreurs à éviter'
-  text_anchor: elle peut casser et abîmer le moteur
-  source_slug: renault_entretien_distribution_20261223
-  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-common-mistakes-103
   section: '## Erreurs à éviter'
   text_anchor: elle peut casser et abîmer le moteur
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-common-mistakes-104
+  section: '## Erreurs à éviter'
+  text_anchor: elle peut casser et abîmer le moteur
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-common-mistakes-105
+  section: '## Erreurs à éviter'
+  text_anchor: elle peut casser et abîmer le moteur
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-104
+- claim_id: courroie-common-mistakes-106
   section: '## Erreurs à éviter'
   text_anchor: elle peut casser et abîmer le moteur
   source_slug: hella_kits_distribution_pompe_20261223
@@ -834,7 +850,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-105
+- claim_id: courroie-common-mistakes-107
   section: '## Erreurs à éviter'
   text_anchor: respecter l'échéance du constructeur
   source_slug: hella_kits_distribution_pompe_20261223
@@ -842,7 +858,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-106
+- claim_id: courroie-common-mistakes-108
   section: '## Erreurs à éviter'
   text_anchor: respecter l'échéance du constructeur
   source_slug: renault_entretien_distribution_20261223
@@ -850,7 +866,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-107
+- claim_id: courroie-common-mistakes-109
   section: '## Erreurs à éviter'
   text_anchor: un piston peut heurter une soupape
   source_slug: mahle_soupapes_abimees_distribution_20261224
@@ -858,7 +874,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-108
+- claim_id: courroie-common-mistakes-110
   section: '## Erreurs à éviter'
   text_anchor: un piston peut heurter une soupape
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -866,7 +882,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-109
+- claim_id: courroie-common-mistakes-111
   section: '## Erreurs à éviter'
   text_anchor: trop lâche, la courroie peut sauter une dent et abîmer le moteur
   source_slug: hella_kits_distribution_pompe_20261223
@@ -874,7 +890,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-110
+- claim_id: courroie-common-mistakes-112
   section: '## Erreurs à éviter'
   text_anchor: trop lâche, la courroie peut sauter une dent et abîmer le moteur
   source_slug: mahle_soupapes_abimees_distribution_20261224
@@ -882,7 +898,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-111
+- claim_id: courroie-common-mistakes-113
   section: '## Erreurs à éviter'
   text_anchor: trop lâche, la courroie peut sauter une dent et abîmer le moteur
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -890,7 +906,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-112
+- claim_id: courroie-common-mistakes-114
   section: '## Erreurs à éviter'
   text_anchor: un galet ou une pompe usés peuvent lâcher ensuite
   source_slug: hella_kits_distribution_pompe_20261223
@@ -898,7 +914,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-113
+- claim_id: courroie-common-mistakes-115
   section: '## Erreurs à éviter'
   text_anchor: un galet ou une pompe usés peuvent lâcher ensuite
   source_slug: febi_circuit_refroidissement_20261224
@@ -906,7 +922,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-114
+- claim_id: courroie-common-mistakes-116
   section: '## Erreurs à éviter'
   text_anchor: tout contrôler pendant que l'accès est ouvert
   source_slug: febi_distribution_courroies_chaines_20261223
@@ -914,7 +930,7 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-common-mistakes-115
+- claim_id: courroie-common-mistakes-117
   section: '## Erreurs à éviter'
   text_anchor: tout contrôler pendant que l'accès est ouvert
   source_slug: hella_kits_distribution_pompe_20261223
@@ -922,7 +938,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-post-install-checks-116
+- claim_id: courroie-post-install-checks-118
   section: '## Contrôles après la pose'
   text_anchor: si un bruit apparaît côté distribution, couper le moteur et faire contrôler le montage
   source_slug: hella_kits_distribution_pompe_20261223
@@ -930,39 +946,39 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-post-install-checks-117
+- claim_id: courroie-post-install-checks-119
   section: '## Contrôles après la pose'
   text_anchor: aucune fuite
   source_slug: febi_circuit_refroidissement_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: courroie-post-install-checks-118
-  section: '## Contrôles après la pose'
-  text_anchor: aucune fuite
-  source_slug: hella_pompe_eau_defaillante_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-post-install-checks-119
-  section: '## Contrôles après la pose'
-  text_anchor: le moteur ne chauffe pas trop
-  source_slug: hella_pompe_eau_defaillante_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-post-install-checks-120
   section: '## Contrôles après la pose'
+  text_anchor: aucune fuite
+  source_slug: hella_pompe_eau_defaillante_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-post-install-checks-121
+  section: '## Contrôles après la pose'
+  text_anchor: le moteur ne chauffe pas trop
+  source_slug: hella_pompe_eau_defaillante_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-post-install-checks-122
+  section: '## Contrôles après la pose'
   text_anchor: le moteur ne chauffe pas trop
   source_slug: febi_circuit_refroidissement_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: courroie-faq-121
+- claim_id: courroie-faq-123
   section: '### Quand faut-il changer la courroie de distribution ?'
   text_anchor: À l'échéance fixée par le constructeur, en kilomètres ou en années
   source_slug: hella_kits_distribution_pompe_20261223
@@ -970,57 +986,41 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-faq-122
-  section: '### Quand faut-il changer la courroie de distribution ?'
-  text_anchor: À l'échéance fixée par le constructeur, en kilomètres ou en années
-  source_slug: renault_entretien_distribution_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-faq-123
-  section: '### Quand faut-il changer la courroie de distribution ?'
-  text_anchor: À l'échéance fixée par le constructeur, en kilomètres ou en années
-  source_slug: renault_entretien_distribution_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
 - claim_id: courroie-faq-124
-  section: '### Quels sont les symptômes d''une courroie de distribution usée ?'
-  text_anchor: peut casser à tout moment quand elle est usée
-  source_slug: mahle_soupapes_abimees_distribution_20261224
-  evidence_type: oem_technical_page
+  section: '### Quand faut-il changer la courroie de distribution ?'
+  text_anchor: À l'échéance fixée par le constructeur, en kilomètres ou en années
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-125
-  section: '### Quels sont les symptômes d''une courroie de distribution usée ?'
-  text_anchor: peut casser à tout moment quand elle est usée
+  section: '### Quand faut-il changer la courroie de distribution ?'
+  text_anchor: À l'échéance fixée par le constructeur, en kilomètres ou en années
   source_slug: renault_entretien_distribution_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-126
-  section: '### Que se passe-t-il si la courroie de distribution casse ?'
-  text_anchor: Les pistons peuvent heurter les soupapes
+  section: '### Quels sont les symptômes d''une courroie de distribution usée ?'
+  text_anchor: peut casser à tout moment quand elle est usée
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-127
-  section: '### Que se passe-t-il si la courroie de distribution casse ?'
-  text_anchor: Les pistons peuvent heurter les soupapes
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  section: '### Quels sont les symptômes d''une courroie de distribution usée ?'
+  text_anchor: peut casser à tout moment quand elle est usée
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-128
   section: '### Que se passe-t-il si la courroie de distribution casse ?'
-  text_anchor: Au mieux, des soupapes sont tordues ; au pire, un piston et la culasse sont détruits
+  text_anchor: Les pistons peuvent heurter les soupapes
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1028,31 +1028,31 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: courroie-faq-129
   section: '### Que se passe-t-il si la courroie de distribution casse ?'
+  text_anchor: Les pistons peuvent heurter les soupapes
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: courroie-faq-130
+  section: '### Que se passe-t-il si la courroie de distribution casse ?'
+  text_anchor: Au mieux, des soupapes sont tordues ; au pire, un piston et la culasse sont détruits
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-faq-131
+  section: '### Que se passe-t-il si la courroie de distribution casse ?'
   text_anchor: Au mieux, des soupapes sont tordues ; au pire, un piston et la culasse sont détruits
   source_slug: renault_entretien_distribution_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-faq-130
-  section: '### Courroie ou chaîne : comment savoir ?'
-  text_anchor: Cela dépend du moteur, pas seulement du modèle
-  source_slug: renault_entretien_distribution_20261223
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: pending_capture
-- claim_id: courroie-faq-131
-  section: '### Courroie ou chaîne : comment savoir ?'
-  text_anchor: Cela dépend du moteur, pas seulement du modèle
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: courroie-faq-132
   section: '### Courroie ou chaîne : comment savoir ?'
-  text_anchor: Une chaîne demande aussi un entretien
+  text_anchor: Cela dépend du moteur, pas seulement du modèle
   source_slug: renault_entretien_distribution_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1060,23 +1060,23 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: courroie-faq-133
   section: '### Courroie ou chaîne : comment savoir ?'
-  text_anchor: Une chaîne demande aussi un entretien
-  source_slug: mahle_soupapes_abimees_distribution_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
+  text_anchor: Cela dépend du moteur, pas seulement du modèle
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: courroie-faq-134
-  section: '### Peut-on rouler quand l''échéance est dépassée ?'
-  text_anchor: C'est un risque pour le moteur
+  section: '### Courroie ou chaîne : comment savoir ?'
+  text_anchor: Une chaîne demande aussi un entretien
   source_slug: renault_entretien_distribution_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-135
-  section: '### Peut-on rouler quand l''échéance est dépassée ?'
-  text_anchor: C'est un risque pour le moteur
+  section: '### Courroie ou chaîne : comment savoir ?'
+  text_anchor: Une chaîne demande aussi un entretien
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -1085,26 +1085,26 @@ coverage_entries:
 - claim_id: courroie-faq-136
   section: '### Peut-on rouler quand l''échéance est dépassée ?'
   text_anchor: C'est un risque pour le moteur
-  source_slug: hella_kits_distribution_pompe_20261223
-  evidence_type: oem_technical_page
+  source_slug: renault_entretien_distribution_20261223
+  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-137
-  section: '### Peut-on changer une courroie de distribution soi-même ?'
-  text_anchor: Une erreur de calage peut abîmer le moteur
+  section: '### Peut-on rouler quand l''échéance est dépassée ?'
+  text_anchor: C'est un risque pour le moteur
   source_slug: mahle_soupapes_abimees_distribution_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-138
-  section: '### Peut-on changer une courroie de distribution soi-même ?'
-  text_anchor: Une erreur de calage peut abîmer le moteur
-  source_slug: febi_distribution_courroies_chaines_20261223
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  section: '### Peut-on rouler quand l''échéance est dépassée ?'
+  text_anchor: C'est un risque pour le moteur
+  source_slug: hella_kits_distribution_pompe_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: courroie-faq-139
   section: '### Peut-on changer une courroie de distribution soi-même ?'
@@ -1124,13 +1124,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: courroie-faq-141
   section: '### Peut-on changer une courroie de distribution soi-même ?'
+  text_anchor: Une erreur de calage peut abîmer le moteur
+  source_slug: mahle_soupapes_abimees_distribution_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: courroie-faq-142
+  section: '### Peut-on changer une courroie de distribution soi-même ?'
+  text_anchor: Une erreur de calage peut abîmer le moteur
+  source_slug: febi_distribution_courroies_chaines_20261223
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: courroie-faq-143
+  section: '### Peut-on changer une courroie de distribution soi-même ?'
   text_anchor: Un atelier formé reste le choix sûr
   source_slug: hella_kits_distribution_pompe_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: courroie-faq-142
+- claim_id: courroie-faq-144
   section: '### Peut-on changer une courroie de distribution soi-même ?'
   text_anchor: Un atelier formé reste le choix sûr
   source_slug: renault_entretien_distribution_20261223

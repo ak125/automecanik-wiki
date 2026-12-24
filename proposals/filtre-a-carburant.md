@@ -234,7 +234,7 @@ provenance:
   promoted_from: proposals/filtre-a-carburant.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #158 (eb21c4b1), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en huit questions séparées. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco (cartouche R2619P, entretien d''un 4x4), Delphi (sécurité du circuit de carburant), ADEME (carburant, filtre). Trois captures Ryco reprises de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL). Précautions à deux éditeurs indépendants : lunettes et gants, pression à retirer avant ouverture (MAHLE, Delphi) ; joint neuf, position du joint, purge de l''air (MAHLE, Ryco) ; recherche des fuites (Ryco, Delphi, MAHLE). Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : endroit ventilé, flamme et étincelle, extincteur (Delphi, page sur la pompe) ; sens de passage (Ryco) ; projections, moteur chaud, odeur (Renault). La méthode pour retirer la pression n''a qu''un éditeur archivé (Ryco) : hors du texte, remise au 11. Aucune valeur chiffrée. Divergence dite sans être tranchée : pré-remplir le filtre vissé (MAHLE, Delphi). Aucune source n''est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; six consignes dans safety_warnings, les autres dans l''étape du geste ; consignes propres à la Kia Ceed 2021 et au Renault Kangoo 2 retirées, renvoyées à la notice, ou gardées sans nom quand elles rendent le geste plus prudent (à confirmer par le département 11). Trois écarts entre éditeurs notés en Provenance, non repris dans le texte affiché. À relire. Complément MQ-1 : phrases à un seul éditeur retirées ou renvoyées à la notice ; bloc des marques en simple liste. Compléments MQ-3 à MQ-5 (2026-12-24) : faits et précautions retirés remis avec un deuxième éditeur (PR RAW 108, non fusionnée) ou, pour une précaution à un seul éditeur, avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export.'
+review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #158 (eb21c4b1), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes attribuées ; faq en huit questions séparées. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco (cartouche R2619P, entretien d''un 4x4), Delphi (sécurité du circuit de carburant), ADEME (carburant, filtre). Trois captures Ryco reprises de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL). Précautions à deux éditeurs indépendants : lunettes et gants, pression à retirer avant ouverture (MAHLE, Delphi) ; joint neuf, position du joint, purge de l''air (MAHLE, Ryco) ; recherche des fuites (Ryco, Delphi, MAHLE). Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : endroit ventilé, flamme et étincelle, extincteur (Delphi, page sur la pompe) ; sens de passage (Ryco) ; projections, moteur chaud, odeur (Renault). La méthode pour retirer la pression n''a qu''un éditeur archivé (Ryco) : hors du texte, remise au 11. Aucune valeur chiffrée. Divergence dite sans être tranchée : pré-remplir le filtre vissé (MAHLE, Delphi). Aucune source n''est active à cette date. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; six consignes dans safety_warnings, les autres dans l''étape du geste ; consignes propres à la Kia Ceed 2021 et au Renault Kangoo 2 retirées, renvoyées à la notice, ou gardées sans nom quand elles rendent le geste plus prudent (à confirmer par le département 11). Trois écarts entre éditeurs notés en Provenance, non repris dans le texte affiché. À relire. Complément MQ-1 : phrases à un seul éditeur retirées ou renvoyées à la notice ; bloc des marques en simple liste. Compléments MQ-3 à MQ-5 (2026-12-24) : faits et précautions retirés remis avec un deuxième éditeur (PR RAW 108, non fusionnée) ou, pour une précaution à un seul éditeur, avec « Selon … ». Paires question et réponse prêtes, non portées : le champ qa n''existe pas dans gamme.schema.json ni dans l''export. Mandat MS : une fuite ou une projection de carburant compte comme un danger ; trois précautions à un seul éditeur (Renault, Ryco, MAHLE) sont revenues dans le texte.'
 no_disputed_claims: true
 confidence_score: 0.91
 exportable:
@@ -480,10 +480,10 @@ entity_data:
         2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
         3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
         4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
-        5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu.
+        5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections.
         6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
         7. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-        8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+        8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre. Selon Ryco, contrôler que le boîtier et le couvercle ne sont ni fissurés ni abîmés.
         9. Filtre vissé : le dévisser comme prévu pour ce véhicule.
         10. Couvrir les conduites et les ouvertures, pour que la saleté n'entre pas dans le circuit.
         11. Retirer l'ancien joint.
@@ -507,7 +507,7 @@ entity_data:
         2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
         3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
         4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
-        5. Rebrancher les conduites comme avant. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
+        5. Rebrancher les conduites comme avant. Selon MAHLE, ne pas les vriller ni les plier. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
         6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
       source_ids:
       - oem:mahle_changer_filtre_carburant_proprete_20261115
@@ -763,10 +763,10 @@ Un professionnel peut aussi s'en charger.
 2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
 3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
 4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
-5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu.
+5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections.
 6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
 7. Filtre en ligne : ouvrir les raccords avec précaution, car il peut rester de la pression.
-8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre.
+8. Cartouche : ouvrir le boîtier, vider le carburant et sortir l'ancien filtre. Selon Ryco, contrôler que le boîtier et le couvercle ne sont ni fissurés ni abîmés.
 9. Filtre vissé : le dévisser comme prévu pour ce véhicule.
 10. Couvrir les conduites et les ouvertures, pour que la saleté n'entre pas dans le circuit.
 11. Retirer l'ancien joint.
@@ -777,7 +777,7 @@ Un professionnel peut aussi s'en charger.
 2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
 3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
 4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
-5. Rebrancher les conduites comme avant. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
+5. Rebrancher les conduites comme avant. Selon MAHLE, ne pas les vriller ni les plier. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
 6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
 
 ## Erreurs à éviter
@@ -868,15 +868,17 @@ Précautions à un seul éditeur, affichées, **à confirmer par le département
 
 - « Selon Renault et Nissan » (une seule alliance) : moteur arrêté et refroidi. La notice Kia ne le dit que pour le bouchon du radiateur : elle ne compte pas.
 - « Selon Delphi » : endroit ventilé, extincteur à portée de main.
-- « Selon Renault » : circuit à ne pas modifier ; odeur de carburant qui persiste.
+- « Selon Renault » : circuit à ne pas modifier ; odeur de carburant qui persiste ; alternateur, démarreur et supports du moteur à protéger des projections.
+- « Selon Ryco » : boîtier et couvercle ni fissurés ni abîmés.
+- « Selon MAHLE » : conduites ni vrillées ni pliées.
 - Fuite, « ne pas rouler » : la directive 2014/45/UE cite la fuite de carburant et le risque d'incendie parmi les défauts du contrôle technique ; la consigne d'arrêt de Renault porte sur l'odeur de carburant. Rapprochement à confirmer.
 
 Remis avec deux éditeurs : cartouche seule remplacée et bouchon de vidange ; aucun remplacement prévu sur certaines voitures (Ryco, Kia) ; carburant de mauvaise qualité (Ryco, Kia) ; paraffine par grand froid (Filtron, MAHLE) ; ancien et neuf comparés (MAHLE, Filtron).
 
-Faits à un seul éditeur, à confirmer, hors du texte : consommation plus élevée, définition du filtre vissé en une pièce (MANN-FILTER) ; filtre dans le réservoir, boîtier sans fissure et filetages en bon état (Ryco) ; bac à vider ou filtre à changer avant l'hiver, essence E10 (Filtron) ; bouchons de transport, conduites ni vrillées ni pliées, démarreur sur lequel ne pas insister (MAHLE) ; diagnostic Common Rail (Delphi).
+Faits à un seul éditeur, à confirmer, hors du texte : consommation plus élevée, définition du filtre vissé en une pièce (MANN-FILTER) ; filtre dans le réservoir (Ryco) ; bac à vider ou filtre à changer avant l'hiver, essence E10 (Filtron) ; bouchons de transport, démarreur sur lequel ne pas insister (MAHLE) ; diagnostic Common Rail (Delphi).
 
 Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » est réservé à un danger pour les personnes. Une précaution est écrite une seule fois : dans l'encadré, ou à l'étape où elle sert. Définition, En bref et Fonctionnement reprennent des phrases déjà sourcées dans les champs, sans lien ni nom de source. La liste des signes reste à confirmer par le département 11. Les précautions en « Selon … » sont celles de Renault et Nissan (moteur arrêté et refroidi), de Delphi (endroit ventilé, extincteur) et de Renault (circuit à ne pas modifier, « this may be dangerous » ; odeur de carburant) : à confirmer par le département 11. Les consignes de Delphi viennent de sa page sur la pompe à carburant : elles portent sur le même circuit.
 
 À deux éditeurs : lunettes et gants (MAHLE, Delphi, HELLA) ; pression à retirer avant d'ouvrir le circuit (MAHLE, Delphi, Ryco, HELLA) ; ne pas fumer, rester loin des flammes (Delphi, Kia, Nissan) ; ventilateur qui peut démarrer seul (Renault, Kia) ; carburant répandu à essuyer (Delphi, Kia) ; véhicule levé posé sur des chandelles (Nissan, Delphi, Ryco) ; fuite de carburant et incendie (directive 2014/45/UE, Delphi).
 
-Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : alternateur, démarreur et supports du moteur à protéger des projections (Renault) ; porter le filtre et le carburant à la déchèterie (ADEME). MAHLE et l'ADEME demandent tous deux d'éliminer le carburant sans polluer : cette phrase reste.
+Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : porter le filtre et le carburant à la déchèterie (ADEME). MAHLE et l'ADEME demandent tous deux d'éliminer le carburant sans polluer : cette phrase reste.

@@ -525,7 +525,7 @@ sources:
       manifest_id: src-auto-capture-827c5aacc1e786378f302b0c16de4cf0b0944d32844e004e5c8ec3ec958c9153
       expected_sha256: 'sha256:494fee488ec64938f642a3af6f894bc6cde1af6891d114882e047dd2ffd1470b'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-common-rail-827c5aac.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Note technique d'équipementier, rubrique Toolbox (capture RAW 2026-11-15, sha256:494fee48…, déjà sur RAW main).
@@ -548,7 +548,7 @@ sources:
       manifest_id: src-auto-capture-10616d4fc0437d316abde5c72271548c6d41561a47a14552d0abfc5c55710cad
       expected_sha256: 'sha256:7378bd98b762c7e4a2ce2d3a49e9ad726670dd441892dc488ae0e16479cbc8f2'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-filtre-a-carburant-delphi-remplacemen-10616d4f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Tutoriel d'équipementier, rubrique Masters of Motion (texte d'accompagnement d'une vidéo) (capture RAW 2026-11-15, sha256:7378bd98…, déjà sur RAW main).
@@ -571,7 +571,7 @@ sources:
       manifest_id: src-auto-capture-607df51b42be9db0b5a67820e33a5f3ef8cbd5553424d7b401aac2af1e96d5fe
       expected_sha256: 'sha256:8a61c710d5d7d6177db2c69db591d56c644591b423228a9902dd277a7c3058ce'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-hiver-20261115-607df51b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Guide technique du fabricant de filtres (capture RAW 2026-11-15, sha256:8a61c710…, déjà sur RAW main).
@@ -595,7 +595,7 @@ sources:
       manifest_id: src-auto-capture-acbf761876be59cd6cfa24564f8aeebabfda47b8e4f148c0f53dacca18c81ec9
       expected_sha256: 'sha256:c249382d901a552ac37c4164550be9730d2344521bb724bacb2fb3bead6a1c61'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-separation-eau-2026-acbf7618.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page du fabricant de filtres sur sa technique de séparation de l'eau (capture RAW 2026-12-22, sha256:c249382d…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -619,7 +619,7 @@ sources:
       manifest_id: src-auto-capture-634f10f3f3846bec2f4119fd6c8e5426dc300d6d3c88f5f69e55bc1684853cdc
       expected_sha256: 'sha256:99909d7b5b7d6dc214afa2d4d5fe4a04d388b4bb43375331b306400175d94c94'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/filtron-eu-wl-filtre-a-carburant-filtron-biocomposants-20261-634f10f3.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Conseil aux mécaniciens du fabricant de filtres (capture RAW 2026-12-22, sha256:99909d7b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -643,7 +643,7 @@ sources:
       manifest_id: src-auto-capture-40e802be050277ea665d511325c07a8681cbf5feb96730eeb2f21e112a79af66
       expected_sha256: 'sha256:27c6ef7c88540310d3ff75301aca2eee6d5fa0d598d8ff5ee73d974adaec48b1'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-filtre-a-carburant-hella-gamme-20261222-40e802be.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme d'un équipementier (capture RAW 2026-12-22, sha256:27c6ef7c…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -666,7 +666,7 @@ sources:
       manifest_id: src-auto-capture-6bda87d59b2b5f88ca6029fb1aead42caee5b3766c10663dbe8945fa1adc4ad9
       expected_sha256: 'sha256:7b7e25875bd4ce59a954741ecaf4653d7ed0c05bb607fa51a3b22c4de38a0296'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mann-filter-com-wl-filtre-a-carburant-mann-gamme-20261222-6bda87d5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme d'un fabricant de filtres (capture RAW 2026-12-22, sha256:7b7e2587…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -690,7 +690,7 @@ sources:
       manifest_id: src-auto-capture-97afe79bb6c0f618d180f0e1277b541f63cb72a567863be4ebbad90f5cc0599c
       expected_sha256: 'sha256:003119dc1fa9105945974b21d144be9149ac18f1e864e4a13a2d06b4655be73d'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-2-97afe79b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:003119dc…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -712,7 +712,7 @@ sources:
       manifest_id: src-auto-capture-712d9555c0c60102b5990fca7ffbe797ab3b12453ddec63a28b13f13812d66e9
       expected_sha256: 'sha256:1b35639ecad1d1d8cd7f414c89a43272baa2d0bf417b29e56fe5f963f4751049'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-filtre-a-carburant-notice-kia-ceed-r-712d9555.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, chapitre Entretien, filtre à carburant du moteur diesel (capture RAW 2026-12-22, sha256:1b35639e…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -734,7 +734,7 @@ sources:
       manifest_id: src-auto-capture-48436346151898a33856efb2d398894410c58ab2c2b205f377d7f0993e22ab2c
       expected_sha256: 'sha256:b4add7a8b3e2307882d1cb6a7995559c4275e8143eaa94a9b13915c2655c670f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-48436346.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, section « Fuel tank » (version anglaise) (capture RAW 2026-11-15, sha256:b4add7a8…, déjà sur RAW main).
@@ -756,7 +756,7 @@ sources:
       manifest_id: src-auto-capture-7ed46e83bdce6375818ca5aee205fb5d3f3760bb700b4e242febeae61f27021d
       expected_sha256: 'sha256:5a62d2be5b756d233c83ee8c0ba6cabd0b9df97f8710f457e599a99336b61681'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/user-manual-renault-com-wl-filtre-a-carburant-renault-notice-7ed46e83.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, section « Operating fault messages » (version anglaise) (capture RAW 2026-11-15, sha256:5a62d2be…, déjà sur RAW main).
@@ -778,7 +778,7 @@ sources:
       manifest_id: src-auto-capture-9ed17df4d64cb1219f32ca28fa5eab216f0a7992ca67e57ac1ffc894440c7400
       expected_sha256: 'sha256:46847b8c74f12773861befe4af9de85a17a40cf38717cef007484ec3ebc66bb9'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-filtre-a-huile-atelier-mahle-20-9ed17df4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article atelier d'équipementier, portail Workshop Heroes (capture RAW 2026-11-15, sha256:46847b8c…, déjà sur RAW main).
@@ -836,7 +836,7 @@ sources:
       manifest_id: src-auto-capture-fcfcfed6dd0c19f47714c1a2a38af2eea310feb17850b2df7bd04cdab3559f43
       expected_sha256: 'sha256:8453ef2d408f8945b629347b6b05389d6b25ffaaf8fd28100c9e43d756ec514a'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/mann-filter-com-wl-filtre-d-habitacle-mann-produit-20261115-fcfcfed6.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme du fabricant de filtres (français) (capture RAW 2026-11-15, sha256:8453ef2d…, déjà sur RAW main).
@@ -860,7 +860,7 @@ sources:
       manifest_id: src-auto-capture-f4cdf2fee767bfe0a86a42551d3d9a51f83118bde122d0a7622611acf6b6d553
       expected_sha256: 'sha256:6dbf79cd6700c60b742c5635ab95f0de0653861f34d0eae6721175f51e6a5fb1'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/valeo-com-wl-filtre-d-habitacle-valeo-20261115-f4cdf2fe.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme de l'équipementier (anglais) (capture RAW 2026-11-15, sha256:6dbf79cd…, déjà sur RAW main).
@@ -883,7 +883,7 @@ sources:
       manifest_id: src-auto-capture-7970a0bc6f48937938ef750414b20d570818a059887411cc24394024e58c0ae4
       expected_sha256: 'sha256:13973487b128d807f38b93d76b73015d0772b1bbb8f32fc21444dcd21953ddf3'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/workshop-heroes-mahle-com-wl-filtre-d-habitacle-remplacement-7970a0bc.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article technique de l'équipementier pour les ateliers (Workshop Heroes, anglais) (capture RAW 2026-12-22, sha256:13973487…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -906,7 +906,7 @@ sources:
       manifest_id: src-auto-capture-3618c53cb4bd29d8bcd6f9ac6b187b4a3c78494767d1646531048a10c3167dc4
       expected_sha256: 'sha256:97661f476e78769b9452b83dcab26307231dfecc6601661128dac1a3c6de52de'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-climatisation-20261-3618c53c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de service après-vente du constructeur (forfaits climatisation) (capture RAW 2026-11-15, sha256:97661f47…, déjà sur RAW main).
@@ -929,7 +929,7 @@ sources:
       manifest_id: src-auto-capture-2059fa6293b843e3e58b4b2f59a9f5f0228ae10f3ed9f1fac7badee6f82c6730
       expected_sha256: 'sha256:7b962ebb7e33dab68e250720a1f1e9df246ad473fddbb43324d4d7ede081876c'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/renault-fr-wl-filtre-d-habitacle-renault-mag-clim-20261115-2059fa62.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article de conseil du magazine du constructeur, daté du 28/04/2021 (capture RAW 2026-11-15, sha256:7b962ebb…, déjà sur RAW main).
@@ -952,7 +952,7 @@ sources:
       manifest_id: src-auto-capture-d395b42699bd4849396bf874380b1c73d3a347377d3bdc1122c7dbfadecd2571
       expected_sha256: 'sha256:3e0016b194aa04a79af417d923f04003f384a454301ef65f7114f47796506c98'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/hella-com-wl-filtre-d-habitacle-gamme-hella-20261222-d395b426.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme de l'équipementier (HELLA Tech World, anglais) (capture RAW 2026-12-22, sha256:3e0016b1…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -975,7 +975,7 @@ sources:
       manifest_id: src-auto-capture-b49670e0d363c96f9ac09eae2289dbf017a5a71a58369a07e320fc4a90ccad6f
       expected_sha256: 'sha256:b1f200431152b1ddd0713045a2fecbccdf7047b4ca90c6c8d56fa171fd2f0988'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/filtron-eu-wl-filtre-d-habitacle-pourquoi-remplacer-filtron--b49670e0.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Guide du fabricant de filtres (anglais) (capture RAW 2026-12-22, sha256:b1f20043…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -1517,7 +1517,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-entretien-20261223-c5ccfefe.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c5ccfefe83a74a635a7baac9529281a08fd20c20b5fcc8249a15383a06e4b23a
@@ -1537,7 +1537,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-remplacement-20261223-ceda5078.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-ceda507864b19a7e019f5c362a998d4a5c8b07edf2013022fb43a8a74c5549fb
@@ -1557,7 +1557,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-fonction-20261223-83bd0b0d.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-83bd0b0d386360fb92720c2cf7ffe928042314431027bea954d30c4141557c41
@@ -1577,7 +1577,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-dommages-20261223-adaa680c.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-adaa680c0ce11979fecad90a14ce5aa2af24c31e767bad010c0dea126864c815
@@ -1597,7 +1597,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-alternateur/hella-com-wl-li-poulie-alt-hella-alternateur-20261223-923e38ef.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-923e38ef500e83668fa99fcfe392f9e58402b3499ca22310952cc7bdd8a32e13
@@ -1617,7 +1617,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-kits-pompe-20261223-7a7a22d4.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-7a7a22d47268f50da134b78b8d35edb9606290bdc372d2332dd8fba02df85f22
@@ -1637,7 +1637,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/hella-com-wl-li-kit-distri-hella-pompe-eau-20261223-e3d2dcc5.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-e3d2dcc565b1aed42e015a8ebbfec4d0b9acb6ef2a666902d2122e2b2fe69881
@@ -1657,7 +1657,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-yaris-20261223-c13d6cc1.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c13d6cc18febebe97abcf38a13a05e0405164c2844484b5be6359339ab18212b
@@ -1677,7 +1677,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-li-poulie-aac-hella-electrovanne-20261223-6039464c.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-6039464cea0554805b75a19e76c0ae3ba63c20bc314821ce2c15dea3e50ef363
@@ -1697,7 +1697,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-sifflement-20261223-3cce1cdf.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-3cce1cdf8951ba3ab799fe1de48651dbf8686cffc107cb4ba7f252c94ad78702
@@ -1717,7 +1717,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/hella-com-wl-li-accessoire-hella-compresseur-20261223-f82b2c1d.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-f82b2c1de5806149049e8fb5501196fedd401b54201a010fc870872a61b329d5
@@ -1737,7 +1737,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/febi-com-wl-li-accessoire-febi-gamme-20261223-871b61cd.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-871b61cd248487bc1ed50d244d46922ad3a022afa67b50b6e6062cc79d6b0019
@@ -1757,7 +1757,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/febi-com-wl-li-distri-febi-gamme-20261223-12323d90.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-12323d907e6ab7108f5d449c9f53370ab94b10a4d7e9407d7ae4dcc7b82c6096
@@ -1777,7 +1777,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/chaine-de-distribution/febi-com-wl-li-chaine-febi-moteur-20261223-47079853.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-47079853af31f4b32c0ce9cd41431427010c23d6b88623722817503c960c91d0
@@ -1797,7 +1797,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-li-kit-distri-febi-prokit-20261223-4ea173e2.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-4ea173e2da5aeaf701ec4740b81a20735601b3d81d509e437cd0ad54a6a48409
@@ -1817,7 +1817,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/febi-com-wl-li-accessoire-febi-truck-20261223-d301ca4a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-d301ca4ad0e61584ec6b1711103edba31cfca8475752be96b630fb0e792e6f8c
@@ -1837,7 +1837,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/renault-fr-wl-li-distri-renault-forfait-20261223-c294b94d.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c294b94dc0e6fa114a57908c60047501f2354f2ef0dbfad3942a07468cefb4bf
@@ -1857,7 +1857,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-de-distribution/dacia-fr-wl-li-distri-dacia-20261223-7b3f3a30.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-7b3f3a300d617dced476ee4a01afcda33857353ef8bb58e913ee2cdcc9662162
@@ -1877,7 +1877,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-qashqai-20261223-35c08eb5.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-35c08eb5d4afdcbc93bc40d9e6d300ef95e361ee3cbe27418464c5d95fa2ea7b
@@ -1897,7 +1897,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/nissan-fr-wl-li-accessoire-nissan-xtrail-20261223-4170b5a3.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-4170b5a3baa204187d1bbf77a84b16455c353599d90d9c56c61eca1c04e38aeb
@@ -1917,7 +1917,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-courroies-20261223-6012d8d6.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-6012d8d67f0fb4a9ade2906d70da5025c296a4ed7fa1d17e79e1148ab1272d8c
@@ -1937,7 +1937,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-ceed-20261223-47902b5a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-47902b5a267212d98edb6afaffc7fe30cd0aae5f110f50354d98beaaacda8487
@@ -1957,7 +1957,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-li-accessoire-kia-elements-20261223-ee2d6b3d.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-ee2d6b3da12480e5226252474ac4422eb803b9565c1b5d975cf557f82f7f4347
@@ -1977,7 +1977,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/ownersmanual-kia-com-wl-li-galet-kia-xceed-20261223-aa4695bd.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-aa4695bd8c33f86fae502f4b7336c38e993554209a5ceac03bec261f50a9d798
@@ -1997,7 +1997,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-li-poulie-aac-delphi-dephaseurs-20261-c3a48500.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c3a48500c41157bd208dd99d4b087d0055e1c432ce34372f1b84be10215f6f24
@@ -2017,7 +2017,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-controle-20261223-39d3ecce.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-39d3ecce6238313ecf37df739f4406592a442120b1f6206d3685f4c5ac39bc24
@@ -2037,7 +2037,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-li-bobine-hella-audi-20261223-b5f4bdf5.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-b5f4bdf5e794de387df0c31d29ed6e0f5d212296e0d37e0bd5d0d01571d4c8c8
@@ -2057,7 +2057,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-entretien-20261223-9c209061.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-9c20906130412da037c89f414579f69342a7c2eff6329b3bcaf215f0732f956c
@@ -2077,7 +2077,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-fonction-20261223-4e715036.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-4e715036febcd2d09ebf02e3db55604d82d44499c7c27dade502809e880a04b6
@@ -2097,7 +2097,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-remplacement-2026122-73d834db.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-73d834db78dd9031461a663723523fb75f51abf261cea60aaf6d7a7be95aa0b6
@@ -2117,7 +2117,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-diagnostic-20261223-201037eb.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-201037ebc0397df24862425e73b8632c68f3ed5accc3e6b9b2f6d6f61bb8898d
@@ -2137,7 +2137,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bobine-d-allumage/delphiautoparts-com-wl-li-bobine-delphi-conseils-20261223-0f7d2b93.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-0f7d2b93b9457b930f5f4ae63f1412a29330e04def659c12647858482c536e77
@@ -2157,7 +2157,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/delphiautoparts-com-wl-li-bougie-allumage-delphi-20261223-82889695.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-82889695cc3920e878f29a8c922d51e311adfb599fa220a5e8ace3f710ea5810
@@ -2177,7 +2177,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/hella-com-wl-li-bougie-allumage-hella-20261223-13341d9f.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-13341d9f6338d9b151bee7624ce9d1d0c519006baa03702223bd3bfa9ac48558
@@ -2197,7 +2197,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/faisceau-d-allumage/hella-com-wl-li-faisceau-hella-corsa-20261223-49c50cfd.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-49c50cfdba5b04b3f7582e50b8a3ae3df7e7ee0a9bcade81d16b903f41908ee5
@@ -2217,7 +2217,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-juke-20261223-f1caf0b1.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-f1caf0b10742b67cefab096af64cf54aa9507f258f151a5d4c42d4f62fd6d5b4
@@ -2237,7 +2237,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-remplacement-20261223-e51f11e2.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-e51f11e25d82eafe01224009c06328c616ccb5ecf5a596325fe1492a61df1b98
@@ -2257,7 +2257,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/nissan-fr-wl-li-bougie-allumage-nissan-iridium-20261223-09131a51.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-09131a519b23df86fd07bb064e897388f6acde4318f536620a0280776eeda554
@@ -2277,7 +2277,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-li-bougie-allumage-kia-20261223-8d02f20a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-8d02f20a6ddb7de2f025333debb310d05602b71194837f494fb644f749c3dece
@@ -2297,7 +2297,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-li-bougie-allumage-kia-entretien-fr--9d7a3e40.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-9d7a3e4030e37de70fb4e1c5260d7ec085f3799102e5a33af13e5dfc749e8a40
@@ -2317,7 +2317,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/faisceau-d-allumage/hella-com-wl-li-faisceau-hella-getz-20261223-c6add140.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c6add140440ccddd579774f2740de0ed43035249b5a1e45856c651ff03f430bc
@@ -2337,7 +2337,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/delphiautoparts-com-wl-li-prechauffage-delphi-conseils-20261-8fe5ddfd.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-8fe5ddfd15fecd09bf775d56b5543b0056e7ed6666687f113e5838f6c3ec8999
@@ -2357,7 +2357,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-li-prechauffage-kia-demarrage-202612-795a29f6.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-795a29f6946eaaf79b5c1cba6ce08c2365c3ee1b1da68a20bd20aa3e9f1a779f
@@ -2377,7 +2377,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-li-prechauffage-renault-20261223-3c1ef313.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-3c1ef3138a75e759fefc712a629a1e8fe7c340fb796e91a5ebab7faf0727f1cc
@@ -2427,7 +2427,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-disque-de-frein-hella-epaisseur-minimale-202612-92c0c6d1.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-92c0c6d108f7911842803d67305e2833e2f576cdfc0bc052ef3af621fbcb5562
@@ -2445,7 +2445,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-disque-de-frein-delphi-disques-voiles-a4bf56bb.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-a4bf56bb60e0cb2dfc1e1624b2312b41f683e075476e439ad390742d41b3bc07
@@ -2462,7 +2462,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-duree-vie-20261222-64ff635a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-64ff635ae14fc70c2b0c6953a8f7069b918ae2a4ea4a8887965f3d6702ccfa3c
@@ -2481,7 +2481,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-montage-20261222-61137c52.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-61137c52043ef09fc24ad410aec6c4fd82eb5f0931f6ac197ed9cda2360195d6
@@ -2500,7 +2500,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-kv-disque-ate-voile-20261222-e6e75dc5.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-e6e75dc54bdd286994f1bac0614e332bf0a3fe8af910b373788b99043485cc64
@@ -2519,7 +2519,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-remplacement-20261222-cd6ba18a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-cd6ba18a8048c3c8e61c0b8588fa90d57bfc5dd68dc66e3b7b6b7a9c44b36600
@@ -2538,7 +2538,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-surchauffe-20261222-c8915968.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c89159685a098104f990e8913b9d388974513b56a2ae54e765d79bbdace350e9
@@ -2557,7 +2557,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-kv-disque-brembo-ventilation-20261222-2560a022.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-2560a02262efe8fd8cd631c7d3ddacfd6c071d7e25e76eae0c45bf67b7c481c3
@@ -2576,7 +2576,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/aftermarket-zf-com-wl-kv-cylindre-zf-frein-a-tambour-produit-846347d3.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-846347d348b7e20720a18cf07145119cc029c1a46de03c042dd09d1f64d7d829
@@ -2595,7 +2595,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-disque-de-frein-brembo-indications-rodage-7d2b1cca.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-7d2b1cca39900db609c9ea2430b5200c46cfb805042b0e2af8ad8f415dc00145
@@ -2615,7 +2615,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-frein-parking-electrique-202-14a0fa26.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-14a0fa2672424358a12a7e3ffdd3ee31323aef62ba70fce0b5aa05001142c486
@@ -2634,7 +2634,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ate-freinage-fr-wl-kv-cable-ate-produits-20261222-ebb44ff6.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-ebb44ff654668362dcd97a4e96208a8c26f5dff879528eb8ed33d7cf806855e4
@@ -2653,7 +2653,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-kv-cylindre-roue-ate-produits-20261222-7a0309ef.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-7a0309efb73b914555ad183c139bbd6c48e06f2bbfcbf0fb83cda20d20d20b3b
@@ -2672,7 +2672,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/cylindre-de-roue/bremboparts-com-wl-kv-cylindre-roue-brembo-remplacement-2026-cce6a758.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-cce6a758fb03262103e0f20ddfef3415c1598a89568ded41c76cf71765374290
@@ -2691,7 +2691,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/aftermarket-zf-com-wl-kv-etrier-zf-pannes-20261222-948d97fc.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-948d97fc0c8b54f49ee36da2f1710f9df2159943932280eb1df84d2588142d82
@@ -2710,7 +2710,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/ate-freinage-fr-wl-kv-etrier-ate-produits-20261222-bb93b157.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-bb93b157122cd8e4fea678093e5cb6672f5b5290bbbccc3f1342fc66e0c9730c
@@ -2729,7 +2729,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-kv-etrier-brembo-kit-reparation-20261222-4701280c.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-4701280cb7bd08de776d10d0e30c8a4ec113c84c216d7ac2292e398434e3d900
@@ -2748,7 +2748,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/aftermarket-zf-com-wl-kv-flexible-zf-remplacer-20261222-a7ab669f.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-a7ab669f590feba23ef99ef0d31454f862184de76ab4851ebc9a5bca9bcc442f
@@ -2767,7 +2767,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/flexible-de-frein/ate-freinage-fr-wl-kv-flexible-ate-produits-20261222-befa6252.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-befa62528a7956a2dbff8ed44288ad32a045a7f40c202ded2b34a443702d8c09
@@ -2786,7 +2786,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/ate-freinage-fr-wl-kv-kit-arriere-ate-topkits-20261222-3240821b.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-3240821bdd79999fd286394e5081bc4cfbc125ead27506b5bdf542012b1e9aa0
@@ -2805,7 +2805,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/kit-de-freins-arriere/bremboparts-com-wl-kv-kit-arriere-brembo-machoires-kit-20261-2b2f78ec.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-2b2f78eccaf4e19bcb2e6ccc1ac7253569f6dfcafe62ae766f79f3f42402a5e8
@@ -2824,7 +2824,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/ate-freinage-fr-wl-kv-machoires-ate-produits-20261222-a2924f97.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-a2924f9786caedafabd43cde0fafc06b187b11f75a0aab7d47122461ebc0396b
@@ -2843,7 +2843,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/machoires-de-frein/bremboparts-com-wl-kv-machoires-brembo-remplacement-20261222-d11a5850.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-d11a585060669c7638c3f3ccfdc5b0f8510032e2df7fb012dad50504f8d6b2ce
@@ -2862,7 +2862,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/aftermarket-zf-com-wl-kv-maitre-cylindre-zf-commande-2026122-b8fcecc2.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-b8fcecc28f2ee4acbb243ce2163710664df2c90d8cd35b4daa5e5f2e0138cdd8
@@ -2881,7 +2881,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/bremboparts-com-wl-kv-maitre-cylindre-brembo-remplacement-20-12243aac.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-12243aac16b78e34e300853a00be01ea7bb764bb6b2199535dce9ea874eaeb2d
@@ -2900,7 +2900,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-kv-plaquette-ate-produits-20261222-daf4fa8a.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-daf4fa8a9ce61bcfc2d14ee6631fc4fcbfcfbaa5e4fa97addaf0673764eefa5a
@@ -2919,7 +2919,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-blocage-adherence-202-12414bab.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-12414bab796925d79699609e83ad5d3b31564e51356b0164263a97c3614324de
@@ -2938,7 +2938,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/plaquette-de-frein/bremboparts-com-wl-kv-plaquette-brembo-instructions-20261222-6d5a1a3d.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-6d5a1a3d0f2a073f34b61bd5fc45065ef54c662d4f49b24ad2c198ac61d384d9
@@ -2957,7 +2957,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/repartiteur-de-frein/ate-freinage-fr-wl-kv-repartiteur-ate-correcteur-20261222-7327d231.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-7327d23189d1ed3682bb179cd5457bd7e4289eaef8f610caca6b378918a40a10
@@ -2976,7 +2976,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-demonter-bloque-20261222-bb2b6996.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-bb2b6996a4e7aa5b0e77c020faa17016a21ff2c407351539fc6bd7383bd3badb
@@ -2995,7 +2995,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/aftermarket-zf-com-wl-kv-tambour-zf-frein-a-tambour-20261222-cfdbfd9c.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-cfdbfd9cca3cd74f7b141cc2d234420f93d903102074b45495675db68e04de2e
@@ -3014,7 +3014,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/ate-freinage-fr-wl-kv-tambour-ate-produits-20261222-5a3608d6.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-5a3608d6d3d88628d356f552243d66fac80dfef17cd5df1dc707982d1e2170f7
@@ -3033,7 +3033,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-3617b5f6d0f10fff5c656f17763af147f5682667d4464ac5156a7f7ce03ce1ff
@@ -3052,7 +3052,7 @@ sources:
     year: null
     license: captured_for_internal_review
     archived_at: automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-kv-temoin-brembo-plaquettes-usees-2026122-c900b0b9.md
-    status: to_capture
+    status: active
     raw_ref:
       repo: automecanik-raw
       manifest_id: src-auto-capture-c900b0b91400f4a6b5479ae51e59fd907a66fa6dde5e2a84ef23d6b59ba24b47
@@ -3099,7 +3099,7 @@ sources:
       manifest_id: src-auto-capture-7dcb9723b96f69562f4d7bb4ac99470ff16b7170e2602793bb907259b7d2fbd5
       expected_sha256: 'sha256:00e8b895ce2f192c631b2620e0c258eb8ebb626116388b9637f790b931079e0d'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/delphiautoparts-com-wl-filtre-a-air-delphi-maf-20261022-7dcb9723.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article technique d'équipementier, rubrique Technical Center (capture RAW
@@ -3134,7 +3134,7 @@ sources:
       manifest_id: src-auto-capture-2c6bceb4c85fa0bd682cd307164254e64abb3cbbb0d08d08a54bb60980b0ec12
       expected_sha256: 'sha256:2c31e83dc90db805841b51f74d5249389eed95f13bdbf00bef4f6f6d0f7548f6'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/workshop-heroes-mahle-com-wl-filtre-a-air-mahle-turbo-202610-2c6bceb4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article atelier d'équipementier, portail Workshop Heroes (capture RAW
@@ -3167,7 +3167,7 @@ sources:
       manifest_id: src-auto-capture-67bfbd42706c28974049131d0fc3b78e8580f244e19cdd14b63146cbbc620e0a
       expected_sha256: 'sha256:08ae8ce52750d10f3d8ff1a7ce42251d6bbb6203ea8d46a23d913f9227728669'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/hella-com-wl-filtre-a-air-hella-20261022-67bfbd42.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme d'équipementier (capture RAW 2026-10-21, sha256:08ae8ce5…,
@@ -3198,7 +3198,7 @@ sources:
       manifest_id: src-auto-capture-66489c27e97091d8c4c3c1a4d8f1f7ea43dd0beff87ded017f102ed81e500d57
       expected_sha256: 'sha256:18149bcc337dc670a516e25de5aea6ef89db6bc004542ccba2b60ab4086240a3'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/garrettmotion-com-wl-filtre-a-air-garrett-turbo-20261022-66489c27.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de diagnostic d'un fabricant de turbocompresseurs (capture RAW
@@ -3234,7 +3234,7 @@ sources:
       manifest_id: src-auto-capture-c529e814800344564ee89791f70287c86b6c17d682d7dd7cdf2167316da76dec
       expected_sha256: 'sha256:dc4814eeab27e40cb25bb9982fa357bec4c5d518830044852147cbd1f4713a1c'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-remplacement-20261223-c529e814.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3252,7 +3252,7 @@ sources:
       manifest_id: src-auto-capture-839bfb443e44b9cf9a84094a12c3125f6f79a3d422c31d5cb745e9c78a1bb814
       expected_sha256: 'sha256:5afaefc918a8be0e585096a5096560784c943fdc921636322cd5569b3987fec0'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-joint-20261223-839bfb44.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3270,7 +3270,7 @@ sources:
       manifest_id: src-auto-capture-03a65ef0cb575aa6dd5e42f3f137a43de8f106ca3e59d7ae05d0722787b3087e
       expected_sha256: 'sha256:5007af6483203fa64c01f99139cd7dc34a76dc8776a3fffddcd2623706e3b3ed'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-lz-filtron-air-gamme-20261223-03a65ef0.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3288,7 +3288,7 @@ sources:
       manifest_id: src-auto-capture-e9c390c5fd7405218cf44d9f2aae0f773213f2377ec1c6f58b920bef02499c1b
       expected_sha256: 'sha256:d8da0b829fb78b0d45c395d801b3d75b44feb2d34cd40105478dd086d4eadb74'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-lz-nissan-juke-filtre-air-20261223-e9c390c5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3306,7 +3306,7 @@ sources:
       manifest_id: src-auto-capture-acf71d4346abeba379a6e46959a3537325fa21e9206745fb0e25d8b3c4400390
       expected_sha256: 'sha256:5a0532c67500e6b4e13ad90e34175e8a613080d45b4b86125d8b3463dc5cc722'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-lz-kia-filtre-air-20261223-acf71d43.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3324,7 +3324,7 @@ sources:
       manifest_id: src-auto-capture-93196ff4e1042a02355b543bd361ef98d89903b2fd0d1f3567f62b3b783c8a46
       expected_sha256: 'sha256:fe39ac9a21273963174d4e1d712f72e036c1d86529d508fb962c10185a930c22'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-lz-ryco-air-bons-gestes-20261223-93196ff4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3342,7 +3342,7 @@ sources:
       manifest_id: src-auto-capture-678fcd505f04bc7c82421d9fd3eab9398ea2a37c483dca457ad8a64bc105db45
       expected_sha256: 'sha256:0b47c48fc12c6b11f8d612d2f6c11350656b0056ae722df535e2ae5d7e476785'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-lz-ryco-ranger-filtre-air-20261223-678fcd50.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3362,7 +3362,7 @@ sources:
       manifest_id: src-auto-capture-6cd1da291af47d8b4330830eeb63210c2a9da86aa20459f21441afc5f6fdeff3
       expected_sha256: 'sha256:5ec930b41df4abe79a451ee3eff19707b305c63d05fba542ade1f5b90ba95a8c'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/filtron-eu-wl-filtre-a-air-filtron-nettoyer-20261115-6cd1da29.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Guide technique du fabricant de filtres (capture RAW 2026-11-15, sha256:5ec930b4…, déjà sur RAW main).
@@ -3386,7 +3386,7 @@ sources:
       manifest_id: src-auto-capture-a520481069dc57ce0a766526dde3fe4f496f30adbec4d16566039864a2076d3e
       expected_sha256: 'sha256:7f9782281b8800504ee577f5885ca3432eca2d8ffbc2be0f01313609ff3d378f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/user-manual-renault-com-wl-filtre-a-air-renault-notice-antip-a5204810.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur (capture RAW 2026-11-15, sha256:7f978228…, déjà sur RAW main).
@@ -3408,7 +3408,7 @@ sources:
       manifest_id: src-auto-capture-02aebf07d6b9314413d35e9b8d9dafec612230960e5f7c970eecfea76ec1a2d7
       expected_sha256: 'sha256:e8d1142018e75e730b775d2f908d2faf7aa7aa0ba77fcd84e21219a98a6f25cc'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/user-manual-renault-com-wl-filtre-a-air-renault-notice-filtr-02aebf07.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur (capture RAW 2026-11-15, sha256:e8d11420…, déjà sur RAW main).
@@ -3430,7 +3430,7 @@ sources:
       manifest_id: src-auto-capture-c781782304fb53e2c28a53df2459511da2a1c5fe91be6dc42b9824b253a8d9e8
       expected_sha256: 'sha256:9ee1e10d0a4161cc1191dc9e01aaa0642fe2c515b4852b4fe24a4e16d895701f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/mann-filter-com-wl-filtre-a-air-gamme-mann-20261222-c7817823.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme d'un fabricant de filtres (capture RAW 2026-12-22, sha256:9ee1e10d…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -3454,7 +3454,7 @@ sources:
       manifest_id: src-auto-capture-198e61cc093046193555513b508c3e583d2ccdcaffa14516e93fbe8506bdd33e
       expected_sha256: 'sha256:aa4381f33d4d1f35d244928f177de8f303649e6c8f8d253f6baaaa5ca7760101'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-filtre-a-air-notice-nissan-xtrail-20261222-198e61cc.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, section « 10.11. Filtre à air » (capture RAW 2026-12-22, sha256:aa4381f3…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -3476,7 +3476,7 @@ sources:
       manifest_id: src-auto-capture-1c79d6fb9432a747d2ea2acfa678d5324ab3691d92f664264a61ad871f7cadfc
       expected_sha256: 'sha256:d923769b38e60665cc66dcbf2aa54a7c84271c5d91c6949e7c68ebb081f13dcb'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-filtre-a-air-notice-nissan-qashqai-20261222-1c79d6fb.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur, section « 11.15.1. Elément de filtre en papier sec » (capture RAW 2026-12-22, sha256:d923769b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -3498,7 +3498,7 @@ sources:
       manifest_id: src-auto-capture-0bf8912a66ba1012e3b2298e9322ee0e95d2cc6a4f7ab22a42bfa31e3a42528c
       expected_sha256: 'sha256:344d75c30749a4524242e58e0d050a8c4e60e75950d3e440bb49f390e3451d6f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-filtre-a-air-notice-kia-sorento-remp-0bf8912a.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation en ligne du constructeur (MQ4KH 2022, fr_FR), section « Entretien > Filtre à air > Remplacement du filtre à air » (capture RAW 2026-12-22, sha256:344d75c3…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -3520,7 +3520,7 @@ sources:
       manifest_id: src-ue-directive-2014-45-fr-jo-l127
       expected_sha256: 'sha256:b3bf917d314d1681fb8e1c80e2360612c9dd56af5ff7cff6280a06f516ef8d9c'
     archived_at: 'automecanik-raw/sources/official-originals/ue-directive-2014-45-fr-jo-l127.xhtml'
-    status: to_capture
+    status: active
     license: regulatory_public
     notes: |
       Texte français original du JO L 127 du 29.4.2014, p. 51 (CELEX 32014L0045,
@@ -3560,7 +3560,7 @@ sources:
       manifest_id: src-auto-capture-93315224e30e77394b2ade93f72175470e9edb8cdba86aabf563ec43c54cff20
       expected_sha256: 'sha256:81dc7457eb375c941a6f6269fb1041dd7232f748ff0411b5d823b951780b5883'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-joints-toriques-20261223-93315224.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3579,7 +3579,7 @@ sources:
       manifest_id: src-auto-capture-2b00440903915dce361ab2548ff786098e08b9ba817dc3759a66251bafcc6338
       expected_sha256: 'sha256:6f7252c1221b0d407c6c5e0c544c1e0c648788a807418b7892805d2ab8fc6cae'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-bmw-x5-20261223-2b004409.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3598,7 +3598,7 @@ sources:
       manifest_id: src-auto-capture-585fdf5ecba0ef2d1478f85bdd191f74eed7b0b70311f16f894dcad9c3428d10
       expected_sha256: 'sha256:7633323ba80af663078fdc1f682ecc5fd788ead8ce5592cfb8ad596eb1b1d52b'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-mercedes-a200-20261223-585fdf5e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3617,7 +3617,7 @@ sources:
       manifest_id: src-auto-capture-1ee8f825aa1cbcdc186661def9cca2023ad90658923492ae58897db426bdc9f1
       expected_sha256: 'sha256:e74a3ee90bb5e8c71d1b4c52d118fde0e1823b5ddde97464f6ab7b7760c1024d'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-faq-20261223-1ee8f825.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3636,7 +3636,7 @@ sources:
       manifest_id: src-auto-capture-d9d90aff50ede30b7d131891686387b2e7ea9e40cc9aa7ace548b62eb97b96b0
       expected_sha256: 'sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3655,7 +3655,7 @@ sources:
       manifest_id: src-auto-capture-ab9985c75fda14ef927d0895f5c9a045a8ccb84fd6d4e2377438c56105adf70c
       expected_sha256: 'sha256:d21b429a13ad1775664030861086693167418a8074f936b8778c03183070afea'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/workshop-heroes-mahle-com-wl-lv-mahle-couvercles-20261223-ab9985c7.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3674,7 +3674,7 @@ sources:
       manifest_id: src-auto-capture-bda789123bea8cb7bcbadf9be9a4fd1ddae56098828eff043508511a47e58cc5
       expected_sha256: 'sha256:5a8360dab4b0c283f17857359bcf102c3f7793e8728c20f214a6f06aa6758101'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-lv-mann-filtre-huile-20261223-bda78912.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3693,7 +3693,7 @@ sources:
       manifest_id: src-auto-capture-b390fd211e0f12d0a7d8c14420cd6ef4414e0fe7e4bb4e1a83b3dd26af94ec44
       expected_sha256: 'sha256:ae410bb8119702c012ce9b0bd8912465061141c882382dd748a50b73616f514b'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-bon-filtre-20261223-b390fd21.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3712,7 +3712,7 @@ sources:
       manifest_id: src-auto-capture-ce1020b1a2fe8bebdcdd0a97994d2241557e3236a114c0664f6bba70bd0cf52f
       expected_sha256: 'sha256:0fedf6ede5858803c3eb930b9d856e6508a8f616aa42e36a1a8d62425b075716'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/filtron-eu-wl-lv-filtron-huile-moteur-20261223-ce1020b1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3731,7 +3731,7 @@ sources:
       manifest_id: src-auto-capture-6be417c9cda2882a8775b943210b56673d8449842e830870ce5804e305da5896
       expected_sha256: 'sha256:5565fff7db9b812ab27e2f60b016b864fc3fd85eb00f89e058079ec1ce8e8fb2'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-lv-delphi-huile-20261223-6be417c9.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3750,7 +3750,7 @@ sources:
       manifest_id: src-auto-capture-99e44263366618b19e4081d474c067d4eab4079864c26b0956bc43d323397acf
       expected_sha256: 'sha256:f453046ff58e42610f00ace70e0c8565d0e9ee32505449c119a5aec5a4385da6'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-kangoo-roue-20261223-99e44263.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3769,7 +3769,7 @@ sources:
       manifest_id: src-auto-capture-e98055978707a25c0014d7b69152831b7b4f62d01e52049748324a28fbe9aba0
       expected_sha256: 'sha256:6c5267359522c8a8d6f6a656461b5fe930a377bbbc815d44ffe1e5985c987421'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-levage-20261223-e9805597.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3788,7 +3788,7 @@ sources:
       manifest_id: src-auto-capture-48933781a9cb759fde538576ad8cd1820e495159b153721751275a4ed00000bf
       expected_sha256: 'sha256:7e4ef3764f20148f73f495a7d595c02a7c1d5c133de668982dae8513dee14baf'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-pieces-rechange-202612-48933781.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3807,7 +3807,7 @@ sources:
       manifest_id: src-auto-capture-98d24ad630641c4d528bb4c3a9dcc21c9df1a990f507313780e65b2760e00468
       expected_sha256: 'sha256:97ed32db6f57d294a60639f6b3e43a4050e8b59ad99f217686a46fa12c263728'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-piece-origine-20261223-98d24ad6.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3826,7 +3826,7 @@ sources:
       manifest_id: src-auto-capture-5340fcb99fcc841890f47b558d8dd657d4f28526f4e9ea8c95f61285d0fd9517
       expected_sha256: 'sha256:36c3c1fe353aaf705b925ba95866c501721649071fb9d25709c82d8f35c15105'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/user-manual-renault-com-wl-lv-renault-rappel-vidange-2026122-5340fcb9.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3845,7 +3845,7 @@ sources:
       manifest_id: src-auto-capture-db830815a4229645ddff26a08ccd6a720c3293b9ae6cdfd1606e524dc3d0dd1f
       expected_sha256: 'sha256:60759e214c9c11b6ae71e06d17772082111ee2aaa84234ed2115ca87ae6bd6d8'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/renault-fr-wl-lv-renault-historique-occasion-20261223-db830815.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3864,7 +3864,7 @@ sources:
       manifest_id: src-auto-capture-ca56eadcf898a186441fb9523612b081d2e1e75ac891d42b2e08d798f8985062
       expected_sha256: 'sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3883,7 +3883,7 @@ sources:
       manifest_id: src-auto-capture-fabc0d0b02d9fc4eaa2b89ea6feb8eb798b133e94b63667da5448e035fdfa7b1
       expected_sha256: 'sha256:5b47c08e8727e692bc92e6352cbf2b6a7492bd881c438f851fb34d6a7f7b3fe0'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-huile-20261223-fabc0d0b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3902,7 +3902,7 @@ sources:
       manifest_id: src-auto-capture-1e0e9df1271d19012c6496f8073a574b4586df63fa78ccc215bc9e9c50e3a9a8
       expected_sha256: 'sha256:276e5fba76074e4a82e97bec1d56f8c70b076608884b50ba5f971d6271f338fb'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-jukehybrid-filtre-20261223-1e0e9df1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3921,7 +3921,7 @@ sources:
       manifest_id: src-auto-capture-dab0dfde9e7bfc7fac058edae6524572f948ace2f1129cb24106393fa1d86ba3
       expected_sha256: 'sha256:94efc9fd456cc61b557855f108d8fc27948304e27511d249cf65ea86ac03a95a'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-qashqai-rappel-20261223-dab0dfde.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3940,7 +3940,7 @@ sources:
       manifest_id: src-auto-capture-81b290a82d1768c33029dd176c350af57eb778dac97d612c6463bbce32d3f8a0
       expected_sha256: 'sha256:207240faf0a100aa93152ff748b2718ae71258939551cdb30d66a386ad6c1179'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-levage-20261223-81b290a8.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3959,7 +3959,7 @@ sources:
       manifest_id: src-auto-capture-28e6646389f1610fdb6aff380b32ec32a34912e017620f6272e3059272ff3e6b
       expected_sha256: 'sha256:4eb7ca1814ff99c9f50cbd17532cce5b953a600b3a365a363974cfa9fe11a611'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-huile-filtre-20261223-28e66463.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3978,7 +3978,7 @@ sources:
       manifest_id: src-auto-capture-db032fdf8473eb4e68703cd5e5340430bf5a0d33d6a157e6661950c71aa8ba6a
       expected_sha256: 'sha256:5dd3f9bd417fae8773d78522c64f00d1c2759a9df84ceec3a0acfa0d1220f869'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-lv-kia-rappel-20261223-db032fdf.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -3996,7 +3996,7 @@ sources:
       manifest_id: src-auto-capture-616407341d3c204c665d2a8c13e64eed5f9616acf7a04518292f7c992d846b9f
       expected_sha256: 'sha256:09c93009b44a88d36c7030b2ca504f48c9de6b2ce736e8b0b3f69e867e2c5f87'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-huile-vidange-2026-61640734.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4014,7 +4014,7 @@ sources:
       manifest_id: src-auto-capture-d1c8de21255397de66d1d8616908b1c4aacf0c35d4a18485adf81ba212968049
       expected_sha256: 'sha256:4b6a3697d6410025bd761e9f86746cfadfaff7c9ad0f18fae56203e04f1dfea6'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/quefairedemesdechets-ademe-fr-wl-lv-ademe-filtre-huile-20261-d1c8de21.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4032,7 +4032,7 @@ sources:
       manifest_id: src-auto-capture-1e36c39154e3be6258d8be6cab08ac8c0856b1ce06f647b18c952735f5aba5a9
       expected_sha256: 'sha256:94e9f79577eced18e2dc2a0d0ba55cc23d01c7a2b237bdb1b89a36f186c0f7d0'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ecologie-gouv-fr-wl-lv-ecologie-huiles-20261223-1e36c391.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4050,7 +4050,7 @@ sources:
       manifest_id: src-auto-capture-32efe40cc0f1093ffb09e27a981168888dedfe2289c078435fa9562a23492436
       expected_sha256: 'sha256:2a46704374a012596a5e8dd918d02f082961ae41b08283dfac6073d67de8c1a3'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/cyclevia-com-wl-lv-cyclevia-particuliers-20261223-32efe40c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4069,7 +4069,7 @@ sources:
       manifest_id: src-auto-capture-21b8dca89c354e96ff7a873cd4a7abb585fbe64219aee9a55bcfd2411c401729
       expected_sha256: 'sha256:28437853f54dfc98d9131fdec6e183081dfa98169421aff45a928c7d44ebdb5f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/mann-filter-com-wl-filtre-de-boite-auto-gamme-mann-20261222-21b8dca8.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme MANN-FILTER (en anglais) sur les filtres à huile de boîte (capture RAW 2026-12-22, sha256:28437853…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4091,7 +4091,7 @@ sources:
       manifest_id: src-auto-capture-c28d8fb7197d49a3bb9f38e9f0c2a9af374b2e7926aa9e3b5f106861fe3c0a34
       expected_sha256: 'sha256:7d9cf36621378c20edebbc4029d123ec5205ececb22830298f6d1e59cb7fbe82'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-filtre-de-boite-auto-kit-vidange-zf-20-c28d8fb7.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme ZF Aftermarket (en anglais) sur l'huile et les kits de vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:7d9cf366…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4113,7 +4113,7 @@ sources:
       manifest_id: src-auto-capture-1fa70a897aee25c5a5c53c08328636c6a03415b9f1419ad8c9b35fdf519d9ec8
       expected_sha256: 'sha256:bf8b97f676586b5d5ef210c6886a48f5c865b05d22be5c2fb6bd1ac33b38082b'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/workshop-heroes-mahle-com-wl-filtre-de-boite-auto-vidange-ma-1fa70a89.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article technique MAHLE pour les ateliers (en anglais) sur la vidange des boîtes automatiques (capture RAW 2026-12-22, sha256:bf8b97f6…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4135,7 +4135,7 @@ sources:
       manifest_id: src-auto-capture-f913f2d47d2643f99399c95498c5e7c63ec1ac3cbe2625eae7cd418348044b55
       expected_sha256: 'sha256:ff921d464aeced149177211c84e59c18eccba9897503ccdf1b1919a37b29d432'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-kit-service-febi-20261222-f913f2d4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Actualité febi (en anglais) présentant ses kits d'entretien « huile et filtre » de boîte (capture RAW 2026-12-22, sha256:ff921d46…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4157,7 +4157,7 @@ sources:
       manifest_id: src-auto-capture-5aa1e57dc7e75b03cd5f922126e15d668386afc7561652612d5fdbf9860e7bec
       expected_sha256: 'sha256:468b78b74aaa68216b7636bfb51fd72b455d0ecb7dccff26ab089ca8b2c64f37'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/febi-com-wl-filtre-de-boite-auto-filtration-febi-20261222-5aa1e57d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de gamme febi (en anglais) sur la filtration, section filtres de boîte (capture RAW 2026-12-22, sha256:468b78b7…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4179,7 +4179,7 @@ sources:
       manifest_id: src-auto-capture-c278bdca6fd2886700617f598cabd1bb210a731a243c36f6d1642203c614509e
       expected_sha256: 'sha256:535d1b0b083b4221898dacaac785a6e12fa0dbf119e018a5a3b36f00347ad6f3'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-c278bdca.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation Renault Arkana (en français), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:535d1b0b…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4201,7 +4201,7 @@ sources:
       manifest_id: src-auto-capture-eda6e3d80524a15f4c62b561cdadd1df82a2c9e1eb4b9fc7ab9c911a608f2a96
       expected_sha256: 'sha256:f32bc4600e74ec1ea9eae0c6d4c1078dbe650fc7c74ce62b4e3a201e349bf1a7'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/user-manual-renault-com-wl-filtre-de-boite-auto-notice-renau-eda6e3d8.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice d'utilisation Renault Megane Sedan (en anglais), chapitre boîte de vitesses automatique (capture RAW 2026-12-22, sha256:f32bc460…, PR RAW n° 95, non fusionnée à l'écriture de cette entrée).
@@ -4223,7 +4223,7 @@ sources:
       manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
       expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4241,7 +4241,7 @@ sources:
       manifest_id: src-auto-capture-bd8f9e2ea92c4124c4bdd008b2dbf1e37998138467a3b553926203174a9cddbe
       expected_sha256: 'sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4259,7 +4259,7 @@ sources:
       manifest_id: src-auto-capture-b5ce369dc25112a4f9f122b258e0328109cde168f9c8ae4b18ad46b29a6633aa
       expected_sha256: 'sha256:c89316c22d440df76f9fa0bae25e54dcdb4b6609468c82b6d1c88548b6b7799e'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/mahle-aftermarket-com-wl-mq-mahle-air-types-20261224-b5ce369d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4277,7 +4277,7 @@ sources:
       manifest_id: src-auto-capture-7f34e1d11bba4e89b92847ecb60d1e13e252306782609bc281854120ea25300a
       expected_sha256: 'sha256:7e25a89bf0c5ab611564b6b3cff4f6e6b4a97f90ac0349eb27b87ecbda2a04fd'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/hella-com-wl-mq-hella-debitmetre-signes-20261224-7f34e1d1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4295,7 +4295,7 @@ sources:
       manifest_id: src-auto-capture-2c3e30f5256681142d86c63d793a93d413a61fb6e28c6cc1af3eb17d79647810
       expected_sha256: 'sha256:f398d29cc5497159121106c5611d9dd148b850076918c16d03d68355ffb23c18'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-mq-ryco-air-idees-recues-20261224-2c3e30f5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4312,7 +4312,7 @@ sources:
       manifest_id: src-auto-capture-bedc31b54ec13d421b845fa1462bcb5d57e2be71dde786fe4b2d87cedd9e79a1
       expected_sha256: 'sha256:a15fa3e023311f334f3f16f2d4c66f8ae23d80a853f1b49150728717abf1b05f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/carglass-fr-wl-mq-carglass-type-habitacle-20261224-bedc31b5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4330,7 +4330,7 @@ sources:
       manifest_id: src-auto-capture-94465e0d3eb8a66c790fa3027d412c1cdd38acb6b2c6e2a83492795d9d528a22
       expected_sha256: 'sha256:b98d68f951e61cb52c815fa7a5dd09d5a9b8745f547e9ae783b8f2e093ca3c86'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-purge-filtre-carburant-202612-94465e0d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4348,7 +4348,7 @@ sources:
       manifest_id: src-auto-capture-e44d24166a44ba6dd83e83a35c10909369f90cd790db14675d4609e7132b6c52
       expected_sha256: 'sha256:fd0f8c9a584ea8d5a60716ca11d1cc7c27ce51e573b5dc1358a896f51ccec589'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-precautions-carburant-2026122-e44d2416.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4366,7 +4366,7 @@ sources:
       manifest_id: src-auto-capture-b706135280a4b79cbc0595c7765f55aa5686a41ca4a1f65158da734b3997a09d
       expected_sha256: 'sha256:0ad65e1d7c33491d9a8ea74089f15239a608ba6123c54aa1ebf59ce57d06d8c4'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-mq-hella-pompe-haute-pression-20261224-b7061352.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4384,7 +4384,7 @@ sources:
       manifest_id: src-auto-capture-d5763d4eed1d73ad80224fa25a033a599b3b018aeb9eb16dc722a9b64d2b6314
       expected_sha256: 'sha256:23c2962c862ad9c652090a5f3a39803316f7e055073649c14595988bb97b8910'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mahle-aftermarket-com-wl-mq-mahle-filtres-carburant-20261224-d5763d4e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4402,7 +4402,7 @@ sources:
       manifest_id: src-auto-capture-3749be34deb54632395ad1c7583e9db6b844b68896a4465127ec236e9d2ea006
       expected_sha256: 'sha256:397056d7cfbd7148bc32bd4af6b5363c582b35712ad42f5b6e98218135d66637'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mq-ryco-mazda3-filtre-carburant-202612-3749be34.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4420,7 +4420,7 @@ sources:
       manifest_id: src-auto-capture-5cc3f7987f35f747a0c519e801dfe6451bfb56d07587d60af23c9399445a09ed
       expected_sha256: 'sha256:558ffd290d7b547d97331d405868a28d2337d3042e25380747a8db62bef53757'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-mh-delphi-pompe-securite-20261223-5cc3f798.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4439,7 +4439,7 @@ sources:
       manifest_id: src-auto-capture-5c9c680b14787106d68a7e7dd63bcaf3747ccf3b4a9bba4f9709f95117ab39eb
       expected_sha256: 'sha256:f550a7e333117b640dd1e142f73bbb35caf9b470228727b23a9b8391b0f5cd06'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-cartouche-diesel-20261223-5c9c680b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4458,7 +4458,7 @@ sources:
       manifest_id: src-auto-capture-e07abc2fdec47357f867d63a388fac5938132ceeb45161fd0a8287745d6908f7
       expected_sha256: 'sha256:55aad2f934d9992e32cc398f6963ca6be5fffe8cbb06cc14d0cd3ff45de9af69'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-4x4-entretien-20261223-e07abc2f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4476,7 +4476,7 @@ sources:
       manifest_id: src-auto-capture-840751a75836fd529369b2149653de6a29b408dfd2892422518442e10929370f
       expected_sha256: 'sha256:bdc7366877dc9b51d233421775232d5a7a5d85bfa2b03507bdfa7998423687ed'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-carburant-usage-20-840751a7.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4494,7 +4494,7 @@ sources:
       manifest_id: src-auto-capture-261eee51b4dc40e38e832913f12eb3b7f3251ef129e27ef4d5dd071493ed4a8a
       expected_sha256: 'sha256:e5ac616d1885e1996120219d49477966e7a32709603408eaeeb91faca7b036de'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/nissan-fr-wl-mq-nissan-climatisation-20261224-261eee51.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4512,7 +4512,7 @@ sources:
       manifest_id: src-auto-capture-e096c14202df710f8a2f26618b02be7ece1a9941dd72f6f4e94603069e7248a0
       expected_sha256: 'sha256:adcfcb0f09fed6631980ae2648e02f4a8e5041d3cf644d7b86152b2da8f1d98e'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/rycofilters-com-au-wl-mh-ryco-habitacle-emplacements-2026122-e096c142.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4530,7 +4530,7 @@ sources:
       manifest_id: src-auto-capture-580f1537936764cfc1ada4f52e55367528f7293c24ab62db4718dbe2dfe69352
       expected_sha256: 'sha256:9a291d108d02f3605797ca2d1b049e8a1c8022c1212222ae1d7266ceb1cc6f8c'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/ownersmanual-kia-com-wl-mh-kia-ceed-habitacle-20261223-580f1537.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4548,7 +4548,7 @@ sources:
       manifest_id: src-auto-capture-582d966d9e42a3cb6978c1cac9299c5e146b9d4f6c467b0726bd775f9241e00d
       expected_sha256: 'sha256:37d3fb26ac7369372a1db3cd3b41c123798a0b71c6d00d4aeedb4ea5aa53e3b8'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/delphiautoparts-com-wl-mh-delphi-habitacle-role-20261223-582d966d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4566,7 +4566,7 @@ sources:
       manifest_id: src-auto-capture-597da8dd73a21f777383672234bfe73a66c864ba5420715c1bd3c24d4507a3c7
       expected_sha256: 'sha256:591756ae735c11540cfc533173ceb1aea03f21a2393d6c2e05cecb72eaf4d62a'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/mahle-aftermarket-com-wl-mh-mahle-aftermarket-habitacle-2026-597da8dd.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4584,7 +4584,7 @@ sources:
       manifest_id: src-auto-capture-226a0608c24c740fbe85216a82ba492f2a91867a0a1423d208b56572f20a2a80
       expected_sha256: 'sha256:cb02b2547672a5476c2e5f34315ecc3a4a95ebae792a0b3da3bb2300771e3b5f'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/hella-com-wl-mh-hella-smart-habitacle-20261223-226a0608.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
@@ -4602,7 +4602,7 @@ sources:
       manifest_id: src-auto-capture-b37cb1d9afe054aef82b642b0dae81a1df7aeb9fe070541288ac8f90c6296495
       expected_sha256: 'sha256:934931efe5de3861d565dc2a4a72e5d1c129ff76338ecca85e1c3316ca28c852'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/rycofilters-com-au-wl-mq-ryco-vidange-boite-auto-20261224-b37cb1d9.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4620,7 +4620,7 @@ sources:
       manifest_id: src-auto-capture-0ed49b26c35be5fa10817f822780ffd17daf55a533401e2644494eb40c30fcaa
       expected_sha256: 'sha256:7529a5cb312e1eecc995ed8540d70df126a8764911f1a0feb14d19aab4852a72'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-mq-zf-vidange-boite-auto-20261224-0ed49b26.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -4638,7 +4638,7 @@ sources:
       manifest_id: src-auto-capture-406b50367fadae8342b0bd96aedd53bf44dedbe6a6111e5f5dc7d716f9834127
       expected_sha256: 'sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice de constructeur (capture RAW du 2026-12-24, sha256:406b5036…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4657,7 +4657,7 @@ sources:
       manifest_id: src-auto-capture-d63656167d57292492634b2b98344ae9e4718beaa84005eaf680d692fd9a521b
       expected_sha256: 'sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice de constructeur (capture RAW du 2026-12-24, sha256:d6365616…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4676,7 +4676,7 @@ sources:
       manifest_id: src-auto-capture-23b7a787ee938c4293f14490c7e8e092c63483ba66b429828a34a506f7eccedb
       expected_sha256: 'sha256:15eb4ecc491b559c1765c7215d9b255ae0f2771b1bec010870aed6ec9457ec2d'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-feux-stop-20261224-23b7a787.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice de constructeur (capture RAW du 2026-12-24, sha256:23b7a787…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4695,7 +4695,7 @@ sources:
       manifest_id: src-auto-capture-ee405aee45b2842c431fa2da80479ff9abde9bd7ee5f2ea0ba6efead5d8b8617
       expected_sha256: 'sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:ee405aee…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4714,7 +4714,7 @@ sources:
       manifest_id: src-auto-capture-7708d256484acc68d5bdcb01868b14511ba83564bc01c7ec0c863dbb808ff4db
       expected_sha256: 'sha256:8cbe42d33c1c4431db1112e871e00ab74d42aaa663e8ff6bb455a10611f5015a'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-12-conseils-20261224-7708d256.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:7708d256…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4733,7 +4733,7 @@ sources:
       manifest_id: src-auto-capture-0531bb495e5dcd312d2c88d6cd0399b6794bb8226468559ccf7f67090e604f4a
       expected_sha256: 'sha256:341b801f900dec1abe92d8744133ac805c2147c70a8ff4edbad74fb0675a332d'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-pose-plaquettes-20261224-0531bb49.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:0531bb49…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4752,7 +4752,7 @@ sources:
       manifest_id: src-auto-capture-1ee0ab681f37a0814e095fe252fe292c1e5eee225fb4545180b362b6bd651ae7
       expected_sha256: 'sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:1ee0ab68…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4771,7 +4771,7 @@ sources:
       manifest_id: src-auto-capture-e7b580614c3083070008f2679d77bab2054cc2ce073a6de1848d5542fb6e52b4
       expected_sha256: 'sha256:6f05378c0ef15b733d9e5074d7140edbf3c60c416cc16e1f4f3d12bbc157dcd4'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-rodage-20261224-e7b58061.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:e7b58061…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4790,7 +4790,7 @@ sources:
       manifest_id: src-auto-capture-a6eddb84bb87e69814f966241c358bda3ec35c1830c7c66bd242470b06f1b856
       expected_sha256: 'sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World sur le règlement ECE R90 (en anglais) (capture RAW du 2026-12-24, sha256:35e9a128…, branche RAW du mandat MS, non poussée à l'écriture de cette entrée).
@@ -4810,7 +4810,7 @@ sources:
       manifest_id: src-auto-capture-ed0b52a0018de68f998c3d813d5fa156f533527ca7deb9ecd2c4995679bcd7ae
       expected_sha256: 'sha256:baaddce50c79ea852e1b78c1b7767af80d2a86cddd7a29ddce4762de4358e1e9'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-mp4-delphi-disques-plaquettes-2026122-ed0b52a0.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:ed0b52a0…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4829,7 +4829,7 @@ sources:
       manifest_id: src-auto-capture-cd5a1a5e6588fa0607097e9fc73a071263e598bc445631a106c04b1587102b51
       expected_sha256: 'sha256:1a1f9a80bf2ebef9d5ddee786bb0cbd025fdc28602edcd407d59ebec6f462e79'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp8-jurid-pose-plaquettes-20261224-cd5a1a5e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:1a1f9a80…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -4848,7 +4848,7 @@ sources:
       manifest_id: src-auto-capture-417b669f23374e9b102ddb6f89b2135de27659bd81dfc344ca9581e14d68818f
       expected_sha256: 'sha256:d03b2b93d657f79de358caa0bdf9dad82bfb584183e26bfb589c1635bb2384ae'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-mn-ate-changer-disque-20261224-417b669f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ATE « Changer disque de frein » (capture RAW du 2026-12-23, sha256:d03b2b93…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4868,7 +4868,7 @@ sources:
       manifest_id: src-auto-capture-e371e3c4fac19787d585bf8a2b91e4e4ab3ffeaaac9e2013563ac8a228483719
       expected_sha256: 'sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Instructions de montage des disques de frein » (capture RAW du 2026-12-23, sha256:ac58c052…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4888,7 +4888,7 @@ sources:
       manifest_id: src-auto-capture-2f950880d9860bcc08b3b7f30772279afc0d3f6e4441c370d2d0d9be807aabf5
       expected_sha256: 'sha256:5fc881288e929b1238ef6b72079255ccd88d2caf406da1df5a7a547d67d2f915'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-revetu-20261224-2f950880.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Disque de frein revêtu » (capture RAW du 2026-12-23, sha256:5fc88128…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4908,7 +4908,7 @@ sources:
       manifest_id: src-auto-capture-9246372a050ed849e6c418d9d58c72003b76167ca2d999f7be74af9d3930e5bb
       expected_sha256: 'sha256:01aee7ac0f4742867f3f3c4e644783f090e8b75fde6998e93be00ae6ddbcb537'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-deux-parties-20261224-9246372a.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Two-piece brake discs » (en anglais) (capture RAW du 2026-12-23, sha256:01aee7ac…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4928,7 +4928,7 @@ sources:
       manifest_id: src-auto-capture-e28610dd6d1ad67950001e7595e8d4fea7111c876d8685892430b2f4ffdbdaa6
       expected_sha256: 'sha256:7ae2d050521af7c73cbc078476ba59416834bc9de53526b0771439165829bec4'
     archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-mn-brembo-disque-deux-parties-20261224-e28610dd.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Bremboparts « Two-piece discs » (en anglais) (capture RAW du 2026-12-23, sha256:7ae2d050…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4948,7 +4948,7 @@ sources:
       manifest_id: src-auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
       expected_sha256: 'sha256:99570c297256b419842d9337aa5ba276a91d423c48a13a89dd9ef4d1c230118c'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/aftermarket-zf-com-wl-mn-zf-epb-plaquettes-20261224-7fea028d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page de conseils d'atelier d'un équipementier (capture RAW du 2026-12-23, sha256:99570c29…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4968,7 +4968,7 @@ sources:
       manifest_id: src-auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
       expected_sha256: 'sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mn-delphi-epb-plaquettes-20261224-339fa1a2.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Texte d'un tutoriel d'équipementier ; la vidéo de la page n'est pas une source (capture RAW du 2026-12-23, sha256:ee16c0a8…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -4988,7 +4988,7 @@ sources:
       manifest_id: src-auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
       expected_sha256: 'sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Guide d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:9207ba5b…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -5008,7 +5008,7 @@ sources:
       manifest_id: src-auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
       expected_sha256: 'sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:fb7663ca…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -5028,7 +5028,7 @@ sources:
       manifest_id: src-auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
       expected_sha256: 'sha256:27468ae6a284e11263e7f4bba421ecfe99691af811a840d2b11718fe32644fca'
     archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/hella-com-wl-mn-hella-plaquette-structure-20261224-992e1e0d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page technique d'un équipementier, en anglais (capture RAW du 2026-12-23, sha256:27468ae6…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
@@ -5048,7 +5048,7 @@ sources:
       manifest_id: src-auto-capture-5c7bb64541e1b00851ad08e5290eacdc8fdc29d70d9802adabad90d0a2e2655d
       expected_sha256: 'sha256:908380800db61550c9368f129e1faa2294f142a57fc70ac91811318a63423ddb'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-mp-brembo-remplacer-etrier-20261224-5c7bb645.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Brembo « Instructions for replacing the brake caliper » (en anglais) (capture RAW du 2026-12-24, sha256:90838080…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5068,7 +5068,7 @@ sources:
       manifest_id: src-auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
       expected_sha256: 'sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Jurid sur le liquide de frein, la purge et les flexibles (en anglais) (capture RAW du 2026-12-24, sha256:1014f741…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5088,7 +5088,7 @@ sources:
       manifest_id: src-auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
       expected_sha256: 'sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ATE « Fuite de liquide de frein » (capture RAW du 2026-12-24, sha256:216663d7…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5108,7 +5108,7 @@ sources:
       manifest_id: src-auto-capture-25ebfc80b835ea13e2131e5ad3ddb0979c23bb14320eeb59b0162ab5e25b6f0e
       expected_sha256: 'sha256:a1ced67be517e43573fef729bb9912e369672112adefc1a753e78ab0ad80fbbd'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-colonnettes-20261224-25ebfc80.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Floating calliper guide pins » (en anglais) (capture RAW du 2026-12-24, sha256:a1ced67b…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5128,7 +5128,7 @@ sources:
       manifest_id: src-auto-capture-5378a31f6b03025c9f6a3102b29e21e535ca11d182ad9eb36aec719298c02534
       expected_sha256: 'sha256:f5a4d6c37d8f6d985100a50778480ea42c6ad9a0f59ffd0a912f17291013411f'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-liquide-de-frein-20261224-5378a31f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Changing the brake fluid » (en anglais) (capture RAW du 2026-12-24, sha256:f5a4d6c3…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5148,7 +5148,7 @@ sources:
       manifest_id: src-auto-capture-1fcd2897874b663e0675cfd7227d272261cf17f7e08c7edbff21b20356310d61
       expected_sha256: 'sha256:81d3303812af73bd3d44674bb6ed921daa60533b90d8c532a17e866528e35267'
     archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-frein-electrique-20261224-1fcd2897.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Electric parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:81d33038…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5168,7 +5168,7 @@ sources:
       manifest_id: src-auto-capture-148882ad44356f2192a7a6a84a30d43cbd1a934ac1a6f4133459b45a29622d36
       expected_sha256: 'sha256:fe51aeef29b99073f788e3b13f3802d7359f60b1c0e42a5edfff0a5dd3977c60'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-usure-20261224-148882ad.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Brake pad wear indicator » (en anglais) (capture RAW du 2026-12-24, sha256:fe51aeef…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5188,7 +5188,7 @@ sources:
       manifest_id: src-auto-capture-7fb89bc158a07b5ce1b9651920ddd5a44014c02902a3de949255e8bc3f88d1f8
       expected_sha256: 'sha256:9e9c45de1e304c9357f1195c3b6c1319971acec4c13630dffd1dc7dcfda3dd40'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-mp-brembo-capteurs-usure-20261224-7fb89bc1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Brembo « Wear Sensors » (en anglais, Amérique du Nord) (capture RAW du 2026-12-24, sha256:9e9c45de…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5208,7 +5208,7 @@ sources:
       manifest_id: src-auto-capture-d99d583e7a01496ce119ced4ce2ba7f5b0b7a06836a3338161b918488c1e8df3
       expected_sha256: 'sha256:58764f489e2deaac62e7cd665962f584f54f77b085d81456fa17b0e3f1d93906'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-bmw-20261224-d99d583e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World, BMW Série 5 F10 et F11 (en anglais) (capture RAW du 2026-12-24, sha256:58764f48…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5228,7 +5228,7 @@ sources:
       manifest_id: src-auto-capture-76847a6b37d5ed40259e70807041fdcd854aad9bc614000cd663f77879521c97
       expected_sha256: 'sha256:23991aa885e27cf4c9d8d5c7ad408a017db3afc637f00c3c741bcb7c5ea319fa'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-machoires-kits-20261224-76847a6b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « HELLA brake shoes and brake shoe kits » (en anglais) (capture RAW du 2026-12-24, sha256:23991aa8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5248,7 +5248,7 @@ sources:
       manifest_id: src-auto-capture-884593160fac7cb0c40d9b6a75e39c3d4a287ee1e39921209b6f81d38dcecb46
       expected_sha256: 'sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-rattrapage-20261224-88459316.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Conseil de réparation HELLA Tech World (capture RAW du 2026-12-24, sha256:b95e93a8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5268,7 +5268,7 @@ sources:
       manifest_id: src-auto-capture-59116bfed609a591dae8ff930d142f5424e2a02300d64325ac7b862d9366c9ed
       expected_sha256: 'sha256:b44c055ab41445ea63bc72b8822bff33d0a92c6d6951b9cd728c7cec68233a7a'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-notes-garnitures-20261224-59116bfe.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Conseil de montage HELLA Tech World (capture RAW du 2026-12-24, sha256:b44c055a…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5288,7 +5288,7 @@ sources:
       manifest_id: src-auto-capture-efc2e54fa7b67a648d34118d2e036f39796063c888e11a11d20ad4654dc0ec82
       expected_sha256: 'sha256:95110a6ddf469a63f8e81562ddab29b8676b91deaf3bfdeedbb8eaa0f8b57459'
     archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-disques-types-20261224-efc2e54f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Brake disks » (en anglais) (capture RAW du 2026-12-24, sha256:95110a6d…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
@@ -5308,7 +5308,7 @@ sources:
       manifest_id: src-auto-capture-4be23731e74afed389ea9dc1c7d54626663dc19b407c1a7a33177979d5824224
       expected_sha256: 'sha256:26e7ecd890e0f69070e1da9b966efef1bd4726d3998148d96442d7a012216e7a'
     archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/delphiautoparts-com-wl-mr-delphi-tambours-produits-20261224-4be23731.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Delphi « Brake Drums & Shoes » (en anglais) (capture RAW du 2026-12-24, sha256:26e7ecd8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5328,7 +5328,7 @@ sources:
       manifest_id: src-auto-capture-cf17c5e4d9d814f73b5cf86881f1f77895d77a5c8a4c0a93f7077d57a4e92849
       expected_sha256: 'sha256:d12228bb2d39d7dcdf38b4aa164bc3e26b87c833cef5de36f35a6fc92ed37794'
     archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/hella-com-wl-mr-hella-retour-tambour-20261224-cf17c5e4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA « The comeback of the drum brake » (en anglais) (capture RAW du 2026-12-24, sha256:d12228bb…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5348,7 +5348,7 @@ sources:
       manifest_id: src-auto-capture-be9092d43ac6798f6275c27351c3ad1ce8e058b9efcb2e01958793cb069d509b
       expected_sha256: 'sha256:057615b4c5bbd91d984d5d2edd51dc8f2f3e092fa57ae5b68cfe1c2beb92ffc7'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/hella-com-wl-mr-hella-pieces-usure-roue-20261224-be9092d4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA sur les pièces d'usure des freins (en anglais) (capture RAW du 2026-12-24, sha256:057615b4…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5368,7 +5368,7 @@ sources:
       manifest_id: src-auto-capture-8a35396ffc3b4e120bf97f740b4ebfa5a2309a77a512ceef23d8f413aa96a22b
       expected_sha256: 'sha256:b11632e886dd34afa673fa5904b3a564241008fe3c0b1ed6d4a887f3aec54a31'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-flexibles-conduites-20261224-8a35396f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Brake hoses and brake lines » (en anglais) (capture RAW du 2026-12-24, sha256:b11632e8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5388,7 +5388,7 @@ sources:
       manifest_id: src-auto-capture-735457860afa53d0ea10af4338db50a3a361f0ff03fbdbb13716cd2b6bb9fc62
       expected_sha256: 'sha256:d6b194f85cb1b0d4d544e3e3bd26a68baf42492cd79fbead76b7ac58e95ca58a'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-conduites-cables-20261224-73545786.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Tech World « Brake line and hand brake cables » (en anglais) (capture RAW du 2026-12-24, sha256:d6b194f8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5408,7 +5408,7 @@ sources:
       manifest_id: src-auto-capture-a8e4c651449a76ec011af7fedd91929ca887258646441da7354d56bd555dec73
       expected_sha256: 'sha256:e0ae90769c599f5d7d3edc1e1c2dd9d089e31c5e3cee6f0061bbe287e4e62b13'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/ownersmanual-kia-com-wl-mr-kia-flexibles-20261224-a8e4c651.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia, page « Brake hoses and lines » (en anglais) (capture RAW du 2026-12-24, sha256:e0ae9076…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5428,7 +5428,7 @@ sources:
       manifest_id: src-auto-capture-425ebf27b2eb2ff2cac39c8eb1366b06cc47c8b5b9b4005f97893224d6f2b466
       expected_sha256: 'sha256:9e639d6c69041396eac29b77894f79dfa9e5f5f139baf8587ee9f34cc2fe0656'
     archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/delphiautoparts-com-wl-mr-delphi-flexibles-20261224-425ebf27.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Delphi « Brake Hoses » (en anglais) (capture RAW du 2026-12-24, sha256:9e639d6c…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5448,7 +5448,7 @@ sources:
       manifest_id: src-auto-capture-95031d77f73fbbfe5f58e1352523744148b7841d4b064e552cc735a424919f7e
       expected_sha256: 'sha256:d56e61ad5f8a6bb51f7fd44588f55fcb204253e707fe319948e90ef632f77c46'
     archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/delphiautoparts-com-wl-mr-delphi-cylindres-20261224-95031d77.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Delphi « Master, Slave & Wheel Cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:d56e61ad…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
@@ -5468,7 +5468,7 @@ sources:
       manifest_id: src-auto-capture-82bd62c6003ecc63c85a2b1562a42f928f3e22b823db5ea0bf3c9bcfd1bdf6ca
       expected_sha256: 'sha256:1f5b91b45786e1258515175fa54b4a571a169793b5b8f6686eb219e3e72910ee'
     archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/ate-freinage-fr-wl-mt-ate-maitres-cylindres-20261224-82bd62c6.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ATE « Maîtres-cylindres » (capture RAW du 2026-12-24, sha256:1f5b91b4…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5488,7 +5488,7 @@ sources:
       manifest_id: src-auto-capture-81a643a555c1b27b89842a3e5072c8ef1cb56721116c2cbb6f587d9d224291e3
       expected_sha256: 'sha256:b637f0f8dcadee92c76c25513ae3356f73542e3fc30d95b07f037daf98c33d5d'
     archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/hella-com-wl-mt-hella-maitres-cylindres-20261224-81a643a5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA « Brake master cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:b637f0f8…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5508,7 +5508,7 @@ sources:
       manifest_id: src-auto-capture-2cafe9e4bac9fc1437eb942a72fa166e3cf6579d0d709d555677e6a21e19a3c8
       expected_sha256: 'sha256:da4e9a0341b672b7a5644c55d5a2007dfd396afeb97a75615f61120fabb7550d'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-panne-freinage-20261224-2cafe9e4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ATE « Panne du système de freinage » (capture RAW du 2026-12-24, sha256:da4e9a03…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5528,7 +5528,7 @@ sources:
       manifest_id: src-auto-capture-d5b2e303ef1638cf7b1ed4fc68821a0a58684b52e4c8be623af3cdabff22c1ba
       expected_sha256: 'sha256:a30b196a01ff4e6e6d0121156e86797a7205e9930e193d9ab7001d4fafbe672f'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-servofreins-20261224-d5b2e303.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ATE « Servofreins » (capture RAW du 2026-12-24, sha256:a30b196a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5548,7 +5548,7 @@ sources:
       manifest_id: src-auto-capture-2097a6f1a544083c45ba30661e6dc9f8ee51333ab87920a7d6d2ba3d6e72b2e4
       expected_sha256: 'sha256:9c61657affab94f6a7d83458735f0dfc23b608dbbfed4da69e839e82e3e755ae'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/hella-com-wl-mt-hella-pompe-depression-20261224-2097a6f1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA « Testing an electric vacuum pump » (en anglais) (capture RAW du 2026-12-24, sha256:9c61657a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5568,7 +5568,7 @@ sources:
       manifest_id: src-auto-capture-de95868bdd6dd52b33d02603465af5d953eeaa853c50bdddcdb18296d7fda5d6
       expected_sha256: 'sha256:e1f3ed45d764ed94fe563cfb497631fa6122fe8895fc070037c803f0747aaf72'
     archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/nissan-fr-wl-mt-nissan-juke-assistance-20261224-de95868b.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Manuel Nissan Juke 2024, « Freins assistés par dépression » (capture RAW du 2026-12-24, sha256:e1f3ed45…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5588,7 +5588,7 @@ sources:
       manifest_id: src-auto-capture-a02cdd92f9ae5ff34caa1b9c5094ab1f926979b7a0e3cdf08314f9fb722af9ea
       expected_sha256: 'sha256:91849e3812f4f2dac1bb2e834e341004fb79f9dc9374a85598c25d1c313d639c'
     archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/ownersmanual-kia-com-wl-mp4-kia-freins-usure-20261224-a02cdd92.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Manuel Kia, « Power brakes » (en anglais) (capture RAW du 2026-12-24, sha256:91849e38…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5608,7 +5608,7 @@ sources:
       manifest_id: src-auto-capture-bf761a8f7a454eec56e832e5fd05c5f32783d3ae82e73ea766f6daa1c42d3f2a
       expected_sha256: 'sha256:b6e567bf785fe2c9eeb5ee399f74779edf9033feac276787f39546987d2b15cf'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/hella-com-wl-mt-hella-cable-remplacement-20261224-bf761a8f.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA « Changing the handbrake cable » (en anglais) (capture RAW du 2026-12-24, sha256:b6e567bf…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5628,7 +5628,7 @@ sources:
       manifest_id: src-auto-capture-0fd23562ee22c07997864567843adf49736be58c088604579c2e3ad0846155b4
       expected_sha256: 'sha256:d61d1d273f73403e6d5058846f2441e07e9d552ab4908eb9042c4a547a998472'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ownersmanual-kia-com-wl-mt-kia-frein-stationnement-20261224-0fd23562.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Manuel Kia, « Checking the parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:d61d1d27…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5648,7 +5648,7 @@ sources:
       manifest_id: src-auto-capture-85fc7a3d6c775c9bf4bb5da2819f0b9f35f2cedf7d4604552d3c84409a26a6d5
       expected_sha256: 'sha256:ef7a4271613d2c40cbce4bc48038ee4c7ceb777f472c0e598768d40b358c2a30'
     archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/user-manual-renault-com-wl-mt-renault-frein-a-main-20261224-85fc7a3d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Manuel Renault Captur, « Frein à main » (capture RAW du 2026-12-24, sha256:ef7a4271…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
@@ -5668,7 +5668,7 @@ sources:
       manifest_id: src-auto-capture-a9f47c6a2aa6bc23010ae2060509defd2c45a3c2679a82f9ae0b9237e151cf26
       expected_sha256: 'sha256:0ce9d3d8b3fd18d109dfdd55cda3bdac745708cf3578e7b1f861047ebb3afc73'
     archived_at: 'automecanik-raw/sources/auto-captures/pompe-a-vide-de-freinage/aftermarket-zf-com-wl-mu-zf-servofrein-panne-20261224-a9f47c6a.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page ZF « Recherche de panne sur le dispositif d'assistance de frein » (capture RAW du 2026-12-24, sha256:0ce9d3d8…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
@@ -5688,7 +5688,7 @@ sources:
       manifest_id: src-auto-capture-63c10cdd4a044e6227333e49ca56228ba1d40ba38c034415e199241041da3c02
       expected_sha256: 'sha256:3fbdd35fec32184a7db1362e44c033f42b6082e35f049ff69110d8ce3304c03d'
     archived_at: 'automecanik-raw/sources/auto-captures/repartiteur-de-frein/bremboparts-com-wl-mu-brembo-correcteur-r61003-20261224-63c10cdd.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page produit Brembo « Correcteur de freinage R 61 003 » (capture RAW du 2026-12-24, sha256:3fbdd35f…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
@@ -5708,7 +5708,7 @@ sources:
       manifest_id: src-auto-capture-9591d01eb4f188faf11935eff41ec1e6cb6a0efc638e35302a32363432c5bb38
       expected_sha256: 'sha256:5d1b7cef5d16d3549ab56e890fb24c8b8f2c703814caa85a69434c83b878b675'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/delphiautoparts-com-wl-mw-delphi-compresseur-courroie-202612-9591d01e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Delphi sur le compresseur de climatisation (capture RAW du 2026-12-24, sha256:5d1b7cef…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5728,7 +5728,7 @@ sources:
       manifest_id: src-auto-capture-f7caad207d86a64d4013d2bb36c41d8374d77be63bca848867348360a70522fb
       expected_sha256: 'sha256:9019c3a130e0a0460fa0bea235c70a5946f6db44844c54caa741d919fdb127fd'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-voyant-charge-courroie-202612-f7caad20.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia SP2 2024, page des voyants (capture RAW du 2026-12-24, sha256:9019c3a1…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5748,7 +5748,7 @@ sources:
       manifest_id: src-auto-capture-85e0db6391d11ff6906e9844dd973bef8209beb03f7a83457c7e53f28b1e21d3
       expected_sha256: 'sha256:7410dc0bdb8bd162274780ff8b6640e946a509cda71c67ca907532cfd38899cb'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-courroies-entrainement-202612-85e0db63.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia SP2 2024, points d'entretien (capture RAW du 2026-12-24, sha256:7410dc0b…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5768,7 +5768,7 @@ sources:
       manifest_id: src-auto-capture-30605c685b7b8500159ded7d625f9793b54e09a2d66da604634fe2a2d4b36950
       expected_sha256: 'sha256:e63a600370532eef29392199fbb7f12c7a19618cabb6276b5bbeebc82df00790'
     archived_at: 'automecanik-raw/sources/auto-captures/courroie-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-soupape-cassee-distrib-30605c68.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur la soupape cassée (capture RAW du 2026-12-24, sha256:e63a6003…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5788,7 +5788,7 @@ sources:
       manifest_id: src-auto-capture-864595ad2607e165231d518a4b30becc3c7ee1cfbd540906d85b5b449f1f647f
       expected_sha256: 'sha256:200d910f71968dd4d65da192d76dc885770f8195f2402a7fee9a6673b803aa0e'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-mw-febi-circuit-refroidissement-20261224-864595ad.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page febi sur le refroidissement du moteur (capture RAW du 2026-12-24, sha256:200d910f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5808,7 +5808,7 @@ sources:
       manifest_id: src-auto-capture-ec30623534c32e082d0d8f6351f8fbc278ee1cd1a90583235ee53ddbeaa43029
       expected_sha256: 'sha256:bb7eb77ff4fe4fde0d8945ffafe29a4a46cded2ec7632ad0b15200ef518f4de0'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-entretien-refroidissem-ec306235.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur le circuit de refroidissement (capture RAW du 2026-12-24, sha256:bb7eb77f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5828,7 +5828,7 @@ sources:
       manifest_id: src-auto-capture-d5d7eee9cd03b1c8b8a956113d8a3a185a4000e8cf78a07f22129a1833accdcb
       expected_sha256: 'sha256:7840dade0f393b7285669b48320d79190c04bd4cc1def7b730403d6063256eef'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-purge-refroidissement--d5d7eee9.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur la purge du circuit (capture RAW du 2026-12-24, sha256:7840dade…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5848,7 +5848,7 @@ sources:
       manifest_id: src-auto-capture-5afb8fd587419a9d4a0a3e05367473654bee02b12b763c30361b1f00a8b3b084
       expected_sha256: 'sha256:627dc3627e0061becaf72b7a076da2a6f02c8b39a5e454e748783969f74dcc64'
     archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-joints-etancheite-2026-5afb8fd5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur les joints du thermostat (capture RAW du 2026-12-24, sha256:627dc362…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
@@ -5868,7 +5868,7 @@ sources:
       manifest_id: src-auto-capture-0b9e8a89d4f5f1be92baf6ebb76180d7c41f0d23c428950992f6ab6d818a65ec
       expected_sha256: 'sha256:13285ca9358b1db5ca50690e027a95f257d9cd26db2b4deab86b88b0289206da'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-mo-delphi-manque-huile-20261224-0b9e8a89.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5886,7 +5886,7 @@ sources:
       manifest_id: src-auto-capture-a682405c5a66f6d4c73ac328aa6c4eb7ccac5c0537d84e5611a258caa3383910
       expected_sha256: 'sha256:f0d02053ec341986ff5516149c4b9de573b3787e07a5fe6b3c0aa859e0d0a281'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/fr-wikipedia-org-wl-mo-wikipedia-monoxyde-20261224-a682405c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5905,7 +5905,7 @@ sources:
       manifest_id: src-auto-capture-8bb95f51b345b884b2ee64f835bb904316e32361aea9a3e588ec1088b328be80
       expected_sha256: 'sha256:7dc3944b682e0c05d974e74d91882dcd3bb8df1fa95caaaf923dab972e365dbb'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-20261224-8bb95f51.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5924,7 +5924,7 @@ sources:
       manifest_id: src-auto-capture-2e8666921f0bf4405693f0313b512ddf372f37a61de0065340b41e5c221c6936
       expected_sha256: 'sha256:88f97ea96eb00e61a6ded42f31a9a4296f2aa57734333878820c180300a8f020'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-uk-20261224-2e866692.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5943,7 +5943,7 @@ sources:
       manifest_id: src-auto-capture-2368e1e86064f682b1463bea097ed7af5d0645312c633b746f977f46a2326814
       expected_sha256: 'sha256:ed560f4a0b32b201133f44e700a89b9e128c2c0ce684c8b351116bae60b442c4'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-manocontact-20261224-2368e1e8.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5962,7 +5962,7 @@ sources:
       manifest_id: src-auto-capture-f0724c056b895cdcf82df225434af42df72e950a396f4513e174e6794cdf13c1
       expected_sha256: 'sha256:ce98c0bf6c81057559fd7e9e279bf79f84ea95d8d37c636ca9d95daa5d5df91d'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-suzuki-20261224-f0724c05.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -5981,7 +5981,7 @@ sources:
       manifest_id: src-auto-capture-0b6ae1f2b5772cf05f79e6c6c0191f396ed9f061104d3013af700a444c726253
       expected_sha256: 'sha256:bd4a9ba597d95f735a1d6cbd03054c408c0c83421228c4ad290558394f438987'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-mo-mann-qualite-oe-20261224-0b6ae1f2.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6000,7 +6000,7 @@ sources:
       manifest_id: src-auto-capture-7a1ceaf13ca088d0a8cee5000e3b65537de529913b60b17a35621139ade42fed
       expected_sha256: 'sha256:78807d4d8cc2029c962d16c7c795641d172a1ae3e78058354c1de0ba27974e27'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-entretien-precautions-2026122-7a1ceaf1.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6019,7 +6019,7 @@ sources:
       manifest_id: src-auto-capture-ef47a5649a3ea255e2710d617f07943315800d9bfc75b376cf3badcf92dae55a
       expected_sha256: 'sha256:86c62bbb9ab43dd78fe280a7a037d62f44b03fde729915cd213d7cf694afd08e'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-niveau-20261224-ef47a564.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6038,7 +6038,7 @@ sources:
       manifest_id: src-auto-capture-d8a42841f7aacc51f73bde1337d550d1482c2cdb10ec90665a9897bae92d9067
       expected_sha256: 'sha256:be312a07db77fec155eb67c21fe858b0839e19e4c8dd7b88c0313da6c0fa36ca'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-temoin-pression-20261224-d8a42841.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6057,7 +6057,7 @@ sources:
       manifest_id: src-auto-capture-6c6d64511ed44b43c714bf37677b04fd2e6becfd763e6d0ea8e044c4a8a9abf9
       expected_sha256: 'sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6076,7 +6076,7 @@ sources:
       manifest_id: src-auto-capture-35a300683d69eebadd4586f18f397ca35659abf30bc071a81cdb6a3b8bb6dcc9
       expected_sha256: 'sha256:bebe3eb9a2b036f9310e45d1ea18772edc058dc00dedeca6cd798766b7ec1c09'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-clapets-20261224-35a30068.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6095,7 +6095,7 @@ sources:
       manifest_id: src-auto-capture-dea05e2e3318222380358089ec77c0b50736348270e99754c4bd61f028803c43
       expected_sha256: 'sha256:f4b30e39092e432db5ff707557c719cb9a878c5cf9b7d19d74edac87e22a7d7b'
     archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-syntec-20261224-dea05e2e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
@@ -6114,7 +6114,7 @@ sources:
       manifest_id: src-auto-capture-b49fce227abb23ec65bf75784c7d4ebc0625314edcba865f35cba7e1c6846bd6
       expected_sha256: 'sha256:a9032b0e555fd99e40205e32ff16784a0d126b73698ed458da220ba366f9601d'
     archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/hella-com-wl-mx-hella-pompe-direction-20261224-b49fce22.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Techworld sur la pompe de direction assistée (capture RAW du 2026-12-24, sha256:a9032b0e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6134,7 +6134,7 @@ sources:
       manifest_id: src-auto-capture-47362671bbaa6b51de2b53d58f4a40096b114d5dc747e07e9c9b3d9b39ba0a36
       expected_sha256: 'sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6'
     archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/fr-wikipedia-org-wl-mx-wikipedia-courroie-20261224-47362671.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la courroie (capture RAW du 2026-12-24, sha256:f09370ee…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6154,7 +6154,7 @@ sources:
       manifest_id: src-auto-capture-7ed46d960b993ad9419c7e50539e2ab433dce41f97e592597871cf64348ec34d
       expected_sha256: 'sha256:55d126a8fe9165176d7042f9e2549c21c57771976b166a33a61a7aa03a3393b3'
     archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/fr-wikipedia-org-wl-mx-wikipedia-distribution-20261224-7ed46d96.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la distribution (capture RAW du 2026-12-24, sha256:55d126a8…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6174,7 +6174,7 @@ sources:
       manifest_id: src-auto-capture-41323bfdeb6627416d4705490753e14b7769c1ca83b1bd5ce1687f9b8274db72
       expected_sha256: 'sha256:109ae694a3b3a636508d706916cb0776b491e7123be70ff9283e3b7bf676d2f1'
     archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/workshop-heroes-mahle-com-wl-mx-mahle-running-20261224-41323bfd.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur le circuit d'huile (capture RAW du 2026-12-24, sha256:109ae694…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6194,7 +6194,7 @@ sources:
       manifest_id: src-auto-capture-7aa7c49c0229f72247777b87cf587ec85479dcb1d54058f799a985792e800631
       expected_sha256: 'sha256:e364823234cc6784d5cee9a8da7fe54f881de3d5c5f485dfdd8fb80d599b477e'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/mahle-aftermarket-com-wl-mx-mahle-pose-aac-20261224-7aa7c49c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE sur le montage d'un arbre à cames (capture RAW du 2026-12-24, sha256:e3648232…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6214,7 +6214,7 @@ sources:
       manifest_id: src-auto-capture-d7044e7a825f88f54279d972caf93188a267185c19f8301baf703e5e34ca86b1
       expected_sha256: 'sha256:0771abbef1a0765d40c886dfd9c8a01c8db95c0b126e6061c637791e7cbd8d9e'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-capteur-aac-20261224-d7044e7a.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Techworld sur le capteur d'arbre à cames (capture RAW du 2026-12-24, sha256:0771abbe…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6234,7 +6234,7 @@ sources:
       manifest_id: src-auto-capture-a269e9e5e5eb58f6c9c96a3cb4cadaf3a8b5754d73ac08d59c16314b3c87c5a8
       expected_sha256: 'sha256:08fd661e24cf6f6e4a812df4afe38d09c1f06daa7e797a292e37a6f99e9900c0'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-vw-up-20261224-a269e9e5.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page HELLA Techworld sur un manque de puissance (capture RAW du 2026-12-24, sha256:08fd661e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6254,7 +6254,7 @@ sources:
       manifest_id: src-auto-capture-0e724c0612bc17eaa81694bd5719ab50ebb7be1b4f10d3b085e8ddf581e04627
       expected_sha256: 'sha256:1c1669109f889d5f4c587d40226705f1569a6f076664051d84013440759ebc57'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/workshop-heroes-mahle-com-wl-mx-mahle-alternateur-20261224-0e724c06.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page MAHLE Workshop Heroes sur le montage d'un alternateur (capture RAW du 2026-12-24, sha256:1c166910…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6274,7 +6274,7 @@ sources:
       manifest_id: src-auto-capture-c9c043caecc2869f08a04906baa522dd9708d536651efdb9ac27dd883a8cba4e
       expected_sha256: 'sha256:3e2fc53b5f171d1198437ecbff7c1a4e8a0e1bb51c81a8a32bcadc60824696f5'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/fr-wikipedia-org-wl-mx-wikipedia-roue-libre-20261224-c9c043ca.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la roue libre (capture RAW du 2026-12-24, sha256:3e2fc53b…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6294,7 +6294,7 @@ sources:
       manifest_id: src-auto-capture-2f37e73c9ef1dddfd9ec0f31a592b3b4db8331af0b3056796b02a3af76ef62c4
       expected_sha256: 'sha256:0e35f95ac8a34eea85fc62caa5557e9086ec654a98fc380f1c459cf52424afe4'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/fr-wikipedia-org-wl-mx-wikipedia-distri-variable-20261224-2f37e73c.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la distribution variable (capture RAW du 2026-12-24, sha256:0e35f95a…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6314,7 +6314,7 @@ sources:
       manifest_id: src-auto-capture-738dca729a032d554126945a98172ceb1b896e6e686d68200a0da6abad3321c0
       expected_sha256: 'sha256:296828a413ca147866e4cbc6f975ff8d4e62b25f007c29397322987e16f754b2'
     archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-mx-delphi-huile-20261224-738dca72.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Page Delphi sur l'huile moteur inadaptée (capture RAW du 2026-12-24, sha256:296828a4…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
@@ -6336,7 +6336,7 @@ sources:
       manifest_id: src-auto-capture-33123d5d6b5bdc22bad3f638eb91a0ab3709a573a348aead06366b9446383997
       expected_sha256: 'sha256:376292593a022bf4e94aaf9aeb843c25354a52e68cbe4419d74970bf10de028d'
     archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/fr-wikipedia-org-wl-mz-bougie-allumage-wikipedia-20261224-33123d5d.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la bougie d'allumage (capture RAW du 2026-12-24, sha256:37629259…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6356,7 +6356,7 @@ sources:
       manifest_id: src-auto-capture-6b0c0429deadfb7be236ee617214434da13b7b1be29f6f4e2316d2e187bfcdab
       expected_sha256: 'sha256:5fd96e3fbd4bb32f222d3d9a76ffd5110452a43792ede76c7296f950b48ddf7e'
     archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/nissan-fr-wl-mz-allumage-nissan-catalyseur-dommage-20261224-6b0c0429.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Nissan sur le catalyseur (capture RAW du 2026-12-24, sha256:5fd96e3f…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6376,7 +6376,7 @@ sources:
       manifest_id: src-auto-capture-91f7d3ae4a30e5e4d33e0c40c1467c8cfe460d482ead49a34d8af3ac4b666b06
       expected_sha256: 'sha256:c587db67d67272de38a0229a3079513629f1dd83d7cbf1cd81ce91dcbfb61335'
     archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-catalyseur-20261224-91f7d3ae.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia sur le catalyseur (capture RAW du 2026-12-24, sha256:c587db67…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6396,7 +6396,7 @@ sources:
       manifest_id: src-auto-capture-135d684817eb0cea5b7b4fc1dba3b88e3c1435f4e431a868dd0517c613790476
       expected_sha256: 'sha256:3d2a9a8b7332cee8239817d71bce2bad00f5a5927051c827b14e7b639cc2afbc'
     archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-mz-allumage-hella-aygo-20261224-135d6848.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Conseil d'atelier HELLA sur la Toyota Aygo (capture RAW du 2026-12-24, sha256:3d2a9a8b…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6416,7 +6416,7 @@ sources:
       manifest_id: src-auto-capture-702687df4731cb176d50504b20e2bd4b4c5a1666760acbdb905a01ed29c7318c
       expected_sha256: 'sha256:d63de6ebbc10885d82ec64baa038bd3a26fa5a4540b1fe4d49cf66dd77a915de'
     archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-haute-tension-202612-702687df.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia sur le démarrage de secours (capture RAW du 2026-12-24, sha256:d63de6eb…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6436,7 +6436,7 @@ sources:
       manifest_id: src-auto-capture-1d08e2df8c82c45835681b1d8fdf43980ae034990e7aa46ea86495703a82e8a4
       expected_sha256: 'sha256:f0fc2cfa548b135c3577c15444b7b4d6c0933bfac80f3ffe18b7cf1d7c39bfee'
     archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/nissan-fr-wl-mz-allumage-nissan-temoin-defaut-20261224-1d08e2df.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Nissan sur le témoin de défaut du moteur (capture RAW du 2026-12-24, sha256:f0fc2cfa…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6456,7 +6456,7 @@ sources:
       manifest_id: src-auto-capture-18ac448443860de5d416960704512a8f6ef15fb375d539931c96e90208a124d5
       expected_sha256: 'sha256:fc26af307b53321850b61d6718e26ec06469c14289f34087902a79a4e726e128'
     archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-allumeur-20261224-18ac4484.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur l'allumeur (capture RAW du 2026-12-24, sha256:fc26af30…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6476,7 +6476,7 @@ sources:
       manifest_id: src-auto-capture-afd8c250ce9bf62aa53dddbcc8e971c2e36c575638797a94b65b06d199fd6c4e
       expected_sha256: 'sha256:b35c57140dbeeb870f3f63a5f7343ae62f357a551cf3a6b8aec0e5142e7f9ded'
     archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-moteur-20261224-afd8c250.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur l'allumage d'un moteur (capture RAW du 2026-12-24, sha256:b35c5714…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6496,7 +6496,7 @@ sources:
       manifest_id: src-auto-capture-7851601e766720c6cc33e9384204955a753b7507db7d9c7fe883329aa932ed32
       expected_sha256: 'sha256:b5020df2e9f61e95e35a3afb782636ac787a4e5f3279de6c75593ed7bd8950de'
     archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/user-manual-renault-com-wl-mz-allumage-renault-lavage-moteur-7851601e.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Renault sur le lavage de la voiture (capture RAW du 2026-12-24, sha256:b5020df2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6516,7 +6516,7 @@ sources:
       manifest_id: src-auto-capture-0642dde7841d2178a05fb0259fad890f3cd737d358d49b9210dde6eba57f1da1
       expected_sha256: 'sha256:1e6d5ea2cf545d920125b47529ff7437537f6ac896647e40dab27c3acb38121a'
     archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/fr-wikipedia-org-wl-mz-prechauffage-wikipedia-20261224-0642dde7.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Article Wikipédia sur la bougie de préchauffage (capture RAW du 2026-12-24, sha256:1e6d5ea2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6536,7 +6536,7 @@ sources:
       manifest_id: src-auto-capture-586aa458917891cf27847d10f4c456561b905848f4fe26a2cf839440205d2f23
       expected_sha256: 'sha256:32dc853edc84d48b6cb8316a5f51f1eba64801d950017cc0b63672339ac277cf'
     archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-mz-prechauffage-kia-voyant-20261224-586aa458.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Kia sur le voyant de préchauffage (capture RAW du 2026-12-24, sha256:32dc853e…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
@@ -6556,7 +6556,7 @@ sources:
       manifest_id: src-auto-capture-e54c61e470bd1c408c649585302a216e8c68ffa2be742b1a6a851c3d36eae98c
       expected_sha256: 'sha256:a21f30d601f6da4200c77d53c2db81462f860bae18cb1061a7a77b8b25ffd1fd'
     archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-mz-prechauffage-renault-voyants-2-e54c61e4.md'
-    status: to_capture
+    status: active
     license: captured_for_internal_review
     notes: |
       Notice Renault sur les voyants (capture RAW du 2026-12-24, sha256:a21f30d6…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).

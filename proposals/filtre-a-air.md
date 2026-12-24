@@ -486,7 +486,7 @@ entity_data:
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        1. Poser le filtre neuf dans le boîtier. Vérifier que son joint est bien en place et qu'il n'est pas coincé.
+        1. Monter le filtre neuf dans le boîtier. Vérifier que son joint est bien en place et qu'il n'est pas coincé.
         2. Remettre le couvercle et fermer ses attaches ou ses vis.
         3. Remettre en place tout ce qui a été débranché.
       source_ids:
@@ -787,7 +787,7 @@ Confier ce remplacement à un mécanicien ou au réseau de la marque si l'accès
 
 ## Pose de la pièce
 
-1. Poser le filtre neuf dans le boîtier. Vérifier que son joint est bien en place et qu'il n'est pas coincé.
+1. Monter le filtre neuf dans le boîtier. Vérifier que son joint est bien en place et qu'il n'est pas coincé.
 2. Remettre le couvercle et fermer ses attaches ou ses vis.
 3. Remettre en place tout ce qui a été débranché.
 
@@ -882,3 +882,5 @@ Faits à un seul éditeur, à confirmer, hors du texte : boîtier sans fissure, 
 Complément MQ-2 (2026-12-24) : étapes et contrôles dans l'ordre du geste, « À réunir » complété, réponses données sur place, mots techniques expliqués ou remplacés.
 
 Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » est réservé à un danger pour les personnes. Une précaution est écrite une seule fois : dans l'encadré, ou à l'étape où elle sert. Définition, En bref et Fonctionnement reprennent des phrases déjà sourcées dans les champs, sans lien ni nom de source. La liste des signes reste à confirmer par le département 11. Les précautions en « Selon … » sont celles de Renault et Nissan (contact coupé, moteur refroidi), de Renault (essuie-vitres) et de Nissan (démarrage et carburant, filtre retiré) : à confirmer par le département 11. La notice Renault écrit « Risque de blessures » pour les essuie-vitres, sans expliquer comment. À deux éditeurs : ventilateur qui peut démarrer moteur arrêté (Renault et Nissan, Kia) ; ne pas rouler sans filtre (Nissan, Kia) ; ne rien laisser entrer dans l'admission (Kia, Filtron).
+
+Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.

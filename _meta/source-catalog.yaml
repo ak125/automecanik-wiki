@@ -656,6 +656,70 @@ sources:
       l'auto-test à la mise sous contact. Ne prouve ni que le filtre est en cause,
       ni une consigne identique pour tous les véhicules.
 
+  # ─── Faisceau d'allumage, blocs R3 (mandat MZ, 2026-12-24) ───
+  - slug: wikipedia_fr_allumeur_20261224
+    title: 'Wikipedia FR — Allumeur'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-18ac448443860de5d416960704512a8f6ef15fb375d539931c96e90208a124d5
+      expected_sha256: 'sha256:fc26af307b53321850b61d6718e26ec06469c14289f34087902a79a4e726e128'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-allumeur-20261224-18ac4484.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumeur (capture RAW du 2026-12-24, sha256:fc26af30…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumeur
+      Passages retenus : haute tension répartie entre les bougies selon l'ordre d'allumage ; fils à rebrancher dans le bon ordre.
+      Portée : générique, allumeurs mécaniques.
+      Ne fonde PAS : un ordre d'allumage pour un véhicule ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: wikipedia_fr_allumage_moteur_20261224
+    title: 'Wikipedia FR — Allumage (moteur)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-afd8c250ce9bf62aa53dddbcc8e971c2e36c575638797a94b65b06d199fd6c4e
+      expected_sha256: 'sha256:b35c57140dbeeb870f3f63a5f7343ae62f357a551cf3a6b8aec0e5142e7f9ded'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-moteur-20261224-afd8c250.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumage d'un moteur (capture RAW du 2026-12-24, sha256:b35c5714…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumage_(moteur)
+      Passages retenus : faisceau haute tension : fils isolés qui portent l'énergie aux bougies ; bobines posées sur les bougies, sans fils.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un symptôme, une résistance ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: renault_lavage_compartiment_moteur_20261224
+    title: 'Renault — Entretien de la carrosserie, lavage du compartiment moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-7851601e766720c6cc33e9384204955a753b7507db7d9c7fe883329aa932ed32
+      expected_sha256: 'sha256:b5020df2e9f61e95e35a3afb782636ac787a4e5f3279de6c75593ed7bd8950de'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/user-manual-renault-com-wl-mz-allumage-renault-lavage-moteur-7851601e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur le lavage de la voiture (capture RAW du 2026-12-24, sha256:b5020df2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/section-4-maintenance/bodywork-maintenance-8
+      Passages retenus : jamais de jet haute pression dans le compartiment moteur : risque pour le circuit électrique.
+      Portée : notice Renault.
+      Ne fonde PAS : un symptôme d'allumage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: filtron_oem_remplacement_filtre_huile
     title: 'Filtron (groupe MANN+HUMMEL) — remplacement d’un filtre à huile vissé (spin-on)'
     type: oem_manual                            # → max confidence: high

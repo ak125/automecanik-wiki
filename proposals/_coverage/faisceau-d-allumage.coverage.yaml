@@ -1,0 +1,1020 @@
+fiche: faisceau-d-allumage
+schema_version: 1.0.0
+generated_at: '2026-12-24'
+coverage_entries:
+- claim_id: faisceau-all-function-001
+  section: '## Rôle technique'
+  text_anchor: le jeu de fils qui porte la haute tension jusqu'aux bougies
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-function-002
+  section: '## Rôle technique'
+  text_anchor: le jeu de fils qui porte la haute tension jusqu'aux bougies
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-function-003
+  section: '## Rôle technique'
+  text_anchor: Il part de la bobine ou du distributeur d'allumage
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-function-004
+  section: '## Rôle technique'
+  text_anchor: Il part de la bobine ou du distributeur d'allumage
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-function-005
+  section: '## Rôle technique'
+  text_anchor: Il part de la bobine ou du distributeur d'allumage
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-function-006
+  section: '## Rôle technique'
+  text_anchor: Il part de la bobine ou du distributeur d'allumage
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-function-007
+  section: '## Rôle technique'
+  text_anchor: leurs bobines sont posées directement sur les bougies
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-function-008
+  section: '## Rôle technique'
+  text_anchor: leurs bobines sont posées directement sur les bougies
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-function-009
+  section: '## Rôle technique'
+  text_anchor: leurs bobines sont posées directement sur les bougies
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-variants-010
+  section: '### Formes et types'
+  text_anchor: un fil relie la bobine au distributeur
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-variants-011
+  section: '### Formes et types'
+  text_anchor: un fil relie la bobine au distributeur
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-variants-012
+  section: '### Formes et types'
+  text_anchor: les fils relient directement les bobines aux bougies
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-variants-013
+  section: '### Formes et types'
+  text_anchor: les fils relient directement les bobines aux bougies
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-selection-criteria-014
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la forme des embouts, côté bougie et côté bobine
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-selection-criteria-015
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la forme des embouts, côté bougie et côté bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-016
+  section: '## Symptômes & diagnostic'
+  text_anchor: contrôlez les trois ensemble
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: contrôlez les trois ensemble
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-018
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ratés, surtout quand on accélère
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-019
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ratés, surtout quand on accélère
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-020
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ratés, surtout quand on accélère
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-021
+  section: '## Symptômes & diagnostic'
+  text_anchor: N'insistez pas sur la route
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-022
+  section: '## Symptômes & diagnostic'
+  text_anchor: N'insistez pas sur la route
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-023
+  section: '## Symptômes & diagnostic'
+  text_anchor: le catalyseur peut surchauffer et s'abîmer
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-024
+  section: '## Symptômes & diagnostic'
+  text_anchor: le catalyseur peut surchauffer et s'abîmer
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-025
+  section: '## Symptômes & diagnostic'
+  text_anchor: Perte de puissance avec le voyant moteur allumé
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-026
+  section: '## Symptômes & diagnostic'
+  text_anchor: Perte de puissance avec le voyant moteur allumé
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-027
+  section: '## Symptômes & diagnostic'
+  text_anchor: Perte de puissance avec le voyant moteur allumé
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-028
+  section: '## Symptômes & diagnostic'
+  text_anchor: faire lire le code défaut
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-029
+  section: '## Symptômes & diagnostic'
+  text_anchor: faire lire le code défaut
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-030
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-031
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-032
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-033
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: renault_lavage_compartiment_moteur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-034
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-035
+  section: '## Symptômes & diagnostic'
+  text_anchor: de l'eau a pu entrer dans les embouts ou les puits de bougie
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-036
+  section: '## Symptômes & diagnostic'
+  text_anchor: Fil abîmé, plié ou contact oxydé
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-failure-symptoms-037
+  section: '## Symptômes & diagnostic'
+  text_anchor: Fil abîmé, plié ou contact oxydé
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-maintenance-interval-038
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne lavez pas le moteur au jet à haute pression
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-maintenance-interval-039
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne lavez pas le moteur au jet à haute pression
+  source_slug: renault_lavage_compartiment_moteur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-maintenance-interval-040
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne lavez pas le moteur au jet à haute pression
+  source_slug: renault_lavage_compartiment_moteur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-before-replacement-041
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Chaque fil va à une bougie précise
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-before-replacement-042
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Chaque fil va à une bougie précise
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-before-replacement-043
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Chaque fil va à une bougie précise
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-044
+  section: '## Précautions de sécurité'
+  text_anchor: Ces fils portent une très haute tension
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-045
+  section: '## Précautions de sécurité'
+  text_anchor: Ces fils portent une très haute tension
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-046
+  section: '## Précautions de sécurité'
+  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-047
+  section: '## Précautions de sécurité'
+  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
+  source_slug: kia_dee2024_haute_tension_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-048
+  section: '## Précautions de sécurité'
+  text_anchor: le choc électrique peut être mortel
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-049
+  section: '## Précautions de sécurité'
+  text_anchor: contact coupé
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-050
+  section: '## Précautions de sécurité'
+  text_anchor: contact coupé
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-051
+  section: '## Précautions de sécurité'
+  text_anchor: 'moteur refroidi : les pièces voisines brûlent'
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-052
+  section: '## Précautions de sécurité'
+  text_anchor: 'moteur refroidi : les pièces voisines brûlent'
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: faisceau-all-safety-warnings-053
+  section: '## Précautions de sécurité'
+  text_anchor: arrêtez la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-054
+  section: '## Précautions de sécurité'
+  text_anchor: arrêtez la voiture
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-055
+  section: '## Précautions de sécurité'
+  text_anchor: l'essence non brûlée fait surchauffer le catalyseur
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-safety-warnings-056
+  section: '## Précautions de sécurité'
+  text_anchor: l'essence non brûlée fait surchauffer le catalyseur
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-057
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: ils correspondent aux bougies et à la bobine
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-058
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: ils correspondent aux bougies et à la bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-059
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: ni eau, ni huile
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-060
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: ni eau, ni huile
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-061
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: propres, sans trace d'oxydation
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-pre-install-checks-062
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: propres, sans trace d'oxydation
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-professional-help-063
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Demandez un contrôle à un atelier
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-professional-help-064
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Demandez un contrôle à un atelier
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-professional-help-065
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: il y a de l'huile dans les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-professional-help-066
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: il y a de l'huile dans les puits de bougie
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-067
+  section: '## Dépose de la pièce'
+  text_anchor: Couper le contact
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-068
+  section: '## Dépose de la pièce'
+  text_anchor: Couper le contact
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-069
+  section: '## Dépose de la pièce'
+  text_anchor: laisser refroidir le moteur
+  source_slug: kia_cd2022_bougies_allumage_20261223
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-070
+  section: '## Dépose de la pièce'
+  text_anchor: laisser refroidir le moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: faisceau-all-removal-procedure-071
+  section: '## Dépose de la pièce'
+  text_anchor: marquer chacun d'eux
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-072
+  section: '## Dépose de la pièce'
+  text_anchor: marquer chacun d'eux
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-073
+  section: '## Dépose de la pièce'
+  text_anchor: marquer chacun d'eux
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-074
+  section: '## Dépose de la pièce'
+  text_anchor: Retirer le cache du moteur, s'il y en a un
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-075
+  section: '## Dépose de la pièce'
+  text_anchor: Retirer le cache du moteur, s'il y en a un
+  source_slug: delphi_remplacement_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-076
+  section: '## Dépose de la pièce'
+  text_anchor: Regarder l'intérieur des embouts et les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-077
+  section: '## Dépose de la pièce'
+  text_anchor: Regarder l'intérieur des embouts et les puits de bougie
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-078
+  section: '## Dépose de la pièce'
+  text_anchor: Regarder l'intérieur des embouts et les puits de bougie
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-removal-procedure-079
+  section: '## Dépose de la pièce'
+  text_anchor: Regarder l'intérieur des embouts et les puits de bougie
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-080
+  section: '## Pose de la pièce'
+  text_anchor: sans pli
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-081
+  section: '## Pose de la pièce'
+  text_anchor: sans pli
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-082
+  section: '## Pose de la pièce'
+  text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-083
+  section: '## Pose de la pièce'
+  text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-084
+  section: '## Pose de la pièce'
+  text_anchor: Brancher chaque fil sur sa bougie et sur sa sortie de bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-085
+  section: '## Pose de la pièce'
+  text_anchor: Pousser les embouts jusqu'au bout des deux côtés
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-installation-procedure-086
+  section: '## Pose de la pièce'
+  text_anchor: Pousser les embouts jusqu'au bout des deux côtés
+  source_slug: delphi_conseils_reparation_bobines_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-087
+  section: '## Erreurs à éviter'
+  text_anchor: l'étincelle part dans le mauvais cylindre
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-088
+  section: '## Erreurs à éviter'
+  text_anchor: l'étincelle part dans le mauvais cylindre
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-089
+  section: '## Erreurs à éviter'
+  text_anchor: l'étincelle part dans le mauvais cylindre
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-090
+  section: '## Erreurs à éviter'
+  text_anchor: Laisser un embout à moitié enfoncé
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-091
+  section: '## Erreurs à éviter'
+  text_anchor: Laisser un embout à moitié enfoncé
+  source_slug: delphi_conseils_reparation_bobines_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-092
+  section: '## Erreurs à éviter'
+  text_anchor: Plier ou écraser un fil
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-093
+  section: '## Erreurs à éviter'
+  text_anchor: Plier ou écraser un fil
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-094
+  section: '## Erreurs à éviter'
+  text_anchor: l'eau gêne le passage du courant
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-common-mistakes-095
+  section: '## Erreurs à éviter'
+  text_anchor: l'eau gêne le passage du courant
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-post-install-checks-096
+  section: '## Contrôles après la pose'
+  text_anchor: pas de ratés à l'accélération
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-post-install-checks-097
+  section: '## Contrôles après la pose'
+  text_anchor: pas de ratés à l'accélération
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-post-install-checks-098
+  section: '## Contrôles après la pose'
+  text_anchor: pas de ratés à l'accélération
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-post-install-checks-099
+  section: '## Contrôles après la pose'
+  text_anchor: Un ancien défaut s'efface avec un outil de diagnostic
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-post-install-checks-100
+  section: '## Contrôles après la pose'
+  text_anchor: Un ancien défaut s'efface avec un outil de diagnostic
+  source_slug: hella_aygo_rates_bougies_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-101
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-102
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-103
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: Le moteur a des ratés, surtout à l'accélération, et manque de puissance
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-104
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: Le voyant moteur peut s'allumer
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-105
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: Le voyant moteur peut s'allumer
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-106
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: faites contrôler l'ensemble
+  source_slug: hella_getz_rates_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-107
+  section: '### Quels sont les symptômes d''un faisceau d''allumage défectueux ?'
+  text_anchor: faites contrôler l'ensemble
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-108
+  section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
+  text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-109
+  section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
+  text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-110
+  section: '### Ma voiture a-t-elle un faisceau d''allumage ?'
+  text_anchor: Si chaque bougie porte sa propre bobine, elle n'en a pas
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-111
+  section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
+  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-112
+  section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
+  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-113
+  section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
+  text_anchor: le catalyseur peut surchauffer
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-114
+  section: '### Peut-on rouler avec un fil d''allumage abîmé ?'
+  text_anchor: le catalyseur peut surchauffer
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-115
+  section: '### Peut-on inverser deux fils de bougie ?'
+  text_anchor: L'étincelle doit arriver dans le bon cylindre
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-116
+  section: '### Peut-on inverser deux fils de bougie ?'
+  text_anchor: L'étincelle doit arriver dans le bon cylindre
+  source_slug: wikipedia_fr_allumeur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-117
+  section: '### Peut-on inverser deux fils de bougie ?'
+  text_anchor: L'étincelle doit arriver dans le bon cylindre
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-118
+  section: '### Peut-on inverser deux fils de bougie ?'
+  text_anchor: L'étincelle doit arriver dans le bon cylindre
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-119
+  section: '### Comment contrôler des fils d''allumage ?'
+  text_anchor: cherchez une gaine abîmée, un pli, un contact oxydé
+  source_slug: delphi_diagnostic_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-120
+  section: '### Comment contrôler des fils d''allumage ?'
+  text_anchor: cherchez une gaine abîmée, un pli, un contact oxydé
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-121
+  section: '### Comment contrôler des fils d''allumage ?'
+  text_anchor: Un atelier peut mesurer la résistance
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-122
+  section: '### Comment contrôler des fils d''allumage ?'
+  text_anchor: Un atelier peut mesurer la résistance
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-123
+  section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
+  text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
+  source_slug: wikipedia_fr_allumage_moteur_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-124
+  section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
+  text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
+  source_slug: hella_controle_bobine_allumage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-125
+  section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
+  text_anchor: Le faisceau d'allumage porte la haute tension des bougies d'un moteur à essence
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-126
+  section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
+  text_anchor: ses bougies de préchauffage chauffent
+  source_slug: delphi_conseils_bougies_prechauffage_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: faisceau-all-faq-127
+  section: '### Le faisceau d''allumage est-il le même que le faisceau des bougies de préchauffage ?'
+  text_anchor: ses bougies de préchauffage chauffent
+  source_slug: wikipedia_fr_bougie_allumage_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture

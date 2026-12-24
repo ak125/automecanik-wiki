@@ -9,7 +9,7 @@ aliases:
 - filtre à pollen
 lang: fr
 created_at: '2026-06-12'
-updated_at: '2026-12-23'
+updated_at: '2026-12-24'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -129,7 +129,7 @@ provenance:
   promoted_from: proposals/filtre-d-habitacle.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: proposed
-review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #165 (33c1b050), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en huit questions séparées. Remarques de la relecture #181 reprises en retirant ou en citant : alias « filtre de climatisation » retiré (sans source) ; « aucun signe ne désigne le filtre à lui seul » et « le plan du constructeur fait foi » retirés ; bruit de plus en plus fort attribué à Carglass seul ; avertissement de Renault cité en entier ; risques pour la santé ajoutés. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco, Kia Ceed 2024, Delphi, MAHLE Aftermarket, HELLA (Smart 450) ; une capture Ryco reprise de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL) ; les deux pages MAHLE, les deux pages HELLA et les deux pages Ryco comptent chacune pour un éditeur. Chiffres retenus, chacun à deux éditeurs indépendants au moins : un an ou 15 000 km (MANN-FILTER, Ryco, Valeo, MAHLE) ; 15 000 à 20 000 km (Renault, Carglass) ; deux ans (MAHLE, Renault). Divergence dite sans être tranchée : ces trois échéances. Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : circuit de climatisation sous pression (Renault), flèche de pose (Ryco), autres pièces à ne pas abîmer (Kia). Sans source, donc absents : contact coupé, couleurs des filtres, connecteur d''airbag, produit antibactérien à appliquer soi-même. Une seule source est active à cette date (Carglass). Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-23 (mandat MH, session Claude Code autrice, pour le département 06), à partir de la proposition #165 (33c1b050), qu''elle remplacera. replacement_guidance retirée, son contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en huit questions séparées. Remarques de la relecture #181 reprises en retirant ou en citant : alias « filtre de climatisation » retiré (sans source) ; « aucun signe ne désigne le filtre à lui seul » et « le plan du constructeur fait foi » retirés ; bruit de plus en plus fort attribué à Carglass seul ; avertissement de Renault cité en entier ; risques pour la santé ajoutés. Cinq captures nouvelles (PR RAW 105, non fusionnée) : Ryco, Kia Ceed 2024, Delphi, MAHLE Aftermarket, HELLA (Smart 450) ; une capture Ryco reprise de la PR RAW 101. Règle de comptage (P52) : Filtron et MANN-FILTER forment un groupe (MANN+HUMMEL) ; les deux pages MAHLE, les deux pages HELLA et les deux pages Ryco comptent chacune pour un éditeur. Chiffres retenus, chacun à deux éditeurs indépendants au moins : un an ou 15 000 km (MANN-FILTER, Ryco, Valeo, MAHLE) ; 15 000 à 20 000 km (Renault, Carglass) ; deux ans (MAHLE, Renault). Divergence dite sans être tranchée : ces trois échéances. Précautions à un seul éditeur, attribuées, à confirmer par le département 11 : circuit de climatisation sous pression (Renault), flèche de pose (Ryco), autres pièces à ne pas abîmer (Kia). Sans source, donc absents : contact coupé, couleurs des filtres, connecteur d''airbag, produit antibactérien à appliquer soi-même. Une seule source est active à cette date (Carglass). Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MQ (2026-12-24) : texte affiché sans nom de source ni de véhicule, sauf au bloc des marques ; trois consignes dans safety_warnings, faute d''autre source ; gestes propres à la Kia Ceed 2024 et à la Smart 450 retirés ou renvoyés à la notice. Les échéances en kilomètres et celle de deux ans, qui divergent, ne sont plus affichées : le texte garde le programme d''entretien et une fois par an. À relire.'
 no_disputed_claims: true
 confidence_score: 0.88
 exportable:
@@ -189,25 +189,25 @@ entity_data:
   - remplacement_piece
   - diagnostic_avant_achat
   maintenance:
-    educational_advice: 'Suivre le programme d''entretien du véhicule. Repère de plusieurs fabricants (MANN-FILTER, Ryco) : une fois par an ou tous les 15 000 km.'
+    educational_advice: Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an.
     related_pages:
     - filtre-a-air
     - filtre-a-huile
   decision_brief:
     function_oneliner: Selon HELLA, il nettoie l'air qui entre dans l'habitacle par les conduits de ventilation.
     selection_criteria_top:
-    - 'Ryco : chercher le filtre prévu pour le véhicule'
-    - 'Carglass : le charbon actif est plus efficace qu''un filtre simple'
-    - 'MAHLE : le filtre doit s''ajuster exactement à son logement'
+    - Chercher le filtre prévu pour le véhicule
+    - 'Charbon actif : il retient aussi des gaz et des odeurs'
+    - Le filtre doit s'ajuster exactement à son logement
     compatibility_summary: Selon Ryco, le filtre se cherche à partir du véhicule. Cette fiche n'affirme aucune compatibilité véhicule.
     source_kind: web_research_oe
     cross_check_status: SOURCED_OE
   editorial:
     function:
       content_md: |-
-        Le filtre d'habitacle, aussi appelé filtre à pollen (MANN-FILTER, Carglass), nettoie l'air qui entre dans la voiture par la ventilation (HELLA, Delphi). Il retient la poussière, le pollen et la suie (MANN-FILTER, HELLA, Valeo).
+        Le filtre d'habitacle, aussi appelé filtre à pollen, nettoie l'air qui entre dans la voiture par la ventilation. Il retient la poussière, le pollen et la suie.
 
-        Il est monté avant le chauffage ou la climatisation, et les protège des impuretés de l'air (MAHLE).
+        Il est monté avant le chauffage ou la climatisation, et les protège des impuretés de l'air.
       source_ids:
       - oem:mann_filter_filtre_habitacle_gamme_20261115
       - web:web_carglass_filtre_habitacle_20260612
@@ -218,38 +218,36 @@ entity_data:
       truth_level: sourced
     variants:
       content_md: |-
-        - **Filtre à particules** : il retient les particules solides, comme le pollen et la poussière (MAHLE, Valeo).
-        - **Filtre à charbon actif**, ou filtre combiné : il retient aussi des gaz et des odeurs (MAHLE, Valeo, MANN-FILTER).
-        - **Filtre biofonctionnel** : MANN-FILTER ajoute au charbon actif un revêtement contre les allergènes, et un autre contre les moisissures et les bactéries. HELLA cite aussi cette technologie.
+        - **Filtre à particules** : il retient les particules solides, comme le pollen et la poussière.
+        - **Filtre à charbon actif**, ou filtre combiné : il retient aussi des gaz et des odeurs.
+        - **Filtre biofonctionnel** : au charbon actif s'ajoutent un revêtement contre les allergènes, et un autre contre les moisissures et les bactéries.
       source_ids:
       - oem:mahle_filtre_habitacle_remplacement_20261222
       - oem:valeo_filtres_habitacle_20261115
       - oem:mann_filter_filtre_habitacle_gamme_20261115
-      - oem:hella_techworld_filtres_habitacle_gamme_20261222
       truth_level: sourced
     selection_criteria:
       content_md: |-
-        - **Le véhicule** : le filtre se cherche à partir du véhicule (Ryco, HELLA).
-        - **Le numéro d'origine** : il est souvent inscrit sur la pièce, ou dans les documents du véhicule (HELLA).
-        - **L'ajustement** : l'air n'est bien filtré que si le filtre s'ajuste exactement à son logement (MAHLE).
-        - **Filtre simple ou à charbon actif** : Carglass juge le charbon actif plus efficace. Selon le véhicule, il peut remplacer un filtre simple (MAHLE).
-        - **Allergies ou asthme** : MANN-FILTER conseille son filtre biofonctionnel.
+        - **Le véhicule** : le filtre se cherche à partir du véhicule.
+        - **Le numéro d'origine** : il est souvent inscrit sur la pièce, ou dans les documents du véhicule.
+        - **L'ajustement** : l'air n'est bien filtré que si le filtre s'ajuste exactement à son logement.
+        - **Filtre simple ou à charbon actif** : le charbon actif retient aussi des gaz et des odeurs. Selon le véhicule, il peut remplacer un filtre simple.
       source_ids:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:mahle_filtre_habitacle_remplacement_20261222
-      - web:web_carglass_filtre_habitacle_20260612
-      - oem:mahle_aftermarket_filtres_habitacle_20261223
+      - oem:valeo_filtres_habitacle_20261115
       - oem:mann_filter_filtre_habitacle_gamme_20261115
+      - oem:mahle_aftermarket_filtres_habitacle_20261223
       truth_level: sourced
     failure_symptoms:
       content_md: |-
-        - **Mauvaises odeurs** dans la voiture (Carglass, MANN-FILTER, Delphi). HELLA cite une odeur de moisi, surtout en allumant la climatisation.
-        - **Débit d'air réduit** (Delphi, HELLA, MANN-FILTER), même avec le ventilateur au maximum (MAHLE).
-        - **Vitres qui s'embuent** (MANN-FILTER, MAHLE, Filtron).
-        - **Ventilation bruyante** (Delphi). Carglass parle d'un bruit de plus en plus fort, MANN-FILTER de bruits étranges.
-        - **Chauffage ou climatisation moins efficace** (MAHLE, Delphi).
-        - **Filtre très sale, écrasé ou abîmé** (Delphi). En cas de doute, regarder le filtre (MAHLE).
+        - **Mauvaises odeurs** dans la voiture, parfois de moisi, surtout en allumant la climatisation.
+        - **Débit d'air réduit**, même avec le ventilateur au maximum.
+        - **Vitres qui s'embuent**.
+        - **Ventilation bruyante**.
+        - **Chauffage ou climatisation moins efficace**.
+        - **Filtre très sale, écrasé ou abîmé**. En cas de doute, regarder le filtre.
       source_ids:
       - web:web_carglass_filtre_habitacle_20260612
       - oem:mann_filter_filtre_habitacle_gamme_20261115
@@ -263,11 +261,11 @@ entity_data:
       content_md: |-
         MANN-FILTER, MAHLE, HELLA, Valeo, Delphi, Filtron et Ryco proposent des filtres d'habitacle. MANN-FILTER les classe en trois niveaux : à particules, à charbon actif, biofonctionnel. MAHLE, Valeo, Delphi et Ryco ont aussi des filtres à charbon actif.
 
-        Cette liste n'est pas un classement.
+        MANN-FILTER conseille son filtre biofonctionnel aux personnes allergiques ou asthmatiques. Cette liste n'est pas un classement.
       source_ids:
-      - oem:mann_filter_filtre_habitacle_gamme_20261115
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
+      - oem:mann_filter_filtre_habitacle_gamme_20261115
       - oem:mahle_filtre_habitacle_remplacement_20261222
       - oem:valeo_filtres_habitacle_20261115
       - oem:delphi_filtre_habitacle_role_20261223
@@ -275,31 +273,29 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Suivre le programme d'entretien du véhicule (notice Kia Ceed 2024). HELLA conseille ce programme ou un remplacement par an.
+        Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an.
 
-        Repère de plusieurs fabricants : une fois par an ou tous les 15 000 km (MANN-FILTER, Ryco). Pour Valeo, c'est une moyenne, qui dépend de l'endroit où l'on roule. MAHLE conseille au moins une fois par an et après 15 000 km. Renault et Carglass donnent un an, ou 15 000 à 20 000 km.
+        Le kilométrage conseillé change selon les véhicules et les fabricants : suivre la notice du véhicule.
 
-        Certains constructeurs prévoient jusqu'à deux ans (MAHLE). Renault donne aussi deux ans au plus, et un an si possible.
-
-        Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses (notice Kia Ceed 2024, HELLA).
+        Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses.
       source_ids:
       - oem:kia_ceed2024_filtre_habitacle_20261223
-      - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:mann_filter_filtre_habitacle_gamme_20261115
       - oem:ryco_habitacle_emplacements_20261223
       - oem:valeo_filtres_habitacle_20261115
       - oem:mahle_filtre_habitacle_remplacement_20261222
+      - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:renault_climatisation_entretien_20261115
       - web:web_carglass_filtre_habitacle_20260612
       - oem:renault_mag_climatisation_entretien_20261115
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Le filtre se trouve à l'un de ces trois endroits : derrière la boîte à gants, sous la planche de bord ou sous le capot (Ryco). Derrière la boîte à gants est le cas le plus courant (Ryco). HELLA et Delphi citent aussi les deux premiers. Sous le capot est assez courant sur les voitures européennes plus anciennes (Ryco).
+        Le filtre se trouve à l'un de ces trois endroits : derrière la boîte à gants, sous la planche de bord ou sous le capot. Derrière la boîte à gants est le cas le plus courant. Sous le capot est assez courant sur les voitures européennes plus anciennes.
 
-        - Chercher l'emplacement du filtre dans le manuel du véhicule (Ryco).
-        - Prévoir un tournevis ou des clés à douilles, selon le véhicule (Ryco).
-        - Voiture plus ancienne : certains modèles n'ont pas de filtre d'origine (MAHLE).
+        - Chercher l'emplacement du filtre dans le manuel du véhicule.
+        - Prévoir un tournevis ou des clés à douilles, selon le véhicule.
+        - Voiture plus ancienne : certains modèles n'ont pas de filtre d'origine.
       source_ids:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
@@ -309,16 +305,20 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Ne pas intervenir sur le circuit de climatisation : il est sous pression, et une mauvaise manipulation peut libérer un gaz nocif pour la santé et l'environnement s'il n'est pas récupéré dans les règles (Renault). Faire attention à ne pas abîmer d'autres pièces pendant le remplacement (notice Kia Ceed 2024).
+        Ne pas intervenir sur le circuit de climatisation : il est sous pression.
+
+        Une mauvaise manipulation de ce circuit peut libérer un gaz nocif pour la santé et l'environnement.
+
+        Faire attention à ne pas abîmer d'autres pièces pendant le remplacement.
       source_ids:
       - oem:renault_mag_climatisation_entretien_20261115
       - oem:kia_ceed2024_filtre_habitacle_20261223
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - **Bon filtre** : partir du véhicule (Ryco). Les critères de choix sont sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
-        - **Notice de montage** : la lire avant la pose. MANN-FILTER la joint au filtre, MAHLE l'imprime dans l'emballage.
-        - **Flèche** : la repérer sur le filtre neuf (Ryco).
+        - **Bon filtre** : partir du véhicule. Les critères de choix sont sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
+        - **Notice de montage** : la lire avant la pose. Elle est jointe au filtre ou imprimée dans l'emballage, selon le fabricant.
+        - **Flèche** : la repérer sur le filtre neuf.
       source_ids:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:mann_filter_filtre_habitacle_gamme_20261115
@@ -326,40 +326,35 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Ryco conseille un mécanicien à ceux qui ne sont pas sûrs d'eux.
+        En cas de doute, confier ce remplacement à un mécanicien.
 
-        - **Accès difficile** : sur la Smart 450, il faut de l'habileté, sinon toute la façade avant est à démonter (HELLA).
-        - **Circuit de climatisation** : ne pas y toucher soi-même (Renault).
-        - **À demander à l'atelier** : Renault cite le contrôle du circuit, le nettoyage antibactérien et le remplacement du filtre.
+        - **Accès difficile** : sur certaines voitures, il faut de l'habileté, sinon toute la façade avant est à démonter.
+        - **À demander à l'atelier** : le contrôle du circuit de climatisation, le nettoyage antibactérien et le remplacement du filtre.
       source_ids:
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:hella_smart450_filtre_habitacle_20261223
-      - oem:renault_mag_climatisation_entretien_20261115
       - oem:renault_climatisation_entretien_20261115
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Ne pas toucher au circuit de climatisation, qui est sous pression (Renault).
-        2. Filtre derrière la boîte à gants : abaisser la boîte à gants (Ryco). Sur certains véhicules, il faut la déposer (Ryco).
-        3. Exemple de la Kia Ceed 2024 : ouvrir la boîte à gants, retirer les deux butées latérales, puis tirer sur la sangle de soutien (notice Kia).
-        4. Filtre sous la planche de bord : retirer les garnitures qui gênent, puis dévisser la trappe côté passager ou conducteur (Ryco).
-        5. Filtre sous le capot : ouvrir le capot, puis retirer le joint et le panneau d'auvent (Ryco).
-        6. Retirer le couvercle du filtre s'il y en a un (Ryco). Sur la Kia Ceed 2024, tirer sur ses deux côtés (notice Kia).
-        7. Sortir l'ancien filtre en regardant dans quel sens il est placé (Ryco).
-        8. Filtre sous le capot : garder le cadre du filtre, qui sert le plus souvent pour le neuf (Ryco).
+        1. Filtre derrière la boîte à gants : abaisser la boîte à gants. Sur certains véhicules, il faut la déposer. Suivre la notice du véhicule.
+        2. Filtre sous la planche de bord : retirer les garnitures qui gênent, puis dévisser la trappe côté passager ou conducteur.
+        3. Filtre sous le capot : ouvrir le capot, puis retirer le joint et le panneau d'auvent.
+        4. Retirer le couvercle du filtre s'il y en a un.
+        5. Sortir l'ancien filtre en regardant dans quel sens il est placé.
+        6. Filtre sous le capot : garder le cadre du filtre, qui sert le plus souvent pour le neuf.
       source_ids:
-      - oem:renault_mag_climatisation_entretien_20261115
       - oem:ryco_habitacle_emplacements_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:kia_ceed2024_filtre_habitacle_20261223
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        1. Nettoyer le logement : enlever la saleté et les débris (Ryco). Sous le capot, chercher les brindilles et les feuilles mortes (Ryco).
-        2. Suivre la flèche du filtre : elle indique la bonne position (Ryco).
-        3. Placer le filtre neuf dans le même sens que l'ancien (Ryco). Filtre sous le capot : le remettre d'abord dans son cadre (Ryco).
-        4. Remettre le couvercle. Sur la Smart 450, poser d'abord le bas du couvercle (HELLA).
-        5. Remonter les autres pièces dans l'ordre inverse du démontage (notice Kia Ceed 2024, HELLA).
+        1. Nettoyer le logement : enlever la saleté et les débris. Sous le capot, chercher les brindilles et les feuilles mortes.
+        2. Filtre sous le capot : remettre d'abord le filtre neuf dans son cadre.
+        3. Suivre la flèche du filtre : elle indique la bonne position. Placer le filtre neuf dans le même sens que l'ancien.
+        4. Remettre le couvercle du filtre s'il y en a un.
+        5. Remonter les autres pièces dans l'ordre inverse du démontage.
       source_ids:
       - oem:ryco_habitacle_emplacements_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
@@ -368,10 +363,10 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Monter le filtre dans le mauvais sens** : il retient moins de saleté → suivre la flèche (MAHLE, Ryco).
-        - **Mal installer le filtre** : il peut être moins efficace et la ventilation très bruyante → suivre la procédure du véhicule (notice Kia Ceed 2024).
-        - **Oublier de nettoyer le logement** : brindilles et feuilles mortes s'y accumulent, surtout sous le capot → le nettoyer avant la pose (Ryco).
-        - **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement (MAHLE, Renault).
+        - **Monter le filtre dans le mauvais sens** : il retient moins de saleté → suivre la flèche.
+        - **Mal installer le filtre** : il peut être moins efficace et la ventilation très bruyante → suivre la procédure du véhicule.
+        - **Oublier de nettoyer le logement** : des débris s'y accumulent, surtout sous le capot → le nettoyer avant la pose.
+        - **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement.
       source_ids:
       - oem:mahle_filtre_habitacle_remplacement_20261222
       - oem:ryco_habitacle_emplacements_20261223
@@ -380,9 +375,9 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Remontage** : vérifier que tout fonctionne comme prévu une fois la boîte à gants remise (Ryco).
-        - **Bruit** : une ventilation très bruyante peut venir d'un filtre mal installé (notice Kia Ceed 2024).
-        - **Débit d'air** : si peu d'air arrive avec le ventilateur au maximum, regarder le filtre (MAHLE).
+        - **Remontage** : vérifier que tout fonctionne comme prévu une fois la boîte à gants remise.
+        - **Bruit** : une ventilation très bruyante peut venir d'un filtre mal installé.
+        - **Débit d'air** : si peu d'air arrive avec le ventilateur au maximum, regarder le filtre.
       source_ids:
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:kia_ceed2024_filtre_habitacle_20261223
@@ -392,47 +387,47 @@ entity_data:
       content_md: |-
         ## Quand changer le filtre d'habitacle ?
 
-        Suivre le programme d'entretien du véhicule (notice Kia Ceed 2024). Repère de plusieurs fabricants : une fois par an ou tous les 15 000 km (MANN-FILTER, Ryco).
+        Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an.
 
         ## Comment savoir s'il faut changer le filtre d'habitacle ?
 
-        Les signes cités sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante (Delphi, MANN-FILTER). Les vitres peuvent aussi s'embuer (MANN-FILTER, MAHLE). En cas de doute, regarder le filtre : s'il est bouché, le changer, quel que soit le kilométrage (MAHLE).
+        Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante. Les vitres peuvent aussi s'embuer. En cas de doute, regarder le filtre : s'il est bouché, le changer, quel que soit le kilométrage.
 
         ## Comment changer le filtre d'habitacle ?
 
-        La méthode dépend de l'emplacement du filtre : le chercher dans le manuel (Ryco). Nettoyer le logement, puis poser le filtre neuf en suivant la flèche (Ryco).
+        La méthode dépend de l'emplacement du filtre : le chercher dans le manuel. Nettoyer le logement, puis poser le filtre neuf en suivant la flèche.
 
         ## À quoi sert le filtre d'habitacle ?
 
-        Il nettoie l'air qui entre dans la voiture (HELLA). Il retient la poussière, le pollen et la suie (HELLA).
+        Il nettoie l'air qui entre dans la voiture. Il retient la poussière, le pollen et la suie.
 
         ## Où se trouve le filtre d'habitacle ?
 
-        Le plus souvent derrière la boîte à gants, sinon sous la planche de bord ou sous le capot (Ryco).
+        Le plus souvent derrière la boîte à gants, sinon sous la planche de bord ou sous le capot.
 
         ## Dans quel sens monter le filtre d'habitacle ?
 
-        Suivre la flèche du filtre (Ryco). Dans le mauvais sens, il retient moins de saleté (MAHLE).
+        Suivre la flèche du filtre. Dans le mauvais sens, il retient moins de saleté.
 
         ## Pourquoi changer le filtre d'habitacle ?
 
-        Un filtre bouché retient mal la pollution et laisse passer moins d'air (MAHLE). Des moisissures et des bactéries peuvent s'y développer (MAHLE, Delphi). Respirer un air pollué peut nuire à la santé (MAHLE, Filtron).
+        Un filtre bouché retient mal la pollution et laisse passer moins d'air. Des moisissures et des bactéries peuvent s'y développer. Respirer un air pollué peut nuire à la santé.
 
         ## Toutes les voitures ont-elles un filtre d'habitacle ?
 
-        Non. Il est présent sur les voitures récentes (Carglass), surtout avec la climatisation (Valeo). Certains modèles plus anciens n'en ont pas d'origine : MAHLE propose un filtre et un boîtier à ajouter sur certains d'entre eux.
+        Non. Il est présent sur les voitures récentes, surtout avec la climatisation. Certains modèles plus anciens n'en ont pas d'origine. Un filtre et un boîtier peuvent être ajoutés sur certains d'entre eux.
       source_ids:
       - oem:kia_ceed2024_filtre_habitacle_20261223
       - oem:mann_filter_filtre_habitacle_gamme_20261115
       - oem:ryco_habitacle_emplacements_20261223
-      - oem:delphi_filtre_habitacle_role_20261223
       - oem:mahle_filtre_habitacle_remplacement_20261222
+      - oem:valeo_filtres_habitacle_20261115
+      - oem:delphi_filtre_habitacle_role_20261223
       - oem:mahle_aftermarket_filtres_habitacle_20261223
       - oem:ryco_entretien_voiture_quatre_filtres
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
       - web:web_carglass_filtre_habitacle_20260612
-      - oem:valeo_filtres_habitacle_20261115
       truth_level: sourced
 revision_of:
   path: wiki/gamme/filtre-d-habitacle.md
@@ -447,9 +442,9 @@ Les autres filtres du véhicule ont leur fiche : [[filtre-a-air]], [[filtre-a-hu
 
 ## Rôle technique
 
-Le filtre d'habitacle, aussi appelé filtre à pollen (MANN-FILTER, Carglass), nettoie l'air qui entre dans la voiture par la ventilation (HELLA, Delphi). Il retient la poussière, le pollen et la suie (MANN-FILTER, HELLA, Valeo).
+Le filtre d'habitacle, aussi appelé filtre à pollen, nettoie l'air qui entre dans la voiture par la ventilation. Il retient la poussière, le pollen et la suie.
 
-Il est monté avant le chauffage ou la climatisation, et les protège des impuretés de l'air (MAHLE).
+Il est monté avant le chauffage ou la climatisation, et les protège des impuretés de l'air.
 
 ## En bref (facettes décisionnelles)
 
@@ -464,138 +459,136 @@ Le ventilateur aspire l'air extérieur, qui traverse le filtre avant d'arriver d
 
 ## Symptômes & diagnostic
 
-- **Mauvaises odeurs** dans la voiture (Carglass, MANN-FILTER, Delphi). HELLA cite une odeur de moisi, surtout en allumant la climatisation.
-- **Débit d'air réduit** (Delphi, HELLA, MANN-FILTER), même avec le ventilateur au maximum (MAHLE).
-- **Vitres qui s'embuent** (MANN-FILTER, MAHLE, Filtron).
-- **Ventilation bruyante** (Delphi). Carglass parle d'un bruit de plus en plus fort, MANN-FILTER de bruits étranges.
-- **Chauffage ou climatisation moins efficace** (MAHLE, Delphi).
-- **Filtre très sale, écrasé ou abîmé** (Delphi). En cas de doute, regarder le filtre (MAHLE).
+- **Mauvaises odeurs** dans la voiture, parfois de moisi, surtout en allumant la climatisation.
+- **Débit d'air réduit**, même avec le ventilateur au maximum.
+- **Vitres qui s'embuent**.
+- **Ventilation bruyante**.
+- **Chauffage ou climatisation moins efficace**.
+- **Filtre très sale, écrasé ou abîmé**. En cas de doute, regarder le filtre.
 
 La liste de ces signes est à confirmer par le département 11.
 
 ## Critères de choix selon le véhicule
 
-- **Le véhicule** : le filtre se cherche à partir du véhicule (Ryco, HELLA).
-- **Le numéro d'origine** : il est souvent inscrit sur la pièce, ou dans les documents du véhicule (HELLA).
-- **L'ajustement** : l'air n'est bien filtré que si le filtre s'ajuste exactement à son logement (MAHLE).
-- **Filtre simple ou à charbon actif** : Carglass juge le charbon actif plus efficace. Selon le véhicule, il peut remplacer un filtre simple (MAHLE).
-- **Allergies ou asthme** : MANN-FILTER conseille son filtre biofonctionnel.
+- **Le véhicule** : le filtre se cherche à partir du véhicule.
+- **Le numéro d'origine** : il est souvent inscrit sur la pièce, ou dans les documents du véhicule.
+- **L'ajustement** : l'air n'est bien filtré que si le filtre s'ajuste exactement à son logement.
+- **Filtre simple ou à charbon actif** : le charbon actif retient aussi des gaz et des odeurs. Selon le véhicule, il peut remplacer un filtre simple.
 
 ### Formes et types
 
-- **Filtre à particules** : il retient les particules solides, comme le pollen et la poussière (MAHLE, Valeo).
-- **Filtre à charbon actif**, ou filtre combiné : il retient aussi des gaz et des odeurs (MAHLE, Valeo, MANN-FILTER).
-- **Filtre biofonctionnel** : MANN-FILTER ajoute au charbon actif un revêtement contre les allergènes, et un autre contre les moisissures et les bactéries. HELLA cite aussi cette technologie.
+- **Filtre à particules** : il retient les particules solides, comme le pollen et la poussière.
+- **Filtre à charbon actif**, ou filtre combiné : il retient aussi des gaz et des odeurs.
+- **Filtre biofonctionnel** : au charbon actif s'ajoutent un revêtement contre les allergènes, et un autre contre les moisissures et les bactéries.
 
 ## Entretien & bonnes pratiques
 
-Suivre le programme d'entretien du véhicule (notice Kia Ceed 2024). HELLA conseille ce programme ou un remplacement par an.
+Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an.
 
-Repère de plusieurs fabricants : une fois par an ou tous les 15 000 km (MANN-FILTER, Ryco). Pour Valeo, c'est une moyenne, qui dépend de l'endroit où l'on roule. MAHLE conseille au moins une fois par an et après 15 000 km. Renault et Carglass donnent un an, ou 15 000 à 20 000 km.
+Le kilométrage conseillé change selon les véhicules et les fabricants : suivre la notice du véhicule.
 
-Certains constructeurs prévoient jusqu'à deux ans (MAHLE). Renault donne aussi deux ans au plus, et un an si possible.
-
-Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses (notice Kia Ceed 2024, HELLA).
+Contrôler le filtre plus souvent en ville très polluée ou sur des routes poussiéreuses.
 
 ## Avant de remplacer la pièce
 
-Le filtre se trouve à l'un de ces trois endroits : derrière la boîte à gants, sous la planche de bord ou sous le capot (Ryco). Derrière la boîte à gants est le cas le plus courant (Ryco). HELLA et Delphi citent aussi les deux premiers. Sous le capot est assez courant sur les voitures européennes plus anciennes (Ryco).
+Le filtre se trouve à l'un de ces trois endroits : derrière la boîte à gants, sous la planche de bord ou sous le capot. Derrière la boîte à gants est le cas le plus courant. Sous le capot est assez courant sur les voitures européennes plus anciennes.
 
-- Chercher l'emplacement du filtre dans le manuel du véhicule (Ryco).
-- Prévoir un tournevis ou des clés à douilles, selon le véhicule (Ryco).
-- Voiture plus ancienne : certains modèles n'ont pas de filtre d'origine (MAHLE).
+- Chercher l'emplacement du filtre dans le manuel du véhicule.
+- Prévoir un tournevis ou des clés à douilles, selon le véhicule.
+- Voiture plus ancienne : certains modèles n'ont pas de filtre d'origine.
 
 ## Précautions de sécurité
 
-Ne pas intervenir sur le circuit de climatisation : il est sous pression, et une mauvaise manipulation peut libérer un gaz nocif pour la santé et l'environnement s'il n'est pas récupéré dans les règles (Renault). Faire attention à ne pas abîmer d'autres pièces pendant le remplacement (notice Kia Ceed 2024).
+Ne pas intervenir sur le circuit de climatisation : il est sous pression.
 
-Cette consigne sur le circuit de climatisation n'a qu'un éditeur, Renault : à confirmer par le département 11. Aucune source archivée ne parle du contact à couper ni de l'airbag : la fiche n'en dit rien.
+Une mauvaise manipulation de ce circuit peut libérer un gaz nocif pour la santé et l'environnement.
+
+Faire attention à ne pas abîmer d'autres pièces pendant le remplacement.
+
+Ces consignes n'ont chacune qu'un éditeur : Renault pour le circuit de climatisation, Kia (Ceed 2024) pour les autres pièces. À confirmer par le département 11. Aucune source archivée ne parle du contact à couper ni de l'airbag : la fiche n'en dit rien.
 
 ## Vérifier la pièce avant la pose
 
-- **Bon filtre** : partir du véhicule (Ryco). Les critères de choix sont sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
-- **Notice de montage** : la lire avant la pose. MANN-FILTER la joint au filtre, MAHLE l'imprime dans l'emballage.
-- **Flèche** : la repérer sur le filtre neuf (Ryco).
+- **Bon filtre** : partir du véhicule. Les critères de choix sont sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
+- **Notice de montage** : la lire avant la pose. Elle est jointe au filtre ou imprimée dans l'emballage, selon le fabricant.
+- **Flèche** : la repérer sur le filtre neuf.
 
 ## Quand confier l'intervention à un professionnel
 
-Ryco conseille un mécanicien à ceux qui ne sont pas sûrs d'eux.
+En cas de doute, confier ce remplacement à un mécanicien.
 
-- **Accès difficile** : sur la Smart 450, il faut de l'habileté, sinon toute la façade avant est à démonter (HELLA).
-- **Circuit de climatisation** : ne pas y toucher soi-même (Renault).
-- **À demander à l'atelier** : Renault cite le contrôle du circuit, le nettoyage antibactérien et le remplacement du filtre.
+- **Accès difficile** : sur certaines voitures, il faut de l'habileté, sinon toute la façade avant est à démonter.
+- **À demander à l'atelier** : le contrôle du circuit de climatisation, le nettoyage antibactérien et le remplacement du filtre.
 
 ## Dépose de la pièce
 
-1. Ne pas toucher au circuit de climatisation, qui est sous pression (Renault).
-2. Filtre derrière la boîte à gants : abaisser la boîte à gants (Ryco). Sur certains véhicules, il faut la déposer (Ryco).
-3. Exemple de la Kia Ceed 2024 : ouvrir la boîte à gants, retirer les deux butées latérales, puis tirer sur la sangle de soutien (notice Kia).
-4. Filtre sous la planche de bord : retirer les garnitures qui gênent, puis dévisser la trappe côté passager ou conducteur (Ryco).
-5. Filtre sous le capot : ouvrir le capot, puis retirer le joint et le panneau d'auvent (Ryco).
-6. Retirer le couvercle du filtre s'il y en a un (Ryco). Sur la Kia Ceed 2024, tirer sur ses deux côtés (notice Kia).
-7. Sortir l'ancien filtre en regardant dans quel sens il est placé (Ryco).
-8. Filtre sous le capot : garder le cadre du filtre, qui sert le plus souvent pour le neuf (Ryco).
+1. Filtre derrière la boîte à gants : abaisser la boîte à gants. Sur certains véhicules, il faut la déposer. Suivre la notice du véhicule.
+2. Filtre sous la planche de bord : retirer les garnitures qui gênent, puis dévisser la trappe côté passager ou conducteur.
+3. Filtre sous le capot : ouvrir le capot, puis retirer le joint et le panneau d'auvent.
+4. Retirer le couvercle du filtre s'il y en a un.
+5. Sortir l'ancien filtre en regardant dans quel sens il est placé.
+6. Filtre sous le capot : garder le cadre du filtre, qui sert le plus souvent pour le neuf.
 
 ## Pose de la pièce
 
-1. Nettoyer le logement : enlever la saleté et les débris (Ryco). Sous le capot, chercher les brindilles et les feuilles mortes (Ryco).
-2. Suivre la flèche du filtre : elle indique la bonne position (Ryco).
-3. Placer le filtre neuf dans le même sens que l'ancien (Ryco). Filtre sous le capot : le remettre d'abord dans son cadre (Ryco).
-4. Remettre le couvercle. Sur la Smart 450, poser d'abord le bas du couvercle (HELLA).
-5. Remonter les autres pièces dans l'ordre inverse du démontage (notice Kia Ceed 2024, HELLA).
+1. Nettoyer le logement : enlever la saleté et les débris. Sous le capot, chercher les brindilles et les feuilles mortes.
+2. Filtre sous le capot : remettre d'abord le filtre neuf dans son cadre.
+3. Suivre la flèche du filtre : elle indique la bonne position. Placer le filtre neuf dans le même sens que l'ancien.
+4. Remettre le couvercle du filtre s'il y en a un.
+5. Remonter les autres pièces dans l'ordre inverse du démontage.
 
 ## Erreurs à éviter
 
-- **Monter le filtre dans le mauvais sens** : il retient moins de saleté → suivre la flèche (MAHLE, Ryco).
-- **Mal installer le filtre** : il peut être moins efficace et la ventilation très bruyante → suivre la procédure du véhicule (notice Kia Ceed 2024).
-- **Oublier de nettoyer le logement** : brindilles et feuilles mortes s'y accumulent, surtout sous le capot → le nettoyer avant la pose (Ryco).
-- **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement (MAHLE, Renault).
+- **Monter le filtre dans le mauvais sens** : il retient moins de saleté → suivre la flèche.
+- **Mal installer le filtre** : il peut être moins efficace et la ventilation très bruyante → suivre la procédure du véhicule.
+- **Oublier de nettoyer le logement** : des débris s'y accumulent, surtout sous le capot → le nettoyer avant la pose.
+- **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement.
 
 ## Contrôles après la pose
 
-- **Remontage** : vérifier que tout fonctionne comme prévu une fois la boîte à gants remise (Ryco).
-- **Bruit** : une ventilation très bruyante peut venir d'un filtre mal installé (notice Kia Ceed 2024).
-- **Débit d'air** : si peu d'air arrive avec le ventilateur au maximum, regarder le filtre (MAHLE).
+- **Remontage** : vérifier que tout fonctionne comme prévu une fois la boîte à gants remise.
+- **Bruit** : une ventilation très bruyante peut venir d'un filtre mal installé.
+- **Débit d'air** : si peu d'air arrive avec le ventilateur au maximum, regarder le filtre.
 
 ## Marques & qualité
 
 MANN-FILTER, MAHLE, HELLA, Valeo, Delphi, Filtron et Ryco proposent des filtres d'habitacle. MANN-FILTER les classe en trois niveaux : à particules, à charbon actif, biofonctionnel. MAHLE, Valeo, Delphi et Ryco ont aussi des filtres à charbon actif.
 
-Cette liste n'est pas un classement.
+MANN-FILTER conseille son filtre biofonctionnel aux personnes allergiques ou asthmatiques. Cette liste n'est pas un classement.
 
 ## FAQ
 
 ### Quand changer le filtre d'habitacle ?
 
-Suivre le programme d'entretien du véhicule (notice Kia Ceed 2024). Repère de plusieurs fabricants : une fois par an ou tous les 15 000 km (MANN-FILTER, Ryco).
+Suivre le programme d'entretien du véhicule. En général, le filtre se change une fois par an.
 
 ### Comment savoir s'il faut changer le filtre d'habitacle ?
 
-Les signes cités sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante (Delphi, MANN-FILTER). Les vitres peuvent aussi s'embuer (MANN-FILTER, MAHLE). En cas de doute, regarder le filtre : s'il est bouché, le changer, quel que soit le kilométrage (MAHLE).
+Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation bruyante. Les vitres peuvent aussi s'embuer. En cas de doute, regarder le filtre : s'il est bouché, le changer, quel que soit le kilométrage.
 
 ### Comment changer le filtre d'habitacle ?
 
-La méthode dépend de l'emplacement du filtre : le chercher dans le manuel (Ryco). Nettoyer le logement, puis poser le filtre neuf en suivant la flèche (Ryco).
+La méthode dépend de l'emplacement du filtre : le chercher dans le manuel. Nettoyer le logement, puis poser le filtre neuf en suivant la flèche.
 
 ### À quoi sert le filtre d'habitacle ?
 
-Il nettoie l'air qui entre dans la voiture (HELLA). Il retient la poussière, le pollen et la suie (HELLA).
+Il nettoie l'air qui entre dans la voiture. Il retient la poussière, le pollen et la suie.
 
 ### Où se trouve le filtre d'habitacle ?
 
-Le plus souvent derrière la boîte à gants, sinon sous la planche de bord ou sous le capot (Ryco).
+Le plus souvent derrière la boîte à gants, sinon sous la planche de bord ou sous le capot.
 
 ### Dans quel sens monter le filtre d'habitacle ?
 
-Suivre la flèche du filtre (Ryco). Dans le mauvais sens, il retient moins de saleté (MAHLE).
+Suivre la flèche du filtre. Dans le mauvais sens, il retient moins de saleté.
 
 ### Pourquoi changer le filtre d'habitacle ?
 
-Un filtre bouché retient mal la pollution et laisse passer moins d'air (MAHLE). Des moisissures et des bactéries peuvent s'y développer (MAHLE, Delphi). Respirer un air pollué peut nuire à la santé (MAHLE, Filtron).
+Un filtre bouché retient mal la pollution et laisse passer moins d'air. Des moisissures et des bactéries peuvent s'y développer. Respirer un air pollué peut nuire à la santé.
 
 ### Toutes les voitures ont-elles un filtre d'habitacle ?
 
-Non. Il est présent sur les voitures récentes (Carglass), surtout avec la climatisation (Valeo). Certains modèles plus anciens n'en ont pas d'origine : MAHLE propose un filtre et un boîtier à ajouter sur certains d'entre eux.
+Non. Il est présent sur les voitures récentes, surtout avec la climatisation. Certains modèles plus anciens n'en ont pas d'origine. Un filtre et un boîtier peuvent être ajoutés sur certains d'entre eux.
 
 ## Provenance & qualité
 
@@ -603,6 +596,15 @@ Révision **proposée le 2026-12-23 (mandat MH)**, sans promotion. Elle remplace
 
 Règle de comptage : Filtron et MANN-FILTER appartiennent au même groupe, MANN+HUMMEL, et comptent pour un éditeur.
 
-Les échéances sont les seules valeurs chiffrées. Chacune a au moins deux éditeurs indépendants.
+L'échéance d'un an est la seule valeur affichée. Elle a au moins deux éditeurs indépendants.
 
 Sans source, donc absents : contact à couper, couleurs des filtres, connecteur d'airbag, produit antibactérien à appliquer soi-même, comparaison du filtre neuf et de l'ancien. Le prix est écrit par la page, pas par la fiche.
+
+Texte affiché réécrit le 2026-12-24 (mandat MQ), à relire. Il ne nomme plus de source ni de véhicule, sauf au bloc des marques. La source de chaque phrase est dans la couverture et dans `source_ids`. Une consigne propre à un véhicule est retirée ou renvoyée à la notice : butées et sangle de la boîte à gants, couvercle (Kia Ceed 2024), pose du couvercle par le bas (Smart 450).
+
+Écarts entre éditeurs, non repris dans le texte affiché :
+
+- Échéance en kilomètres : 15 000 km (MANN-FILTER, Ryco, Valeo, MAHLE) ; 15 000 à 20 000 km (Renault, Carglass). HELLA et la notice Kia n'en donnent pas.
+- Échéance en années : tous disent un an, ou le programme du véhicule. MAHLE signale que certains constructeurs vont jusqu'à deux ans ; Renault donne deux ans au plus, et un an si possible.
+- Bruit : Carglass parle d'un bruit de plus en plus fort, MANN-FILTER de bruits étranges, Delphi d'un ventilateur bruyant. La fiche dit « ventilation bruyante ».
+- Efficacité du charbon actif : Carglass seul le juge plus efficace. La fiche dit seulement ce qu'il retient en plus.

@@ -406,7 +406,7 @@ entity_data:
         1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
         2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
         3. Remettre le câble du témoin à sa place et brancher sa prise.
-        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
         6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale : selon ATE, sans cela, le premier freinage ne marche pas. Si la course reste anormale, ne pas rouler et appeler un professionnel.
         7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
@@ -418,6 +418,7 @@ entity_data:
       - oem:ate_changer_plaquettes_20261224
       - oem:renault_kangoo_changement_roue_cric
       - oem:hella_temoin_bmw_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -632,7 +633,7 @@ Confier le travail à un professionnel dans ces cas :
 1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
 2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
 3. Remettre le câble du témoin à sa place et brancher sa prise.
-4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
+4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
 6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale : selon ATE, sans cela, le premier freinage ne marche pas. Si la course reste anormale, ne pas rouler et appeler un professionnel.
 7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
@@ -689,6 +690,8 @@ Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux édi
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
 Dangers complétés (mandat MV, 2026-12-24) : le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

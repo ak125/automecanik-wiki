@@ -336,7 +336,7 @@ entity_data:
 
         Éviter tout contact du liquide de frein avec la peau et les yeux.
 
-        Après la pose, contrôler la pédale et le niveau. Pédale molle ou fuite : ne pas rouler.
+        Après le remontage, contrôler la pédale et le niveau. Pédale molle ou fuite : ne pas rouler.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
@@ -462,7 +462,7 @@ entity_data:
 
         Oui. Le circuit a été ouvert et de l'air y est entré. La purge le chasse.
 
-        ## Pourquoi la pédale est-elle molle après la pose ?
+        ## Pourquoi la pédale est-elle molle après le remontage ?
 
         Le plus souvent, il reste de l'air dans le circuit ou un raccord fuit. Ne pas rouler, chercher la fuite et recommencer la purge.
 
@@ -505,7 +505,7 @@ entity_data:
         - oem:ate_fuite_liquide_20261224
         - oem:hella_liquide_frein_20261224
         - oem:ate_flexibles_frein_20261222
-      - question: Pourquoi la pédale est-elle molle après la pose ?
+      - question: Pourquoi la pédale est-elle molle après le remontage ?
         answer_md: Le plus souvent, il reste de l'air dans le circuit ou un raccord fuit. Ne pas rouler, chercher la fuite et recommencer la purge.
         source_ids:
         - oem:ate_fuite_liquide_20261224
@@ -520,7 +520,7 @@ entity_data:
         source_ids:
         - oem:brembo_notice_maitre_cylindre_20261222
         - oem:ate_fuite_liquide_20261224
-content_hash: sha256:d44c0aedee7a4436108e86892796aee90c164bcf4a147fea05c69976358b1fb3
+content_hash: sha256:36e06566682fafcbcc4178a02686a8a1f859f7145f0900cd12c9e277e783e445
 ---
 
 ## Définition
@@ -589,7 +589,7 @@ Ne jamais travailler sous une voiture tenue par un cric seul.
 
 Éviter tout contact du liquide de frein avec la peau et les yeux.
 
-Après la pose, contrôler la pédale et le niveau. Pédale molle ou fuite : ne pas rouler.
+Après le remontage, contrôler la pédale et le niveau. Pédale molle ou fuite : ne pas rouler.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -665,7 +665,7 @@ Non. La voiture peut perdre une partie de son freinage. Faire réparer avant de 
 
 Oui. Le circuit a été ouvert et de l'air y est entré. La purge le chasse.
 
-### Pourquoi la pédale est-elle molle après la pose ?
+### Pourquoi la pédale est-elle molle après le remontage ?
 
 Le plus souvent, il reste de l'air dans le circuit ou un raccord fuit. Ne pas rouler, chercher la fuite et recommencer la purge.
 
@@ -691,7 +691,7 @@ Aucun de ces points n'est affirmé dans le texte affiché. `no_disputed_claims` 
 
 ### Limites
 
-Deux pages parlent de la pièce, ATE et Brembo, et seulement de son rôle, de sa qualité et de ses raccords. Aucune ne décrit ses pannes, son réglage ni son remplacement. Les signes, la dépose, la pose et la purge viennent de sources sur le circuit de freinage en général.
+Deux pages parlent de la pièce, ATE et Brembo, et seulement de son rôle, de sa qualité et de ses raccords. Aucune ne décrit ses pannes, son réglage ni son remplacement. Les signes, le démontage, le remontage et la purge viennent de sources sur le circuit de freinage en général.
 
 ### Faits à un seul éditeur, hors du texte
 

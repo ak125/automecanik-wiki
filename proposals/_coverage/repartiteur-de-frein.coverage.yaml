@@ -1035,7 +1035,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: repartiteur-faq-130
-  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: il reste de l'air dans le circuit ou un raccord fuit
   source_slug: ate_fuite_liquide_20261224
   evidence_type: oem_technical_page
@@ -1043,7 +1043,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: repartiteur-faq-131
-  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: il reste de l'air dans le circuit ou un raccord fuit
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page
@@ -1051,7 +1051,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: repartiteur-faq-132
-  section: '### Pourquoi la pédale est-elle molle après la pose ?'
+  section: '### Pourquoi la pédale est-elle molle après le remontage ?'
   text_anchor: il reste de l'air dans le circuit ou un raccord fuit
   source_slug: hella_liquide_frein_20261224
   evidence_type: oem_technical_page

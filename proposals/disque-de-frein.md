@@ -298,7 +298,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée).'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Complément MP-8 (mandat MP) : « Selon … » réservé à un danger pour les personnes ; chaque précaution écrite une seule fois, à l''étape où elle sert ; conseils de pièce à une source gardés dans le dossier ; faq en paires qa. Seconde source pour les vis autobloquantes : Jurid (branche RAW du mandat MP, non fusionnée). Mandat MS : la perte de freinage avec les anciennes plaquettes (ATE) et les pistons à surveiller (Brembo) sont revenus dans le texte.'
 no_disputed_claims: true
 confidence_score: 0.91
 exportable:
@@ -556,8 +556,8 @@ entity_data:
         4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
         5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
         6. Remonter le support d'étrier et vérifier que les guides coulissent.
-        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
-        8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
+        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+        8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
         10. Rebrancher le témoin d'usure, s'il y en a un.
         11. Remettre la roue et serrer au couple du constructeur.
@@ -820,8 +820,8 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
 5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
 6. Remonter le support d'étrier et vérifier que les guides coulissent.
-7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
-8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
+7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, sur un étrier à plusieurs pistons, reculer un piston peut faire sortir les autres : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
 11. Remettre la roue et serrer au couple du constructeur.
@@ -907,6 +907,8 @@ Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
+- Selon Brembo, reculer un piston peut faire sortir les autres : les surveiller tous ;
+- Selon ATE, avec les anciennes plaquettes sur un disque neuf, le freinage peut perdre beaucoup d'efficacité ;
 - Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec ;
 - Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail ;
 - Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
@@ -917,7 +919,7 @@ Aucune.
 
 ### Faits à un seul éditeur, hors du texte
 
-Faire équilibrer la roue après la pose (Brembo) ; Passer au banc de freinage (HELLA) ; Purger si la pédale reste molle (ATE) ; Remplacer dès que l'épaisseur approche du minimum (ATE) ; Graisse entre le disque et le moyeu (interdite par ATE, Brembo, ZF et une page HELLA) ; Décoller un disque grippé au maillet ou au marteau (HELLA, ATE, Delphi) ; Rodage de 200 ou 300 kilomètres (ATE, Brembo, HELLA, Jurid, Delphi) ; Contrôler l'anneau ABS du disque avant le montage (HELLA) ; Un mauvais montage ou un marteau abîme le roulement intégré (HELLA) ; Étrier à plusieurs pistons : quand un piston recule, un autre peut sortir (Brembo) ; Garder les anciennes plaquettes avec un disque neuf : elles freinent moins bien (ATE).
+Faire équilibrer la roue après la pose (Brembo) ; Passer au banc de freinage (HELLA) ; Purger si la pédale reste molle (ATE) ; Remplacer dès que l'épaisseur approche du minimum (ATE) ; Graisse entre le disque et le moyeu (interdite par ATE, Brembo, ZF et une page HELLA) ; Décoller un disque grippé au maillet ou au marteau (HELLA, ATE, Delphi) ; Rodage de 200 ou 300 kilomètres (ATE, Brembo, HELLA, Jurid, Delphi) ; Contrôler l'anneau ABS du disque avant le montage (HELLA) ; Un mauvais montage ou un marteau abîme le roulement intégré (HELLA).
 
 ### FAQ
 

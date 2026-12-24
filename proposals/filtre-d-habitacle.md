@@ -330,8 +330,8 @@ entity_data:
     pre_install_checks:
       content_md: |-
         - **Bon filtre** : vérifier qu'il est prévu pour ce véhicule, dans le catalogue du fabricant ou sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
-        - **Instructions de montage** : les lire avant la pose.
-        - **Sens de pose** : le repérer sur le filtre neuf avant de le monter.
+        - **Instructions de montage** : les lire avant de commencer.
+        - **Sens de montage** : le repérer sur le filtre neuf avant de le monter.
       source_ids:
       - oem:hella_techworld_filtres_habitacle_gamme_20261222
       - oem:valeo_filtres_habitacle_20261115
@@ -370,7 +370,7 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Mal poser le filtre, ou le monter à l'envers** : il filtre moins bien → suivre la flèche ou les instructions de montage.
+        - **Mal monter le filtre, ou le mettre à l'envers** : il filtre moins bien → suivre la flèche ou les instructions de montage.
         - **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement.
       source_ids:
       - oem:mahle_filtre_habitacle_remplacement_20261222
@@ -400,7 +400,7 @@ entity_data:
 
         ## Comment changer le filtre d'habitacle ?
 
-        Dégager l'accès au filtre, sortir l'ancien, puis poser le neuf dans le bon sens. L'accès change selon le véhicule : sa notice le montre.
+        Dégager l'accès au filtre, sortir l'ancien, puis monter le neuf dans le bon sens. L'accès change selon le véhicule : sa notice le montre.
 
         ## À quoi sert le filtre d'habitacle ?
 
@@ -412,7 +412,7 @@ entity_data:
 
         ## Dans quel sens monter le filtre d'habitacle ?
 
-        Suivre la flèche du filtre ou ses instructions de montage. Mal posé, il filtre moins bien.
+        Suivre la flèche du filtre ou ses instructions de montage. Mal monté, il filtre moins bien.
 
         ## Pourquoi changer le filtre d'habitacle ?
 
@@ -459,7 +459,7 @@ entity_data:
         - oem:filtron_pourquoi_remplacer_filtre_habitacle_20261222
         - oem:mahle_aftermarket_filtres_habitacle_20261223
       - question: Comment changer le filtre d'habitacle ?
-        answer_md: 'Dégager l''accès au filtre, sortir l''ancien, puis poser le neuf dans le bon sens. L''accès change selon le véhicule : sa notice le montre.'
+        answer_md: 'Dégager l''accès au filtre, sortir l''ancien, puis monter le neuf dans le bon sens. L''accès change selon le véhicule : sa notice le montre.'
         source_ids:
         - oem:ryco_habitacle_emplacements_20261223
         - oem:hella_smart450_filtre_habitacle_20261223
@@ -476,7 +476,7 @@ entity_data:
         - oem:ryco_habitacle_emplacements_20261223
         - oem:hella_smart450_filtre_habitacle_20261223
       - question: Dans quel sens monter le filtre d'habitacle ?
-        answer_md: Suivre la flèche du filtre ou ses instructions de montage. Mal posé, il filtre moins bien.
+        answer_md: Suivre la flèche du filtre ou ses instructions de montage. Mal monté, il filtre moins bien.
         source_ids:
         - oem:ryco_habitacle_emplacements_20261223
         - oem:mahle_filtre_habitacle_remplacement_20261222
@@ -577,8 +577,8 @@ Sous le capot, garder les mains loin du ventilateur du moteur : il peut démarre
 ## Vérifier la pièce avant la pose
 
 - **Bon filtre** : vérifier qu'il est prévu pour ce véhicule, dans le catalogue du fabricant ou sur la [page des filtres d'habitacle](/pieces/filtre-d-habitacle-424.html).
-- **Instructions de montage** : les lire avant la pose.
-- **Sens de pose** : le repérer sur le filtre neuf avant de le monter.
+- **Instructions de montage** : les lire avant de commencer.
+- **Sens de montage** : le repérer sur le filtre neuf avant de le monter.
 
 ## Quand confier l'intervention à un professionnel
 
@@ -599,7 +599,7 @@ Sur certaines voitures, l'accès au filtre est difficile. Dans ce cas, ou en cas
 
 ## Erreurs à éviter
 
-- **Mal poser le filtre, ou le monter à l'envers** : il filtre moins bien → suivre la flèche ou les instructions de montage.
+- **Mal monter le filtre, ou le mettre à l'envers** : il filtre moins bien → suivre la flèche ou les instructions de montage.
 - **Attendre trop longtemps** : des moisissures et des bactéries s'installent, avec de mauvaises odeurs → changer le filtre régulièrement.
 
 ## Contrôles après la pose
@@ -623,7 +623,7 @@ Les signes sont de mauvaises odeurs, un débit d'air réduit et une ventilation 
 
 ### Comment changer le filtre d'habitacle ?
 
-Dégager l'accès au filtre, sortir l'ancien, puis poser le neuf dans le bon sens. L'accès change selon le véhicule : sa notice le montre.
+Dégager l'accès au filtre, sortir l'ancien, puis monter le neuf dans le bon sens. L'accès change selon le véhicule : sa notice le montre.
 
 ### À quoi sert le filtre d'habitacle ?
 
@@ -635,7 +635,7 @@ Le plus souvent derrière la boîte à gants ou sous la planche de bord. Il est 
 
 ### Dans quel sens monter le filtre d'habitacle ?
 
-Suivre la flèche du filtre ou ses instructions de montage. Mal posé, il filtre moins bien.
+Suivre la flèche du filtre ou ses instructions de montage. Mal monté, il filtre moins bien.
 
 ### Pourquoi changer le filtre d'habitacle ?
 
@@ -687,3 +687,5 @@ Précautions à un seul éditeur, affichées, **à confirmer par le département
 Faits à un seul éditeur, à confirmer, hors du texte : nettoyage du logement, auvent et cadre du filtre sous le capot (Ryco) ; butées et sangle de la boîte à gants, autres pièces à ne pas abîmer, bruit d'un filtre mal posé (Kia) ; ajustement exact au logement, peu d'air avec le ventilateur au maximum, boîtier à ajouter sur certaines voitures anciennes, charbon actif à la place d'un filtre simple (MAHLE) ; numéro d'origine inscrit sur la pièce, pose du couvercle sur la Smart 450 (HELLA) ; revêtement contre les moisissures (MANN-FILTER) ; filtre écrasé ou abîmé (Delphi).
 
 Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » est réservé à un danger pour les personnes. Une précaution est écrite une seule fois : dans l'encadré, ou à l'étape où elle sert. Définition, En bref et Fonctionnement reprennent des phrases déjà sourcées dans les champs, sans lien ni nom de source. La liste des signes reste à confirmer par le département 11. Les précautions en « Selon … » sont celles de Renault et Nissan (circuit de climatisation ; contact coupé, moteur refroidi) et de Renault (essuie-vitres) : à confirmer par le département 11. La notice Renault écrit « Risque de blessures » pour les essuie-vitres, sans expliquer comment. À deux éditeurs : ventilateur qui peut démarrer seul (Renault, Kia) ; doute confié à un mécanicien (Ryco, HELLA).
+
+Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.

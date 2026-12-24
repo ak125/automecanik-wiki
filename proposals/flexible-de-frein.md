@@ -197,7 +197,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #164 (770c5c24), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Six captures nouvelles : HELLA (deux), Kia, Jurid, Delphi, ATE (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Les précautions à un seul éditeur, affichées « Selon … », sont à qualifier par le département 11. Sources citées et présentes seulement dans d''autres PR ouvertes : listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MR, session Claude Code autrice, pour le département 06), à partir de la proposition #164 (770c5c24), qu''elle remplacera. Contenu commun réparti dans les champs R3 de _meta/source-policy.md §9.4 ; faq en sept questions (qa). Six captures nouvelles : HELLA (deux), Kia, Jurid, Delphi, ATE (branche RAW du mandat MR, non fusionnée). Les écarts entre sources sont écrits dans la section Provenance et ne sont pas affirmés dans le texte affiché ; no_disputed_claims à true ; exportable.seo reste à false tant que la fiche n''est pas approuvée. Aucune valeur chiffrée. Les précautions à un seul éditeur, affichées « Selon … », sont à qualifier par le département 11. Sources citées et présentes seulement dans d''autres PR ouvertes : listées dans la PR. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue. Mandat MS : dimensions exactes (ATE), passage loin de l''échappement (HELLA) et purge par dépression (ATE), revenus dans le texte. Préfixe oem: ajouté aux source_ids de la FAQ, demandé par le schéma d''export (#196).'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -267,6 +267,7 @@ entity_data:
       content_md: |-
         - **Le véhicule et la roue** : vérifier la marque, le modèle et la position, avant ou arrière, dans la notice de la pièce.
         - **La longueur** : le flexible doit suivre la direction et la suspension sans se tendre ni se tordre.
+        - **Les dimensions** : selon ATE, la longueur, les filetages et le diamètre intérieur doivent être exactement ceux du constructeur, sinon le circuit peut fuir.
         - **L'état des autres flexibles** : les contrôler avant l'achat, car ils vieillissent aussi.
       source_ids:
       - oem:ate_flexibles_frein_20261222
@@ -405,15 +406,16 @@ entity_data:
     installation_procedure:
       content_md: |-
         1. Mettre le flexible neuf en place, avec ses joints et ses fixations, comme le demande sa notice.
-        2. Le monter sans le tordre ni le tendre. Il ne doit frotter contre aucune pièce.
+        2. Le monter sans le tordre ni le tendre. Il ne doit frotter contre aucune pièce. Selon HELLA, ne pas le faire passer tout près de l'échappement.
         3. Serrer les raccords à la valeur donnée par le constructeur.
-        4. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles.
+        4. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
         5. Commencer en général par la roue la plus éloignée du maître-cylindre, la pièce reliée à la pédale. Suivre l'ordre exact donné par le constructeur.
         6. Remettre le niveau du liquide entre les repères minimum et maximum.
         7. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
         8. Pédale molle ou fuite : ne pas rouler et appeler un professionnel.
         9. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
       source_ids:
+      - oem:hella_conduites_cables_20261224
       - oem:delphi_flexibles_20261224
       - oem:ate_flexibles_frein_20261222
       - oem:hella_flexibles_conduites_20261224
@@ -486,56 +488,56 @@ entity_data:
 
         Seulement avec de l'expérience et le bon matériel : il faut ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.
       source_ids:
-      - ate_flexibles_frein_20261222
-      - hella_flexibles_conduites_20261224
-      - kia_flexibles_frein_20261224
-      - jurid_purge_freins_20261224
-      - ate_fuite_liquide_20261224
-      - bremboparts_remplacement_kit
-      - hella_liquide_frein_20261224
-      - brembo_notice_cylindres_roue_20261222
+      - oem:ate_flexibles_frein_20261222
+      - oem:hella_flexibles_conduites_20261224
+      - oem:kia_flexibles_frein_20261224
+      - oem:jurid_purge_freins_20261224
+      - oem:ate_fuite_liquide_20261224
+      - oem:bremboparts_remplacement_kit
+      - oem:hella_liquide_frein_20261224
+      - oem:brembo_notice_cylindres_roue_20261222
       truth_level: sourced
       qa:
       - question: Quand faut-il changer un flexible de frein ?
         answer_md: Dès qu'il est craquelé, coupé, gonflé ou qu'il fuit. Le faire contrôler à chaque entretien de la voiture. Pour l'âge de remplacement, suivre le programme du constructeur.
         source_ids:
-        - ate_flexibles_frein_20261222
-        - hella_flexibles_conduites_20261224
-        - kia_flexibles_frein_20261224
-        - jurid_purge_freins_20261224
+        - oem:ate_flexibles_frein_20261222
+        - oem:hella_flexibles_conduites_20261224
+        - oem:kia_flexibles_frein_20261224
+        - oem:jurid_purge_freins_20261224
       - question: Peut-on rouler avec un flexible de frein qui fuit ?
         answer_md: Non. La pédale peut devenir molle et la voiture freine moins bien. Faire réparer le frein avant de reprendre la route.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - bremboparts_remplacement_kit
-        - hella_liquide_frein_20261224
+        - oem:ate_fuite_liquide_20261224
+        - oem:bremboparts_remplacement_kit
+        - oem:hella_liquide_frein_20261224
       - question: Faut-il purger les freins après le changement d'un flexible ?
         answer_md: Oui. Quand le circuit est ouvert, de l'air y entre. La purge le chasse et rend une pédale ferme.
         source_ids:
-        - ate_fuite_liquide_20261224
-        - ate_flexibles_frein_20261222
-        - hella_liquide_frein_20261224
+        - oem:ate_fuite_liquide_20261224
+        - oem:ate_flexibles_frein_20261222
+        - oem:hella_liquide_frein_20261224
       - question: Dans quel ordre purger les roues ?
         answer_md: 'On commence en général par la roue la plus éloignée du maître-cylindre, la pièce reliée à la pédale. L''ordre peut changer d''une voiture à l''autre : suivre la notice du véhicule.'
         source_ids:
-        - jurid_purge_freins_20261224
-        - hella_liquide_frein_20261224
+        - oem:jurid_purge_freins_20261224
+        - oem:hella_liquide_frein_20261224
       - question: Quel liquide de frein faut-il mettre ?
         answer_md: Celui demandé par le constructeur de la voiture. En cas de doute sur le type, demander à un professionnel.
         source_ids:
-        - brembo_notice_cylindres_roue_20261222
-        - jurid_purge_freins_20261224
+        - oem:brembo_notice_cylindres_roue_20261222
+        - oem:jurid_purge_freins_20261224
       - question: Pourquoi la pédale est-elle molle après le changement ?
         answer_md: Il peut rester de l'air dans le circuit, ou un raccord peut fuir. Ne pas rouler. Refaire la purge ou appeler un professionnel.
         source_ids:
-        - hella_liquide_frein_20261224
-        - ate_fuite_liquide_20261224
-        - bremboparts_remplacement_kit
+        - oem:hella_liquide_frein_20261224
+        - oem:ate_fuite_liquide_20261224
+        - oem:bremboparts_remplacement_kit
       - question: Peut-on changer un flexible de frein soi-même ?
         answer_md: 'Seulement avec de l''expérience et le bon matériel : il faut ouvrir puis purger le circuit de freinage. Sinon, confier le travail à un professionnel.'
         source_ids:
-        - ate_flexibles_frein_20261222
-        - hella_liquide_frein_20261224
+        - oem:ate_flexibles_frein_20261222
+        - oem:hella_liquide_frein_20261224
 content_hash: sha256:4064fde4fc5c333488d37c7538489c5e833eddd1562a4d7cb3f5c4ac5b3b4041
 ---
 
@@ -578,6 +580,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 - **Le véhicule et la roue** : vérifier la marque, le modèle et la position, avant ou arrière, dans la notice de la pièce.
 - **La longueur** : le flexible doit suivre la direction et la suspension sans se tendre ni se tordre.
+- **Les dimensions** : selon ATE, la longueur, les filetages et le diamètre intérieur doivent être exactement ceux du constructeur, sinon le circuit peut fuir.
 - **L'état des autres flexibles** : les contrôler avant l'achat, car ils vieillissent aussi.
 
 ### Formes et types
@@ -643,9 +646,9 @@ Confier le travail à un professionnel dans ces cas :
 ## Pose de la pièce
 
 1. Mettre le flexible neuf en place, avec ses joints et ses fixations, comme le demande sa notice.
-2. Le monter sans le tordre ni le tendre. Il ne doit frotter contre aucune pièce.
+2. Le monter sans le tordre ni le tendre. Il ne doit frotter contre aucune pièce. Selon HELLA, ne pas le faire passer tout près de l'échappement.
 3. Serrer les raccords à la valeur donnée par le constructeur.
-4. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles.
+4. Rouvrir le circuit, puis le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
 5. Commencer en général par la roue la plus éloignée du maître-cylindre, la pièce reliée à la pédale. Suivre l'ordre exact donné par le constructeur.
 6. Remettre le niveau du liquide entre les repères minimum et maximum.
 7. Voiture à l'arrêt, appuyer plusieurs fois sur la pédale : elle doit être ferme.
@@ -724,13 +727,16 @@ Aucun de ces points n'est affirmé dans le texte affiché, qui dit ce que les so
 
 Elles sont affichées « Selon … » et remises au département 11 :
 
+- Selon ATE, longueur, filetages et diamètre intérieur doivent être ceux du constructeur, sinon le circuit peut fuir ;
+- Selon HELLA, ne pas faire passer le flexible tout près de l'échappement ;
+- Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit ;
 - Selon ATE, un flexible usé peut lâcher sans prévenir : ne pas rouler avec un flexible fissuré ;
 - Selon ATE, une roue qui reste freinée peut venir d'un flexible bouché à l'intérieur : le remplacer tout de suite ;
 - Selon HELLA, un flexible mal monté peut mettre des vies en danger.
 
 ### Faits à un seul éditeur, hors du texte
 
-Remplacement des pièces par paire sur l'essieu, en général (ATE) ; filetages et diamètre intérieur à comparer (ATE) ; purge par dépression déconseillée (ATE) ; passage loin de l'échappement (HELLA) ; ligne blanche sur le flexible pour voir une torsion (HELLA). Rondelles neuves selon l'embout et conduite rigide engagée à la main : aucune source.
+Remplacement des pièces par paire sur l'essieu, en général (ATE) ; ligne blanche sur le flexible pour voir une torsion (HELLA). Rondelles neuves selon l'embout et conduite rigide engagée à la main : aucune source.
 
 ### FAQ
 

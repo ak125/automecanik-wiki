@@ -560,7 +560,7 @@ def gate_schema_invalid(fm: dict) -> list[str]:
 def _r3_section_issues(fm: dict) -> list[str]:
     """Sections récentes de la page R3 (`SECTION_FORMAT`) : un seul champ mal formé écarte la page
     entière côté site. Le schéma de la section fait foi pour les champs ; s'y ajoutent
-    `truth_level: sourced`, la forme ligne à ligne et les montages (`mounting_issues`). Les sections antérieures ne sont pas lues."""
+    `truth_level: sourced`, la forme ligne à ligne, les montages (`mounting_issues`) et la FAQ en paires (`qa_issues`). Les sections antérieures ne sont pas lues."""
     if fm.get("entity_type") != "gamme":
         return []
     entity = fm.get("entity_data")
@@ -568,8 +568,8 @@ def _r3_section_issues(fm: dict) -> list[str]:
     if not isinstance(editorial, dict):
         return []
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from editorial_sections import SECTION_FORMAT, format_issues, mounting_issues
-    issues = mounting_issues(editorial)
+    from editorial_sections import SECTION_FORMAT, format_issues, mounting_issues, qa_issues
+    issues = mounting_issues(editorial) + qa_issues(editorial)
     present = [s for s in SECTION_FORMAT if s in editorial]
     if not present:
         return issues

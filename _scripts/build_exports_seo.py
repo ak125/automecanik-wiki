@@ -47,7 +47,7 @@ from typing import Any
 import click
 import yaml
 
-from editorial_sections import MOUNTING_FIELDS, mounting_issues, render_mountings_content_md
+from editorial_sections import MOUNTING_FIELDS, mounting_issues, qa_issues, render_mountings_content_md
 
 
 SCHEMA_VERSION = "1.1.0"
@@ -273,13 +273,17 @@ def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
     Prose curée+sourcée niveau GAMME (1/gamme, pas de duplicate). Ordre déterministe (taxonomie).
     ZÉRO filler : section absente/invalide (sans content_md ou sans source_ids) → ignorée.
     Étapes par montage (source-policy.md §9.4) : recopiées, content_md fabriqué à partir d'elles ;
-    une forme fautive arrête l'export, elle n'est jamais écartée en silence."""
+    une forme fautive arrête l'export, elle n'est jamais écartée en silence.
+    FAQ en paires (`qa`) : même règle, chaque paire est recopiée à côté de content_md."""
     editorial = ed.get("editorial")
     if not isinstance(editorial, dict):
         return []
     issues = mounting_issues(editorial)
     if issues:
         raise click.ClickException("montages refusés : " + " | ".join(issues))
+    issues = qa_issues(editorial)
+    if issues:
+        raise click.ClickException("FAQ refusée : " + " | ".join(issues))
     blocks: list[dict] = []
     for section, role in _GAMME_EDITORIAL_ROLES.items():  # itère la taxonomie = ordre stable
         entry = editorial.get(section)
@@ -296,7 +300,7 @@ def _map_gamme_editorial_to_blocks(ed: dict) -> list[dict]:
             "source_ids": list(sources),
             "truth_level": entry.get("truth_level") or "editorial",
             "usefulness_target": entry.get("usefulness_target") or section,
-            **{field: entry[field] for field in MOUNTING_FIELDS if field in entry},
+            **{field: entry[field] for field in (*MOUNTING_FIELDS, "qa") if field in entry},
         })
     return blocks
 

@@ -3,6 +3,14 @@
 > Versionnage du schema canonique frontmatter + exports + entity-data.
 > Bump majeur (X.0) = breaking change. Bump mineur (X.Y) = ajout rétrocompatible. Bump patch (X.Y.Z) = clarification.
 
+## \[1.7.0\] — 2026-12-24
+
+FAQ en paires question et réponse (mandat MO-7). Ajout rétrocompatible : sans `qa`, une fiche donne exactement le même export.
+
+- `entity-data/gamme.schema.json` v2.7.0 : `faq` accepte `qa`, liste ordonnée de `question`, `answer_md` et `source_ids`. Admis dans `faq` seulement.
+- `exports-seo.schema.json` et `_scripts/build_exports_seo.py` : `qa` est recopié à côté de `content_md`. Une FAQ fautive arrête l'export.
+- `_scripts/editorial_sections.py` et `quality-gates.py` : question finie par « ? » et posée une seule fois ; réponse sans titre, tableau ni HTML ; `source_ids` du bloc égal à l'ensemble des sources des questions ; `content_md` égal au texte fabriqué à partir des paires (`render_qa_content_md`). Les versions écrites dans les exports ne changent pas.
+
 ## \[1.6.0\] — 2026-12-24
 
 Dates de la fiche dans l'export SEO (mandat MO-5). Ajout rétrocompatible : une fiche sans ces dates donne exactement le même export.

@@ -716,7 +716,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-pre-install-checks-090
   section: '## Vérifier la pièce avant la pose'
-  text_anchor: les lire avant la pose
+  text_anchor: les lire avant de commencer
   source_slug: mann_filter_filtre_habitacle_gamme_20261115
   evidence_type: brochure_marketing
   confidence: medium
@@ -724,7 +724,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-pre-install-checks-091
   section: '## Vérifier la pièce avant la pose'
-  text_anchor: les lire avant la pose
+  text_anchor: les lire avant de commencer
   source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1180,7 +1180,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-148
   section: '### Comment changer le filtre d''habitacle ?'
-  text_anchor: poser le neuf dans le bon sens
+  text_anchor: monter le neuf dans le bon sens
   source_slug: ryco_habitacle_emplacements_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1188,7 +1188,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-149
   section: '### Comment changer le filtre d''habitacle ?'
-  text_anchor: poser le neuf dans le bon sens
+  text_anchor: monter le neuf dans le bon sens
   source_slug: hella_smart450_filtre_habitacle_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1300,7 +1300,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-163
   section: '### Dans quel sens monter le filtre d''habitacle ?'
-  text_anchor: Mal posé, il filtre moins bien
+  text_anchor: Mal monté, il filtre moins bien
   source_slug: mahle_filtre_habitacle_remplacement_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1308,7 +1308,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fdh-faq-164
   section: '### Dans quel sens monter le filtre d''habitacle ?'
-  text_anchor: Mal posé, il filtre moins bien
+  text_anchor: Mal monté, il filtre moins bien
   source_slug: kia_ceed2024_filtre_habitacle_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high

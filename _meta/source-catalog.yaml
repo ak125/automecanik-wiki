@@ -162,6 +162,154 @@ sources:
       d'épaisseur minimale, de périodicité, ni aucune promesse produit (passages
       marque et catalogue ignorés).
 
+  # ─── Bougie d'allumage, blocs R3 (mandat MZ, 2026-12-24) ───
+  - slug: wikipedia_fr_bougie_allumage_20261224
+    title: 'Wikipedia FR — Bougie d''allumage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-33123d5d6b5bdc22bad3f638eb91a0ab3709a573a348aead06366b9446383997
+      expected_sha256: 'sha256:376292593a022bf4e94aaf9aeb843c25354a52e68cbe4419d74970bf10de028d'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/fr-wikipedia-org-wl-mz-bougie-allumage-wikipedia-20261224-33123d5d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie d'allumage (capture RAW du 2026-12-24, sha256:37629259…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_d%27allumage
+      Passages retenus : rôle de la bougie ; moteurs à allumage commandé seulement ; écartement fixé par le constructeur ; indice thermique ; serrage au couple ; encrassement par l'huile.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un couple ou un écartement pour un véhicule, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+    title: 'Nissan Qashqai e-POWER (2024) — Éviter d''endommager le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-6b0c0429deadfb7be236ee617214434da13b7b1be29f6f4e2316d2e187bfcdab
+      expected_sha256: 'sha256:5fd96e3fbd4bb32f222d3d9a76ffd5110452a43792ede76c7296f950b48ddf7e'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/nissan-fr-wl-mz-allumage-nissan-catalyseur-dommage-20261224-6b0c0429.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le catalyseur (capture RAW du 2026-12-24, sha256:5fd96e3f…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/pour-viter-tout-risque-dendommagement-1.shtml
+      Passages retenus : arrêter de conduire en cas de ratés ; carburant non brûlé qui surchauffe le catalyseur ; faire vérifier le véhicule rapidement.
+      Portée : Qashqai e-POWER 2024, essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_cd_proceed2021_catalyseur_20261224
+    title: 'Kia — Précautions pour le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-91f7d3ae4a30e5e4d33e0c40c1467c8cfe460d482ead49a34d8af3ac4b666b06
+      expected_sha256: 'sha256:c587db67d67272de38a0229a3079513629f1dd83d7cbf1cd81ce91dcbfb61335'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-catalyseur-20261224-91f7d3ae.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le catalyseur (capture RAW du 2026-12-24, sha256:c587db67…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/en_GB/topics/chapter8_22.html
+      Passages retenus : ne pas utiliser le véhicule en cas de ratés ou de perte de puissance ; ratés qui abîment le catalyseur.
+      Portée : notice Kia, moteur à essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_aygo_rates_bougies_20261224
+    title: 'HELLA — Toyota Aygo, ratés d''allumage'
+    type: oem_technical_page                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-135d684817eb0cea5b7b4fc1dba3b88e3c1435f4e431a868dd0517c613790476
+      expected_sha256: 'sha256:3d2a9a8b7332cee8239817d71bce2bad00f5a5927051c827b14e7b639cc2afbc'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-mz-allumage-hella-aygo-20261224-135d6848.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil d'atelier HELLA sur la Toyota Aygo (capture RAW du 2026-12-24, sha256:3d2a9a8b…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/bi/toyota-aygo-misfire-engine-starts-poorly/
+      Passages retenus : dépôts de calamine sur les bougies ; ratés, démarrage difficile, voyant moteur ; lecture puis effacement des codes défaut.
+      Portée : Toyota Aygo.
+      Ne fonde PAS : un intervalle, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_dee2024_haute_tension_20261224
+    title: 'Kia — Démarrage de secours, haute tension de l''allumage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-702687df4731cb176d50504b20e2bd4b4c5a1666760acbdb905a01ed29c7318c
+      expected_sha256: 'sha256:d63de6ebbc10885d82ec64baa038bd3a26fa5a4540b1fe4d49cf66dd77a915de'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-haute-tension-202612-702687df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le démarrage de secours (capture RAW du 2026-12-24, sha256:d63de6eb…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/DEE/2024/fr_FR/topics/chapter8_4_1.html
+      Passages retenus : le circuit d'allumage fonctionne en haute tension ; ne jamais le toucher contact mis.
+      Portée : notice Kia.
+      Ne fonde PAS : une méthode de remplacement, une valeur de tension ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: nissan_xtrail2024_temoin_defaut_20261224
+    title: 'Nissan X-Trail (2024) — Témoin d''indication de défaut'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-1d08e2df8c82c45835681b1d8fdf43980ae034990e7aa46ea86495703a82e8a4
+      expected_sha256: 'sha256:f0fc2cfa548b135c3577c15444b7b4d6c0933bfac80f3ffe18b7cf1d7c39bfee'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/nissan-fr-wl-mz-allumage-nissan-temoin-defaut-20261224-1d08e2df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le témoin de défaut du moteur (capture RAW du 2026-12-24, sha256:f0fc2cfa…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/tmoin-lumineux-de-dfaut-1.shtml
+      Passages retenus : témoin qui clignote moteur tournant : dysfonctionnement possible, vérification immédiate.
+      Portée : X-Trail 2024.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_voyant_moteur_catalyseur_20261224
+    title: 'Kia — Voyant de défaut du moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-d8a42841f7aacc51f73bde1337d550d1482c2cdb10ec90665a9897bae92d9067
+      expected_sha256: 'sha256:e17cf4ff0038f8ce5843a4ff93f2227930a167da0948d712c3e8eb72982cf4e6'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-voyant-moteur-202612-d8a42841.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le voyant de défaut du moteur (capture RAW du 2026-12-24, sha256:e17cf4ff…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html
+      Passages retenus : voyant qui clignote : catalyseur en danger, contrôle dès que possible.
+      Portée : notice Kia.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: oem_filter_maintenance_general
     title: 'Constructeurs OEM — recommandations entretien filtres'
     type: oem_manual                            # → max confidence: high

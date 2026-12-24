@@ -1,224 +1,1713 @@
 fiche: filtre-a-huile
 schema_version: 1.0.0
-generated_at: '2026-09-30'
+generated_at: '2026-12-24'
 coverage_entries:
-  # --- Filtron (clapets du filtre vissé) — source ACTIVE ---
-  # Deux claims déjà contrôlés contre la capture (captured) — inchangés.
-  - claim_id: filtre-huile-anti-retour-orientation
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "le clapet anti-retour, nécessaire selon la position du filtre sur le moteur"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-bypass-huile-non-filtree
-    section: "## Fonctionnement"
-    text_anchor: "Le moteur reçoit alors une huile non filtrée"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # Nouveaux claims Filtron — à relire contre la capture avant passage en captured.
-  - claim_id: filtre-huile-clapets-selon-conception
-    section: "## Fonctionnement"
-    text_anchor: "Leur présence dépend du moteur"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-anti-retour-arret-moteur
-    section: "## Fonctionnement"
-    text_anchor: "il garde l'huile dans le filtre quand le moteur est arrêté"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-bypass-colmatage-froid
-    section: "## Fonctionnement"
-    text_anchor: "il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-anti-siphon
-    section: "## Fonctionnement"
-    text_anchor: "sur certains filtres, il retient aussi l'huile du côté de la sortie"
-    source_slug: filtron_oem_clapets_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- MAHLE Aftermarket (conception, entretien, qualité) — source to_capture ---
-  - claim_id: filtre-huile-definition-visse-bloc
-    section: "## Définition"
-    text_anchor: "il se visse sur le moteur et se change en entier"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-definition-cartouche-element
-    section: "## Définition"
-    text_anchor: "Seul l'élément filtrant est renouvelé"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-role-contaminants
-    section: "## Rôle technique"
-    text_anchor: "Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # Id historique conservé, ré-pointé de Filtron vers MAHLE (passage « differ in
-  # the oil pressure of the bypass valve … depending on the engine »).
-  - claim_id: filtre-huile-bypass-pression-engine-tied
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "la présence de clapets et leur pression d'ouverture"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-apparence-identique-interieur-different
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "Des filtres qui se ressemblent peuvent être très différents à l'intérieur"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-qualite-selon-intervalle
-    section: "## Critères de choix selon le véhicule"
-    text_anchor: "Plus l'intervalle entre deux vidanges est long, plus la qualité du filtre compte"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-remplacement-echeances-constructeur
-    section: "## Entretien & bonnes pratiques"
-    text_anchor: "Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-montage-correct
-    section: "### Preuves détaillées, par ancienne section du corps"
-    text_anchor: "un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-criteres-qualite-media-clapets
-    section: "### Sources des sections publiques"
-    text_anchor: "son papier filtrant MICROSTAR, le clapet de dérivation (by-pass) et le clapet anti-retour"
-    source_slug: mahle_oem_conception_filtre_huile
-    evidence_type: oem_technical_page
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  # --- Notice Renault Clio 5 phase 1 (témoin de pression d'huile) — source to_capture ---
-  - claim_id: filtre-huile-alerte-pression-clio5-consigne
-    section: "### Preuves détaillées, par ancienne section du corps"
-    text_anchor: "arrêtez-vous impérativement et coupez le contact. Vérifiez le niveau d'huile"
-    source_slug: renault_clio5p1_alerte_pression_huile
-    evidence_type: oem_owner_manual_excerpt
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
-  - claim_id: filtre-huile-alerte-niveau-normal-autre-cause
-    section: "### Preuves détaillées, par ancienne section du corps"
-    text_anchor: "Si le niveau est normal, cela provient d'une autre cause"
-    source_slug: renault_clio5p1_alerte_pression_huile
-    evidence_type: oem_owner_manual_excerpt
-    confidence: high
-    source_policy: 1_high
-    source_status: captured
-
+- claim_id: filtre-huile-anti-retour-orientation
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le clapet anti-retour, nécessaire selon la position du filtre sur le moteur
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-bypass-huile-non-filtree
+  section: '## Fonctionnement'
+  text_anchor: Le moteur reçoit alors une huile non filtrée
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-clapets-selon-conception
+  section: '## Fonctionnement'
+  text_anchor: Leur présence dépend du moteur
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-anti-retour-arret-moteur
+  section: '## Fonctionnement'
+  text_anchor: il garde l'huile dans le filtre quand le moteur est arrêté
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-bypass-colmatage-froid
+  section: '## Fonctionnement'
+  text_anchor: il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-anti-siphon
+  section: '## Fonctionnement'
+  text_anchor: sur certains filtres, il retient aussi l'huile du côté de la sortie
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-definition-visse-bloc
+  section: '## Définition'
+  text_anchor: il se visse sur le moteur et se change en entier
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-definition-cartouche-element
+  section: '## Définition'
+  text_anchor: Seul l'élément filtrant est renouvelé
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-role-contaminants
+  section: '## Rôle technique'
+  text_anchor: Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-bypass-pression-engine-tied
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: la présence de clapets et leur pression d'ouverture
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-apparence-identique-interieur-different
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Des filtres qui se ressemblent peuvent être très différents à l'intérieur
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-qualite-selon-intervalle
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Plus l'intervalle entre deux vidanges est long, plus la qualité du filtre compte
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-remplacement-echeances-constructeur
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-montage-correct
+  section: '### Preuves détaillées, par ancienne section du corps'
+  text_anchor: un filtre de qualité ne peut fonctionner correctement que s'il a été monté correctement
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-criteres-qualite-media-clapets
+  section: '### Sources des sections publiques'
+  text_anchor: son papier filtrant MICROSTAR, le clapet de dérivation (by-pass) et le clapet anti-retour
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-alerte-pression-clio5-consigne
+  section: '### Preuves détaillées, par ancienne section du corps'
+  text_anchor: arrêtez-vous impérativement et coupez le contact. Vérifiez le niveau d'huile
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-alerte-niveau-normal-autre-cause
+  section: '### Preuves détaillées, par ancienne section du corps'
+  text_anchor: Si le niveau est normal, cela provient d'une autre cause
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-001
+  section: '## Fonctionnement'
+  text_anchor: Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification
+  source_slug: mann_filter_filtres_huile_gamme
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-function-002
+  section: '## Fonctionnement'
+  text_anchor: Il préserve ainsi la qualité de l'huile et les performances du moteur
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-003
+  section: '## Fonctionnement'
+  text_anchor: il garde l'huile dans le filtre quand le moteur est arrêté
+  source_slug: ryco_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-004
+  section: '## Fonctionnement'
+  text_anchor: il garde l'huile dans le filtre quand le moteur est arrêté
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-005
+  section: '## Fonctionnement'
+  text_anchor: Elle arrive ainsi plus vite au moteur au démarrage
+  source_slug: ryco_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-006
+  section: '## Fonctionnement'
+  text_anchor: il s'ouvre quand le filtre est colmaté, ou quand l'huile est froide et épaisse
+  source_slug: ryco_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-function-007
+  section: '## Fonctionnement'
+  text_anchor: Leur présence dépend du moteur
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-variants-001
+  section: '## Définition'
+  text_anchor: il se visse sur le moteur et se change en entier
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-variants-002
+  section: '## Définition'
+  text_anchor: Seul l'élément filtrant est renouvelé
+  source_slug: mann_filter_filtres_huile_gamme
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-variants-003
+  section: '## Définition'
+  text_anchor: Certains filtres emploient des fibres synthétiques
+  source_slug: ryco_syntec_filtre_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-variants-004
+  section: '## Définition'
+  text_anchor: Certains filtres emploient des fibres synthétiques
+  source_slug: mann_filter_qualite_origine
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-selection-criteria-001
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Des filtres qui se ressemblent peuvent être très différents à l'intérieur
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-selection-criteria-002
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Les dimensions et le filetage ne suffisent donc pas pour choisir
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-selection-criteria-003
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Le bon filtre dépend du moteur, pas de l'apparence
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-selection-criteria-004
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: Le bon filtre dépend du moteur, pas de l'apparence
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-001
+  section: '## Symptômes & diagnostic'
+  text_anchor: Il s'éteint quand la pression d'huile monte, au démarrage du moteur
+  source_slug: hella_manocontact_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-002
+  section: '## Symptômes & diagnostic'
+  text_anchor: s'arrêter dans un endroit sûr dès que la circulation le permet, et couper le moteur
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-003
+  section: '## Symptômes & diagnostic'
+  text_anchor: s'arrêter dans un endroit sûr dès que la circulation le permet, et couper le moteur
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-004
+  section: '## Symptômes & diagnostic'
+  text_anchor: laisser le moteur coupé, ne pas reprendre la route et faire appel à un garage
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-005
+  section: '## Symptômes & diagnostic'
+  text_anchor: Continuer peut endommager le moteur
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-006
+  section: '## Symptômes & diagnostic'
+  text_anchor: Le capteur de pression, son câblage ou la pompe à huile peuvent être en cause
+  source_slug: hella_temoin_pompe_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-007
+  section: '## Symptômes & diagnostic'
+  text_anchor: Le capteur de pression, son câblage ou la pompe à huile peuvent être en cause
+  source_slug: hella_manocontact_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-008
+  section: '## Symptômes & diagnostic'
+  text_anchor: vérifier que l'ancien joint n'est pas resté en place
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-failure-symptoms-009
+  section: '## Symptômes & diagnostic'
+  text_anchor: vérifier que l'ancien joint n'est pas resté en place
+  source_slug: ryco_entretien_4x4_filtre_carburant_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-001
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Le filtre à huile se remplace dans les intervalles d'entretien fixés par le constructeur du véhicule
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-002
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: en même temps que l'huile moteur
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-003
+  section: '### Quand faut-il rapprocher les remplacements ?'
+  text_anchor: les trajets courts et les démarrages répétés
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-004
+  section: '### Entre deux vidanges'
+  text_anchor: un moteur en consomme normalement
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-005
+  section: '### Entre deux vidanges'
+  text_anchor: un moteur en consomme normalement
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-006
+  section: '### Entre deux vidanges'
+  text_anchor: un manque d'huile peut le détériorer
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-007
+  section: '### Entre deux vidanges'
+  text_anchor: un manque d'huile peut le détériorer
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-008
+  section: '### Entre deux vidanges'
+  text_anchor: Le lire à la jauge, sur sol horizontal, moteur arrêté depuis un moment et contact coupé
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-009
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: en même temps que l'huile moteur
+  source_slug: hella_filtres_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-010
+  section: '### Quand faut-il rapprocher les remplacements ?'
+  text_anchor: les trajets courts et les démarrages répétés
+  source_slug: delphi_quand_changer_huile_moteur
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-011
+  section: '### Quand faut-il rapprocher les remplacements ?'
+  text_anchor: la circulation dense
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-012
+  section: '### Quand faut-il rapprocher les remplacements ?'
+  text_anchor: les routes ou l'air poussiéreux
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-maintenance-interval-013
+  section: '### Quand faut-il rapprocher les remplacements ?'
+  text_anchor: les routes ou l'air poussiéreux
+  source_slug: delphi_quand_changer_huile_moteur
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-001
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un filtre vissé se change en entier
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-002
+  section: '## Avant de remplacer la pièce'
+  text_anchor: avec une cartouche, seul l'élément filtrant est renouvelé
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-003
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un filtre à huile neuf, prévu pour ce moteur
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-004
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des joints neufs
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-005
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des joints neufs
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-006
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Le document d'entretien du véhicule, pour l'intervalle, la quantité et le type d'huile
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-007
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De l'huile moteur neuve, pour le joint et pour le remplissage
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-008
+  section: '## Avant de remplacer la pièce'
+  text_anchor: De l'huile moteur neuve, pour le joint et pour le remplissage
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-009
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une rondelle neuve pour le bouchon de vidange
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-010
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une rondelle neuve pour le bouchon de vidange
+  source_slug: ryco_bmw_x5_sdrive25d_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-011
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un grand bac pour récupérer l'huile usagée
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-012
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un grand bac pour récupérer l'huile usagée
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-013
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des chandelles, si le véhicule doit être levé
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-014
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé à filtre à huile, si nécessaire
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-015
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Une clé à filtre à huile, si nécessaire
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-016
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des chiffons propres, pour la surface de fixation et pour la jauge
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-017
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Des chiffons propres, pour la surface de fixation et pour la jauge
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-018
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un entonnoir, pour ne pas renverser d'huile sur le moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-before-replacement-019
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Un entonnoir, pour ne pas renverser d'huile sur le moteur
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-001
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais se placer sous un véhicule tenu par un cric seul
+  source_slug: nissan_juke2024_cric_levage
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-002
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais se placer sous un véhicule tenu par un cric seul
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-003
+  section: '## Précautions de sécurité'
+  text_anchor: le poser d'abord sur des chandelles
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-004
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault, couper le contact avant toute intervention dans le compartiment moteur
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-005
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault, couper le contact avant toute intervention dans le compartiment moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-006
+  section: '## Précautions de sécurité'
+  text_anchor: il peut être chaud et son ventilateur peut démarrer même moteur arrêté
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-007
+  section: '## Précautions de sécurité'
+  text_anchor: son ventilateur peut démarrer même moteur arrêté
+  source_slug: kia_ventilateur_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-008
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas renverser d'huile sur le moteur
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-009
+  section: '## Précautions de sécurité'
+  text_anchor: Ne pas renverser d'huile sur le moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-010
+  section: '## Précautions de sécurité'
+  text_anchor: Selon Renault, sur une pièce chaude ou électrique, elle peut prendre feu
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-011
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais faire tourner le moteur dans un local fermé
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-safety-warnings-012
+  section: '## Précautions de sécurité'
+  text_anchor: les gaz d'échappement sont toxiques
+  source_slug: wikipedia_monoxyde_carbone
+  evidence_type: wikipedia_factual
+  confidence: low
+  source_policy: manual_review
+  source_status: captured
+- claim_id: filtre-huile-pre-install-checks-001
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: des filtres semblables peuvent être très différents à l'intérieur
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-pre-install-checks-002
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: des filtres semblables peuvent être très différents à l'intérieur
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-pre-install-checks-003
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Changer le filtre, c'est changer ses joints
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-pre-install-checks-004
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: Changer le filtre, c'est changer ses joints
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-001
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Un garage peut remplacer le filtre à huile
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-002
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: selon le moteur, le filtre demande une clé ou une cloche spéciale
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-003
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: selon le moteur, le filtre demande une clé ou une cloche spéciale
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-004
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: un professionnel doit chercher la cause
+  source_slug: renault_clio5p1_alerte_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-005
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: un professionnel doit chercher la cause
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-006
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: selon Renault, un professionnel doit intervenir avant tout démarrage
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-professional-help-007
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: selon Renault, un professionnel doit intervenir avant tout démarrage
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-001
+  section: '## Démontage de la pièce'
+  text_anchor: choisir une surface plane, serrer le frein de stationnement, arrêter le moteur et couper le contact
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-002
+  section: '## Démontage de la pièce'
+  text_anchor: arrêter le moteur et couper le contact
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-003
+  section: '## Démontage de la pièce'
+  text_anchor: dévisser ce bouchon avant de vidanger l'huile
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-004
+  section: '## Démontage de la pièce'
+  text_anchor: dévisser ce bouchon avant de vidanger l'huile
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-005
+  section: '## Démontage de la pièce'
+  text_anchor: le poser sur des chandelles
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-006
+  section: '## Démontage de la pièce'
+  text_anchor: Retirer le cache sous le moteur, s'il y en a un
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-007
+  section: '## Démontage de la pièce'
+  text_anchor: Retirer le cache sous le moteur, s'il y en a un
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-008
+  section: '## Démontage de la pièce'
+  text_anchor: placer un grand bac de récupération sous le bouchon de vidange
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-009
+  section: '## Démontage de la pièce'
+  text_anchor: placer un grand bac de récupération sous le bouchon de vidange
+  source_slug: ryco_bmw_x5_sdrive25d_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-010
+  section: '## Démontage de la pièce'
+  text_anchor: dévisser le ou les bouchons
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-011
+  section: '## Démontage de la pièce'
+  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-012
+  section: '## Démontage de la pièce'
+  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-013
+  section: '## Démontage de la pièce'
+  text_anchor: 'Laisser d''abord tiédir l''huile : chaude, elle brûle'
+  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-014
+  section: '## Démontage de la pièce'
+  text_anchor: Éviter le contact de l'huile usagée avec la peau et se laver les mains
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-015
+  section: '## Démontage de la pièce'
+  text_anchor: un contact long et répété peut provoquer un cancer de la peau
+  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-016
+  section: '## Démontage de la pièce'
+  text_anchor: un contact long et répété peut provoquer un cancer de la peau
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-017
+  section: '## Démontage de la pièce'
+  text_anchor: enlever l'ancienne rondelle
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-018
+  section: '## Démontage de la pièce'
+  text_anchor: Selon Filtron, un bouchon abîmé doit être remplacé par un neuf
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-019
+  section: '## Démontage de la pièce'
+  text_anchor: utiliser la clé si nécessaire, puis le dévisser à la main
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-020
+  section: '## Démontage de la pièce'
+  text_anchor: utiliser la clé si nécessaire, puis le dévisser à la main
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-021
+  section: '## Démontage de la pièce'
+  text_anchor: il reste de l'huile dans le filtre
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-022
+  section: '## Démontage de la pièce'
+  text_anchor: il reste de l'huile dans le filtre
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-023
+  section: '## Démontage de la pièce'
+  text_anchor: l'essuyer sur le moteur et retirer toute trace de l'ancien joint
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-024
+  section: '## Démontage de la pièce'
+  text_anchor: l'essuyer sur le moteur et retirer toute trace de l'ancien joint
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-025
+  section: '## Démontage de la pièce'
+  text_anchor: l'essuyer sur le moteur et retirer toute trace de l'ancien joint
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-026
+  section: '## Démontage de la pièce'
+  text_anchor: son emplacement dépend du véhicule
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-027
+  section: '## Démontage de la pièce'
+  text_anchor: Retirer les caches qui en gênent l'accès
+  source_slug: ryco_bmw_x5_sdrive25d_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-028
+  section: '## Démontage de la pièce'
+  text_anchor: dévisser le couvercle avec un outil adapté
+  source_slug: mahle_module_couvercle_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-029
+  section: '## Démontage de la pièce'
+  text_anchor: dévisser le couvercle avec un outil adapté
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-030
+  section: '## Démontage de la pièce'
+  text_anchor: la sortir du boîtier, ou du couvercle si elle vient avec lui
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-031
+  section: '## Démontage de la pièce'
+  text_anchor: la sortir du boîtier, ou du couvercle si elle vient avec lui
+  source_slug: ryco_bmw_x5_sdrive25d_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-032
+  section: '## Démontage de la pièce'
+  text_anchor: bien regarder où ils sont logés, pour monter les neufs à la même place
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-033
+  section: '## Démontage de la pièce'
+  text_anchor: nettoyer le boîtier et le couvercle, puis chercher une fissure ou une partie abîmée
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-removal-procedure-034
+  section: '## Démontage de la pièce'
+  text_anchor: nettoyer le boîtier et le couvercle
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-001
+  section: '## Remontage de la pièce'
+  text_anchor: enduire le joint du filtre neuf d'une fine couche d'huile moteur propre
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-002
+  section: '## Remontage de la pièce'
+  text_anchor: enduire le joint du filtre neuf d'une fine couche d'huile moteur propre
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-003
+  section: '## Remontage de la pièce'
+  text_anchor: enduire le joint du filtre neuf d'une fine couche d'huile moteur propre
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-004
+  section: '## Remontage de la pièce'
+  text_anchor: Ne mettre ni graisse ni autre lubrifiant solide
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-005
+  section: '## Remontage de la pièce'
+  text_anchor: Ne mettre ni graisse ni autre lubrifiant solide
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-006
+  section: '## Remontage de la pièce'
+  text_anchor: en engageant bien le filetage et sans forcer
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-007
+  section: '## Remontage de la pièce'
+  text_anchor: en engageant bien le filetage et sans forcer
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-008
+  section: '## Remontage de la pièce'
+  text_anchor: visser jusqu'à ce que le joint touche le moteur
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-009
+  section: '## Remontage de la pièce'
+  text_anchor: visser jusqu'à ce que le joint touche le moteur
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-010
+  section: '## Remontage de la pièce'
+  text_anchor: serrer sans forcer, selon les indications du fabricant du filtre
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-011
+  section: '## Remontage de la pièce'
+  text_anchor: Ne pas les dépasser
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-012
+  section: '## Remontage de la pièce'
+  text_anchor: selon MAHLE, trop serrer peut faire fuir le filtre
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-013
+  section: '## Remontage de la pièce'
+  text_anchor: le remonter avec une rondelle neuve et bien le serrer
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-014
+  section: '## Remontage de la pièce'
+  text_anchor: le remonter avec une rondelle neuve et bien le serrer
+  source_slug: ryco_bmw_x5_sdrive25d_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-015
+  section: '## Remontage de la pièce'
+  text_anchor: Remonter ensuite les protections retirées
+  source_slug: ryco_mercedes_a200_entretien
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-016
+  section: '## Remontage de la pièce'
+  text_anchor: aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-017
+  section: '## Remontage de la pièce'
+  text_anchor: aller jusqu'au niveau recommandé par le constructeur, sans le dépasser, avec un entonnoir
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-018
+  section: '## Remontage de la pièce'
+  text_anchor: avec un entonnoir
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-019
+  section: '## Remontage de la pièce'
+  text_anchor: bien le refermer
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-020
+  section: '## Remontage de la pièce'
+  text_anchor: bien le refermer
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-021
+  section: '## Remontage de la pièce'
+  text_anchor: Selon Renault, de l'huile peut sinon se projeter sur le moteur chaud et prendre feu
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-022
+  section: '## Remontage de la pièce'
+  text_anchor: remplacer tous les joints par des neufs, à la bonne taille
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-023
+  section: '## Remontage de la pièce'
+  text_anchor: remplacer tous les joints par des neufs, à la bonne taille
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-024
+  section: '## Remontage de la pièce'
+  text_anchor: l'enduire d'huile moteur propre
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-025
+  section: '## Remontage de la pièce'
+  text_anchor: l'enduire d'huile moteur propre
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-026
+  section: '## Remontage de la pièce'
+  text_anchor: il ne doit être ni vrillé ni pincé
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-027
+  section: '## Remontage de la pièce'
+  text_anchor: Selon Ryco, ne pas le placer dans le dernier filet du couvercle
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-028
+  section: '## Remontage de la pièce'
+  text_anchor: la placer dans le boîtier ou dans le couvercle, selon le véhicule
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-029
+  section: '## Remontage de la pièce'
+  text_anchor: le serrer au couple indiqué par le constructeur, avec un outil adapté
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-installation-procedure-030
+  section: '## Remontage de la pièce'
+  text_anchor: avec un outil adapté
+  source_slug: mahle_module_couvercle_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-001
+  section: '## Erreurs à éviter'
+  text_anchor: l'huile peut fuir en grande quantité
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-002
+  section: '## Erreurs à éviter'
+  text_anchor: l'huile peut fuir en grande quantité
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-003
+  section: '## Erreurs à éviter'
+  text_anchor: Vérifier qu'il est retiré avant de monter le filtre neuf
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-004
+  section: '## Erreurs à éviter'
+  text_anchor: il ne s'allume que lorsque la pression d'huile est déjà trop basse
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-005
+  section: '## Erreurs à éviter'
+  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-006
+  section: '## Erreurs à éviter'
+  text_anchor: Lire régulièrement le niveau à la jauge, selon la notice du véhicule
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-007
+  section: '## Erreurs à éviter'
+  text_anchor: avec une cartouche, un joint abîmé ou mal placé laisse fuir l'huile
+  source_slug: mahle_module_couvercle_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-common-mistakes-008
+  section: '## Erreurs à éviter'
+  text_anchor: avec une cartouche, un joint abîmé ou mal placé laisse fuir l'huile
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-001
+  section: '## Contrôles après le remontage'
+  text_anchor: reposer le véhicule au sol, à plat, contact coupé
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-002
+  section: '## Contrôles après le remontage'
+  text_anchor: Laisser à l'huile le temps de descendre, puis lire à la jauge
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-003
+  section: '## Contrôles après le remontage'
+  text_anchor: Laisser à l'huile le temps de descendre, puis lire à la jauge
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-004
+  section: '## Contrôles après le remontage'
+  text_anchor: S'il est trop bas, ajouter de l'huile et relire
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-005
+  section: '## Contrôles après le remontage'
+  text_anchor: Le niveau doit être entre le minimum et le maximum avant de démarrer
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-006
+  section: '## Contrôles après le remontage'
+  text_anchor: Le niveau doit être entre le minimum et le maximum avant de démarrer
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-007
+  section: '## Contrôles après le remontage'
+  text_anchor: le moteur peut être endommagé
+  source_slug: kia_niveau_huile_moteur
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-008
+  section: '## Contrôles après le remontage'
+  text_anchor: le moteur peut être endommagé
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-009
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Renault, il ne faut pas démarrer
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-010
+  section: '## Contrôles après le remontage'
+  text_anchor: Selon Renault, il ne faut pas démarrer
+  source_slug: renault_talisman_niveau_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-011
+  section: '## Contrôles après le remontage'
+  text_anchor: remettre la jauge à fond et bien refermer le bouchon de remplissage
+  source_slug: renault_captur2_niveau_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-012
+  section: '## Contrôles après le remontage'
+  text_anchor: Le témoin doit s'éteindre
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-013
+  section: '## Contrôles après le remontage'
+  text_anchor: Le témoin doit s'éteindre
+  source_slug: hella_manocontact_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-014
+  section: '## Contrôles après le remontage'
+  text_anchor: couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire
+  source_slug: filtron_oem_voyant_pression_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-015
+  section: '## Contrôles après le remontage'
+  text_anchor: couper le moteur immédiatement, contrôler le niveau d'huile et en ajouter si nécessaire
+  source_slug: kia_temoin_pression_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-016
+  section: '## Contrôles après le remontage'
+  text_anchor: regarder autour du joint du filtre et des bouchons de vidange
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-017
+  section: '## Contrôles après le remontage'
+  text_anchor: regarder autour du joint du filtre et des bouchons de vidange
+  source_slug: nissan_juke2024_vidange_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-018
+  section: '## Contrôles après le remontage'
+  text_anchor: regarder autour du couvercle du boîtier et des bouchons de vidange
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-019
+  section: '## Contrôles après le remontage'
+  text_anchor: arrêter le moteur, couper le contact et laisser l'huile redescendre
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-post-install-checks-020
+  section: '## Contrôles après le remontage'
+  text_anchor: Relire le niveau, remettre la jauge à fond et refermer le capot
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-001
+  section: '### Pourquoi changer le filtre à huile ?'
+  text_anchor: Parce qu'il se remplit de saletés avec le temps
+  source_slug: hella_filtres_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-002
+  section: '### Pourquoi changer le filtre à huile ?'
+  text_anchor: S'il se bouche, l'huile passe moins bien, ou passe sans être filtrée
+  source_slug: hella_filtres_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-003
+  section: '### Pourquoi changer le filtre à huile ?'
+  text_anchor: S'il se bouche, l'huile passe moins bien, ou passe sans être filtrée
+  source_slug: filtron_oem_clapets_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-004
+  section: '### Pourquoi changer le filtre à huile ?'
+  text_anchor: Le moteur est alors moins bien graissé et s'use plus vite
+  source_slug: hella_filtres_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-005
+  section: '### L''échéance est-elle la même en essence et en diesel ?'
+  text_anchor: Regarder la ligne de son moteur dans le document d'entretien du véhicule
+  source_slug: kia_programme_entretien_huile_filtre
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-006
+  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
+  text_anchor: le filtre se change à chaque vidange, en même temps que l'huile
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-007
+  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
+  text_anchor: le filtre se change à chaque vidange, en même temps que l'huile
+  source_slug: hella_filtres_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-008
+  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
+  text_anchor: L'huile se vidange avant de démonter le filtre
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-009
+  section: '### Peut-on changer le filtre à huile sans faire la vidange ?'
+  text_anchor: L'huile se vidange avant de démonter le filtre
+  source_slug: ryco_entretien_voiture_quatre_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-010
+  section: '### Faut-il changer le joint du filtre à huile ?'
+  text_anchor: changer le filtre, c'est changer les joints
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-011
+  section: '### Faut-il changer le joint du filtre à huile ?'
+  text_anchor: changer le filtre, c'est changer les joints
+  source_slug: ryco_joints_toriques_couvercle_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-012
+  section: '### Faut-il changer le joint du filtre à huile ?'
+  text_anchor: Retirer toute trace de l'ancien joint, puis enduire le neuf d'huile moteur propre
+  source_slug: nissan_juke2024_remplacement_filtre_huile
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-013
+  section: '### Faut-il changer le joint du filtre à huile ?'
+  text_anchor: Retirer toute trace de l'ancien joint, puis enduire le neuf d'huile moteur propre
+  source_slug: mahle_oem_joint_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-014
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: OE désigne la qualité des pièces montées sur les voitures neuves
+  source_slug: mann_filter_qualite_origine
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-015
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: Des fabricants de filtres fournissent à la fois les constructeurs et la rechange
+  source_slug: hella_filtration_premiere_monte
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-016
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: Des fabricants de filtres fournissent à la fois les constructeurs et la rechange
+  source_slug: mann_filter_qualite_origine
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-017
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: L'aspect et les dimensions ne suffisent pas
+  source_slug: filtron_choisir_bon_filtre
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-018
+  section: '### Filtre à huile OE ou adaptable : lequel choisir ?'
+  text_anchor: L'aspect et les dimensions ne suffisent pas
+  source_slug: mahle_oem_conception_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-019
+  section: '### Puis-je changer le filtre à huile moi-même ?'
+  text_anchor: Des constructeurs recommandent de confier l'opération à un atelier
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-020
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: Le filtre démonté et l'huile usagée sont des déchets dangereux
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-021
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: Ils ne vont ni dans les ordures ménagères, ni dans la nature
+  source_slug: filtron_oem_remplacement_filtre_huile
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-022
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: les porter à la déchèterie
+  source_slug: ademe_dechet_filtre_huile
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-023
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: les porter à la déchèterie
+  source_slug: ademe_dechet_huile_vidange
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: captured
+- claim_id: filtre-huile-faq-024
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: Les garder hors de portée des enfants
+  source_slug: kia_ceed2021_huile_filtre_remplacement
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: filtre-huile-faq-025
+  section: '### Que faire du filtre et de l''huile usagés ?'
+  text_anchor: Les garder hors de portée des enfants
+  source_slug: nissan_jukehybrid2023_huile_filtre_precautions
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
 notes: |
-  Coverage map filtre-a-huile — réécrite 2026-09-30 avec la fiche.
-
-  17 claims, chacun rattaché à UNE page archivée dans RAW
-  (sources/auto-captures/filtre-a-huile/) :
-  - Filtron (active) : 2 claims déjà captured (inchangés) + 4 nouveaux en
-    pending_capture ;
-  - MAHLE Aftermarket (to_capture) : 9 claims pending_capture ;
-  - notice Renault Clio 5 phase 1 (to_capture) : 2 claims pending_capture.
-
-  Retirés avec leurs affirmations (aucune capture ne les prouve) : ISO 4548
-  (efficacité, by-pass, anti-retour), MANN-FILTER (média, cartouche/vissé,
-  clapets portés par le boîtier), règlement UE 461/2010 (trois niveaux, OES),
-  maintenance OEM générique (« à chaque vidange », capacité de rétention).
-
-  Passage en captured = acte propriétaire, après activation des sources MAHLE
-  et Renault (expected_sha256 + status active) et relecture de chaque claim
-  contre sa capture. Question ouverte pour le vault : une page produit
-  d'équipementier doit-elle rester typée oem_manual (plafond high) ?
-
-  Mandat MO (2026-12-24) : le texte affiché ne nomme plus ni notice ni véhicule.
-  Source de chaque consigne qui a perdu son nom, hors claims ci-dessus (rien ne
-  passe en captured, aucun claim ajouté) :
-  - cric et chandelles : nissan_juke2024_cric_levage, ryco_entretien_voiture_quatre_filtres ;
-  - contact coupé : renault_captur2_niveau_vidange_huile, renault_talisman_niveau_huile ;
-  - moteur chaud, ventilateur, brûlure à la vidange, local fermé, baisse anormale
-    du niveau : renault_captur2_niveau_vidange_huile ;
-  - huile sur une pièce chaude ou électrique, niveau trop haut, jauge et bouchon
-    refermés, entonnoir : renault_captur2_niveau_vidange_huile, renault_talisman_niveau_huile ;
-  - surface plane, frein, clé à filtre, clé à douille : nissan_juke2024_remplacement_filtre_huile ;
-  - bouchon de vidange et rondelle neuve : nissan_juke2024_vidange_huile,
-    ryco_bmw_x5_sdrive25d_entretien, ryco_mercedes_a200_entretien ;
-  - tableau de bord et niveau, vérification avant un grand voyage : renault_talisman_niveau_huile ;
-  - témoin allumé en roulant, tableau de bord sans retour : renault_clio5p1_alerte_pression_huile ;
-  - usages qui rapprochent les remplacements, essence et diesel : kia_programme_entretien_huile_filtre ;
-  - joint resté collé : mahle_oem_joint_filtre_huile (filtres OC 593/3 et OC 593/4),
-    ryco_entretien_voiture_quatre_filtres ; serrage excessif : mahle_oem_joint_filtre_huile,
-    filtron_oem_remplacement_filtre_huile ;
-  - filtre changé avec l'huile, vidange avant la dépose : filtron_oem_remplacement_filtre_huile ;
-  - déchets : filtron_oem_remplacement_filtre_huile, ademe_dechet_filtre_huile ;
-  - témoin resté allumé après un remplacement, date limite d'utilisation : filtron_oem_voyant_pression_huile.
-
-  Complément MO-3 (2026-12-24) : plus aucun nom de source dans le texte affiché,
-  sauf la liste de marques. Seconds appuis ajoutés (aucun claim ajouté) :
-  - rôle et clapets : ryco_faq_filtres, mann_filter_filtres_huile_gamme ;
-  - deux formes de filtre : mann_filter_filtres_huile_gamme, ryco_faq_filtres,
-    filtron_oem_remplacement_filtre_huile ;
-  - même aspect, intérieur différent : filtron_choisir_bon_filtre ;
-  - remplacement en garage : renault_entretien_revision_filtre_huile ;
-  - joints changés avec le filtre : ryco_joints_toriques_couvercle_filtre.
-  Filtron et MANN-FILTER : même groupe, un seul éditeur. Les claims portés par un
-  seul fabricant (anti-siphon, qualité selon l'intervalle, papier MICROSTAR)
-  ne sont plus que dans le corps de la fiche.
-
-  Complément MO-4 (2026-12-24), aucun claim ajouté. Appuis de l'ordre et des ajouts :
-  - niveau lu avant de démarrer : ryco_mercedes_a200_entretien ; relu après l'arrêt :
-    filtron_oem_remplacement_filtre_huile, nissan_juke2024_remplacement_filtre_huile ;
-  - véhicule levé sur chandelles : ryco_entretien_voiture_quatre_filtres ;
-  - cache sous le moteur : nissan_juke2024_vidange_huile, ryco_mercedes_a200_entretien ;
-  - bac et rondelle neuve : nissan_juke2024_vidange_huile.
+  Couverture du filtre à huile : 17 lignes de 2026-09-30, puis une ligne par consigne et par source
+  pour tous les champs affichés (mandat NF, 2026-12-24), comme les autres fiches.
+  Chaque ligne vérifiée par script dans RAW main : capture présente, empreinte du catalogue, passage mot pour mot.
+  Filtron et MANN-FILTER : même groupe, un seul éditeur. Aucune relecture humaine des lignes : état captured, pas verified.

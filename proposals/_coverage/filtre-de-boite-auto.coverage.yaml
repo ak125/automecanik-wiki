@@ -548,7 +548,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-safety-warnings-069
   section: '## Précautions de sécurité'
-  text_anchor: Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric
+  text_anchor: Ne jamais se glisser sous un véhicule tenu par un cric
   source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -594,18 +594,18 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fba-pre-install-checks-075
-  section: '## Vérifier la pièce avant la pose'
-  text_anchor: vérifier qu'il est prévu pour le véhicule
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+- claim_id: fba-safety-warnings-075
+  section: '## Précautions de sécurité'
+  text_anchor: Ne jamais se glisser sous un véhicule tenu par un cric
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-pre-install-checks-076
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour le véhicule
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -613,15 +613,15 @@ coverage_entries:
 - claim_id: fba-pre-install-checks-077
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier qu'il est prévu pour le véhicule
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-pre-install-checks-078
   section: '## Vérifier la pièce avant la pose'
-  text_anchor: vérifier que le filtre et les joints y sont
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  text_anchor: vérifier qu'il est prévu pour le véhicule
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -629,7 +629,7 @@ coverage_entries:
 - claim_id: fba-pre-install-checks-079
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier que le filtre et les joints y sont
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -637,15 +637,15 @@ coverage_entries:
 - claim_id: fba-pre-install-checks-080
   section: '## Vérifier la pièce avant la pose'
   text_anchor: vérifier que le filtre et les joints y sont
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-professional-help-081
-  section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Beaucoup de boîtes automatiques
-  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+- claim_id: fba-pre-install-checks-081
+  section: '## Vérifier la pièce avant la pose'
+  text_anchor: vérifier que le filtre et les joints y sont
+  source_slug: febi_kits_entretien_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -653,15 +653,15 @@ coverage_entries:
 - claim_id: fba-professional-help-082
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Beaucoup de boîtes automatiques
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-professional-help-083
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: la vidange de la boîte, avec un filtre
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  text_anchor: Beaucoup de boîtes automatiques
+  source_slug: febi_kits_entretien_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -669,7 +669,7 @@ coverage_entries:
 - claim_id: fba-professional-help-084
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la vidange de la boîte, avec un filtre
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -677,12 +677,20 @@ coverage_entries:
 - claim_id: fba-professional-help-085
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: la vidange de la boîte, avec un filtre
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-professional-help-086
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la vidange de la boîte, avec un filtre
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-professional-help-087
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride
   source_slug: zf_vidange_boite_auto_20261224
@@ -690,18 +698,10 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-common-mistakes-087
-  section: '## Erreurs à éviter'
-  text_anchor: les vitesses passent mal
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: fba-common-mistakes-088
   section: '## Erreurs à éviter'
   text_anchor: les vitesses passent mal
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -709,15 +709,15 @@ coverage_entries:
 - claim_id: fba-common-mistakes-089
   section: '## Erreurs à éviter'
   text_anchor: les vitesses passent mal
-  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-common-mistakes-090
   section: '## Erreurs à éviter'
-  text_anchor: la faire changer plus tôt
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: les vitesses passent mal
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -725,15 +725,15 @@ coverage_entries:
 - claim_id: fba-common-mistakes-091
   section: '## Erreurs à éviter'
   text_anchor: la faire changer plus tôt
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-faq-092
-  section: '### Quand changer le filtre de boîte automatique ?'
-  text_anchor: En même temps que l'huile
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+- claim_id: fba-common-mistakes-092
+  section: '## Erreurs à éviter'
+  text_anchor: la faire changer plus tôt
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -741,7 +741,7 @@ coverage_entries:
 - claim_id: fba-faq-093
   section: '### Quand changer le filtre de boîte automatique ?'
   text_anchor: En même temps que l'huile
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -749,31 +749,31 @@ coverage_entries:
 - claim_id: fba-faq-094
   section: '### Quand changer le filtre de boîte automatique ?'
   text_anchor: En même temps que l'huile
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-095
   section: '### Quand changer le filtre de boîte automatique ?'
-  text_anchor: Le document d'entretien du véhicule indique
-  source_slug: renault_arkana_notice_boite_automatique_20261222
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
+  text_anchor: En même temps que l'huile
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-096
   section: '### Quand changer le filtre de boîte automatique ?'
   text_anchor: Le document d'entretien du véhicule indique
-  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  source_slug: renault_arkana_notice_boite_automatique_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-faq-097
-  section: '### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?'
-  text_anchor: Son document d'entretien dit
-  source_slug: renault_arkana_notice_boite_automatique_20261222
+  section: '### Quand changer le filtre de boîte automatique ?'
+  text_anchor: Le document d'entretien du véhicule indique
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
@@ -781,23 +781,23 @@ coverage_entries:
 - claim_id: fba-faq-098
   section: '### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?'
   text_anchor: Son document d'entretien dit
-  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  source_slug: renault_arkana_notice_boite_automatique_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-faq-099
-  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
-  text_anchor: Les vitesses passent mal
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
+  section: '### Le filtre de boîte automatique dure-t-il toute la vie du véhicule ?'
+  text_anchor: Son document d'entretien dit
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-faq-100
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
   text_anchor: Les vitesses passent mal
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -805,7 +805,7 @@ coverage_entries:
 - claim_id: fba-faq-101
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
   text_anchor: Les vitesses passent mal
-  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -813,14 +813,14 @@ coverage_entries:
 - claim_id: fba-faq-102
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
   text_anchor: Les vitesses passent mal
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-103
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
-  text_anchor: C'est le signe d'une huile de boîte sale
+  text_anchor: Les vitesses passent mal
   source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -829,7 +829,7 @@ coverage_entries:
 - claim_id: fba-faq-104
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
   text_anchor: C'est le signe d'une huile de boîte sale
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -837,14 +837,14 @@ coverage_entries:
 - claim_id: fba-faq-105
   section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
   text_anchor: C'est le signe d'une huile de boîte sale
-  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-106
-  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
-  text_anchor: beaucoup de boîtes automatiques sont difficiles
+  section: '### Comment savoir si le filtre de boîte automatique est encrassé ?'
+  text_anchor: C'est le signe d'une huile de boîte sale
   source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -853,15 +853,15 @@ coverage_entries:
 - claim_id: fba-faq-107
   section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
   text_anchor: beaucoup de boîtes automatiques sont difficiles
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-108
-  section: '### Quelle huile mettre avec le filtre neuf ?'
-  text_anchor: Certains kits comprennent l'huile
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
+  text_anchor: beaucoup de boîtes automatiques sont difficiles
+  source_slug: febi_kits_entretien_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -869,15 +869,15 @@ coverage_entries:
 - claim_id: fba-faq-109
   section: '### Quelle huile mettre avec le filtre neuf ?'
   text_anchor: Certains kits comprennent l'huile
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-110
-  section: '### Que contient un kit de vidange de boîte automatique ?'
-  text_anchor: Le filtre et les joints
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  section: '### Quelle huile mettre avec le filtre neuf ?'
+  text_anchor: Certains kits comprennent l'huile
+  source_slug: febi_kits_entretien_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -885,7 +885,7 @@ coverage_entries:
 - claim_id: fba-faq-111
   section: '### Que contient un kit de vidange de boîte automatique ?'
   text_anchor: Le filtre et les joints
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -893,15 +893,15 @@ coverage_entries:
 - claim_id: fba-faq-112
   section: '### Que contient un kit de vidange de boîte automatique ?'
   text_anchor: Le filtre et les joints
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-113
   section: '### Que contient un kit de vidange de boîte automatique ?'
-  text_anchor: il contient aussi des aimants, des vis ou un carter
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  text_anchor: Le filtre et les joints
+  source_slug: febi_kits_entretien_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -909,7 +909,7 @@ coverage_entries:
 - claim_id: fba-faq-114
   section: '### Que contient un kit de vidange de boîte automatique ?'
   text_anchor: il contient aussi des aimants, des vis ou un carter
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -923,8 +923,8 @@ coverage_entries:
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-116
-  section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
-  text_anchor: les fabricants prévoient les deux ensemble
+  section: '### Que contient un kit de vidange de boîte automatique ?'
+  text_anchor: il contient aussi des aimants, des vis ou un carter
   source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
@@ -933,7 +933,7 @@ coverage_entries:
 - claim_id: fba-faq-117
   section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
   text_anchor: les fabricants prévoient les deux ensemble
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -941,18 +941,18 @@ coverage_entries:
 - claim_id: fba-faq-118
   section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
   text_anchor: les fabricants prévoient les deux ensemble
-  source_slug: febi_kits_entretien_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-119
-  section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
-  text_anchor: Suivre tout de suite la notice
-  source_slug: renault_arkana_notice_boite_automatique_20261222
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
+  section: '### Faut-il changer le filtre à chaque vidange de la boîte ?'
+  text_anchor: les fabricants prévoient les deux ensemble
+  source_slug: febi_kits_entretien_boite_automatique_20261222
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-120
   section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
@@ -965,12 +965,20 @@ coverage_entries:
 - claim_id: fba-faq-121
   section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
   text_anchor: Suivre tout de suite la notice
-  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  source_slug: renault_arkana_notice_boite_automatique_20261222
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-faq-122
+  section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
+  text_anchor: Suivre tout de suite la notice
+  source_slug: renault_megane_sedan_notice_boite_automatique_20261222
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: fba-faq-123
   section: '### Quand changer le filtre de boîte automatique ?'
   text_anchor: Quand on remorque souvent, changer cette huile plus tôt
   source_slug: ryco_vidange_boite_auto_20261224
@@ -978,17 +986,9 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-faq-123
+- claim_id: fba-faq-124
   section: '### Quand changer le filtre de boîte automatique ?'
   text_anchor: Quand on remorque souvent, changer cette huile plus tôt
-  source_slug: zf_vidange_boite_auto_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fba-faq-124
-  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
-  text_anchor: Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -996,8 +996,8 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-faq-125
   section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
-  text_anchor: vider la boîte, démonter le carter
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Selon ZF, seul un spécialiste formé à la haute tension peut travailler sur un véhicule hybride
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1005,15 +1005,15 @@ coverage_entries:
 - claim_id: fba-faq-126
   section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
   text_anchor: vider la boîte, démonter le carter
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-127
   section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
-  text_anchor: régler le niveau à la bonne température
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: vider la boîte, démonter le carter
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1021,12 +1021,20 @@ coverage_entries:
 - claim_id: fba-faq-128
   section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
   text_anchor: régler le niveau à la bonne température
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-129
+  section: '### Peut-on changer le filtre de boîte automatique soi-même ?'
+  text_anchor: régler le niveau à la bonne température
+  source_slug: zf_vidange_boite_auto_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-faq-130
   section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
   text_anchor: Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte
   source_slug: renault_arkana_notice_boite_automatique_20261222
@@ -1034,7 +1042,7 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fba-faq-130
+- claim_id: fba-faq-131
   section: '### Que faire si un message d''alerte de la boîte s''affiche ?'
   text_anchor: Selon Renault, si un message de surchauffe de la boîte s'affiche, s'arrêter dès que possible et laisser refroidir la boîte
   source_slug: renault_megane_sedan_notice_boite_automatique_20261222
@@ -1042,18 +1050,10 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fba-faq-131
-  section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
-  text_anchor: vérifier le véhicule et son type de boîte
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: fba-faq-132
   section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
   text_anchor: vérifier le véhicule et son type de boîte
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1061,15 +1061,15 @@ coverage_entries:
 - claim_id: fba-faq-133
   section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
   text_anchor: vérifier le véhicule et son type de boîte
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-faq-134
   section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
-  text_anchor: Laisser l'huile se salir
-  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
+  text_anchor: vérifier le véhicule et son type de boîte
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1077,7 +1077,7 @@ coverage_entries:
 - claim_id: fba-faq-135
   section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
   text_anchor: Laisser l'huile se salir
-  source_slug: febi_filtration_gamme_20261222
+  source_slug: mann_filter_filtres_huile_boite_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1085,15 +1085,15 @@ coverage_entries:
 - claim_id: fba-faq-136
   section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
   text_anchor: Laisser l'huile se salir
-  source_slug: mahle_vidange_boite_automatique_atelier_20261222
+  source_slug: febi_filtration_gamme_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-removal-procedure-137
-  section: '## Dépose de la pièce'
-  text_anchor: Placer un bac sous la boîte
-  source_slug: ryco_vidange_boite_auto_20261224
+- claim_id: fba-faq-137
+  section: '### Quelles erreurs éviter avec le filtre de boîte automatique ?'
+  text_anchor: Laisser l'huile se salir
+  source_slug: mahle_vidange_boite_automatique_atelier_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1101,39 +1101,39 @@ coverage_entries:
 - claim_id: fba-removal-procedure-138
   section: '## Dépose de la pièce'
   text_anchor: Placer un bac sous la boîte
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-removal-procedure-139
   section: '## Dépose de la pièce'
-  text_anchor: Selon Nissan, ne jamais se glisser sous un véhicule tenu par un cric
+  text_anchor: Placer un bac sous la boîte
+  source_slug: zf_vidange_boite_auto_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-removal-procedure-140
+  section: '## Dépose de la pièce'
+  text_anchor: Ne jamais se glisser sous un véhicule tenu par un cric
   source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
-- claim_id: fba-removal-procedure-140
-  section: '## Dépose de la pièce'
-  text_anchor: Dévisser le bouchon de vidange
-  source_slug: ryco_vidange_boite_auto_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
 - claim_id: fba-removal-procedure-141
   section: '## Dépose de la pièce'
   text_anchor: Dévisser le bouchon de vidange
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-removal-procedure-142
   section: '## Dépose de la pièce'
-  text_anchor: Il contient encore un peu d'huile
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Dévisser le bouchon de vidange
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1141,15 +1141,15 @@ coverage_entries:
 - claim_id: fba-removal-procedure-143
   section: '## Dépose de la pièce'
   text_anchor: Il contient encore un peu d'huile
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-removal-procedure-144
   section: '## Dépose de la pièce'
-  text_anchor: Démonter le carter
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Il contient encore un peu d'huile
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1157,15 +1157,15 @@ coverage_entries:
 - claim_id: fba-removal-procedure-145
   section: '## Dépose de la pièce'
   text_anchor: Démonter le carter
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-removal-procedure-146
   section: '## Dépose de la pièce'
-  text_anchor: Des morceaux de métal montrent que la boîte est abîmée
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Démonter le carter
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1173,15 +1173,15 @@ coverage_entries:
 - claim_id: fba-removal-procedure-147
   section: '## Dépose de la pièce'
   text_anchor: Des morceaux de métal montrent que la boîte est abîmée
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-removal-procedure-148
   section: '## Dépose de la pièce'
-  text_anchor: Retirer l'ancien filtre et son joint
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Des morceaux de métal montrent que la boîte est abîmée
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1189,7 +1189,7 @@ coverage_entries:
 - claim_id: fba-removal-procedure-149
   section: '## Dépose de la pièce'
   text_anchor: Retirer l'ancien filtre et son joint
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
@@ -1202,41 +1202,41 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-installation-procedure-151
-  section: '## Pose de la pièce'
-  text_anchor: Nettoyer le carter
-  source_slug: ryco_vidange_boite_auto_20261224
-  evidence_type: brochure_marketing
-  confidence: medium
-  source_policy: 2_medium_concordant
-  source_status: pending_capture
-- claim_id: fba-installation-procedure-152
-  section: '## Pose de la pièce'
-  text_anchor: Nettoyer le carter
+- claim_id: fba-removal-procedure-151
+  section: '## Dépose de la pièce'
+  text_anchor: Retirer l'ancien filtre et son joint
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-removal-procedure-152
+  section: '## Dépose de la pièce'
+  text_anchor: Ne jamais se glisser sous un véhicule tenu par un cric
+  source_slug: kia_sorento2024_cric_outils
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
   source_status: pending_capture
 - claim_id: fba-installation-procedure-153
   section: '## Pose de la pièce'
   text_anchor: Nettoyer le carter
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-154
   section: '## Pose de la pièce'
-  text_anchor: Monter le filtre neuf avec son joint neuf
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Nettoyer le carter
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-155
   section: '## Pose de la pièce'
-  text_anchor: Monter le filtre neuf avec son joint neuf
+  text_anchor: Nettoyer le carter
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1244,7 +1244,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-156
   section: '## Pose de la pièce'
-  text_anchor: Remonter le carter avec un joint neuf
+  text_anchor: Monter le filtre neuf avec son joint neuf
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1252,15 +1252,15 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-157
   section: '## Pose de la pièce'
-  text_anchor: Remonter le carter avec un joint neuf
-  source_slug: zf_kits_vidange_boite_automatique_20261222
+  text_anchor: Monter le filtre neuf avec son joint neuf
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-158
   section: '## Pose de la pièce'
-  text_anchor: Mettre d'abord toutes les vis à la main
+  text_anchor: Remonter le carter avec un joint neuf
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1268,15 +1268,15 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-159
   section: '## Pose de la pièce'
-  text_anchor: Mettre d'abord toutes les vis à la main
-  source_slug: zf_vidange_boite_auto_20261224
+  text_anchor: Remonter le carter avec un joint neuf
+  source_slug: zf_kits_vidange_boite_automatique_20261222
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-160
   section: '## Pose de la pièce'
-  text_anchor: en partant du centre
+  text_anchor: Mettre d'abord toutes les vis à la main
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1284,7 +1284,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-161
   section: '## Pose de la pièce'
-  text_anchor: en partant du centre
+  text_anchor: Mettre d'abord toutes les vis à la main
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1292,7 +1292,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-162
   section: '## Pose de la pièce'
-  text_anchor: à la force demandée par le constructeur
+  text_anchor: en partant du centre
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1300,7 +1300,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-163
   section: '## Pose de la pièce'
-  text_anchor: à la force demandée par le constructeur
+  text_anchor: en partant du centre
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1308,31 +1308,31 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-164
   section: '## Pose de la pièce'
-  text_anchor: Remettre le bouchon de vidange
-  source_slug: zf_vidange_boite_auto_20261224
+  text_anchor: à la force demandée par le constructeur
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-165
   section: '## Pose de la pièce'
-  text_anchor: Remettre le bouchon de vidange
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: à la force demandée par le constructeur
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-166
   section: '## Pose de la pièce'
-  text_anchor: Remplir la boîte d'huile neuve avant de démarrer le moteur
-  source_slug: ryco_vidange_boite_auto_20261224
+  text_anchor: Remettre le bouchon de vidange
+  source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-167
   section: '## Pose de la pièce'
-  text_anchor: Remplir la boîte d'huile neuve avant de démarrer le moteur
+  text_anchor: Remettre le bouchon de vidange
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1341,14 +1341,14 @@ coverage_entries:
 - claim_id: fba-installation-procedure-168
   section: '## Pose de la pièce'
   text_anchor: Remplir la boîte d'huile neuve avant de démarrer le moteur
-  source_slug: zf_vidange_boite_auto_20261224
+  source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-installation-procedure-169
   section: '## Pose de la pièce'
-  text_anchor: passer les vitesses l'une après l'autre
+  text_anchor: Remplir la boîte d'huile neuve avant de démarrer le moteur
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1356,23 +1356,23 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-installation-procedure-170
   section: '## Pose de la pièce'
-  text_anchor: passer les vitesses l'une après l'autre
+  text_anchor: Remplir la boîte d'huile neuve avant de démarrer le moteur
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-post-install-checks-171
-  section: '## Contrôles après la pose'
-  text_anchor: le contrôler à la température demandée par le constructeur
+- claim_id: fba-installation-procedure-171
+  section: '## Pose de la pièce'
+  text_anchor: passer les vitesses l'une après l'autre
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
-- claim_id: fba-post-install-checks-172
-  section: '## Contrôles après la pose'
-  text_anchor: le contrôler à la température demandée par le constructeur
+- claim_id: fba-installation-procedure-172
+  section: '## Pose de la pièce'
+  text_anchor: passer les vitesses l'une après l'autre
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1380,7 +1380,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-post-install-checks-173
   section: '## Contrôles après la pose'
-  text_anchor: laisser couler le surplus
+  text_anchor: le contrôler à la température demandée par le constructeur
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1388,7 +1388,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-post-install-checks-174
   section: '## Contrôles après la pose'
-  text_anchor: laisser couler le surplus
+  text_anchor: le contrôler à la température demandée par le constructeur
   source_slug: zf_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -1396,13 +1396,29 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: fba-post-install-checks-175
   section: '## Contrôles après la pose'
-  text_anchor: Compléter s'il en manque
+  text_anchor: laisser couler le surplus
   source_slug: ryco_vidange_boite_auto_20261224
   evidence_type: brochure_marketing
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: pending_capture
 - claim_id: fba-post-install-checks-176
+  section: '## Contrôles après la pose'
+  text_anchor: laisser couler le surplus
+  source_slug: zf_vidange_boite_auto_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-post-install-checks-177
+  section: '## Contrôles après la pose'
+  text_anchor: Compléter s'il en manque
+  source_slug: ryco_vidange_boite_auto_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: fba-post-install-checks-178
   section: '## Contrôles après la pose'
   text_anchor: Compléter s'il en manque
   source_slug: zf_vidange_boite_auto_20261224

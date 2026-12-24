@@ -1083,6 +1083,28 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Pompe à vide de freinage, blocs R3 (mandat MU, 2026-12-24) ───
+  - slug: zf_panne_servofrein_20261224
+    title: 'ZF — Recherche de panne sur le dispositif d''assistance de frein'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-a9f47c6a2aa6bc23010ae2060509defd2c45a3c2679a82f9ae0b9237e151cf26
+      expected_sha256: 'sha256:0ce9d3d8b3fd18d109dfdd55cda3bdac745708cf3578e7b1f861047ebb3afc73'
+    archived_at: 'automecanik-raw/sources/auto-captures/pompe-a-vide-de-freinage/aftermarket-zf-com-wl-mu-zf-servofrein-panne-20261224-a9f47c6a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ZF « Recherche de panne sur le dispositif d'assistance de frein » (capture RAW du 2026-12-24, sha256:0ce9d3d8…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/recherche-de-panne-du-servofrein/
+      Passages retenus : recherche de fuite sur tout le circuit de dépression ; rôle et pannes de la soupape de retenue ; vapeurs d'huile dans le servofrein ; freinage défaillant, risque d'accident.
+      Portée : voitures dont le servofrein utilise la dépression du moteur ou d'une pompe à vide.
+      Ne fonde PAS : une méthode de remplacement de la pompe ni une valeur de dépression.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

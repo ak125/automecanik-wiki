@@ -828,7 +828,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: cylindre-removal-procedure-104
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: brembo_notice_freins_tambour_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -836,7 +836,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: cylindre-removal-procedure-105
   section: '## Dépose de la pièce'
-  text_anchor: déposer le tambour sans forcer
+  text_anchor: démonter le tambour sans forcer
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1558,6 +1558,30 @@ coverage_entries:
   section: '### Peut-on changer un cylindre de roue soi-même ?'
   text_anchor: Seulement avec de l'expérience et le bon matériel
   source_slug: brembo_notice_cylindres_roue_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-installation-procedure-196
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-removal-procedure-197
+  section: '## Dépose de la pièce'
+  text_anchor: ne jamais mettre de pince sur un flexible de frein
+  source_slug: delphi_bruit_freins_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: cylindre-post-install-checks-198
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_etrier_20261224
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

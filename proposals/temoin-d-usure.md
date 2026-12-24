@@ -116,11 +116,6 @@ source_refs:
   cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
   captured_at: '2026-12-24'
   confidence: high
-- kind: raw
-  path: sources/auto-captures/tambour-de-frein/bremboparts-com-wl-kv-tambour-brembo-remplacement-20261222-3617b5f6.md
-  cid: sha256:638aa79ca8a028abc49da0fa3a2eec80e2e7c71ed35f0bd087afc6c6a6b4bc98
-  captured_at: '2026-12-22'
-  confidence: high
 - kind: external_url
   url: https://www.delphiautoparts.com/fra/fr/article/ce-quil-faut-savoir-sur-les-temoins-dusure-des-plaquettes-de-frein
   captured_at: '2026-10-10'
@@ -181,9 +176,6 @@ source_refs:
 - kind: external_url
   url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
   captured_at: '2026-12-24'
-- kind: external_url
-  url: https://www.bremboparts.com/europe/fr/support/car/montage-auto/instructions-pour-remplacer-les-freins-%C3%A0-tambour-280494
-  captured_at: '2026-12-22'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
@@ -280,7 +272,7 @@ entity_data:
       content_md: |-
         - **Voyant d'usure allumé** : les plaquettes sont à remplacer.
         - **Bruit strident au freinage** : la languette du témoin mécanique touche le disque.
-        - **Câble ou attache abîmé** : la chaleur des freins peut les abîmer avec le temps.
+        - **Câble ou attache abîmé** : un témoin abîmé se remplace.
 
         Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer. Contrôler ensuite le câble et ses attaches.
 
@@ -304,7 +296,7 @@ entity_data:
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin : la chaleur des freins peut les abîmer.
+        Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin.
 
         Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notice du véhicule ou du fabricant de la pièce.
       source_ids:
@@ -312,7 +304,6 @@ entity_data:
       - oem:delphi_temoins_usure
       - oem:jurid_defauts_disques_20261224
       - oem:ate_plaquettes_frein_20261222
-      - oem:brembo_capteurs_usure_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -367,7 +358,7 @@ entity_data:
         - Vérifier que le [témoin d'usure](/pieces/temoin-d-usure-407.html) convient à la marque et au modèle de la voiture.
         - Vérifier que le nombre de témoins est le bon.
         - Mesurer la garniture des plaquettes. Si elles sont usées, remplacer celles des deux roues du même essieu.
-        - Contrôler le câble, la prise et les attaches : la chaleur des freins peut les abîmer.
+        - Contrôler le câble, la prise et les attaches.
       source_ids:
       - oem:delphi_temoins_usure
       - oem:hella_temoin_usure_20261224
@@ -376,7 +367,6 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:hella_disques_frein_20261021
       - oem:hella_montage_disque_20261224
-      - oem:brembo_capteurs_usure_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -420,12 +410,12 @@ entity_data:
       truth_level: sourced
     installation_procedure:
       content_md: |-
-        1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce. Selon HELLA, vérifier qu'il est bien fixé.
+        1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
         2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
-        3. Remettre le câble du témoin dans ses supports et brancher sa prise.
-        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
+        3. Remettre le câble du témoin à sa place et brancher sa prise.
+        4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
         5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
-        6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale.
+        6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale. Sinon, ne pas rouler et appeler un professionnel.
         7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
       source_ids:
       - oem:bremboparts_remplacement_kit
@@ -435,34 +425,27 @@ entity_data:
       - oem:ate_changer_plaquettes_20261224
       - oem:renault_kangoo_changement_roue_cric
       - oem:hella_temoin_bmw_20261224
-      - oem:brembo_notice_freins_tambour_20261222
-      - oem:delphi_temoins_usure
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Changer le témoin sans regarder les plaquettes** : des plaquettes usées abîment les disques → mesurer la garniture d'abord.
-        - **Remettre un témoin abîmé** : il ne doit pas resservir → poser un témoin neuf.
-        - **Poser le témoin au hasard** : il doit retrouver sa place → la noter avant de le retirer.
-        - **Oublier de brancher la prise** : le témoin électrique a besoin de son circuit → vérifier la prise avant de remonter la roue.
-        - **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge → faire contrôler les plaquettes.
-        - **Laisser le câble libre** : la chaleur des freins peut l'abîmer → le raccrocher dans ses supports.
+        - **Changer le témoin sans regarder les plaquettes** : des plaquettes usées abîment les disques. → Mesurer la garniture d'abord.
+        - **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge. → Faire contrôler les plaquettes.
+        - **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé. → Accrocher l'étrier.
+        - **Démonter un étrier électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Mettre d'abord le frein en mode entretien.
       source_ids:
       - oem:brembo_plaquettes_usees_20261222
       - oem:ate_plaquettes_frein_20261222
-      - oem:bremboparts_remplacement_kit
-      - oem:hella_temoin_usure_20261224
       - oem:brembo_notice_plaquettes_20261222
-      - oem:delphi_temoins_usure
+      - oem:hella_montage_disque_20261224
       - oem:ate_changer_plaquettes_20261224
-      - oem:zf_installation_plaquettes
-      - oem:brembo_capteurs_usure_20261224
       - oem:hella_disques_frein_20261021
+      - oem:zf_epb_plaquettes_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - Vérifier que la pédale de frein a retrouvé une course normale. Sinon, ne pas rouler et appeler un professionnel.
+        - Vérifier que la pédale de frein a retrouvé une course normale.
         - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
-        - Vérifier que la prise du témoin est branchée et que le câble tient dans ses supports.
+        - Vérifier que la prise du témoin est branchée.
         - Remise à zéro : la contrôler comme le demande la notice du véhicule.
         - Si tout est bon, faire un premier essai à basse vitesse.
       source_ids:
@@ -471,7 +454,6 @@ entity_data:
       - oem:brembo_notice_plaquettes_20261222
       - oem:ate_changer_plaquettes_20261224
       - oem:hella_temoin_bmw_20261224
-      - oem:delphi_temoins_usure
       truth_level: sourced
     faq:
       content_md: |-
@@ -510,7 +492,7 @@ entity_data:
       - oem:hella_temoin_bmw_20261224
       - oem:kia_indicateur_usure_20261224
       truth_level: sourced
-content_hash: sha256:1c119181abb7f4d3c8cf0c69944094b68cb24f73c923488e779b7dc8e5b56bc4
+content_hash: sha256:674ec6a593aed22ef88c9b76fef4c952e089b866018e9afb99dafe430767b226
 ---
 
 ## Définition
@@ -542,7 +524,7 @@ La plaquette s'amincit en frottant. Quand elle est usée, le disque touche le t�
 
 - **Voyant d'usure allumé** : les plaquettes sont à remplacer.
 - **Bruit strident au freinage** : la languette du témoin mécanique touche le disque.
-- **Câble ou attache abîmé** : la chaleur des freins peut les abîmer avec le temps.
+- **Câble ou attache abîmé** : un témoin abîmé se remplace.
 
 Contrôler d'abord l'épaisseur des plaquettes : elle dit s'il faut les remplacer. Contrôler ensuite le câble et ses attaches.
 
@@ -568,7 +550,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Entretien & bonnes pratiques
 
-Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin : la chaleur des freins peut les abîmer.
+Faire contrôler les plaquettes régulièrement, même si aucun voyant n'est allumé. Regarder aussi le câble et les attaches du témoin.
 
 Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notice du véhicule ou du fabricant de la pièce.
 
@@ -602,7 +584,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 - Vérifier que le [témoin d'usure](/pieces/temoin-d-usure-407.html) convient à la marque et au modèle de la voiture.
 - Vérifier que le nombre de témoins est le bon.
 - Mesurer la garniture des plaquettes. Si elles sont usées, remplacer celles des deux roues du même essieu.
-- Contrôler le câble, la prise et les attaches : la chaleur des freins peut les abîmer.
+- Contrôler le câble, la prise et les attaches.
 
 ## Quand confier l'intervention à un professionnel
 
@@ -628,28 +610,26 @@ Confier le travail à un professionnel dans ces cas :
 
 ## Pose de la pièce
 
-1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce. Selon HELLA, vérifier qu'il est bien fixé.
+1. Placer le témoin dans la plaquette, comme le demande la notice de la pièce.
 2. Remonter les plaquettes et l'étrier, avec les serrages donnés par le constructeur.
-3. Remettre le câble du témoin dans ses supports et brancher sa prise.
-4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue en croix à la valeur donnée par le constructeur.
+3. Remettre le câble du témoin à sa place et brancher sa prise.
+4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
 5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
-6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale.
+6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale. Sinon, ne pas rouler et appeler un professionnel.
 7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
 
 ## Erreurs à éviter
 
-- **Changer le témoin sans regarder les plaquettes** : des plaquettes usées abîment les disques → mesurer la garniture d'abord.
-- **Remettre un témoin abîmé** : il ne doit pas resservir → poser un témoin neuf.
-- **Poser le témoin au hasard** : il doit retrouver sa place → la noter avant de le retirer.
-- **Oublier de brancher la prise** : le témoin électrique a besoin de son circuit → vérifier la prise avant de remonter la roue.
-- **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge → faire contrôler les plaquettes.
-- **Laisser le câble libre** : la chaleur des freins peut l'abîmer → le raccrocher dans ses supports.
+- **Changer le témoin sans regarder les plaquettes** : des plaquettes usées abîment les disques. → Mesurer la garniture d'abord.
+- **Attendre alors que le voyant est allumé** : la distance d'arrêt s'allonge. → Faire contrôler les plaquettes.
+- **Laisser l'étrier pendre au flexible** : le flexible peut être abîmé. → Accrocher l'étrier.
+- **Démonter un étrier électrique sans l'outil de diagnostic** : Selon ATE, l'étrier peut être abîmé. → Mettre d'abord le frein en mode entretien.
 
 ## Contrôles après la pose
 
-- Vérifier que la pédale de frein a retrouvé une course normale. Sinon, ne pas rouler et appeler un professionnel.
+- Vérifier que la pédale de frein a retrouvé une course normale.
 - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
-- Vérifier que la prise du témoin est branchée et que le câble tient dans ses supports.
+- Vérifier que la prise du témoin est branchée.
 - Remise à zéro : la contrôler comme le demande la notice du véhicule.
 - Si tout est bon, faire un premier essai à basse vitesse.
 

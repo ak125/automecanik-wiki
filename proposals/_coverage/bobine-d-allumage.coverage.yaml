@@ -196,7 +196,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-failure-symptoms-025
   section: '## Symptômes & diagnostic'
-  text_anchor: Moteur qui a des ratés, surtout à l'accélération
+  text_anchor: Moteur qui a des ratés
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -204,7 +204,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-failure-symptoms-026
   section: '## Symptômes & diagnostic'
-  text_anchor: Moteur qui a des ratés, surtout à l'accélération
+  text_anchor: Moteur qui a des ratés
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -212,7 +212,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-failure-symptoms-027
   section: '## Symptômes & diagnostic'
-  text_anchor: Moteur qui a des ratés, surtout à l'accélération
+  text_anchor: Moteur qui a des ratés
   source_slug: hella_audi_bobine_defectueuse_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -476,7 +476,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-before-replacement-060
   section: '## Avant de remplacer la pièce'
-  text_anchor: la notice, avec le couple des vis
+  text_anchor: la notice, qui passe avant ces conseils, avec le couple des vis
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -652,7 +652,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-082
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Passez par un atelier
+  text_anchor: passez par un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -660,7 +660,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-083
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Passez par un atelier
+  text_anchor: passez par un atelier
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1036,7 +1036,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-130
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1044,7 +1044,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-131
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1052,7 +1052,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-132
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: hella_audi_bobine_defectueuse_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1060,7 +1060,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-133
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1068,7 +1068,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-134
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1076,7 +1076,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-135
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1084,7 +1084,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-136
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1092,7 +1092,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-137
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1100,7 +1100,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-138
   section: '### Quels sont les symptômes d''une bobine d''allumage défectueuse ?'
-  text_anchor: Le moteur a des ratés, manque de puissance, démarre mal ou pas du tout, et le voyant moteur s'allume
+  text_anchor: Le moteur peut avoir des ratés, manquer de puissance, démarrer mal ou pas du tout. Le voyant moteur peut s'allumer
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1108,7 +1108,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-139
   section: '### Peut-on rouler avec une bobine d''allumage HS ?'
-  text_anchor: envoie de l'essence non brûlée vers le catalyseur, qui peut surchauffer
+  text_anchor: le catalyseur peut surchauffer
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1116,7 +1116,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-140
   section: '### Peut-on rouler avec une bobine d''allumage HS ?'
-  text_anchor: envoie de l'essence non brûlée vers le catalyseur, qui peut surchauffer
+  text_anchor: le catalyseur peut surchauffer
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1164,7 +1164,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-146
   section: '### Comment tester une bobine d''allumage ?'
-  text_anchor: on mesure sa résistance au multimètre
+  text_anchor: mesure sa résistance si le modèle le permet
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1172,7 +1172,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-faq-147
   section: '### Comment tester une bobine d''allumage ?'
-  text_anchor: on mesure sa résistance au multimètre
+  text_anchor: mesure sa résistance si le modèle le permet
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1282,3 +1282,131 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: bobine-d-allumage-nj-001
+  section: '## Symptômes & diagnostic'
+  text_anchor: Si la perte est nette, arrêtez aussi de rouler
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-002
+  section: '## Symptômes & diagnostic'
+  text_anchor: Si la perte est nette, arrêtez aussi de rouler
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-003
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Kia, n'insistez pas au démarreur
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-004
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Nissan, ne démarrez pas en poussant la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-005
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance, ne roulez pas en attendant la pièce
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-006
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance, ne roulez pas en attendant la pièce
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-007
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Selon HELLA, ne lavez le moteur qu'à l'arrêt, contact coupé
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-008
+  section: '## Avant de remplacer la pièce'
+  text_anchor: fusibles compris
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-009
+  section: '## Avant de remplacer la pièce'
+  text_anchor: fusibles compris
+  source_slug: delphi_diagnostic_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-010
+  section: '## Avant de remplacer la pièce'
+  text_anchor: mettez la commande des essuie-glaces sur arrêt
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-011
+  section: '## Avant de remplacer la pièce'
+  text_anchor: 'gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment'
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-012
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-013
+  section: '## Contrôles après le remontage'
+  text_anchor: Ne le faites jamais tourner dans un local fermé
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-014
+  section: '## Contrôles après le remontage'
+  text_anchor: Ne le faites jamais tourner dans un local fermé
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-015
+  section: '## Contrôles après le remontage'
+  text_anchor: demander à l'atelier si la voiture en exige une
+  source_slug: delphi_remplacement_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nj-016
+  section: '### Comment tester une bobine d''allumage ?'
+  text_anchor: Selon HELLA, il coupe les injecteurs avant tout essai au démarreur
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high

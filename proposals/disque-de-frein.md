@@ -132,6 +132,61 @@ source_refs:
   cid: sha256:ac179373a261661bc14b66b251c0e719803b5f045e4136da92d1260b8f51d738
   captured_at: '2026-10-10'
   confidence: high
+- kind: raw
+  path: sources/auto-captures/kit-de-freins-arriere/ate-freinage-fr-wl-kv-kit-arriere-ate-topkits-20261222-3240821b.md
+  cid: sha256:b8cf99b6507c6b7c4174ad02a3ac220dea95e75f273cd3fa4691416029b32a74
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-mp4-delphi-disques-plaquettes-2026122-ed0b52a0.md
+  cid: sha256:baaddce50c79ea852e1b78c1b7767af80d2a86cddd7a29ddce4762de4358e1e9
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md
+  cid: sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-plaquette-de-frein-delphi-temoins-usu-a57fe2c9.md
+  cid: sha256:76b90102bc27f734d5c849b0443a3cc5c0816291831ada22dce5c6be427725bd
+  captured_at: '2026-10-10'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md
+  cid: sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-lv-ryco-entretien-voiture-20261223-d9d90aff.md
+  cid: sha256:d27239749fa7462601c25c6c53bfdf0d610246c4d561bfc50462bc2c9099f93e
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md
+  cid: sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7
+  captured_at: '2026-12-24'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/tambour-de-frein/ate-freinage-fr-wl-kv-tambour-ate-produits-20261222-5a3608d6.md
+  cid: sha256:d9f35bdf09d83324d2b2b1599e302b2e58d1ecba02c91d27ca0e2748d1d92a66
+  captured_at: '2026-12-22'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/filtre-a-huile/nissan-fr-wl-lv-nissan-juke-levage-20261223-ca56eadc.md
+  cid: sha256:44cec9ec00f8b6b6ffb7570fb4968edc813408e395560fd70d5b9ad0d4132758
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md
+  cid: sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162
+  captured_at: '2026-12-23'
+  confidence: high
+- kind: raw
+  path: sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-rodage-20261224-e7b58061.md
+  cid: sha256:6f05378c0ef15b733d9e5074d7140edbf3c60c416cc16e1f4f3d12bbc157dcd4
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://fr.wikipedia.org/wiki/Frein_%C3%A0_disque
   captured_at: '2026-10-10'
@@ -204,15 +259,48 @@ source_refs:
 - kind: external_url
   url: https://www.bremboparts.com/europe/fr/support/montage-auto/instructions-pour-remplacer-les-disques-et-les-plaquettes-kit-ev-280501
   captured_at: '2026-10-10'
+- kind: external_url
+  url: https://www.ate-freinage.fr/produits/freins-a-tambour/topkits/
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.delphiautoparts.com/en-gb/mom/how-to/article/how-to-replace-front-discs-and-brake-pads
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.delphiautoparts.com/fra/fr/article/ce-quil-faut-savoir-sur-les-temoins-dusure-des-plaquettes-de-frein
+  captured_at: '2026-10-10'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.rycofilters.com.au/articles/how-to-service-your-car
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+  captured_at: '2026-12-24'
+- kind: external_url
+  url: https://www.ate-freinage.fr/produits/freins-a-tambour/freins-a-tambour/
+  captured_at: '2026-12-22'
+- kind: external_url
+  url: https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/retrait-de-la-roue-1.shtml
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.ate-freinage.fr/blog/montage-des-plaquettes-de-frein/
+  captured_at: '2026-12-23'
+- kind: external_url
+  url: https://www.jurid.com/blog/bedding-in-your-brakes-the-right-way.html
+  captured_at: '2026-12-24'
 provenance:
   ingested_by: skill:wiki-proposal-writer
   promoted_from: null
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
+review_notes: 'Révisée le 2026-12-24 (mandat MN, session Claude Code autrice, pour le département 06), à partir de la proposition #157 (0eeba37a), qu''elle remplacera. replacement_guidance retirée, contenu réparti dans les champs R3 de _meta/source-policy.md §9.4 ; citations empilées réécrites en phrases courtes ; faq en cinq questions séparées. Cinq captures nouvelles pour le disque (branche RAW du mandat MN, non fusionnée) : ATE (changer un disque), HELLA (montage, disque revêtu, disque en deux parties), Brembo (disque en deux parties). Le frein de stationnement électrique reprend les captures ZF, Delphi et ATE de la fiche plaquette, avec le même bloc de catalogue. Complément MN-1 : les douze écarts entre sources sont écrits dans la section Provenance et ne sont plus affirmés dans le texte affiché ; no_disputed_claims reste donc à true. exportable.seo reste à false, comme dans #157 et sur main : le schéma l''autorise à true mais ne l''impose pas. Les noms de sources entre parenthèses sont retirés du texte affiché ; la source reste dans source_ids et dans la couverture. Aucune valeur chiffrée. Les précautions à un seul éditeur sont à qualifier par le département 11. Complément MP-4 (mandat MP) : secondes sources cherchées pour chaque phrase à un seul éditeur (Kia, Jurid, Delphi, HELLA, branche RAW du mandat MP, non fusionnée) ; les précautions restées à une source sont affichées « Selon … », à confirmer ; les autres faits à une source sont hors du texte ; aucun nom de marque ailleurs dans les champs exportés. Aucune promotion n''est demandée ; une relecture de sens par une autre session est attendue.'
 no_disputed_claims: true
-confidence_score: 0.9
+confidence_score: 0.91
 exportable:
   rag: false
   seo: false
@@ -224,7 +312,7 @@ diagnostic_relations:
 - symptom_slug: brake_vibration_pedal
   system_slug: freinage
   relation_to_part: possible_cause
-  part_role: 'hypothèse — disque voilé ou d''épaisseur irrégulière : vibration au freinage (ATE, ZF), parfois avec bruit, grincement, frottement ou grondement (ATE, ZF) ; surchauffe : taches bleues (Brembo)'
+  part_role: 'hypothèse : disque voilé ou d''épaisseur irrégulière : vibration au freinage, parfois avec bruit, grincement, frottement ou grondement ; surchauffe : taches bleues'
   evidence:
     confidence: medium
     source_policy: 1_high
@@ -249,7 +337,7 @@ entity_data:
   kw_top: []
   references: []
   maintenance:
-    educational_advice: Faire vérifier l'épaisseur des disques à chaque changement de plaquettes (HELLA). Les remplacer par paire, avec des plaquettes neuves (Brembo, ATE, HELLA). Suivre d'abord les consignes du constructeur (HELLA, Brembo).
+    educational_advice: Faire vérifier l'épaisseur des disques à chaque changement de plaquettes. Les remplacer par paire, avec des plaquettes neuves. Suivre d'abord les consignes du constructeur.
     related_pages:
     - plaquette-de-frein
     - etrier-de-frein
@@ -286,14 +374,17 @@ entity_data:
       truth_level: sourced
     selection_criteria:
       content_md: |-
-        - **Le véhicule** : prendre seulement un disque homologué et prévu pour la voiture.
-        - **Les cotes** : elles doivent être celles demandées pour la voiture.
+        - **Le véhicule** : prendre seulement un disque homologué ECE R90 et prévu pour la voiture.
+        - **Les cotes** : le diamètre et la hauteur, entre autres, doivent être ceux demandés pour la voiture.
         - **Le type** : plein, ventilé, en deux parties ou avec piste ABS, selon ce que la voiture demande.
         - **Les plaquettes** : prévoir un jeu neuf avec les disques neufs.
       source_ids:
       - oem:hella_montage_disque_20261224
       - oem:ate_changer_disque_20261224
       - oem:hella_disque_deux_parties_20261224
+      - oem:bremboparts_oe_vs_equivalent
+      - oem:ate_topkits_20261222
+      - oem:delphi_remplacer_disques_plaquettes_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-
@@ -304,7 +395,7 @@ entity_data:
         - **Taches bleues ou sombres** sur le disque, signe d'une surchauffe.
         - **Fissures, rayures profondes ou forte rouille** sur le disque.
 
-        Des vibrations peuvent avoir plusieurs causes : un disque voilé, une épaisseur devenue irrégulière, le moyeu ou le roulement. Faire contrôler les freins dès les premières vibrations. Un disque voilé rend un freinage d'urgence moins sûr.
+        Des vibrations peuvent avoir plusieurs causes : un disque voilé, une épaisseur devenue irrégulière, le moyeu ou le roulement. Faire contrôler les freins dès les premières vibrations. Un disque voilé freine moins bien, ce qui compte surtout en urgence.
       source_ids:
       - oem:ate_changer_disque_20261224
       - oem:brembo_surchauffe_disque_20261222
@@ -313,32 +404,34 @@ entity_data:
       - oem:ate_montage_disque_20261222
       - oem:hella_montage_disque_20261224
       - oem:delphi_disques_voiles_20261207
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
     quality_tiers:
       content_md: |-
-        ATE, Brembo, HELLA et TRW (marque de ZF) proposent des disques de rechange. ATE et HELLA vendent des disques revêtus contre la rouille. Brembo et HELLA vendent des disques en deux parties. Brembo indique l'homologation ECE R90 sur ses boîtes.
+        Un disque de rechange existe nu ou revêtu contre la rouille. Certains modèles sont en deux parties, plus légers.
 
-        Cette liste n'est pas un classement.
+        En Europe, un disque de rechange doit être homologué ECE R90.
       source_ids:
-      - oem:oem_zf_trw_brake_judder
-      - oem:ate_changer_disque_20261224
+      - oem:ate_topkits_20261222
       - oem:hella_disque_revetu_20261224
-      - oem:hella_disque_deux_parties_20261224
-      - oem:brembo_disque_deux_parties_20261224
       - oem:bremboparts_oe_vs_equivalent
+      - oem:hella_disque_deux_parties_20261224
       truth_level: sourced
     maintenance_interval:
       content_md: |-
-        Faire vérifier l'épaisseur des disques régulièrement, par exemple à chaque changement de plaquettes. Leur durée de vie n'est pas fixe : elle change avec la conduite, la charge et le trajet. Seule la mesure la donne.
+        Faire vérifier l'épaisseur des disques régulièrement, par exemple à chaque changement de plaquettes. Leur durée de vie n'est pas fixe : elle change avec la conduite, la charge et le trajet.
 
         En descente, utiliser le frein moteur : les disques chauffent moins. Un usage intensif fait surchauffer les disques. Un étrier resté serré aussi : le faire contrôler. Une baisse anormale du niveau de liquide de frein peut signaler des plaquettes et des disques très usés.
       source_ids:
       - oem:hella_montage_disque_20261224
       - oem:brembo_epaisseur_disque_20261021
       - oem:ate_changer_disque_20261224
-      - oem:ate_montage_disque_20261222
       - oem:ate_disque_voile_20261222
       - oem:brembo_surchauffe_disque_20261222
+      - oem:ate_montage_disque_20261222
+      - oem:delphi_temoins_usure
+      - oem:jurid_defauts_disques_20261224
+      - oem:kia_liquide_frein_20261224
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -346,10 +439,11 @@ entity_data:
 
         - Mesurer l'épaisseur en plusieurs points du disque et garder la valeur la plus faible.
         - La comparer au minimum gravé sur le disque, noté MIN TH.
-        - Au minimum ou en dessous, remplacer le disque. S'il en est proche, suivre la notice du fabricant ou demander l'avis d'un garage.
+        - Au minimum ou en dessous, remplacer le disque. Un disque trop mince freine moins bien. S'il en est proche, demander l'avis d'un garage.
         - Remplacer aussi un disque fissuré, déformé, très rayé ou très rouillé, même s'il est assez épais.
-        - Réunir un cric, des chandelles, un repousse-piston adapté à l'étrier et une clé dynamométrique.
-        - Prévoir le produit de nettoyage que demande la notice du disque, des gants et un masque filtrant.
+        - Réunir un cric, des chandelles, des cales pour les roues, de quoi mesurer l'épaisseur du disque, un repousse-piston adapté à l'étrier, une clé dynamométrique, un comparateur et un crochet pour suspendre l'étrier.
+        - Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
+        - Prévoir des gants, un masque, le produit de nettoyage demandé pour le disque, de quoi retirer un peu de liquide de frein et du liquide neuf prévu pour la voiture.
         - Suivre la notice du constructeur de la voiture : elle passe avant ces étapes.
       source_ids:
       - oem:brembo_notice_remplacement_disque_20261222
@@ -361,12 +455,19 @@ entity_data:
       - oem:hella_epaisseur_minimale_20261207
       - oem:brembo_indications_rodage_20261207
       - oem:ate_changer_disque_20261224
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:kia_cric_20261224
+      - oem:ate_duree_vie_disque_20261222
+      - oem:jurid_defauts_disques_20261224
+      - oem:zf_epb_plaquettes_20261224
+      - oem:ate_changer_plaquettes_20261224
       truth_level: sourced
     safety_warnings:
       content_md: |-
         Un travail mal exécuté peut faire perdre tout le freinage : au moindre doute, le confier à un professionnel.
 
-        Disque plus mince que le minimum gravé dessus : le remplacer.
+        Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec.
 
         Frein de stationnement électrique : ne pas toucher à l'étrier arrière sans l'outil de diagnostic.
 
@@ -385,13 +486,16 @@ entity_data:
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_disque_20261224
       - oem:hella_disques_frein_20261021
+      - oem:kia_cric_20261224
+      - oem:ate_duree_vie_disque_20261222
       truth_level: sourced
     pre_install_checks:
       content_md: |-
-        - Vérifier que le disque est prévu pour la voiture et comparer ses cotes à celles demandées. Les critères de choix sont sur la [page des disques de frein](/pieces/disque-de-frein-82.html).
+        - Vérifier que les [disques de frein](/pieces/disque-de-frein-82.html) sont prévus pour la voiture et comparer leurs cotes à celles demandées.
+        - Poser le disque neuf contre l'ancien : même diamètre et même hauteur.
         - Contrôler que le disque neuf n'a reçu aucun choc.
         - Sur un disque ventilé, repérer le sens de montage.
-        - Sur un disque avec piste ABS, vérifier que l'anneau est intact.
+        - Selon HELLA, vérifier avant le montage l'état de l'anneau d'un disque avec piste ABS.
         - Regarder si le disque est revêtu : il ne se prépare pas comme un disque nu.
       source_ids:
       - oem:hella_montage_disque_20261224
@@ -399,60 +503,70 @@ entity_data:
       - oem:ate_montage_disque_20261222
       - oem:ate_changer_disque_20261224
       - oem:hella_disque_revetu_20261224
+      - oem:delphi_remplacer_disques_plaquettes_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
-        Les freins demandent une rigueur absolue. Confier le travail à un professionnel dans ces cas :
+        Les freins assurent votre sécurité. Confier le travail à un professionnel dans ces cas :
 
         - Le frein de stationnement est électrique et vous n'avez pas l'outil de diagnostic.
-        - Le disque porte le roulement de roue : un mauvais montage abîme le roulement.
+        - Le disque porte le roulement de roue.
         - Le disque reste collé au moyeu.
         - Le moyeu est abîmé ou n'est plus plan.
-        - La pédale reste molle après le montage : une purge peut être nécessaire.
+        - La pédale reste molle après le montage.
         - Les vibrations continuent après un nouveau nettoyage du moyeu.
       source_ids:
       - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_plaquettes_20261224
-      - oem:hella_montage_disque_20261224
       - oem:brembo_notice_remplacement_disque_20261222
       - oem:oem_zf_trw_brake_judder
       - oem:ate_montage_disque_20261222
-      - oem:ate_changer_disque_20261224
+      - oem:delphi_remplacer_disques_plaquettes_20261224
+      - oem:jurid_defauts_disques_20261224
+      - oem:hella_montage_disque_20261224
+      - oem:ate_freins_tambour_20261222
+      - oem:bremboparts_remplacement_kit
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever le véhicule.
-        2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Pendant le travail, ne pas appuyer sur la pédale ni serrer le frein de stationnement.
-        3. Démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
+        1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic.
+        2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+        3. Mettre des gants et un masque, puis démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
         4. Débrancher le témoin d'usure, s'il y en a un.
-        5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Déposer les plaquettes et l'étrier dans l'ordre donné par la notice, sans débrancher le flexible.
-        6. Accrocher aussitôt l'étrier au châssis, sans plier, tordre ni tendre le flexible.
+        5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
+        6. Suspendre aussitôt l'étrier au châssis avec un crochet, sans plier, tordre ni tendre le flexible.
         7. Déposer le support d'étrier s'il empêche de sortir le disque.
         8. Retirer la vis de fixation du disque, puis le disque.
         9. Si la rouille colle le disque, ne pas improviser : suivre la notice du véhicule ou du fabricant du disque, ou s'adresser à un professionnel.
       source_ids:
-      - oem:zf_epb_plaquettes_20261224
       - oem:brembo_notice_remplacement_disque_20261222
       - oem:ate_montage_disque_20261222
-      - oem:hella_montage_disque_20261224
       - oem:hella_disques_frein_20261021
+      - oem:hella_montage_disque_20261224
       - oem:ate_changer_disque_20261224
+      - oem:zf_epb_plaquettes_20261224
       - oem:ate_changer_plaquettes_20261224
+      - oem:brembo_notice_plaquettes_20261222
+      - oem:nissan_juke2024_cric_levage
+      - oem:ate_montage_plaquettes_20261224
+      - oem:bremboparts_remplacement_kit
+      - oem:ryco_entretien_voiture_quatre_filtres
+      - oem:kia_cric_20261224
       truth_level: sourced
     installation_procedure:
       content_md: |-
         1. Nettoyer la face d'appui du moyeu jusqu'au métal : ni rouille, ni saleté.
-        2. Vérifier que cette face est plane et sans dommage. N'y mettre un produit que si la notice du véhicule ou du disque le demande.
-        3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Pour le produit, suivre la notice du disque.
+        2. Vérifier que cette face est plane et sans dommage. N'y mettre ni graisse ni produit, sauf si la notice du véhicule ou du disque le demande.
+        3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Prendre le produit indiqué pour ce disque.
         4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
         5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
         6. Remonter le support d'étrier et vérifier que les guides coulissent.
-        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Sur un étrier à plusieurs pistons, quand un piston recule, un autre peut sortir : suivre la notice de l'étrier. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+        7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
         8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
         10. Rebrancher le témoin d'usure, s'il y en a un.
         11. Remettre la roue et serrer au couple du constructeur.
-        12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Pour la façon d'appuyer, suivre la notice du véhicule.
+        12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
       source_ids:
       - oem:ate_changer_disque_20261224
       - oem:hella_montage_disque_20261224
@@ -462,9 +576,11 @@ entity_data:
       - oem:ate_duree_vie_disque_20261222
       - oem:hella_disques_frein_20261021
       - oem:brembo_notice_plaquettes_20261222
-      - oem:bremboparts_remplacement_kit
       - oem:ate_montage_disque_20261222
       - oem:hella_disque_revetu_20261224
+      - oem:bremboparts_remplacement_kit
+      - oem:ate_changer_plaquettes_20261224
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -473,7 +589,7 @@ entity_data:
         - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins → finir à la clé dynamométrique.
         - **Un seul disque remplacé** : le freinage devient inégal → remplacer la paire.
         - **Anciennes plaquettes gardées** : elles abîment le disque neuf et freinent moins bien → monter des plaquettes neuves.
-        - **Marteau pour monter un disque à roulement** : le roulement peut s'abîmer → monter ce disque sans frapper ni forcer.
+        - **Disque à roulement monté au marteau** : le roulement est en danger → monter sans frapper. Selon HELLA, un mauvais montage abîme le roulement.
       source_ids:
       - oem:ate_montage_disque_20261222
       - oem:delphi_disques_voiles_20261207
@@ -481,18 +597,18 @@ entity_data:
       - oem:oem_zf_trw_brake_judder
       - oem:ate_duree_vie_disque_20261222
       - oem:ate_changer_disque_20261224
+      - oem:jurid_defauts_disques_20261224
+      - oem:delphi_remplacer_disques_plaquettes_20261224
       - oem:hella_montage_disque_20261224
       truth_level: sourced
     post_install_checks:
       content_md: |-
         - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
         - Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
-        - Vérifier qu'il n'y a pas de fuite. Ne pas rouler si les feux de stop ne s'allument pas.
-        - Faire équilibrer la roue.
+        - Vérifier qu'il n'y a pas de fuite. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
         - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
         - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
-        - Passer au banc de freinage pour contrôler le résultat.
-        - Pendant le rodage, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé. Suivre la consigne du constructeur.
+        - Pendant les premières centaines de kilomètres, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé : les freins neufs freinent moins bien.
       source_ids:
       - oem:zf_epb_plaquettes_20261224
       - oem:delphi_epb_plaquettes_20261224
@@ -500,13 +616,15 @@ entity_data:
       - oem:hella_montage_disque_20261224
       - oem:ate_disque_voile_20261222
       - oem:ate_montage_disque_20261222
-      - oem:hella_disques_frein_20261021
+      - oem:bremboparts_remplacement_kit
+      - oem:jurid_defauts_disques_20261224
+      - oem:jurid_rodage_freins_20261224
       truth_level: sourced
     faq:
       content_md: |-
         ## Quand changer les disques de frein ?
 
-        Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous. S'ils en sont proches, suivre la notice du fabricant ou demander l'avis d'un garage. Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais.
+        Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous. S'ils en sont proches, demander l'avis d'un garage. Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais.
 
         ## Comment savoir si un disque est voilé, et pourquoi ?
 
@@ -537,8 +655,9 @@ entity_data:
       - oem:ate_changer_disque_20261224
       - oem:brembo_disques_ventiles_20261222
       - oem:brembo_indications_rodage_20261207
+      - oem:jurid_defauts_disques_20261224
       truth_level: sourced
-content_hash: sha256:089b08ae4ab919e82bd3e885a3600bee29194d1e49d1f253ad44f4fc72f35fdf
+content_hash: sha256:f0b447e5e745379d8b6303d0b798d8a20c3d57685f71bec877e3afe18e978ec4
 ---
 
 ## Définition
@@ -571,14 +690,14 @@ La pédale fait serrer les plaquettes contre le disque. Le frottement change l'�
 - **Taches bleues ou sombres** sur le disque, signe d'une surchauffe.
 - **Fissures, rayures profondes ou forte rouille** sur le disque.
 
-Des vibrations peuvent avoir plusieurs causes : un disque voilé, une épaisseur devenue irrégulière, le moyeu ou le roulement. Faire contrôler les freins dès les premières vibrations. Un disque voilé rend un freinage d'urgence moins sûr.
+Des vibrations peuvent avoir plusieurs causes : un disque voilé, une épaisseur devenue irrégulière, le moyeu ou le roulement. Faire contrôler les freins dès les premières vibrations. Un disque voilé freine moins bien, ce qui compte surtout en urgence.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Critères de choix selon le véhicule
 
-- **Le véhicule** : prendre seulement un disque homologué et prévu pour la voiture.
-- **Les cotes** : elles doivent être celles demandées pour la voiture.
+- **Le véhicule** : prendre seulement un disque homologué ECE R90 et prévu pour la voiture.
+- **Les cotes** : le diamètre et la hauteur, entre autres, doivent être ceux demandés pour la voiture.
 - **Le type** : plein, ventilé, en deux parties ou avec piste ABS, selon ce que la voiture demande.
 - **Les plaquettes** : prévoir un jeu neuf avec les disques neufs.
 
@@ -594,7 +713,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 ## Entretien & bonnes pratiques
 
-Faire vérifier l'épaisseur des disques régulièrement, par exemple à chaque changement de plaquettes. Leur durée de vie n'est pas fixe : elle change avec la conduite, la charge et le trajet. Seule la mesure la donne.
+Faire vérifier l'épaisseur des disques régulièrement, par exemple à chaque changement de plaquettes. Leur durée de vie n'est pas fixe : elle change avec la conduite, la charge et le trajet.
 
 En descente, utiliser le frein moteur : les disques chauffent moins. Un usage intensif fait surchauffer les disques. Un étrier resté serré aussi : le faire contrôler. Une baisse anormale du niveau de liquide de frein peut signaler des plaquettes et des disques très usés.
 
@@ -604,17 +723,18 @@ Les deux disques d'un même essieu se remplacent toujours ensemble. Les plaquett
 
 - Mesurer l'épaisseur en plusieurs points du disque et garder la valeur la plus faible.
 - La comparer au minimum gravé sur le disque, noté MIN TH.
-- Au minimum ou en dessous, remplacer le disque. S'il en est proche, suivre la notice du fabricant ou demander l'avis d'un garage.
+- Au minimum ou en dessous, remplacer le disque. Un disque trop mince freine moins bien. S'il en est proche, demander l'avis d'un garage.
 - Remplacer aussi un disque fissuré, déformé, très rayé ou très rouillé, même s'il est assez épais.
-- Réunir un cric, des chandelles, un repousse-piston adapté à l'étrier et une clé dynamométrique.
-- Prévoir le produit de nettoyage que demande la notice du disque, des gants et un masque filtrant.
+- Réunir un cric, des chandelles, des cales pour les roues, de quoi mesurer l'épaisseur du disque, un repousse-piston adapté à l'étrier, une clé dynamométrique, un comparateur et un crochet pour suspendre l'étrier.
+- Frein de stationnement électrique : se procurer d'abord un outil de diagnostic.
+- Prévoir des gants, un masque, le produit de nettoyage demandé pour le disque, de quoi retirer un peu de liquide de frein et du liquide neuf prévu pour la voiture.
 - Suivre la notice du constructeur de la voiture : elle passe avant ces étapes.
 
 ## Précautions de sécurité
 
 Un travail mal exécuté peut faire perdre tout le freinage : au moindre doute, le confier à un professionnel.
 
-Disque plus mince que le minimum gravé dessus : le remplacer.
+Selon ATE, un disque plus mince que le minimum gravé dessus peut casser : ne pas rouler avec.
 
 Frein de stationnement électrique : ne pas toucher à l'étrier arrière sans l'outil de diagnostic.
 
@@ -628,31 +748,32 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Vérifier la pièce avant la pose
 
-- Vérifier que le disque est prévu pour la voiture et comparer ses cotes à celles demandées. Les critères de choix sont sur la [page des disques de frein](/pieces/disque-de-frein-82.html).
+- Vérifier que les [disques de frein](/pieces/disque-de-frein-82.html) sont prévus pour la voiture et comparer leurs cotes à celles demandées.
+- Poser le disque neuf contre l'ancien : même diamètre et même hauteur.
 - Contrôler que le disque neuf n'a reçu aucun choc.
 - Sur un disque ventilé, repérer le sens de montage.
-- Sur un disque avec piste ABS, vérifier que l'anneau est intact.
+- Selon HELLA, vérifier avant le montage l'état de l'anneau d'un disque avec piste ABS.
 - Regarder si le disque est revêtu : il ne se prépare pas comme un disque nu.
 
 ## Quand confier l'intervention à un professionnel
 
-Les freins demandent une rigueur absolue. Confier le travail à un professionnel dans ces cas :
+Les freins assurent votre sécurité. Confier le travail à un professionnel dans ces cas :
 
 - Le frein de stationnement est électrique et vous n'avez pas l'outil de diagnostic.
-- Le disque porte le roulement de roue : un mauvais montage abîme le roulement.
+- Le disque porte le roulement de roue.
 - Le disque reste collé au moyeu.
 - Le moyeu est abîmé ou n'est plus plan.
-- La pédale reste molle après le montage : une purge peut être nécessaire.
+- La pédale reste molle après le montage.
 - Les vibrations continuent après un nouveau nettoyage du moyeu.
 
 ## Dépose de la pièce
 
-1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic. Sur un système TRW, le faire avant de lever le véhicule.
-2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Pendant le travail, ne pas appuyer sur la pédale ni serrer le frein de stationnement.
-3. Démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
+1. Avec un frein de stationnement électrique, mettre d'abord l'étrier arrière en position de montage avec l'outil de diagnostic.
+2. Caler les roues qui restent au sol, lever le véhicule et le poser sur des chandelles. Selon Brembo, ne jamais appuyer sur la pédale ni serrer le frein de stationnement pendant le travail.
+3. Mettre des gants et un masque, puis démonter la roue. Finir un côté avant de commencer l'autre : le côté encore monté sert de modèle.
 4. Débrancher le témoin d'usure, s'il y en a un.
-5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Déposer les plaquettes et l'étrier dans l'ordre donné par la notice, sans débrancher le flexible.
-6. Accrocher aussitôt l'étrier au châssis, sans plier, tordre ni tendre le flexible.
+5. Retirer doucement le ressort de retenue : il est tendu et peut blesser. Démonter l'étrier et sortir les plaquettes, sans débrancher le flexible.
+6. Suspendre aussitôt l'étrier au châssis avec un crochet, sans plier, tordre ni tendre le flexible.
 7. Déposer le support d'étrier s'il empêche de sortir le disque.
 8. Retirer la vis de fixation du disque, puis le disque.
 9. Si la rouille colle le disque, ne pas improviser : suivre la notice du véhicule ou du fabricant du disque, ou s'adresser à un professionnel.
@@ -660,17 +781,17 @@ Les freins demandent une rigueur absolue. Confier le travail à un professionnel
 ## Pose de la pièce
 
 1. Nettoyer la face d'appui du moyeu jusqu'au métal : ni rouille, ni saleté.
-2. Vérifier que cette face est plane et sans dommage. N'y mettre un produit que si la notice du véhicule ou du disque le demande.
-3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Pour le produit, suivre la notice du disque.
+2. Vérifier que cette face est plane et sans dommage. N'y mettre ni graisse ni produit, sauf si la notice du véhicule ou du disque le demande.
+3. Préparer le disque neuf : un disque nu porte une huile de protection à enlever, un disque revêtu garde son revêtement. Prendre le produit indiqué pour ce disque.
 4. Poser le disque sur le moyeu et serrer sa vis au couple du constructeur, sans outil à percussion.
 5. Contrôler avec un comparateur que le disque tourne droit. Suivre la tolérance du constructeur.
 6. Remonter le support d'étrier et vérifier que les guides coulissent.
-7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Sur un étrier à plusieurs pistons, quand un piston recule, un autre peut sortir : suivre la notice de l'étrier. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
+7. Repousser le piston en surveillant le niveau du liquide de frein, et en retirer un peu avant si le réservoir est trop plein. Selon Brembo, quand un piston recule sur un étrier à plusieurs pistons, un autre peut sortir : les surveiller tous. Un piston lié au frein à main mécanique se recule en le tournant ou par une vis de réglage, selon le modèle.
 8. Monter les plaquettes neuves et remettre l'étrier. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, et remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
 11. Remettre la roue et serrer au couple du constructeur.
-12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Pour la façon d'appuyer, suivre la notice du véhicule.
+12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement. Si elle reste molle, ne pas rouler.
 
 ## Erreurs à éviter
 
@@ -679,30 +800,28 @@ Les freins demandent une rigueur absolue. Confier le travail à un professionnel
 - **Clé à choc sur les vis** : un serrage excessif fait vibrer les freins → finir à la clé dynamométrique.
 - **Un seul disque remplacé** : le freinage devient inégal → remplacer la paire.
 - **Anciennes plaquettes gardées** : elles abîment le disque neuf et freinent moins bien → monter des plaquettes neuves.
-- **Marteau pour monter un disque à roulement** : le roulement peut s'abîmer → monter ce disque sans frapper ni forcer.
+- **Disque à roulement monté au marteau** : le roulement est en danger → monter sans frapper. Selon HELLA, un mauvais montage abîme le roulement.
 
 ## Contrôles après la pose
 
 - Avec un frein de stationnement électrique, terminer avec l'outil de diagnostic, par l'opération de serrage des freins.
 - Vérifier le niveau du liquide de frein, entre le minimum et le maximum.
-- Vérifier qu'il n'y a pas de fuite. Ne pas rouler si les feux de stop ne s'allument pas.
-- Faire équilibrer la roue.
+- Vérifier qu'il n'y a pas de fuite. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 - Essayer la voiture à basse vitesse : pas de vibration, pas de bruit, et elle freine droit.
 - Si elle vibre, nettoyer de nouveau le moyeu et remonter.
-- Passer au banc de freinage pour contrôler le résultat.
-- Pendant le rodage, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé. Suivre la consigne du constructeur.
+- Pendant les premières centaines de kilomètres, rouler moins vite, freiner doucement et éviter tout freinage brusque ou prolongé : les freins neufs freinent moins bien.
 
 ## Marques & qualité
 
-ATE, Brembo, HELLA et TRW (marque de ZF) proposent des disques de rechange. ATE et HELLA vendent des disques revêtus contre la rouille. Brembo et HELLA vendent des disques en deux parties. Brembo indique l'homologation ECE R90 sur ses boîtes.
+Un disque de rechange existe nu ou revêtu contre la rouille. Certains modèles sont en deux parties, plus légers.
 
-Cette liste n'est pas un classement.
+En Europe, un disque de rechange doit être homologué ECE R90.
 
 ## FAQ
 
 ### Quand changer les disques de frein ?
 
-Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous. S'ils en sont proches, suivre la notice du fabricant ou demander l'avis d'un garage. Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais.
+Quand leur épaisseur arrive au minimum gravé sur le disque ou passe en dessous. S'ils en sont proches, demander l'avis d'un garage. Un disque fissuré, déformé, très rayé ou très rouillé se change aussi, même s'il est encore épais.
 
 ### Comment savoir si un disque est voilé, et pourquoi ?
 
@@ -722,7 +841,7 @@ Freiner transforme l'énergie de la voiture en chaleur. Une longue descente ou d
 
 ## Provenance & qualité
 
-Révision **proposée le 2026-12-24 (mandat MN, complément MN-1)**, sans promotion. Elle remplacera la proposition #157 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
+Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, complément MP-4)**, sans promotion. Elle remplacera la proposition #157 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Le texte affiché ne nomme plus ses sources entre parenthèses. Elles sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
@@ -730,16 +849,16 @@ Règle de comptage : TRW est une marque de ZF et compte avec elle pour un édite
 
 Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce que les sources ont en commun, puis renvoie à la notice ou à un professionnel quand le geste le demande. `no_disputed_claims` est donc à `true` (`_meta/quality-gates.md` §7). Aucune source captée ne tranche ces écarts.
 
-- **Graisse sur le moyeu** : une page HELLA conseille d'en mettre un peu. Une autre page HELLA, ATE, Brembo et ZF l'interdisent. **Non repris dans le texte affiché.**
+- **Graisse sur le moyeu** : une page HELLA, Delphi et Jurid conseillent d'en mettre un peu. Une autre page HELLA, ATE, Brembo et ZF l'interdisent. Le texte renvoie à la notice. **Non repris dans le texte affiché.**
 - **Huile contre la rouille sur le moyeu** : HELLA fait huiler puis essuyer. Brembo refuse toute huile à cet endroit. **Non repris dans le texte affiché.**
-- **Disque grippé** : HELLA et ATE admettent quelques coups légers de maillet, en caoutchouc pour HELLA. Brembo refuse la force mécanique au démontage. **Non repris dans le texte affiché.**
+- **Disque grippé** : HELLA et ATE admettent quelques coups légers de maillet, en caoutchouc pour HELLA ; Delphi fait frapper la surface de frottement au marteau. Brembo refuse la force mécanique au démontage. **Non repris dans le texte affiché.**
 - **Nettoyage** : ATE dégraisse le disque nu et brosse le moyeu avec une brosse métallique. Brembo refuse les brosses dures et tient les dégraissants à l'écart des pièces de frottement. **Non repris dans le texte affiché.**
 - **Seuil de remplacement** : ATE remplace dès que l'épaisseur approche du minimum. HELLA et Brembo remplacent au minimum ou en dessous. Seul ce dernier point est commun. **Non repris dans le texte affiché.**
 - **Vibrations** : pour ATE, elles signalent un disque probablement voilé. Delphi et ZF distinguent le voile de l'épaisseur irrégulière. **Non repris dans le texte affiché.**
 - **Moyeu qui n'est plus plan** : ZF le remplace aussitôt. Brembo admet une remise en état. **Non repris dans le texte affiché.**
 - **Étrier à plusieurs pistons** : une page Brembo recule un piston en calant les autres ; une autre page Brembo les recule tous ensemble. **Non repris dans le texte affiché.**
 - **Mesures** : le nombre de points de mesure, le voile admis et la façon de le mesurer changent d'un éditeur à l'autre. **Non repris dans le texte affiché.**
-- **Rodage** : 200 kilomètres pour ATE et une notice Brembo, 200 à 300 pour HELLA, environ 300 pour une autre page Brembo. **Non repris dans le texte affiché.**
+- **Rodage** : 200 kilomètres pour ATE et une notice Brembo, 200 à 300 pour HELLA, 300 pour Jurid et Delphi, environ 300 pour une autre page Brembo. Le texte dit « les premières centaines de kilomètres ». **Non repris dans le texte affiché.**
 - **Pédale après montage** : HELLA limite l'appui aux deux tiers de la course. ATE et Brembo font pomper sans donner de limite. **Non repris dans le texte affiché.**
 - **Qui peut faire le travail** : Brembo et HELLA parlent de professionnels seulement. ATE s'adresse aussi au particulier. **Non repris dans le texte affiché.**
 
@@ -747,10 +866,21 @@ Aucun de ces points n'est affirmé dans le texte affiché. Il dit seulement ce q
 
 Aucune valeur de réglage, d'épaisseur ou de distance dans le texte affiché.
 
-### Consignes à un seul éditeur
+### Précautions à un seul éditeur, à confirmer
 
-Plusieurs précautions n'ont qu'un éditeur, par exemple les chandelles (ATE) ou la pédale à ne pas toucher pendant le travail (Brembo). Elles restent dans le texte et sont à qualifier par le département 11, comme la liste des signes de panne.
+Elles sont affichées « Selon … » et remises au département 11 :
+
+- un disque trop mince peut casser (ATE) ; HELLA et Jurid demandent aussi de ne pas passer sous le minimum, sans parler de casse ;
+- ne pas toucher à la pédale ni au frein de stationnement pendant le travail (Brembo) ;
+- un piston qui recule peut en faire sortir un autre (Brembo) ;
+- un mauvais montage abîme le roulement porté par le disque (HELLA) ;
+- anneau ABS contrôlé avant le montage (HELLA) ;
+- feux stop contrôlés, ne pas rouler s'ils restent éteints (Brembo).
+
+### Précautions propres à un système, hors du texte
+
+Frein de stationnement électrique TRW (notice ZF) : mettre l'étrier en position de montage avant de lever le véhicule. À remettre au département 11.
 
 ### Absents, faute de source suffisante
 
-Comparer le diamètre du disque neuf et de l'ancien (HELLA parle seulement des cotes demandées) ; câble du frein à main ; tôle de protection qui frotte ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; produit à mettre sur le moyeu ; usinage d'un disque. Aucun fait ne vient d'une vidéo.
+À un seul éditeur, à confirmer : équilibrage de la roue après la pose (Brembo) ; contrôle au banc de freinage (HELLA) ; purge si la pédale reste molle (ATE). Câble du frein à main ; tôle de protection qui frotte ; couples de serrage ; épaisseurs ; durée de vie ; distance de rodage ; usinage d'un disque. Aucun fait ne vient d'une vidéo.

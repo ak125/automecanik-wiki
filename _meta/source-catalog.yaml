@@ -6103,3 +6103,465 @@ sources:
       Gammes servies : filtre-a-huile.
       Portée : article de vente en anglais, daté du 21 octobre 2024. Chiffre de filtration à ne pas reprendre.
       Passage : « includes a silicone anti-drain valve that keeps the oil filter full of oil between start-ups »
+  - slug: hella_pompe_direction_20261224
+    title: 'HELLA — Pompe de direction assistée entraînée par courroie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b49fce227abb23ec65bf75784c7d4ebc0625314edcba865f35cba7e1c6846bd6
+      expected_sha256: 'sha256:a9032b0e555fd99e40205e32ff16784a0d126b73698ed458da220ba366f9601d'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/hella-com-wl-mx-hella-pompe-direction-20261224-b49fce22.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur la pompe de direction assistée (capture RAW du 2026-12-24, sha256:a9032b0e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/hydraulic-steering-pump/
+      Passages retenus : pompe entraînée par courroie ; courroie abîmée ou mal tendue et défaut d'assistance ; tension selon le constructeur.
+      Portée : générique, pompes de direction hydrauliques.
+      Ne fonde PAS : une tension, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_courroie_20261224
+    title: 'Wikipedia FR — Courroie'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47362671bbaa6b51de2b53d58f4a40096b114d5dc747e07e9c9b3d9b39ba0a36
+      expected_sha256: 'sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/fr-wikipedia-org-wl-mx-wikipedia-courroie-20261224-47362671.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la courroie (capture RAW du 2026-12-24, sha256:f09370ee…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Courroie
+      Passages retenus : rôle du galet tendeur ; courroie détendue pour la mise en place, tendue en marche ; sifflement et rupture.
+      Portée : générique, toutes machines ; passages propres à l'automobile signalés.
+      Ne fonde PAS : une tension, un intervalle, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_distribution_20261224
+    title: 'Wikipedia FR — Distribution (moteur à explosion)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7ed46d960b993ad9419c7e50539e2ab433dce41f97e592597871cf64348ec34d
+      expected_sha256: 'sha256:55d126a8fe9165176d7042f9e2549c21c57771976b166a33a61a7aa03a3393b3'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/fr-wikipedia-org-wl-mx-wikipedia-distribution-20261224-7ed46d96.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution (capture RAW du 2026-12-24, sha256:55d126a8…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_(moteur)
+      Passages retenus : chaîne ou courroie entre vilebrequin et arbre à cames ; entretien moins fréquent de la chaîne mais vérification selon le constructeur ; chaîne allongée, tendeur défectueux.
+      Portée : générique, moteurs à explosion.
+      Ne fonde PAS : un intervalle, une méthode de calage, une durée de vie ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_circuit_huile_20261224
+    title: 'MAHLE — Circuit d''huile du moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-41323bfdeb6627416d4705490753e14b7769c1ca83b1bd5ce1687f9b8274db72
+      expected_sha256: 'sha256:109ae694a3b3a636508d706916cb0776b491e7123be70ff9283e3b7bf676d2f1'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/workshop-heroes-mahle-com-wl-mx-mahle-running-20261224-41323bfd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le circuit d'huile (capture RAW du 2026-12-24, sha256:109ae694…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/running-smoothly
+      Passages retenus : huile à changer aux intervalles prévus ; filtre à changer avec l'huile ; manque d'huile et casse du moteur.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un intervalle chiffré ni un lien avec la chaîne de distribution.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_montage_arbre_a_cames_20261224
+    title: 'MAHLE — Montage d''un arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7aa7c49c0229f72247777b87cf587ec85479dcb1d54058f799a985792e800631
+      expected_sha256: 'sha256:e364823234cc6784d5cee9a8da7fe54f881de3d5c5f485dfdd8fb80d599b477e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/mahle-aftermarket-com-wl-mx-mahle-pose-aac-20261224-7aa7c49c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE sur le montage d'un arbre à cames (capture RAW du 2026-12-24, sha256:e3648232…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.mahle-aftermarket.com/na/en/support/installation-tips/camshaft-installation.jsp
+      Passages retenus : les conseils ne remplacent pas la méthode du constructeur ; propreté, contrôle des pièces voisines, rotation libre.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un couple, une méthode de calage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_capteur_arbre_a_cames_20261224
+    title: 'HELLA — Capteur de position d''arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d7044e7a825f88f54279d972caf93188a267185c19f8301baf703e5e34ca86b1
+      expected_sha256: 'sha256:0771abbef1a0765d40c886dfd9c8a01c8db95c0b126e6061c637791e7cbd8d9e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-capteur-aac-20261224-d7044e7a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur le capteur d'arbre à cames (capture RAW du 2026-12-24, sha256:0771abbe…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/sensors-and-actuators/camshaft-position-sensor/
+      Passages retenus : démarrage difficile, voyant moteur, code défaut quand le capteur est en panne.
+      Portée : générique, capteur.
+      Ne fonde PAS : une panne de la chaîne, de la poulie ou du déphaseur.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_vw_up_puissance_20261224
+    title: 'HELLA — VW Up, Seat Mii, Skoda Citigo : manque de puissance'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a269e9e5e5eb58f6c9c96a3cb4cadaf3a8b5754d73ac08d59c16314b3c87c5a8
+      expected_sha256: 'sha256:08fd661e24cf6f6e4a812df4afe38d09c1f06daa7e797a292e37a6f99e9900c0'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-vw-up-20261224-a269e9e5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur un manque de puissance (capture RAW du 2026-12-24, sha256:08fd661e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/bi/vw-up-seat-mii-skoda-citigo-engine-performance-poor/
+      Passages retenus : canaux d'huile bouchés et calage variable de l'arbre à cames perturbé.
+      Portée : VW Up, Seat Mii, Skoda Citigo seulement.
+      Ne fonde PAS : un symptôme général ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_montage_alternateur_20261224
+    title: 'MAHLE — Montage de l''alternateur et de sa poulie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0e724c0612bc17eaa81694bd5719ab50ebb7be1b4f10d3b085e8ddf581e04627
+      expected_sha256: 'sha256:1c1669109f889d5f4c587d40226705f1569a6f076664051d84013440759ebc57'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/workshop-heroes-mahle-com-wl-mx-mahle-alternateur-20261224-0e724c06.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le montage d'un alternateur (capture RAW du 2026-12-24, sha256:1c166910…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/tips-for-short-circuit-2
+      Passages retenus : pas de clé à chocs sur l'écrou de poulie ; outil de blocage et clé dynamométrique ; ancienne poulie à contrôler, alignement.
+      Portée : alternateurs de type MG, atelier.
+      Ne fonde PAS : un couple général, un symptôme de la poulie à roue libre ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_roue_libre_20261224
+    title: 'Wikipedia FR — Roue libre'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c9c043caecc2869f08a04906baa522dd9708d536651efdb9ac27dd883a8cba4e
+      expected_sha256: 'sha256:3e2fc53b5f171d1198437ecbff7c1a4e8a0e1bb51c81a8a32bcadc60824696f5'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/fr-wikipedia-org-wl-mx-wikipedia-roue-libre-20261224-c9c043ca.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la roue libre (capture RAW du 2026-12-24, sha256:3e2fc53b…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Roue_libre
+      Passages retenus : principe de la roue libre : l'organe entraîné peut continuer de tourner librement.
+      Portée : générique, tous mécanismes.
+      Ne fonde PAS : un fait propre à l'alternateur, un symptôme ni une méthode de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_distribution_variable_20261224
+    title: 'Wikipedia FR — Distribution variable'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2f37e73c9ef1dddfd9ec0f31a592b3b4db8331af0b3056796b02a3af76ef62c4
+      expected_sha256: 'sha256:0e35f95ac8a34eea85fc62caa5557e9086ec654a98fc380f1c459cf52424afe4'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/fr-wikipedia-org-wl-mx-wikipedia-distri-variable-20261224-2f37e73c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution variable (capture RAW du 2026-12-24, sha256:0e35f95a…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_variable
+      Passages retenus : arbre à cames entraîné par le vilebrequin ; déphaseur qui avance ou retarde l'arbre à cames.
+      Portée : générique, moteurs à distribution variable.
+      Ne fonde PAS : un symptôme, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_huile_moteur_20261224
+    title: 'Delphi — Choisir une huile moteur adaptée'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-738dca729a032d554126945a98172ceb1b896e6e686d68200a0da6abad3321c0
+      expected_sha256: 'sha256:296828a413ca147866e4cbc6f975ff8d4e62b25f007c29397322987e16f754b2'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-mx-delphi-huile-20261224-738dca72.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur l'huile moteur inadaptée (capture RAW du 2026-12-24, sha256:296828a4…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/gbr/en/toolbox/what-happens-if-you-use-poor-quality-oil
+      Passages retenus : une bonne huile ne convient pas à toutes les voitures ; norme donnée par la notice du constructeur.
+      Portée : générique, moteurs essence et diesel.
+      Ne fonde PAS : un lien avec la distribution, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+
+  - slug: wikipedia_fr_bougie_allumage_20261224
+    title: 'Wikipedia FR — Bougie d''allumage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-33123d5d6b5bdc22bad3f638eb91a0ab3709a573a348aead06366b9446383997
+      expected_sha256: 'sha256:376292593a022bf4e94aaf9aeb843c25354a52e68cbe4419d74970bf10de028d'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/fr-wikipedia-org-wl-mz-bougie-allumage-wikipedia-20261224-33123d5d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie d'allumage (capture RAW du 2026-12-24, sha256:37629259…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_d%27allumage
+      Passages retenus : rôle de la bougie ; moteurs à allumage commandé seulement ; écartement fixé par le constructeur ; indice thermique ; serrage au couple ; encrassement par l'huile.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un couple ou un écartement pour un véhicule, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+    title: 'Nissan Qashqai e-POWER (2024) — Éviter d''endommager le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6b0c0429deadfb7be236ee617214434da13b7b1be29f6f4e2316d2e187bfcdab
+      expected_sha256: 'sha256:5fd96e3fbd4bb32f222d3d9a76ffd5110452a43792ede76c7296f950b48ddf7e'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/nissan-fr-wl-mz-allumage-nissan-catalyseur-dommage-20261224-6b0c0429.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le catalyseur (capture RAW du 2026-12-24, sha256:5fd96e3f…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/pour-viter-tout-risque-dendommagement-1.shtml
+      Passages retenus : arrêter de conduire en cas de ratés ; carburant non brûlé qui surchauffe le catalyseur ; faire vérifier le véhicule rapidement.
+      Portée : Qashqai e-POWER 2024, essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_cd_proceed2021_catalyseur_20261224
+    title: 'Kia — Précautions pour le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-91f7d3ae4a30e5e4d33e0c40c1467c8cfe460d482ead49a34d8af3ac4b666b06
+      expected_sha256: 'sha256:c587db67d67272de38a0229a3079513629f1dd83d7cbf1cd81ce91dcbfb61335'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-catalyseur-20261224-91f7d3ae.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le catalyseur (capture RAW du 2026-12-24, sha256:c587db67…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/en_GB/topics/chapter8_22.html
+      Passages retenus : ne pas utiliser le véhicule en cas de ratés ou de perte de puissance ; ratés qui abîment le catalyseur.
+      Portée : notice Kia, moteur à essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_aygo_rates_bougies_20261224
+    title: 'HELLA — Toyota Aygo, ratés d''allumage'
+    type: oem_technical_page                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-135d684817eb0cea5b7b4fc1dba3b88e3c1435f4e431a868dd0517c613790476
+      expected_sha256: 'sha256:3d2a9a8b7332cee8239817d71bce2bad00f5a5927051c827b14e7b639cc2afbc'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-mz-allumage-hella-aygo-20261224-135d6848.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil d'atelier HELLA sur la Toyota Aygo (capture RAW du 2026-12-24, sha256:3d2a9a8b…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/bi/toyota-aygo-misfire-engine-starts-poorly/
+      Passages retenus : dépôts de calamine sur les bougies ; ratés, démarrage difficile, voyant moteur ; lecture puis effacement des codes défaut.
+      Portée : Toyota Aygo.
+      Ne fonde PAS : un intervalle, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_dee2024_haute_tension_20261224
+    title: 'Kia — Démarrage de secours, haute tension de l''allumage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-702687df4731cb176d50504b20e2bd4b4c5a1666760acbdb905a01ed29c7318c
+      expected_sha256: 'sha256:d63de6ebbc10885d82ec64baa038bd3a26fa5a4540b1fe4d49cf66dd77a915de'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-haute-tension-202612-702687df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le démarrage de secours (capture RAW du 2026-12-24, sha256:d63de6eb…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/DEE/2024/fr_FR/topics/chapter8_4_1.html
+      Passages retenus : le circuit d'allumage fonctionne en haute tension ; ne jamais le toucher contact mis.
+      Portée : notice Kia.
+      Ne fonde PAS : une méthode de remplacement, une valeur de tension ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: nissan_xtrail2024_temoin_defaut_20261224
+    title: 'Nissan X-Trail (2024) — Témoin d''indication de défaut'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1d08e2df8c82c45835681b1d8fdf43980ae034990e7aa46ea86495703a82e8a4
+      expected_sha256: 'sha256:f0fc2cfa548b135c3577c15444b7b4d6c0933bfac80f3ffe18b7cf1d7c39bfee'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/nissan-fr-wl-mz-allumage-nissan-temoin-defaut-20261224-1d08e2df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le témoin de défaut du moteur (capture RAW du 2026-12-24, sha256:f0fc2cfa…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/tmoin-lumineux-de-dfaut-1.shtml
+      Passages retenus : témoin qui clignote moteur tournant : dysfonctionnement possible, vérification immédiate.
+      Portée : X-Trail 2024.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_allumeur_20261224
+    title: 'Wikipedia FR — Allumeur'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-18ac448443860de5d416960704512a8f6ef15fb375d539931c96e90208a124d5
+      expected_sha256: 'sha256:fc26af307b53321850b61d6718e26ec06469c14289f34087902a79a4e726e128'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-allumeur-20261224-18ac4484.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumeur (capture RAW du 2026-12-24, sha256:fc26af30…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumeur
+      Passages retenus : haute tension répartie entre les bougies selon l'ordre d'allumage ; fils à rebrancher dans le bon ordre.
+      Portée : générique, allumeurs mécaniques.
+      Ne fonde PAS : un ordre d'allumage pour un véhicule ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_allumage_moteur_20261224
+    title: 'Wikipedia FR — Allumage (moteur)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-afd8c250ce9bf62aa53dddbcc8e971c2e36c575638797a94b65b06d199fd6c4e
+      expected_sha256: 'sha256:b35c57140dbeeb870f3f63a5f7343ae62f357a551cf3a6b8aec0e5142e7f9ded'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-moteur-20261224-afd8c250.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumage d'un moteur (capture RAW du 2026-12-24, sha256:b35c5714…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumage_(moteur)
+      Passages retenus : faisceau haute tension : fils isolés qui portent l'énergie aux bougies ; bobines posées sur les bougies, sans fils.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un symptôme, une résistance ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: renault_lavage_compartiment_moteur_20261224
+    title: 'Renault — Entretien de la carrosserie, lavage du compartiment moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7851601e766720c6cc33e9384204955a753b7507db7d9c7fe883329aa932ed32
+      expected_sha256: 'sha256:b5020df2e9f61e95e35a3afb782636ac787a4e5f3279de6c75593ed7bd8950de'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/user-manual-renault-com-wl-mz-allumage-renault-lavage-moteur-7851601e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur le lavage de la voiture (capture RAW du 2026-12-24, sha256:b5020df2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/section-4-maintenance/bodywork-maintenance-8
+      Passages retenus : jamais de jet haute pression dans le compartiment moteur : risque pour le circuit électrique.
+      Portée : notice Renault.
+      Ne fonde PAS : un symptôme d'allumage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_bougie_prechauffage_20261224
+    title: 'Wikipedia FR — Bougie de préchauffage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0642dde7841d2178a05fb0259fad890f3cd737d358d49b9210dde6eba57f1da1
+      expected_sha256: 'sha256:1e6d5ea2cf545d920125b47529ff7437537f6ac896647e40dab27c3acb38121a'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/fr-wikipedia-org-wl-mz-prechauffage-wikipedia-20261224-0642dde7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie de préchauffage (capture RAW du 2026-12-24, sha256:1e6d5ea2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_de_pr%C3%A9chauffage
+      Passages retenus : rôle dans un diesel ; point chaud ; post-chauffage ; démarrage difficile sans préchauffage.
+      Portée : générique, moteurs diesel.
+      Ne fonde PAS : une méthode de remplacement, une valeur ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_voyant_prechauffage_20261224
+    title: 'Kia — Voyant de préchauffage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-586aa458917891cf27847d10f4c456561b905848f4fe26a2cf839440205d2f23
+      expected_sha256: 'sha256:32dc853edc84d48b6cb8316a5f51f1eba64801d950017cc0b63672339ac277cf'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-mz-prechauffage-kia-voyant-20261224-586aa458.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le voyant de préchauffage (capture RAW du 2026-12-24, sha256:32dc853e…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/doc/77877899-7c15-4284-8936-c1f0ad99ff77/topics/chapter4_13_2.html
+      Passages retenus : voyant qui reste allumé ou clignote moteur chaud : défaut possible du préchauffage, contrôle en atelier.
+      Portée : notice Kia, diesel.
+      Ne fonde PAS : une cause précise de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: renault_voyants_prechauffage_20261224
+    title: 'Renault — Voyants, préchauffage diesel'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e54c61e470bd1c408c649585302a216e8c68ffa2be742b1a6a851c3d36eae98c
+      expected_sha256: 'sha256:a21f30d601f6da4200c77d53c2db81462f860bae18cb1061a7a77b8b25ffd1fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-mz-prechauffage-renault-voyants-2-e54c61e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur les voyants (capture RAW du 2026-12-24, sha256:a21f30d6…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/content/xfk/getting-know-your-vehicle/warning-lights
+      Passages retenus : voyant de préchauffage : bougies en marche, extinction quand le préchauffage est fini.
+      Portée : notice Renault, diesel.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.

@@ -1035,3 +1035,105 @@ def test_non_json_historical_numbers_are_preserved_but_not_reported_as_valid(tmp
     assert row['withdrawal_authorized'] is False
     json.dumps(row, allow_nan=False)
     assert out.read_bytes() == before
+
+
+# ========================================================================
+# Dates de la fiche (mandat MO-5)
+# ========================================================================
+
+_DATED_FICHE = """---
+schema_version: 1.0.0
+id: gamme:x-slug
+entity_type: gamme
+slug: x-slug
+title: X Slug
+lang: fr
+{dates}review_status: approved
+exportable:
+  rag: false
+  seo: true
+  support: false
+---
+corps
+"""
+
+# Octets écrits par le builder de d95ea1d0 (avant ce champ) pour la fiche sans date.
+_EXPORT_WITHOUT_DATES = """{
+  "entity_id": "gamme:x-slug",
+  "entity_type": "gamme",
+  "schema_version": "1.1.0",
+  "projection_contract_version": "1.0.0",
+  "source_wiki_commit": "abc1234",
+  "wiki_path": "wiki/gamme/x-slug.md",
+  "content_hash": "sha256:521c6b0820edcbb8752b3e93f0691084c2059f515829707d4b175b9c884824f5",
+  "generated_at": "2026-06-27T00:00:00+00:00",
+  "builder_version": "1.1.0",
+  "facts": [],
+  "sources": [],
+  "blocks": [],
+  "roles_allowed": [
+    "R3_CONSEILS",
+    "R4_REFERENCE",
+    "R6_GUIDE_ACHAT"
+  ],
+  "consumers_allowed": [
+    "seo",
+    "rag"
+  ]
+}
+"""
+
+
+def _export_dated(tmp_path: Path, dates: str) -> tuple[dict, bytes]:
+    src = tmp_path / "wiki" / "gamme" / "x-slug.md"
+    src.parent.mkdir(parents=True, exist_ok=True)
+    src.write_bytes(_DATED_FICHE.replace("{dates}", dates).encode("utf-8"))
+    payload = builder.build_export(src, tmp_path, "abc1234", "2026-06-27T00:00:00+00:00")
+    assert payload is not None
+    return payload, builder._write_export(payload, tmp_path).read_bytes()
+
+
+def test_fiche_without_dates_exports_the_same_bytes_as_before(tmp_path: Path) -> None:
+    _payload, raw = _export_dated(tmp_path, "")
+    assert raw == _EXPORT_WITHOUT_DATES.encode("utf-8")
+
+
+def test_fiche_dates_are_copied_verbatim(tmp_path: Path) -> None:
+    payload, _raw = _export_dated(
+        tmp_path, "updated_at: '2026-06-01'\nreviewed_at: '2026-06-13T08:16:22+00:00'\n")
+    assert payload["updated_at"] == "2026-06-01"
+    assert payload["reviewed_at"] == "2026-06-13T08:16:22+00:00"
+    _validate(payload)
+
+
+@pytest.mark.parametrize("reviewed", ["", "reviewed_at: null\n"])
+def test_unreviewed_fiche_has_no_reviewed_at(tmp_path: Path, reviewed: str) -> None:
+    """La date de modification ne remplace jamais une relecture absente."""
+    payload, _raw = _export_dated(tmp_path, "updated_at: '2026-06-01'\n" + reviewed)
+    assert payload["updated_at"] == "2026-06-01"
+    assert "reviewed_at" not in payload
+    _validate(payload)
+
+
+def test_reviewed_fiche_without_updated_at_does_not_get_one(tmp_path: Path) -> None:
+    payload, _raw = _export_dated(tmp_path, "reviewed_at: '2026-06-13T08:16:22Z'\n")
+    assert payload["reviewed_at"] == "2026-06-13T08:16:22Z"
+    assert "updated_at" not in payload
+
+
+@pytest.mark.parametrize("field, value", [("updated_at", "2026-06-01"), ("reviewed_at", "2026-06-13T08:16:22Z")])
+def test_unquoted_date_is_refused(tmp_path: Path, field: str, value: str) -> None:
+    """YAML convertit une date sans guillemets : ce n'est plus le texte de la fiche."""
+    with pytest.raises(click.ClickException, match=field):
+        _export_dated(tmp_path, f"{field}: {value}\n")
+
+
+@pytest.mark.parametrize("field, value", [
+    ("updated_at", None), ("updated_at", ""), ("updated_at", "18/06/2024"),
+    ("reviewed_at", None), ("reviewed_at", ""), ("reviewed_at", "2026-06-13"),
+])
+def test_schema_rejects_malformed_fiche_dates(field: str, value) -> None:
+    import jsonschema
+
+    with pytest.raises(jsonschema.ValidationError):
+        _validate({**_valid_payload(), field: value})

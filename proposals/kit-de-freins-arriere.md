@@ -421,7 +421,7 @@ entity_data:
         - **Voiture qui tire d'un côté** : les roues ne freinent plus autant à gauche et à droite.
         - **Frein à main moins ferme** : les mâchoires ou le tambour peuvent être usés.
         - **Niveau du liquide de frein qui baisse vite** : un cylindre de roue peut fuir. Selon ATE, la fuite peut rester cachée dans le tambour, sans trace à l'extérieur. Ne pas rouler et faire réparer le frein.
-        - **Roue arrière qui se bloque** : c'est dangereux, selon ZF la voiture peut déraper. Ne plus rouler et faire contrôler le frein.
+        - **Roue arrière qui se bloque** : c'est dangereux. Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein.
       source_ids:
       - oem:ate_freins_tambour_20261222
       - oem:zf_frein_tambour_produits_20261222
@@ -583,7 +583,7 @@ entity_data:
       content_md: |-
         1. Kit avec cylindre : placer le cylindre neuf, rebrancher le tuyau, puis serrer à la valeur donnée par le constructeur.
         2. Graisser seulement les points indiqués par le fabricant. Pas de graisse sur les garnitures ni dans le tambour : la voiture freinerait mal.
-        3. Raccrocher le câble du frein à main, puis mettre le kit en place. Kit à assembler : remettre les ressorts dans l'ordre donné par la notice.
+        3. Raccrocher le câble du frein à main, puis mettre le kit en place. Kit à assembler : remettre les ressorts dans l'ordre donné par le fabricant.
         4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur, puis remonter le tambour.
         5. Refaire les mêmes gestes sur l'autre roue arrière.
         6. Kit avec cylindre, une fois les deux tambours remontés : rouvrir le circuit et le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. L'ordre des roues est dans la notice du véhicule. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.
@@ -734,7 +734,7 @@ entity_data:
         source_ids:
         - oem:brembo_notice_machoires_kit_20261222
         - oem:ate_fuite_liquide_20261224
-content_hash: sha256:fa3c02d0943573a0a863d615f99ec9f0111751dd8387e3828ea4b33e7db10c05
+content_hash: sha256:a7bc895a2a92bc6333fb1c8030bc5cd25501196cc989a9b8ed5a27b7a9bd6c57
 ---
 
 ## Définition
@@ -767,7 +767,7 @@ La pédale met le liquide de frein sous pression. Le cylindre de roue pousse les
 - **Voiture qui tire d'un côté** : les roues ne freinent plus autant à gauche et à droite.
 - **Frein à main moins ferme** : les mâchoires ou le tambour peuvent être usés.
 - **Niveau du liquide de frein qui baisse vite** : un cylindre de roue peut fuir. Selon ATE, la fuite peut rester cachée dans le tambour, sans trace à l'extérieur. Ne pas rouler et faire réparer le frein.
-- **Roue arrière qui se bloque** : c'est dangereux, selon ZF la voiture peut déraper. Ne plus rouler et faire contrôler le frein.
+- **Roue arrière qui se bloque** : c'est dangereux. Selon ZF, la voiture peut déraper : ne plus rouler et faire contrôler le frein.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -851,7 +851,7 @@ Confier le travail à un professionnel dans ces cas :
 
 1. Kit avec cylindre : placer le cylindre neuf, rebrancher le tuyau, puis serrer à la valeur donnée par le constructeur.
 2. Graisser seulement les points indiqués par le fabricant. Pas de graisse sur les garnitures ni dans le tambour : la voiture freinerait mal.
-3. Raccrocher le câble du frein à main, puis mettre le kit en place. Kit à assembler : remettre les ressorts dans l'ordre donné par la notice.
+3. Raccrocher le câble du frein à main, puis mettre le kit en place. Kit à assembler : remettre les ressorts dans l'ordre donné par le fabricant.
 4. Régler l'écart entre les mâchoires et le tambour avec la méthode du constructeur, puis remonter le tambour.
 5. Refaire les mêmes gestes sur l'autre roue arrière.
 6. Kit avec cylindre, une fois les deux tambours remontés : rouvrir le circuit et le purger avec le liquide neuf, jusqu'à ne plus voir de bulles. L'ordre des roues est dans la notice du véhicule. Selon ATE, éviter la purge par dépression : de l'air peut entrer dans le circuit.

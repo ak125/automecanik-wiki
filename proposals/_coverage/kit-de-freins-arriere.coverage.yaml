@@ -468,7 +468,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-failure-symptoms-059
   section: '## Symptômes & diagnostic'
-  text_anchor: selon ZF la voiture peut déraper
+  text_anchor: Selon ZF, la voiture peut déraper
   source_slug: zf_tambour_bloque_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -1580,7 +1580,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: kit-arriere-installation-procedure-198
   section: '## Pose de la pièce'
-  text_anchor: remettre les ressorts dans l'ordre donné par la notice
+  text_anchor: remettre les ressorts dans l'ordre donné par le fabricant
   source_slug: brembo_notice_machoires_20261222
   evidence_type: oem_technical_page
   confidence: high

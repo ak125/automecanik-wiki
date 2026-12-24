@@ -560,7 +560,7 @@ entity_data:
         8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, sinon la voiture peut mal freiner. Remplacer des plaquettes souillées.
         9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
         10. Rebrancher le témoin d'usure, s'il y en a un.
-        11. Remettre la roue et serrer au couple du constructeur.
+        11. Remettre la roue et serrer au couple du constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
         12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement : selon ATE, sans cela, le premier freinage ne marche pas. Si elle reste molle, ne pas rouler.
         13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
       source_ids:
@@ -577,6 +577,7 @@ entity_data:
       - oem:bremboparts_remplacement_kit
       - oem:ate_changer_plaquettes_20261224
       - oem:jurid_defauts_disques_20261224
+      - oem:kia_cric_20261224
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -824,7 +825,7 @@ Les freins assurent votre sécurité. Confier le travail à un professionnel dan
 8. Monter les plaquettes neuves et remettre l'étrier. Selon ATE, avec les anciennes, le freinage peut perdre beaucoup d'efficacité. Garder les plaquettes et le disque à l'abri de l'huile et de la graisse, sinon la voiture peut mal freiner. Remplacer des plaquettes souillées.
 9. Vérifier que le flexible n'est pas tordu et qu'il tient dans son support.
 10. Rebrancher le témoin d'usure, s'il y en a un.
-11. Remettre la roue et serrer au couple du constructeur.
+11. Remettre la roue et serrer au couple du constructeur. Selon Kia, la roue doit être bien plaquée et ses vis sans huile ni graisse, sinon elle peut se détacher.
 12. Avant de rouler, appuyer plusieurs fois sur la pédale jusqu'à ce qu'elle se déplace normalement : selon ATE, sans cela, le premier freinage ne marche pas. Si elle reste molle, ne pas rouler.
 13. Selon Brembo, vérifier que les feux stop s'allument et ne pas rouler s'ils restent éteints.
 
@@ -883,6 +884,8 @@ Révision **proposée le 2026-12-24 (mandat MN, complément MN-1 ; mandat MP, co
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
 
 Dangers complétés (mandat MV, 2026-12-24) : la graisse ou l'huile sur les plaquettes et le disque peut faire mal freiner la voiture (Brembo et HELLA, donc sans nom) ; le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
+
+Second passage (mandat MV, complément MV-2, 2026-12-24) : la perte d'une roue mal plaquée ou dont les vis sont graissées est écrite à l'étape où l'on serre les roues, avec « Selon Kia » (notice K5 2025, consigne générale) ; ZF dit seulement que des vis peuvent se desserrer si le moyeu est sale. La couverture cite chaque phrase ajoutée.
 
 ### Écarts entre sources
 

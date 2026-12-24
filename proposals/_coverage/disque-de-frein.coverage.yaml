@@ -2210,3 +2210,43 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: pending_capture
+- claim_id: disque-installation-procedure-277
+  section: '## Pose de la pièce'
+  text_anchor: sinon elle peut se détacher
+  source_slug: kia_cric_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-278
+  section: '## Pose de la pièce'
+  text_anchor: sinon la voiture peut mal freiner
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-279
+  section: '## Pose de la pièce'
+  text_anchor: sinon la voiture peut mal freiner
+  source_slug: hella_montage_disque_20261224
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture
+- claim_id: disque-installation-procedure-280
+  section: '## Pose de la pièce'
+  text_anchor: selon ATE, sans cela, le premier freinage ne marche pas
+  source_slug: ate_changer_plaquettes_20261224
+  evidence_type: brochure_marketing
+  confidence: medium
+  source_policy: 2_medium_concordant
+  source_status: pending_capture
+- claim_id: disque-post-install-checks-281
+  section: '## Contrôles après la pose'
+  text_anchor: Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage
+  source_slug: brembo_notice_remplacement_disque_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: pending_capture

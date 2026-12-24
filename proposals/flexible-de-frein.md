@@ -386,7 +386,7 @@ entity_data:
     removal_procedure:
       content_md: |-
         1. Mettre des gants. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
+        2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
         3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur.
         4. Dévisser les deux bouts du flexible dans l'ordre donné par le constructeur.
         5. Retirer le flexible. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
@@ -445,7 +445,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-        - Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible.
+        - Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Tourner le volant à fond à gauche, puis à droite : le flexible ne doit ni se tendre ni toucher une pièce.
         - Si tout est bon, faire un premier essai sans freiner brusquement.
       source_ids:
@@ -638,7 +638,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Dépose de la pièce
 
 1. Mettre des gants. Garer la voiture sur un sol plat et caler les roues qui restent au sol.
-2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
+2. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
 3. Placer le récipient sous le flexible, puis fermer le circuit avec la méthode du constructeur.
 4. Dévisser les deux bouts du flexible dans l'ordre donné par le constructeur.
 5. Retirer le flexible. Rincer tout de suite à l'eau le liquide tombé sur la carrosserie : il abîme la peinture.
@@ -665,7 +665,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale est ferme et ne descend pas peu à peu.
-- Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible.
+- Vérifier le niveau du liquide et l'absence de fuite, surtout aux deux bouts du flexible. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Tourner le volant à fond à gauche, puis à droite : le flexible ne doit ni se tendre ni toucher une pièce.
 - Si tout est bon, faire un premier essai sans freiner brusquement.
 
@@ -708,6 +708,8 @@ Seulement avec de l'expérience et le bon matériel : il faut ouvrir puis purger
 Révision **proposée le 2026-12-24 (mandat MR)**, sans promotion. Elle remplacera la proposition #164 : le contenu est réparti dans les champs de `_meta/source-policy.md` §9.4. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. TRW est une marque de ZF et compte avec elle pour un éditeur ; les pages d'une même marque comptent pour un.
+
+Dangers complétés (mandat MV, 2026-12-24) : le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

@@ -1083,6 +1083,91 @@ sources:
     notes: Passage technique primaire archive. Capture level 2, droits unknown ; aucune
       approbation globale. Confiance medium. Aucun chiffre de montage repris.
 
+  # ─── Servofrein, blocs R3 (mandat MT, 2026-12-24) ───
+  - slug: ate_servofreins_20261224
+    title: 'ATE — Servofreins'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-d5b2e303ef1638cf7b1ed4fc68821a0a58684b52e4c8be623af3cdabff22c1ba
+      expected_sha256: 'sha256:a30b196a01ff4e6e6d0121156e86797a7205e9930e193d9ab7001d4fafbe672f'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-servofreins-20261224-d5b2e303.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Servofreins » (capture RAW du 2026-12-24, sha256:a30b196a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/produits/pieces-hydrauliques/servofreins/
+      Passages retenus : versions simple ou tandem ; capteur dans certains cas ; qualité de première monte.
+      Portée : servofreins de rechange ATE.
+      Ne fonde PAS : une méthode de pose ni un signe de panne.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: hella_pompe_depression_20261224
+    title: 'HELLA — Testing an electric vacuum pump'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-2097a6f1a544083c45ba30661e6dc9f8ee51333ab87920a7d6d2ba3d6e72b2e4
+      expected_sha256: 'sha256:9c61657affab94f6a7d83458735f0dfc23b608dbbfed4da69e839e82e3e755ae'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/hella-com-wl-mt-hella-pompe-depression-20261224-2097a6f1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Testing an electric vacuum pump » (en anglais) (capture RAW du 2026-12-24, sha256:9c61657a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/testing-an-electric-vacuum-pump/
+      Passages retenus : d'où vient la dépression ; effets d'une pompe en panne ; contrôle des tuyaux de dépression avant le diagnostic.
+      Portée : voitures avec une pompe à dépression électrique ; essai décrit sur une Opel Cascada.
+      Ne fonde PAS : un essai du servofrein lui-même ni son remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: nissan_juke2024_freins_assistes_20261224
+    title: 'Nissan — Freins assistés par dépression, Juke 2024'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-de95868bdd6dd52b33d02603465af5d953eeaa853c50bdddcdb18296d7fda5d6
+      expected_sha256: 'sha256:e1f3ed45d764ed94fe563cfb497631fa6122fe8895fc070037c803f0747aaf72'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/nissan-fr-wl-mt-nissan-juke-assistance-20261224-de95868b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Nissan Juke 2024, « Freins assistés par dépression » (capture RAW du 2026-12-24, sha256:e1f3ed45…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/freins-assists-par-dpression-1.shtml
+      Passages retenus : rôle de l'assistance ; effort plus grand et distance plus longue sans assistance.
+      Portée : Nissan Juke 2024 ; fait général confirmé par Kia.
+      Ne fonde PAS : un diagnostic du servofrein.
+      Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: kia_freins_assistes_20261224
+    title: 'Kia — Power brakes'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: auto-capture-a02cdd92f9ae5ff34caa1b9c5094ab1f926979b7a0e3cdf08314f9fb722af9ea
+      expected_sha256: 'sha256:91849e3812f4f2dac1bb2e834e341004fb79f9dc9374a85598c25d1c313d639c'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/ownersmanual-kia-com-wl-mp4-kia-freins-usure-20261224-a02cdd92.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Kia, « Power brakes » (en anglais) (capture RAW du 2026-12-24, sha256:91849e38…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_CA/topics/chapter5_6_1.html
+      Passages retenus : perte de l'assistance : effort plus grand, distance plus longue ; ne pas pomper la pédale.
+      Portée : manuel du conducteur Kia ; effort et distance confirmés par Nissan.
+      Ne fonde PAS : un diagnostic du servofrein.
+      Licence unknown ; examen interne WIKI uniquement.
+
   - slug: brembo_epaisseur_disque_20261021
     title: L’épaisseur minimale du disque de frein
     publisher: Brembo

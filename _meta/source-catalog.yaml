@@ -4212,3 +4212,2356 @@ sources:
       Ne fonde PAS : tout énoncé sur le filtre (la page ne le cite pas), intervalle, application à un autre modèle ou à une autre marque.
       Licence : la capture RAW porte license: null, license_status: unknown ;
       valeur alignée sur les autres captures (revue interne).
+  - slug: nissan_precautions_entretien_20261224
+    title: 'Nissan Qashqai e-POWER 2024 — précautions d’entretien, notice d’utilisation'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e1be2e6ec0cdf0d787afd573a70924d706f6488064dfe491ed88c61bdf8cdad0
+      expected_sha256: 'sha256:df654a4448d81e10c4e5d608f6b43db4df09f777cdd50befb9e9804d92b9f75a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/nissan-fr-wl-mq-nissan-precautions-20261224-e1be2e6e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml
+      Portée : précautions générales sous le capot ; les consignes haute tension valent pour le système e-POWER seulement.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_cd2023_ventilateur_moteur_20261224
+    title: 'Kia 2023 (code CD) — niveau du liquide de refroidissement et ventilateur, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bd8f9e2ea92c4124c4bdd008b2dbf1e37998138467a3b553926203174a9cddbe
+      expected_sha256: 'sha256:4b5ba34e2c47c456a6a2d30b6eff723d345edf24b7937fe3e33e2ff53318d4b4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/ownersmanual-kia-com-wl-mq-kia-ventilateur-20261224-bd8f9e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html
+      Portée : ventilateur qui peut tourner moteur arrêté ; attendre que le moteur refroidisse.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mahle_filtres_air_types_20261224
+    title: 'MAHLE Aftermarket — filtres à air, formes, matières et joints'
+    type: marketing
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b5ce369dc25112a4f9f122b258e0328109cde168f9c8ae4b18ad46b29a6633aa
+      expected_sha256: 'sha256:c89316c22d440df76f9fa0bae25e54dcdb4b6609468c82b6d1c88548b6b7799e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/mahle-aftermarket-com-wl-mq-mahle-air-types-20261224-b5ce369d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mahle-aftermarket.com/na/en/products-and-services/filters/air-filters/
+      Portée : formes ronde et plate, préfiltre en mousse, papier, effet d’un joint non étanche.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: hella_debitmetre_signes_20261224
+    title: 'HELLA — débitmètre d’air, signes de panne et rôle du filtre'
+    type: brochure
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7f34e1d11bba4e89b92847ecb60d1e13e252306782609bc281854120ea25300a
+      expected_sha256: 'sha256:7e25a89bf0c5ab611564b6b3cff4f6e6b4a97f90ac0349eb27b87ecbda2a04fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/hella-com-wl-mq-hella-debitmetre-signes-20261224-7f34e1d1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/partnerworld/cz/Support-materials/Brief-Product-Information/BRIEF-INFORMATION-Air-Mass-Sensor-54516/
+      Portée : signes d’un débitmètre défaillant ; le filtre à air le protège.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_idees_recues_filtre_air_20261224
+    title: 'Ryco — idées reçues sur le filtre à air'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2c3e30f5256681142d86c63d793a93d413a61fb6e28c6cc1af3eb17d79647810
+      expected_sha256: 'sha256:f398d29cc5497159121106c5611d9dd148b850076918c16d03d68355ffb23c18'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-air/rycofilters-com-au-wl-mq-ryco-air-idees-recues-20261224-2c3e30f5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/busting-air-filter-myths
+      Portée : matières, qualité, nettoyage d’un filtre jetable, intervalle.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: web_carglass_types_filtre_habitacle_20261224
+    title: 'Carglass — quel type de filtre d’habitacle'
+    type: blog_pro
+    publisher: 'Carglass'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bedc31b54ec13d421b845fa1462bcb5d57e2be71dde786fe4b2d87cedd9e79a1
+      expected_sha256: 'sha256:a15fa3e023311f334f3f16f2d4c66f8ae23d80a853f1b49150728717abf1b05f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/carglass-fr-wl-mq-carglass-type-habitacle-20261224-bedc31b5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.carglass.fr/faq/answers/6218/quel-type-de-filtre-d-habitacle-pour-ma-voiture
+      Portée : types de filtres d’habitacle ; différence avec le filtre à air, qui fait de la fumée noire quand il est encrassé.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_pu2023_purge_filtre_carburant_20261224
+    title: 'Kia 2023 (code PU) — purge de l’eau du filtre à carburant diesel, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-94465e0d3eb8a66c790fa3027d412c1cdd38acb6b2c6e2a83492795d9d528a22
+      expected_sha256: 'sha256:b98d68f951e61cb52c815fa7a5dd09d5a9b8745f547e9ae783b8f2e093ca3c86'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-purge-filtre-carburant-202612-94465e0d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/PU/2023/en_RG/topics/chapter8_14_2.html
+      Portée : cigarette, flamme, carburant essuyé, bouchon de vidange ; gestes propres aux moteurs 2.5 et 2.7 VGT.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_nq52022_precautions_carburant_20261224
+    title: 'Kia Sportage 2022 (code NQ5) — précautions avec le carburant, notice'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e44d24166a44ba6dd83e83a35c10909369f90cd790db14675d4609e7132b6c52
+      expected_sha256: 'sha256:fd0f8c9a584ea8d5a60716ca11d1cc7c27ce51e573b5dc1358a896f51ccec589'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/ownersmanual-kia-com-wl-mq-kia-precautions-carburant-2026122-e44d2416.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_RG/topics/chapter4_9_2.html
+      Portée : étincelles et vapeurs de carburant pendant le plein.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: hella_pompe_haute_pression_20261224
+    title: 'HELLA — pompe à carburant haute pression, contrôle et sécurité'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b706135280a4b79cbc0595c7765f55aa5686a41ca4a1f65158da734b3997a09d
+      expected_sha256: 'sha256:0ad65e1d7c33491d9a8ea74089f15239a608ba6123c54aa1ebf59ce57d06d8c4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/hella-com-wl-mq-hella-pompe-haute-pression-20261224-b7061352.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/us/technical/sensors-and-actuators/checking-a-high-pressure-fuel-pump/
+      Portée : pression du circuit, lunettes, travail réservé aux professionnels formés sur la haute pression.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mahle_filtres_carburant_gamme_20261224
+    title: 'MAHLE Aftermarket — filtres à carburant, types, eau et paraffine'
+    type: marketing
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d5763d4eed1d73ad80224fa25a033a599b3b018aeb9eb16dc722a9b64d2b6314
+      expected_sha256: 'sha256:23c2962c862ad9c652090a5f3a39803316f7e055073649c14595988bb97b8910'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/mahle-aftermarket-com-wl-mq-mahle-filtres-carburant-20261224-d5763d4e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mahle-aftermarket.com/na/en/products-and-services/filters/fuel-filters/
+      Portée : filtre vissé, en ligne, élément ; eau ; paraffine par temps froid.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_mazda3_filtre_carburant_20261224
+    title: 'Ryco — filtre à carburant dans le réservoir d’une Mazda3'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-3749be34deb54632395ad1c7583e9db6b844b68896a4465127ec236e9d2ea006
+      expected_sha256: 'sha256:397056d7cfbd7148bc32bd4af6b5363c582b35712ad42f5b6e98218135d66637'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mq-ryco-mazda3-filtre-carburant-202612-3749be34.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/articles/how-to-change-the-fuel-filter-on-a-mazda3-2013-on
+      Portée : filtre en réservoir ; ouvertures couvertes ; recherche de fuites ; gestes propres à la Mazda3.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: delphi_pompe_carburant_securite_20261223
+    title: 'Delphi — retirer et remplacer la pompe à carburant : consignes de sécurité'
+    type: oem_workshop
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5cc3f7987f35f747a0c519e801dfe6451bfb56d07587d60af23c9399445a09ed
+      expected_sha256: 'sha256:558ffd290d7b547d97331d405868a28d2337d3042e25380747a8db62bef53757'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/delphiautoparts-com-wl-mh-delphi-pompe-securite-20261223-5cc3f798.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.delphiautoparts.com/fr-ca/resource-center/article/comment-retirer-et-remplacer-votre-pompe-%C3%A0-carburant
+      Portée : circuit de carburant, page sur la POMPE et non sur le filtre. Seules les consignes de sécurité sont retenues : lunettes, gants, endroit ventilé, aucune flamme ni étincelle, extincteur, pression à évacuer, contrôle des fuites.
+      Ne fonde pas : une méthode pour évacuer la pression, une étape propre au filtre.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_cartouche_carburant_r2619p_20261223
+    title: 'Ryco — poser la cartouche de filtre à gazole R2619P'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5c9c680b14787106d68a7e7dd63bcaf3747ccf3b4a9bba4f9709f95117ab39eb
+      expected_sha256: 'sha256:f550a7e333117b640dd1e142f73bbb35caf9b470228727b23a9b8391b0f5cd06'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-cartouche-diesel-20261223-5c9c680b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/r2619p-fuel-filter-fitment
+      Portée : cartouche diesel R2619P seulement. Joint humecté de gazole, repères alignés, bague vissée jusqu’au clic, amorçage avant le démarrage.
+      Ne fonde pas : la pose d’une autre cartouche, un couple de serrage.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_entretien_4x4_filtre_carburant_20261223
+    title: 'Ryco — entretenir un 4x4 : partie filtre à carburant'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e07abc2fdec47357f867d63a388fac5938132ceeb45161fd0a8287745d6908f7
+      expected_sha256: 'sha256:55aad2f934d9992e32cc398f6963ca6be5fffe8cbb06cc14d0cd3ff45de9af69'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/rycofilters-com-au-wl-mh-ryco-4x4-entretien-20261223-e07abc2f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-service-your-4wd
+      Portée : générique. Matériel, méthode qui change avec le type de filtre, purge, contrôle des fuites.
+      La méthode pour retirer la pression (fusible de la pompe, moteur qui cale) n’a que cet éditeur en RAW : hors de la fiche, remise au département 11.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ademe_dechet_carburants_20261223
+    title: 'ADEME — Que faire de mon essence et autres carburants et combustibles ?'
+    type: brochure
+    publisher: 'ADEME'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-840751a75836fd529369b2149653de6a29b408dfd2892422518442e10929370f
+      expected_sha256: 'sha256:bdc7366877dc9b51d233421775232d5a7a5d85bfa2b03507bdfa7998423687ed'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-carburant/quefairedemesdechets-ademe-fr-wl-mh-ademe-carburant-usage-20-840751a7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://quefairedemesdechets.ademe.fr/dechet/essence-et-autres-carburants-et-combustibles/
+      Portée : France, carburant usagé ou récupéré.
+      Fichier sur la branche de la PR RAW 105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: nissan_climatisation_haute_pression_20261224
+    title: 'Notice Nissan — entretien de la climatisation, réfrigérant sous haute pression'
+    type: oem_manual
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-261eee51b4dc40e38e832913f12eb3b7f3251ef129e27ef4d5dd071493ed4a8a
+      expected_sha256: 'sha256:e5ac616d1885e1996120219d49477966e7a32709603408eaeeb91faca7b036de'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/nissan-fr-wl-mq-nissan-climatisation-20261224-261eee51.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/entretien-de-la-climatisation-1.shtml
+      Portée : notice d'un modèle Nissan ; consigne de sécurité sur le circuit de climatisation.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_habitacle_emplacements_20261223
+    title: 'Ryco — trois emplacements du filtre d''habitacle'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e096c14202df710f8a2f26618b02be7ece1a9941dd72f6f4e94603069e7248a0
+      expected_sha256: 'sha256:adcfcb0f09fed6631980ae2648e02f4a8e5041d3cf644d7b86152b2da8f1d98e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/rycofilters-com-au-wl-mh-ryco-habitacle-emplacements-2026122-e096c142.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://rycofilters.com.au/articles/cabin-air-locations
+      Portée : trois emplacements, accès, nettoyage du logement, cadre réutilisé, flèche.
+      Fichier sur la branche de la PR RAW #105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_ceed2024_filtre_habitacle_20261223
+    title: 'Kia Ceed 2024 — remplacement du filtre à air de climatisation (notice)'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-580f1537936764cfc1ada4f52e55367528f7293c24ab62db4718dbe2dfe69352
+      expected_sha256: 'sha256:9a291d108d02f3605797ca2d1b049e8a1c8022c1212222ae1d7266ceb1cc6f8c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/ownersmanual-kia-com-wl-mh-kia-ceed-habitacle-20261223-580f1537.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CD/2024/fr_FR/topics/chapter9_15_1.html
+      Portée : Kia Ceed 2024 seulement. Dépose, pose, effets d'un filtre mal installé, contrôle plus fréquent.
+      Fichier sur la branche de la PR RAW #105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: delphi_filtre_habitacle_role_20261223
+    title: 'Delphi — pourquoi remplacer le filtre d''habitacle'
+    type: oem_workshop
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-582d966d9e42a3cb6978c1cac9299c5e146b9d4f6c467b0726bd775f9241e00d
+      expected_sha256: 'sha256:37d3fb26ac7369372a1db3cd3b41c123798a0b71c6d00d4aeedb4ea5aa53e3b8'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/delphiautoparts-com-wl-mh-delphi-habitacle-role-20261223-582d966d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.delphiautoparts.com/resource-center/article/why-it-s-important-to-replace-your-cabin-air-filter
+      Portée : rôle, emplacement, signes, charbon actif. Échéance en miles, un seul éditeur : non retenue.
+      Fichier sur la branche de la PR RAW #105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: mahle_aftermarket_filtres_habitacle_20261223
+    title: 'MAHLE Aftermarket — filtres d''habitacle (page de gamme)'
+    type: marketing
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-597da8dd73a21f777383672234bfe73a66c864ba5420715c1bd3c24d4507a3c7
+      expected_sha256: 'sha256:591756ae735c11540cfc533173ceb1aea03f21a2393d6c2e05cecb72eaf4d62a'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/mahle-aftermarket-com-wl-mh-mahle-aftermarket-habitacle-2026-597da8dd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.mahle-aftermarket.com/na/en/products-and-services/filters/cabin-air-filters/
+      Portée : filtre à particules et filtre combiné, débit d'air réduit, contrôle visuel, voitures sans filtre d'origine. Même éditeur que mahle_filtre_habitacle_remplacement_20261222.
+      Fichier sur la branche de la PR RAW #105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: hella_smart450_filtre_habitacle_20261223
+    title: 'HELLA — remplacement du filtre d''habitacle, Smart 450'
+    type: oem_workshop
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-226a0608c24c740fbe85216a82ba492f2a91867a0a1423d208b56572f20a2a80
+      expected_sha256: 'sha256:cb02b2547672a5476c2e5f34315ecc3a4a95ebae792a0b3da3bb2300771e3b5f'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-d-habitacle/hella-com-wl-mh-hella-smart-habitacle-20261223-226a0608.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-23, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/us/bi/replacement-of-cabin-air-filter-for-mcc-smart/
+      Portée : Smart 450 (1997-2007) seulement. Accès sous le pare-brise, position du filtre. Page destinée aux professionnels.
+      Fichier sur la branche de la PR RAW #105 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: ryco_vidange_boite_auto_20261224
+    title: 'Ryco — entretien d’une boîte automatique, étapes'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b37cb1d9afe054aef82b642b0dae81a1df7aeb9fe070541288ac8f90c6296495
+      expected_sha256: 'sha256:934931efe5de3861d565dc2a4a72e5d1c129ff76338ecca85e1c3316ca28c852'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/rycofilters-com-au-wl-mq-ryco-vidange-boite-auto-20261224-b37cb1d9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/how-to-4wd-automatic-transmission-service
+      Portée : guide d'atelier sur une boîte Mitsubishi, présenté comme base générale ; dépose, pose, niveau.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: zf_vidange_boite_auto_20261224
+    title: 'ZF Aftermarket — vidange d’une boîte automatique, étapes'
+    type: oem_workshop
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0ed49b26c35be5fa10817f822780ffd17daf55a533401e2644494eb40c30fcaa
+      expected_sha256: 'sha256:7529a5cb312e1eecc995ed8540d70df126a8764911f1a0feb14d19aab4852a72'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-de-boite-auto/aftermarket-zf-com-wl-mq-zf-vidange-boite-auto-20261224-0ed49b26.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://aftermarket.zf.com/sg/aftermarket-portal/for-workshops/useful-tips/transmission-oil-change-pc/
+      Portée : guide d'atelier pour boîtes automatiques ZF ; dépose, pose, niveau, véhicule hybride.
+      Fichier sur la branche de la PR RAW #108 (brouillon) : activation = geste owner après fusion RAW.
+  - slug: kia_liquide_frein_20261224
+    title: 'Kia — Notice EV6 2023 : Checking the brake fluid level'
+    type: oem_manual                       # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-406b50367fadae8342b0bd96aedd53bf44dedbe6a6111e5f5dc7d716f9834127
+      expected_sha256: 'sha256:7fca183762d2120c201908cc16c35d0cd96865a2cf26c8ec352ab0e536f5a201'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-liquide-frein-20261224-406b5036.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice de constructeur (capture RAW du 2026-12-24, sha256:406b5036…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CV1/2023/en_US/topics/t00727.html
+      Passages retenus : « This is a normal condition associated with the wear of the brake linings » ; « If the fluid level is excessively low, have the brake system checked » ; « Do not let it come in contact with your eyes » ; « immediately flush them with a large quantity of fresh tap water » ; « Have your eyes examined by a doctor as soon as possible » ; « Do not allow brake fluid to contact the vehicle's body paint, as paint damage will result ».
+      Portée : précautions générales sur le liquide ; niveaux et liquide propres à la voiture : non repris.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_cric_20261224
+    title: 'Kia — Notice K5 2025 : Changing tires (consignes de cric)'
+    type: oem_manual                       # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d63656167d57292492634b2b98344ae9e4718beaa84005eaf680d692fd9a521b
+      expected_sha256: 'sha256:6dc3e910a65e3142bdcbe7e189cd16bc58e631caa943cdd2eff9b37c634b18a7'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-cric-20261224-d6365616.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice de constructeur (capture RAW du 2026-12-24, sha256:d6365616…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/DL3/2025/en_US/topics/chapter7_7_2.html
+      Passages retenus : « We recommend that the wheels of the vehicle be blocked » ; « Never place any portion of your body under a vehicle that is supported by a jack » ; « do not remove any nut until the tire has been raised off the ground » ; « ALWAYS place the jack on the designated jacking positions ».
+      Portée : consignes générales pour lever une voiture ; points de levage propres au modèle : non repris.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_indicateur_usure_20261224
+    title: 'Kia — Notice Telluride 2024 : Disc brakes wear indicator'
+    type: oem_manual                       # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-23b7a787ee938c4293f14490c7e8e092c63483ba66b429828a34a506f7eccedb
+      expected_sha256: 'sha256:15eb4ecc491b559c1765c7215d9b255ae0f2771b1bec010870aed6ec9457ec2d'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/ownersmanual-kia-com-wl-mp4-kia-feux-stop-20261224-23b7a787.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice de constructeur (capture RAW du 2026-12-24, sha256:23b7a787…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/ON/2024/en_US/topics/t00338.html
+      Passages retenus : « Do not ignore high pitched wear sounds from your brakes » ; « Continuing to drive with worn brake pads can damage the braking system » ; « you will eventually lose braking performance, which could lead to a serious accident ».
+      Portée : bruit d'usure et danger de rouler avec des plaquettes usées.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_bruit_freins_20261224
+    title: 'Delphi — Listen up! Top tips for solving brake noise'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ee405aee45b2842c431fa2da80479ff9abde9bd7ee5f2ea0ba6efead5d8b8617
+      expected_sha256: 'sha256:67b2f8e78e9e5d350dbad27cd334be4fba08e7c751689f736c528f0185f27c2a'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-bruit-20261224-ee405aee.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:ee405aee…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/mom/how-to/article/listen-up!-top-tips-for-solving-brake-noise
+      Passages retenus : « Always check that the correct pads are fitted » ; « ensure that they are free from damage and corrosion and able to slide » ; « Replace all anti-rattle clips, springs and pins » ; « They should fit freely in the brackets » ; « worn brake discs can all cause vibration between the disc and the brake pad creating brake noise ».
+      Portée : montage et bruit des plaquettes. Ne fonde PAS l'ouverture de la vis de purge pour repousser le piston, citée par ce seul éditeur.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_douze_conseils_freins_20261224
+    title: 'Delphi — 12 conseils essentiels pour l''entretien des freins'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7708d256484acc68d5bdcb01868b14511ba83564bc01c7ec0c863dbb808ff4db
+      expected_sha256: 'sha256:8cbe42d33c1c4431db1112e871e00ab74d42aaa663e8ff6bb455a10611f5015a'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mp4-delphi-12-conseils-20261224-7708d256.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:7708d256…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/ce-que-vous-devez-savoir/article/12-conseils-essentiels-pour-l'entretien-des-freins
+      Passages retenus : « vous pouvez vérifier si le piston est grippé » ; « vidangez-en une petite quantité pour permettre le retour du liquide des pistons » ; « Si vous ne remplacez que les plaquettes, veillez à éliminer l'excès de corrosion des disques de frein ».
+      Portée : contrôles d'entretien. Ne fonde PAS le seuil de 3 mm ni le choix d'une graisse, contredits ailleurs.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: jurid_pose_plaquettes_20261224
+    title: 'Jurid — Guide de pose des plaquettes de frein (page en chinois)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0531bb495e5dcd312d2c88d6cd0399b6794bb8226468559ccf7f67090e604f4a
+      expected_sha256: 'sha256:341b801f900dec1abe92d8744133ac805c2147c70a8ff4edbad74fb0675a332d'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-pose-plaquettes-20261224-0531bb49.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:0531bb49…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/zh-cn/technical-support/installation-guides/brake-pad-installation.html
+      Passages retenus : « 并用金属钩固定刹车钳 » ; « 从刹车钳固定支架或刹车钳总成上拆下摩擦片 » ; « 在起动车辆之前，反复踩下刹车踏板 ».
+      Portée : ordre de pose ; page en chinois, passages traduits dans la fiche. Ne fonde PAS le rodage « 30-30-30 ».
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: jurid_defauts_disques_20261224
+    title: 'Jurid — Défauts des disques de frein, causes et solutions'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1ee0ab681f37a0814e095fe252fe292c1e5eee225fb4545180b362b6bd651ae7
+      expected_sha256: 'sha256:842c0f7e135d4c2f17425f2c9d317de639310753d6c22f92b4c508d804cd1fa4'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/jurid-com-wl-mp4-jurid-disques-20261224-1ee0ab68.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:1ee0ab68…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/fr-fr/technical-support/light-vehicles/trouble-tracers/brake-discs.html
+      Passages retenus : « Serrage excessif et non respect du couple et de la séquence de serrage recommandés par le fabricant » ; « Un montage incorrect de l'étrier et/ou des plaquettes peut faire que les plaquettes soient à des angles différents ».
+      Portée : causes et effets des défauts de disques.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: jurid_rodage_freins_20261224
+    title: 'Jurid — Bedding-in your brakes the right way (rodage)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e7b580614c3083070008f2679d77bab2054cc2ce073a6de1848d5542fb6e52b4
+      expected_sha256: 'sha256:6f05378c0ef15b733d9e5074d7140edbf3c60c416cc16e1f4f3d12bbc157dcd4'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp4-jurid-rodage-20261224-e7b58061.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:e7b58061…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/blog/bedding-in-your-brakes-the-right-way.html
+      Passages retenus : « avoid heavy braking until bedding-in is completed » ; « During the brake pads' first 300 km of service ».
+      Portée : rodage : ce qu'il a en commun avec les autres sources. Ne fonde PAS le nombre d'arrêts ni les vitesses.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_homologation_r90_20261224
+    title: 'HELLA — Legal requirements for brake pads and linings (ECE R90)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a6eddb84bb87e69814f966241c358bda3ec35c1830c7c66bd242470b06f1b856
+      expected_sha256: 'sha256:35e9a1287f1436befba59be419ba4e87efb55d07257557ff124ed921e102cfa9'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-ms-hella-r90-20261224-a6eddb84.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World sur le règlement ECE R90 (en anglais) (capture RAW du 2026-12-24, sha256:35e9a128…, branche RAW du mandat MS, non poussée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/legal-requirements-for-brake-pads-linings/
+      Passages retenus : plaquettes et garnitures de rechange vendues ou posées dans l'Union européenne seulement avec l'homologation.
+      Portée : voitures jusqu'à 3,5 tonnes ; la page ne nomme pas le tambour.
+      Ne fonde PAS : l'obligation pour les garnitures de tambour.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_remplacer_disques_plaquettes_20261224
+    title: 'Delphi — How to replace front discs and brake pads'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ed0b52a0018de68f998c3d813d5fa156f533527ca7deb9ecd2c4995679bcd7ae
+      expected_sha256: 'sha256:baaddce50c79ea852e1b78c1b7767af80d2a86cddd7a29ddce4762de4358e1e9'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/delphiautoparts-com-wl-mp4-delphi-disques-plaquettes-2026122-ed0b52a0.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:ed0b52a0…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/mom/how-to/article/how-to-replace-front-discs-and-brake-pads
+      Passages retenus : « Go around the whole hub using a wire brush » ; « Simply put the new disk over the old one to make sure they are the same diameter » ; « Without the caliper piston being retracted, the new brake pads will not fit ».
+      Portée : nettoyage du moyeu, dépôt du disque, comparaison du neuf et de l'ancien. Ne fonde PAS la graisse sur le moyeu, contredite ailleurs.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: jurid_bruit_freinage_20261224
+    title: 'Jurid — Bruits et vibrations de freinage : causes et montage correct'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cd5a1a5e6588fa0607097e9fc73a071263e598bc445631a106c04b1587102b51
+      expected_sha256: 'sha256:1a1f9a80bf2ebef9d5ddee786bb0cbd025fdc28602edcd407d59ebec6f462e79'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/jurid-com-wl-mp8-jurid-pose-plaquettes-20261224-cd5a1a5e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'un équipementier (capture RAW du 2026-12-24, sha256:1a1f9a80…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/fr-fr/technical-support/light-vehicles/technical-tips/brake-noise.html
+      Passages retenus : « Remplacez les vis enduites de frein-filet par des neuves. »
+      Portée : montage de l'étrier et des plaquettes. Ne fonde PAS la graisse au cuivre ni la course de pédale chiffrée.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_changer_disque_20261224
+    title: 'ATE — Changer ses disques de frein : signes d''usure, préparation et étapes'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE (Continental)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-417b669f23374e9b102ddb6f89b2135de27659bd81dfc344ca9581e14d68818f
+      expected_sha256: 'sha256:d03b2b93d657f79de358caa0bdf9dad82bfb584183e26bfb589c1635bb2384ae'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/ate-freinage-fr-wl-mn-ate-changer-disque-20261224-417b669f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Changer disque de frein » (capture RAW du 2026-12-23, sha256:d03b2b93…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/changer-disque-frein/
+      Passages retenus : chandelles en plus du cric ; étrier suspendu au châssis ; disque collé par la rouille ; moyeu nettoyé ; film d'huile de stockage ; disque revêtu posé tel quel ; plaquettes neuves ; rodage.
+      Portée : consignes générales de l'équipementier.
+      Ne fonde PAS : les températures, les tolérances, la course de pédale en centimètres, un choix de graisse, un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_montage_disque_20261224
+    title: 'HELLA — Instructions de montage des disques de frein'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e371e3c4fac19787d585bf8a2b91e4e4ab3ffeaaac9e2013563ac8a228483719
+      expected_sha256: 'sha256:ac58c052635b2bf93c700876a867739c944a8a0c7da79b12e190c3cc4632c7c7'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-montage-disque-20261224-e371e3c4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Instructions de montage des disques de frein » (capture RAW du 2026-12-23, sha256:ac58c052…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/instructions-de-montage-des-disques-de-frein/
+      Passages retenus : remplacement par essieu avec des plaquettes neuves ; pièce prévue pour le véhicule ; flexible protégé ; moyeu propre ; sens de rotation ; disque avec roulement ou capteur ABS ; air comprimé et masque ; contrôle final.
+      Portée : consignes générales de l'équipementier, adressées à du personnel qualifié.
+      Ne fonde PAS : le graissage du moyeu, contredit par une autre page HELLA, ATE, Brembo et ZF ; un couple de serrage ; un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_disque_revetu_20261224
+    title: 'HELLA — Disque de frein revêtu'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2f950880d9860bcc08b3b7f30772279afc0d3f6e4441c370d2d0d9be807aabf5
+      expected_sha256: 'sha256:5fc881288e929b1238ef6b72079255ccd88d2caf406da1df5a7a547d67d2f915'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-revetu-20261224-2f950880.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Disque de frein revêtu » (capture RAW du 2026-12-23, sha256:5fc88128…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/disque-de-frein-revetu/
+      Passages retenus : protection contre la rouille ; montage direct ; ne pas enlever la protection de surface.
+      Portée : disques revêtus HELLA.
+      Ne fonde PAS : les disques sans revêtement, les disques d'une autre marque.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_disque_deux_parties_20261224
+    title: 'HELLA — Two-piece brake discs'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-9246372a050ed849e6c418d9d58c72003b76167ca2d999f7be74af9d3930e5bb
+      expected_sha256: 'sha256:01aee7ac0f4742867f3f3c4e644783f090e8b75fde6998e93be00ae6ddbcb537'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/hella-com-wl-mn-hella-disque-deux-parties-20261224-9246372a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Two-piece brake discs » (en anglais) (capture RAW du 2026-12-23, sha256:01aee7ac…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/brakes/two-piece-brake-discs/
+      Passages retenus : construction en deux parties ; canaux d'air ; fentes, rainures et perçages ; contrôle de l'usure ; moyeu propre et plan.
+      Portée : disques en deux parties et rappels généraux de montage.
+      Ne fonde PAS : les gains de poids chiffrés, les températures, une compatibilité avec un modèle.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: brembo_disque_deux_parties_20261224
+    title: 'Brembo — Two-piece discs'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e28610dd6d1ad67950001e7595e8d4fea7111c876d8685892430b2f4ffdbdaa6
+      expected_sha256: 'sha256:7ae2d050521af7c73cbc078476ba59416834bc9de53526b0771439165829bec4'
+    archived_at: 'automecanik-raw/sources/auto-captures/disque-de-frein/bremboparts-com-wl-mn-brembo-disque-deux-parties-20261224-e28610dd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Bremboparts « Two-piece discs » (en anglais) (capture RAW du 2026-12-23, sha256:7ae2d050…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://bremboparts.com/europe/en/products/prime/two-pieces-discs
+      Passages retenus : piste en fonte et bol en aluminium ou en acier ; disque plus léger.
+      Portée : gamme de disques Brembo en deux parties.
+      Ne fonde PAS : les pourcentages de poids, les modèles de voitures, un classement de performance.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: zf_epb_plaquettes_20261224
+    title: 'ZF Aftermarket (TRW) — Remplacement des plaquettes de frein, frein de stationnement électrique TRW'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ZF Aftermarket (TRW)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7fea028dda0685f02e7bc5f4142fa91e8157ea629b9f51af30b5ee936d496e5c
+      expected_sha256: 'sha256:99570c297256b419842d9337aa5ba276a91d423c48a13a89dd9ef4d1c230118c'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/aftermarket-zf-com-wl-mn-zf-epb-plaquettes-20261224-7fea028d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page de conseils d'atelier d'un équipementier (capture RAW du 2026-12-23, sha256:99570c29…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/remplacement-des-plaquettes-de-frein-trw-epb/
+      Passages retenus : outil de diagnostic avant tout travail et avant de lever le véhicule ; mode de changement de plaquettes ; piston repoussé sans rembobinage ; tiges de guidage souples ; clips de ressort neufs ; opération de serrage des freins à la fin.
+      Portée : système de frein de stationnement électrique TRW ; les autres systèmes suivent la notice du constructeur.
+      Ne fonde PAS : les étriers à frein à main mécanique ; l'absence générale de graisse, contredite par ATE.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_epb_plaquettes_20261224
+    title: 'Delphi — Changer une plaquette de frein arrière sur un frein de stationnement électrique'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-339fa1a28e36a09501509d9fb1ee4b22d1460e50de1d91644530fa3176282af6
+      expected_sha256: 'sha256:ee16c0a849ff36f383834f076a00d4796930e1629766a5ef0217dd2d9fb2363b'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/delphiautoparts-com-wl-mn-delphi-epb-plaquettes-20261224-339fa1a2.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Texte d'un tutoriel d'équipementier ; la vidéo de la page n'est pas une source (capture RAW du 2026-12-23, sha256:ee16c0a8…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/fr-fr/masters-of-motion/tutoriels/article/comment-changer-une-plaquette-de-frein-arri%C3%A8re-sur-un-frein-de-stationnement-%C3%A9lectrique
+      Passages retenus : procédure différente d'un frein de stationnement manuel ; appareil de diagnostic nécessaire pour terminer la procédure.
+      Portée : besoin d'un appareil de diagnostic seulement.
+      Ne fonde PAS : le détail des étapes, montré dans la vidéo et non repris.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_changer_plaquettes_20261224
+    title: 'ATE — Changer des plaquettes de frein : guide complet'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ec642808497e28c12b0a339837e85c2f78c4d7b2c5e93e8b91edeb89d9488f8e
+      expected_sha256: 'sha256:9207ba5b1fa2c7c95763815528e8c6a84ab68a3fa8139aeb8078f0c9a13a0eb0'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-changer-plaquettes-20261224-ec642808.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Guide d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:9207ba5b…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/changer-des-plaquettes-de-frein/
+      Passages retenus : chandelles, jamais de travail sous un cric seul ; outil de diagnostic pour le frein de stationnement électrique ; repousse-piston à visser ou à pousser selon l'étrier ; soufflet et colonnettes ; étrier suspendu ; pédale pompée avant de démarrer ; essai à basse vitesse ; doute, professionnel ; assurance.
+      Portée : voiture particulière, tous étriers ; page destinée aussi au particulier.
+      Ne fonde PAS : une durée de vie, un seuil d'usure chiffré, un couple ; la graisse à haute température et la brosse métallique, en désaccord avec ZF et Brembo.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_montage_plaquettes_20261224
+    title: 'ATE — Montage des plaquettes de frein'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-de7c0d8c84e8cb63a9b4be7026e0842118778a3fcb1e334f97646fa3a1b22b94
+      expected_sha256: 'sha256:fb7663ca2662b0315d4d10432c534d69b84e379ab7cd9525259e55fb47a21162'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/ate-freinage-fr-wl-mn-ate-montage-plaquettes-20261224-de7c0d8c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article d'un équipementier (marque du groupe Continental) (capture RAW du 2026-12-23, sha256:fb7663ca…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.ate-freinage.fr/blog/montage-des-plaquettes-de-frein/
+      Passages retenus : capteur débranché d'abord ; étrier suspendu ; usure inégale observée ; plaquettes identiques sur un essieu ; niveau du liquide ; flèche ; étanchéité avant essai ; rodage de 200 km sans freinage brusque.
+      Portée : plaquettes ATE et voiture particulière ; 200 km concordant avec Brembo.
+      Ne fonde PAS : le voile chiffré du disque ; la durée de vie.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_plaquette_structure_20261224
+    title: 'HELLA TECH WORLD — The disc brake pad (structure de la plaquette)'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA TECH WORLD'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-992e1e0d2a9ae12aa907c420652b6ba2a3d717f1d74fb5f9b83180ab34c26b70
+      expected_sha256: 'sha256:27468ae6a284e11263e7f4bba421ecfe99691af811a840d2b11718fe32644fca'
+    archived_at: 'automecanik-raw/sources/auto-captures/plaquette-de-frein/hella-com-wl-mn-hella-plaquette-structure-20261224-992e1e0d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page technique d'un équipementier, en anglais (capture RAW du 2026-12-23, sha256:27468ae6…, branche RAW du mandat MN, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/the-disc-brake-pad/
+      Passages retenus : plaque de support en acier ; garniture ; homologation ECE R90 exigée dans l'Union européenne ; marquage au dos de la plaquette.
+      Portée : plaquettes de frein à disque de voiture.
+      Ne fonde PAS : les pourcentages de métal des garnitures (une seule source).
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: brembo_notice_etrier_20261224
+    title: 'Brembo — Instructions for replacing the brake caliper'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5c7bb64541e1b00851ad08e5290eacdc8fdc29d70d9802adabad90d0a2e2655d
+      expected_sha256: 'sha256:908380800db61550c9368f129e1faa2294f142a57fc70ac91811318a63423ddb'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/bremboparts-com-wl-mp-brembo-remplacer-etrier-20261224-5c7bb645.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Brembo « Instructions for replacing the brake caliper » (en anglais) (capture RAW du 2026-12-24, sha256:90838080…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503
+      Passages retenus : repérage des pièces ; circuit fermé avant d'ouvrir le raccord ; raccord desserré avant les vis ; purge pas à pas ; essai d'étanchéité ; liquide de frein et peau, yeux, peinture.
+      Portée : étriers fixes de voiture, trois types ; consignes générales de sécurité pour toute pose.
+      Ne fonde PAS : les couples de serrage, les dimensions de vis, un ordre des roues, un véhicule précis.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: jurid_purge_freins_20261224
+    title: 'Jurid — Brake efficiency: brake fluid, bleeding and brake hoses'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Jurid'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-40bd5463c931fa08cbb3ab52f19f7135372b128b215e9fbf495e7bc9f56ae358
+      expected_sha256: 'sha256:1014f741adf36bf9687d4885e32dd0c254b0522f82b6eba64f64b19f27360c15'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/jurid-com-wl-mr-jurid-purge-20261224-40bd5463.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Jurid sur le liquide de frein, la purge et les flexibles (en anglais) (capture RAW du 2026-12-24, sha256:1014f741…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.jurid.com/technical-support/light-vehicles/technical-tips/brake-efficiency.html
+      Passages retenus : type de liquide du constructeur ; ordre de purge ; flexible gonflé ou qui fuit ; flexible ni plié ni tordu.
+      Portée : voitures à disques ou à tambours.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_fuite_liquide_20261224
+    title: 'ATE — Fuite de liquide de frein : symptômes et réparation'
+    type: brochure                     # → max confidence: medium
+    publisher: 'ATE (Continental)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e39890726452d3036ebda5c9c9927dc797cc1c5aa9685697d873f7522fbc7c1f
+      expected_sha256: 'sha256:216663d7b8b89800a43fe39c463db87e6341859c9565da276907d925e48521cd'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/ate-freinage-fr-wl-mr-ate-fuite-liquide-20261224-e3989072.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Fuite de liquide de frein » (capture RAW du 2026-12-24, sha256:216663d7…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/blog/fuite-liquide-frein/
+      Passages retenus : signes de fuite ; ne pas rouler ; cylindre de roue et mâchoires souillées ; purge obligatoire ; remplacement par paire en général.
+      Portée : circuit hydraulique de freinage.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_colonnettes_20261224
+    title: 'HELLA — Floating calliper guide pins, practical repair tips'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-25ebfc80b835ea13e2131e5ad3ddb0979c23bb14320eeb59b0162ab5e25b6f0e
+      expected_sha256: 'sha256:a1ced67be517e43573fef729bb9912e369672112adefc1a753e78ab0ad80fbbd'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-colonnettes-20261224-25ebfc80.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Floating calliper guide pins » (en anglais) (capture RAW du 2026-12-24, sha256:a1ced67b…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/technical/brakes/floating-calliper-guide-pins/
+      Passages retenus : guides libres et propres ; effets d'un guidage grippé ; pièces abîmées remplacées ; caoutchoucs gonflés par un mauvais lubrifiant ; kits de réparation.
+      Portée : étriers flottants.
+      Ne fonde PAS : un choix de graisse : ATE vend des étriers aux manchons de guidage sans lubrification.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_liquide_frein_20261224
+    title: 'HELLA — Changing the brake fluid'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5378a31f6b03025c9f6a3102b29e21e535ca11d182ad9eb36aec719298c02534
+      expected_sha256: 'sha256:f5a4d6c37d8f6d985100a50778480ea42c6ad9a0f59ffd0a912f17291013411f'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-liquide-de-frein-20261224-5378a31f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Changing the brake fluid » (en anglais) (capture RAW du 2026-12-24, sha256:f5a4d6c3…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/technical/brakes/changing-the-brake-fluid/
+      Passages retenus : niveau entre MIN et MAX ; purge pas à pas ; ordre des roues propre au véhicule ; ABS et ESP ; pédale ferme après la purge ; type de liquide.
+      Portée : circuits de freinage au liquide à base de glycol.
+      Ne fonde PAS : les pourcentages d'eau, les températures, un délai de remplacement chiffré, un ordre des roues valable pour toutes les voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_frein_electrique_20261224
+    title: 'HELLA — Maintaining electric parking brakes correctly'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1fcd2897874b663e0675cfd7227d272261cf17f7e08c7edbff21b20356310d61
+      expected_sha256: 'sha256:81d3303812af73bd3d44674bb6ed921daa60533b90d8c532a17e866528e35267'
+    archived_at: 'automecanik-raw/sources/auto-captures/etrier-de-frein/hella-com-wl-mp-hella-frein-electrique-20261224-1fcd2897.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Electric parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:81d33038…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/au/technical/brakes/electric-parking-brake/
+      Passages retenus : moteur monté sur l'étrier arrière ; appareil de diagnostic avant de repousser le piston, puis remise en service ; mâchoires logées dans le disque arrière.
+      Portée : deux exemples, Audi A8 (4E) et BMW Série 7 (E65).
+      Ne fonde PAS : les réglages chiffrés, les vitesses, les kilométrages, une règle pour toutes les voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_temoin_usure_20261224
+    title: 'HELLA — Brake pad wear indicator'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-148882ad44356f2192a7a6a84a30d43cbd1a934ac1a6f4133459b45a29622d36
+      expected_sha256: 'sha256:fe51aeef29b99073f788e3b13f3802d7359f60b1c0e42a5edfff0a5dd3977c60'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-usure-20261224-148882ad.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake pad wear indicator » (en anglais) (capture RAW du 2026-12-24, sha256:fe51aeef…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/ti/temoin-dusure-de-plaquette-de-frein/
+      Passages retenus : témoin mécanique et témoin électrique ; voyant au tableau de bord ; nombre selon le système de freinage ; témoins électriques neufs avec les plaquettes neuves.
+      Portée : principe général, freins à disque.
+      Ne fonde PAS : l'épaisseur chiffrée, le nombre exact de témoins, le détail du circuit électrique : Delphi décrit l'inverse.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: brembo_capteurs_usure_20261224
+    title: 'Brembo — Prime Line, wear sensors'
+    type: brochure                     # → max confidence: medium
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7fb89bc158a07b5ce1b9651920ddd5a44014c02902a3de949255e8bc3f88d1f8
+      expected_sha256: 'sha256:9e9c45de1e304c9357f1195c3b6c1319971acec4c13630dffd1dc7dcfda3dd40'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/bremboparts-com-wl-mp-brembo-capteurs-usure-20261224-7fb89bc1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Brembo « Wear Sensors » (en anglais, Amérique du Nord) (capture RAW du 2026-12-24, sha256:9e9c45de…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://bremboparts.com/america/en/products/prime/wear-sensors
+      Passages retenus : capteur neuf conseillé à chaque changement de plaquettes ; estimation de l'usure restante ; dimensions d'origine ; câble et prise résistants à la chaleur.
+      Portée : capteurs électriques de la gamme Prime.
+      Ne fonde PAS : une comparaison avec d'autres marques.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_temoin_bmw_20261224
+    title: 'HELLA — Service information, brake pad wear indicator BMW F10/F11'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d99d583e7a01496ce119ced4ce2ba7f5b0b7a06836a3338161b918488c1e8df3
+      expected_sha256: 'sha256:58764f489e2deaac62e7cd665962f584f54f77b085d81456fa17b0e3f1d93906'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/hella-com-wl-mp-hella-temoin-bmw-20261224-d99d583e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World, BMW Série 5 F10 et F11 (en anglais) (capture RAW du 2026-12-24, sha256:58764f48…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/bi/service-information-brake-pad-wear-indicator
+      Passages retenus : surveillance des plaquettes avant et arrière ; remise à zéro après le remplacement ; confirmation au tableau de bord.
+      Portée : BMW F10 et F11.
+      Ne fonde PAS : la suite de touches de la remise à zéro, une règle pour d'autres voitures.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_kits_machoires_20261224
+    title: 'HELLA — Brake shoes and brake shoe kits'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-76847a6b37d5ed40259e70807041fdcd854aad9bc614000cd663f77879521c97
+      expected_sha256: 'sha256:23991aa885e27cf4c9d8d5c7ad408a017db3afc637f00c3c741bcb7c5ea319fa'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-machoires-kits-20261224-76847a6b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « HELLA brake shoes and brake shoe kits » (en anglais) (capture RAW du 2026-12-24, sha256:23991aa8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/sg/ti/hella-brake-shoes-and-brake-shoe-kits
+      Passages retenus : contenu d'un kit de mâchoires prémonté ; ressorts, rattrapage et cylindres fournis ; pièces pour les deux côtés.
+      Portée : kits de mâchoires pour freins à tambour.
+      Ne fonde PAS : une obligation générale de changer les ressorts : la page décrit l'intérêt du kit.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_rattrapage_tambour_20261224
+    title: 'HELLA — Renault, Citroën, Peugeot : freinage insuffisant du frein de service et de stationnement'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-884593160fac7cb0c40d9b6a75e39c3d4a287ee1e39921209b6f81d38dcecb46
+      expected_sha256: 'sha256:b95e93a8c86106aca57bc315f9e6460fa0b41368d1de3c5aa7158eb59583dbc4'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-rattrapage-20261224-88459316.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil de réparation HELLA Tech World (capture RAW du 2026-12-24, sha256:b95e93a8…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/bi/renault-citroen-peugeot-freinage-insuffisant-du-frein-de-service-et-de-stationnement/
+      Passages retenus : dispositif de rattrapage automatique qui fonctionne mal ; agrafe d'arrêt montée verticalement sur la mâchoire.
+      Portée : Renault, Citroën et Peugeot à freins à tambour.
+      Ne fonde PAS : la bonne position de l'agrafe, montrée seulement par une figure ; les autres marques.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_notes_garnitures_20261224
+    title: 'HELLA — Notes de montage pour garnitures de freins'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-59116bfed609a591dae8ff930d142f5424e2a02300d64325ac7b862d9366c9ed
+      expected_sha256: 'sha256:b44c055ab41445ea63bc72b8822bff33d0a92c6d6951b9cd728c7cec68233a7a'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-notes-garnitures-20261224-59116bfe.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil de montage HELLA Tech World (capture RAW du 2026-12-24, sha256:b44c055a…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/fr/bi/notes-de-montage-pour-garnitures-de-freins/
+      Passages retenus : instruction de montage fournie avec les garnitures à disque et à tambour ; application ciblée de la graisse ; suivre l'instruction.
+      Portée : garnitures de freins à disque et à tambour.
+      Ne fonde PAS : les points exacts à graisser.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_disques_types_20261224
+    title: 'HELLA — Brake disks'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-efc2e54fa7b67a648d34118d2e036f39796063c888e11a11d20ad4654dc0ec82
+      expected_sha256: 'sha256:95110a6ddf469a63f8e81562ddab29b8676b91deaf3bfdeedbb8eaa0f8b57459'
+    archived_at: 'automecanik-raw/sources/auto-captures/machoires-de-frein/hella-com-wl-mp-hella-disques-types-20261224-efc2e54f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake disks » (en anglais) (capture RAW du 2026-12-24, sha256:95110a6d…, branche RAW du mandat MP, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/en/ti/brake-disks/
+      Passages retenus : tambour intégré au disque arrière pour le frein à main, selon le véhicule.
+      Portée : disques de frein arrière.
+      Ne fonde PAS : la méthode de remplacement des mâchoires logées dans le disque.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_tambours_produits_20261224
+    title: 'Delphi — Brake drums and shoes'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-4be23731e74afed389ea9dc1c7d54626663dc19b407c1a7a33177979d5824224
+      expected_sha256: 'sha256:26e7ecd890e0f69070e1da9b966efef1bd4726d3998148d96442d7a012216e7a'
+    archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/delphiautoparts-com-wl-mr-delphi-tambours-produits-20261224-4be23731.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Brake Drums & Shoes » (en anglais) (capture RAW du 2026-12-24, sha256:26e7ecd8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/products-and-technologies/braking-steering-suspension/braking/brake-drums
+      Passages retenus : le tambour s'use, son diamètre augmente ; diamètre maximal marqué sur le tambour ; kits tambours et mâchoires.
+      Portée : tambours et mâchoires de rechange Delphi.
+      Ne fonde PAS : une valeur de diamètre ni une règle de remplacement par paire.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_retour_tambour_20261224
+    title: 'HELLA — The comeback of the drum brake'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-cf17c5e4d9d814f73b5cf86881f1f77895d77a5c8a4c0a93f7077d57a4e92849
+      expected_sha256: 'sha256:d12228bb2d39d7dcdf38b4aa164bc3e26b87c833cef5de36f35a6fc92ed37794'
+    archived_at: 'automecanik-raw/sources/auto-captures/tambour-de-frein/hella-com-wl-mr-hella-retour-tambour-20261224-cf17c5e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « The comeback of the drum brake » (en anglais) (capture RAW du 2026-12-24, sha256:d12228bb…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/ae/lounge/the-comeback-of-the-drum-brake/
+      Passages retenus : remplacement des deux côtés de l'essieu ; tambour rouillé, cylindre qui fuit ou piston bloqué ; tambours avec roulement intégré.
+      Portée : freins à tambour des voitures particulières.
+      Ne fonde PAS : une durée de vie ni une valeur de mesure.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_stockage_freins_20261224
+    title: 'HELLA — Storage of brake wear parts'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-be9092d43ac6798f6275c27351c3ad1ce8e058b9efcb2e01958793cb069d509b
+      expected_sha256: 'sha256:057615b4c5bbd91d984d5d2edd51dc8f2f3e092fa57ae5b68cfe1c2beb92ffc7'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/hella-com-wl-mr-hella-pieces-usure-roue-20261224-be9092d4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA sur les pièces d'usure des freins (en anglais) (capture RAW du 2026-12-24, sha256:057615b4…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/ti/wearing-parts-on-the-wheel-brake/
+      Passages retenus : film d'huile sur les tambours neufs non revêtus ; rouille sur les faces en contact avec le moyeu.
+      Portée : stockage et pose des disques et tambours neufs.
+      Ne fonde PAS : la façon d'enlever le film d'huile.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_flexibles_conduites_20261224
+    title: 'HELLA — Brake hoses and brake lines'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-8a35396ffc3b4e120bf97f740b4ebfa5a2309a77a512ceef23d8f413aa96a22b
+      expected_sha256: 'sha256:b11632e886dd34afa673fa5904b3a564241008fe3c0b1ed6d4a887f3aec54a31'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-flexibles-conduites-20261224-8a35396f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake hoses and brake lines » (en anglais) (capture RAW du 2026-12-24, sha256:b11632e8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/sg/ti/brake-hoses-and-brake-lines/
+      Passages retenus : contrôle à chaque entretien ; fissures, bulles, corrosion ; montage sans tension ni torsion.
+      Portée : flexibles et conduites de frein.
+      Ne fonde PAS : une durée de vie ni un remplacement par paire.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_conduites_cables_20261224
+    title: 'HELLA — Brake line and hand brake cables'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-735457860afa53d0ea10af4338db50a3a361f0ff03fbdbb13716cd2b6bb9fc62
+      expected_sha256: 'sha256:d6b194f85cb1b0d4d544e3e3bd26a68baf42492cd79fbead76b7ac58e95ca58a'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/hella-com-wl-mr-hella-conduites-cables-20261224-73545786.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Tech World « Brake line and hand brake cables » (en anglais) (capture RAW du 2026-12-24, sha256:d6b194f8…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/au/technical/brakes/brake-line-and-hand-brake-cables/
+      Passages retenus : normes des flexibles ; frottement, fissures, bulles, corrosion ; un mauvais montage met des vies en danger.
+      Portée : flexibles, conduites et câbles de frein à main.
+      Ne fonde PAS : une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_flexibles_frein_20261224
+    title: 'Kia — Notice MQ4A 2026 : Brake hoses and lines'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a8e4c651449a76ec011af7fedd91929ca887258646441da7354d56bd555dec73
+      expected_sha256: 'sha256:e0ae90769c599f5d7d3edc1e1c2dd9d089e31c5e3cee6f0061bbe287e4e62b13'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/ownersmanual-kia-com-wl-mr-kia-flexibles-20261224-a8e4c651.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia, page « Brake hoses and lines » (en anglais) (capture RAW du 2026-12-24, sha256:e0ae9076…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/MQ4A/2026/en_US/topics/t00805.html
+      Passages retenus : contrôle visuel : pose, frottement, fissures, fuite ; pièce abîmée remplacée tout de suite.
+      Portée : entretien des véhicules Kia de la notice.
+      Ne fonde PAS : un rythme de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_flexibles_20261224
+    title: 'Delphi — Brake hoses'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-425ebf27b2eb2ff2cac39c8eb1366b06cc47c8b5b9b4005f97893224d6f2b466
+      expected_sha256: 'sha256:9e639d6c69041396eac29b77894f79dfa9e5f5f139baf8587ee9f34cc2fe0656'
+    archived_at: 'automecanik-raw/sources/auto-captures/flexible-de-frein/delphiautoparts-com-wl-mr-delphi-flexibles-20261224-425ebf27.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Brake Hoses » (en anglais) (capture RAW du 2026-12-24, sha256:9e639d6c…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/en-gb/products-and-technologies/braking-steering-suspension/braking/brake-hoses
+      Passages retenus : rôle du flexible ; étrier ou cylindre de roue ; caoutchouc et tresses.
+      Portée : flexibles de rechange Delphi.
+      Ne fonde PAS : une promesse de meilleur freinage.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_cylindres_20261224
+    title: 'Delphi — Master, slave and wheel cylinders'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-95031d77f73fbbfe5f58e1352523744148b7841d4b064e552cc735a424919f7e
+      expected_sha256: 'sha256:d56e61ad5f8a6bb51f7fd44588f55fcb204253e707fe319948e90ef632f77c46'
+    archived_at: 'automecanik-raw/sources/auto-captures/cylindre-de-roue/delphiautoparts-com-wl-mr-delphi-cylindres-20261224-95031d77.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi « Master, Slave & Wheel Cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:d56e61ad…, branche RAW du mandat MR, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/apac/products-and-technologies/braking-steering-suspension/braking/master-slave-wheel-cylinders
+      Passages retenus : rôle du cylindre de roue ; contrôle régulier ; joints et caches contre la saleté et l'eau.
+      Portée : maîtres-cylindres et cylindres de roue de rechange Delphi.
+      Ne fonde PAS : un diamètre ni une valeur de serrage.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_maitres_cylindres_20261224
+    title: 'ATE — Maîtres-cylindres'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-82bd62c6003ecc63c85a2b1562a42f928f3e22b823db5ea0bf3c9bcfd1bdf6ca
+      expected_sha256: 'sha256:1f5b91b45786e1258515175fa54b4a571a169793b5b8f6686eb219e3e72910ee'
+    archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/ate-freinage-fr-wl-mt-ate-maitres-cylindres-20261224-82bd62c6.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Maîtres-cylindres » (capture RAW du 2026-12-24, sha256:1f5b91b4…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/produits/pieces-hydrauliques/maitres-cylindres/
+      Passages retenus : variantes de la pièce, avec ou sans vase d'expansion ; versions adaptées à l'ABS.
+      Portée : maîtres-cylindres de rechange ATE.
+      Ne fonde PAS : une méthode de pose ni un diamètre à choisir.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_maitres_cylindres_20261224
+    title: 'HELLA — Brake master cylinders'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-81a643a555c1b27b89842a3e5072c8ef1cb56721116c2cbb6f587d9d224291e3
+      expected_sha256: 'sha256:b637f0f8dcadee92c76c25513ae3356f73542e3fc30d95b07f037daf98c33d5d'
+    archived_at: 'automecanik-raw/sources/auto-captures/maitre-cylindre-de-frein/hella-com-wl-mt-hella-maitres-cylindres-20261224-81a643a5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Brake master cylinders » (en anglais) (capture RAW du 2026-12-24, sha256:b637f0f8…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/passenger-car-parts/brake-systems/brake-master-cylinders/
+      Passages retenus : qualité d'origine annoncée ; recherche de la pièce par le numéro d'origine ou les papiers du véhicule.
+      Portée : maîtres-cylindres de rechange HELLA.
+      Ne fonde PAS : une méthode de pose ni un signe de panne.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_panne_freinage_20261224
+    title: 'ATE — Panne du système de freinage'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2cafe9e4bac9fc1437eb942a72fa166e3cf6579d0d709d555677e6a21e19a3c8
+      expected_sha256: 'sha256:da4e9a0341b672b7a5644c55d5a2007dfd396afeb97a75615f61120fabb7550d'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-panne-freinage-20261224-2cafe9e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Panne du système de freinage » (capture RAW du 2026-12-24, sha256:da4e9a03…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/blog/panne-systeme-freinage/
+      Passages retenus : fuite interne du maître-cylindre ; essai de la pédale moteur éteint ; voyant rouge.
+      Portée : signes d'une panne de freinage, toutes voitures.
+      Ne fonde PAS : une méthode de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: ate_servofreins_20261224
+    title: 'ATE — Servofreins'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ATE'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d5b2e303ef1638cf7b1ed4fc68821a0a58684b52e4c8be623af3cdabff22c1ba
+      expected_sha256: 'sha256:a30b196a01ff4e6e6d0121156e86797a7205e9930e193d9ab7001d4fafbe672f'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/ate-freinage-fr-wl-mt-ate-servofreins-20261224-d5b2e303.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ATE « Servofreins » (capture RAW du 2026-12-24, sha256:a30b196a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ate-freinage.fr/produits/pieces-hydrauliques/servofreins/
+      Passages retenus : versions simple ou tandem ; capteur dans certains cas ; qualité de première monte.
+      Portée : servofreins de rechange ATE.
+      Ne fonde PAS : une méthode de pose ni un signe de panne.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_pompe_depression_20261224
+    title: 'HELLA — Testing an electric vacuum pump'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2097a6f1a544083c45ba30661e6dc9f8ee51333ab87920a7d6d2ba3d6e72b2e4
+      expected_sha256: 'sha256:9c61657affab94f6a7d83458735f0dfc23b608dbbfed4da69e839e82e3e755ae'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/hella-com-wl-mt-hella-pompe-depression-20261224-2097a6f1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Testing an electric vacuum pump » (en anglais) (capture RAW du 2026-12-24, sha256:9c61657a…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/testing-an-electric-vacuum-pump/
+      Passages retenus : d'où vient la dépression ; effets d'une pompe en panne ; contrôle des tuyaux de dépression avant le diagnostic.
+      Portée : voitures avec une pompe à dépression électrique ; essai décrit sur une Opel Cascada.
+      Ne fonde PAS : un essai du servofrein lui-même ni son remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: nissan_juke2024_freins_assistes_20261224
+    title: 'Nissan — Freins assistés par dépression, Juke 2024'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-de95868bdd6dd52b33d02603465af5d953eeaa853c50bdddcdb18296d7fda5d6
+      expected_sha256: 'sha256:e1f3ed45d764ed94fe563cfb497631fa6122fe8895fc070037c803f0747aaf72'
+    archived_at: 'automecanik-raw/sources/auto-captures/servo-frein/nissan-fr-wl-mt-nissan-juke-assistance-20261224-de95868b.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Nissan Juke 2024, « Freins assistés par dépression » (capture RAW du 2026-12-24, sha256:e1f3ed45…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/freins-assists-par-dpression-1.shtml
+      Passages retenus : rôle de l'assistance ; effort plus grand et distance plus longue sans assistance.
+      Portée : Nissan Juke 2024 ; fait général confirmé par Kia.
+      Ne fonde PAS : un diagnostic du servofrein.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_freins_assistes_20261224
+    title: 'Kia — Power brakes'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a02cdd92f9ae5ff34caa1b9c5094ab1f926979b7a0e3cdf08314f9fb722af9ea
+      expected_sha256: 'sha256:91849e3812f4f2dac1bb2e834e341004fb79f9dc9374a85598c25d1c313d639c'
+    archived_at: 'automecanik-raw/sources/auto-captures/temoin-d-usure/ownersmanual-kia-com-wl-mp4-kia-freins-usure-20261224-a02cdd92.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Kia, « Power brakes » (en anglais) (capture RAW du 2026-12-24, sha256:91849e38…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_CA/topics/chapter5_6_1.html
+      Passages retenus : perte de l'assistance : effort plus grand, distance plus longue ; ne pas pomper la pédale.
+      Portée : manuel du conducteur Kia ; effort et distance confirmés par Nissan.
+      Ne fonde PAS : un diagnostic du servofrein.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_cable_frein_main_20261224
+    title: 'HELLA — Changing the handbrake cable using a Mazda as an example'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-bf761a8f7a454eec56e832e5fd05c5f32783d3ae82e73ea766f6daa1c42d3f2a
+      expected_sha256: 'sha256:b6e567bf785fe2c9eeb5ee399f74779edf9033feac276787f39546987d2b15cf'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/hella-com-wl-mt-hella-cable-remplacement-20261224-bf761a8f.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA « Changing the handbrake cable » (en anglais) (capture RAW du 2026-12-24, sha256:b6e567bf…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/technical/brakes/replace-handbrake-cable/
+      Passages retenus : contrôle du frein à main ; dépose et pose du câble ; réglage des étriers avant celui du câble ; roues libres levier baissé.
+      Portée : Mazda 6 à étriers arrière avec frein à main intégré ; les faits repris sont confirmés par un second éditeur.
+      Ne fonde PAS : le nombre de crans d'une autre voiture.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_frein_stationnement_20261224
+    title: 'Kia — Checking the parking brake'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0fd23562ee22c07997864567843adf49736be58c088604579c2e3ad0846155b4
+      expected_sha256: 'sha256:d61d1d273f73403e6d5058846f2441e07e9d552ab4908eb9042c4a547a998472'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/ownersmanual-kia-com-wl-mt-kia-frein-stationnement-20261224-0fd23562.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Kia, « Checking the parking brake » (en anglais) (capture RAW du 2026-12-24, sha256:d61d1d27…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/Kia/cb404555-2534-4f25-8006-b650cf1138a8/topics/t00544.html
+      Passages retenus : compter les crans ; le frein à main doit tenir seul la voiture en pente ; course hors valeur : le faire régler.
+      Portée : manuel du conducteur Kia.
+      Ne fonde PAS : le remplacement du câble.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: renault_captur_frein_a_main_20261224
+    title: 'Renault — Captur : frein à main'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-85fc7a3d6c775c9bf4bb5da2819f0b9f35f2cedf7d4604552d3c84409a26a6d5
+      expected_sha256: 'sha256:ef7a4271613d2c40cbce4bc48038ee4c7ceb777f472c0e598768d40b358c2a30'
+    archived_at: 'automecanik-raw/sources/auto-captures/cable-de-frein-a-main/user-manual-renault-com-wl-mt-renault-frein-a-main-20261224-85fc7a3d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Manuel Renault Captur, « Frein à main » (capture RAW du 2026-12-24, sha256:ef7a4271…, branche RAW du mandat MT, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/fr/content/renault-captur-4/la-conduite/frein-de-parking/frein-main
+      Passages retenus : desserrer complètement avant de rouler ; témoin du tableau de bord ; risque de surchauffe.
+      Portée : Renault Captur ; faits confirmés par ZF ou HELLA.
+      Ne fonde PAS : le remplacement ni le réglage du câble.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: zf_panne_servofrein_20261224
+    title: 'ZF — Recherche de panne sur le dispositif d''assistance de frein'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'ZF Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a9f47c6a2aa6bc23010ae2060509defd2c45a3c2679a82f9ae0b9237e151cf26
+      expected_sha256: 'sha256:0ce9d3d8b3fd18d109dfdd55cda3bdac745708cf3578e7b1f861047ebb3afc73'
+    archived_at: 'automecanik-raw/sources/auto-captures/pompe-a-vide-de-freinage/aftermarket-zf-com-wl-mu-zf-servofrein-panne-20261224-a9f47c6a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page ZF « Recherche de panne sur le dispositif d'assistance de frein » (capture RAW du 2026-12-24, sha256:0ce9d3d8…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://aftermarket.zf.com/fr/portail-aftermarket/pour-les-ateliers/conseils-utiles/freins/recherche-de-panne-du-servofrein/
+      Passages retenus : recherche de fuite sur tout le circuit de dépression ; rôle et pannes de la soupape de retenue ; vapeurs d'huile dans le servofrein ; freinage défaillant, risque d'accident.
+      Portée : voitures dont le servofrein utilise la dépression du moteur ou d'une pompe à vide.
+      Ne fonde PAS : une méthode de remplacement de la pompe ni une valeur de dépression.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: brembo_correcteur_r61003_20261224
+    title: 'Brembo — Correcteur de freinage, page produit'
+    type: oem_workshop                     # → max confidence: high
+    publisher: 'Brembo'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-63c10cdd4a044e6227333e49ca56228ba1d40ba38c034415e199241041da3c02
+      expected_sha256: 'sha256:3fbdd35fec32184a7db1362e44c033f42b6082e35f049ff69110d8ce3304c03d'
+    archived_at: 'automecanik-raw/sources/auto-captures/repartiteur-de-frein/bremboparts-com-wl-mu-brembo-correcteur-r61003-20261224-63c10cdd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page produit Brembo « Correcteur de freinage R 61 003 » (capture RAW du 2026-12-24, sha256:3fbdd35f…, branche RAW du mandat MU, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.bremboparts.com/europe/fr/catalogue/hydraulic/R_61_003
+      Passages retenus : rôle : adapter les forces de freinage quand la charge passe d'un essieu à l'autre ; équivalent à l'origine ; filetages et système de freinage dans les caractéristiques.
+      Portée : correcteurs de freinage Brembo de rechange, circuit hydraulique.
+      Ne fonde PAS : un signe de panne, un réglage ni une méthode de remplacement ; aucune cote n'est retenue.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_compresseur_climatisation_20261224
+    title: 'Delphi — Compresseur de climatisation, courroie et bruits'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-9591d01eb4f188faf11935eff41ec1e6cb6a0efc638e35302a32363432c5bb38
+      expected_sha256: 'sha256:5d1b7cef5d16d3549ab56e890fb24c8b8f2c703814caa85a69434c83b878b675'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/delphiautoparts-com-wl-mw-delphi-compresseur-courroie-202612-9591d01e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur le compresseur de climatisation (capture RAW du 2026-12-24, sha256:5d1b7cef…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-change-a-car-ac-compressor-a-step-by-step-guide
+      Passages retenus : compresseur entraîné par courroie ; bruit dû à une courroie mal alignée ; clé dynamométrique pour serrer au bon couple.
+      Portée : générique, voitures avec climatisation.
+      Ne fonde PAS : le remplacement de la courroie d'accessoire, un couple, une tension ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_sp2_2024_voyants_20261224
+    title: 'Kia — Voyants du tableau de bord (notice SP2 2024)'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f7caad207d86a64d4013d2bb36c41d8374d77be63bca848867348360a70522fb
+      expected_sha256: 'sha256:9019c3a130e0a0460fa0bea235c70a5946f6db44844c54caa741d919fdb127fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-voyant-charge-courroie-202612-f7caad20.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia SP2 2024, page des voyants (capture RAW du 2026-12-24, sha256:9019c3a1…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/SP2/2024/en_US/topics/chapter4_21_1.html
+      Passages retenus : voyant de charge : gagner un endroit sûr, s'arrêter, couper le moteur, regarder si la courroie de l'alternateur est détendue ou rompue, faire contrôler.
+      Portée : Kia SP2 2024.
+      Ne fonde PAS : une méthode de remplacement ni une valeur de tension.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_sp2_2024_courroies_entrainement_20261224
+    title: 'Kia — Points d''entretien, courroies d''entraînement (notice SP2 2024)'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-85e0db6391d11ff6906e9844dd973bef8209beb03f7a83457c7e53f28b1e21d3
+      expected_sha256: 'sha256:7410dc0bdb8bd162274780ff8b6640e946a509cda71c67ca907532cfd38899cb'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/ownersmanual-kia-com-wl-mw-kia-courroies-entrainement-202612-85e0db63.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia SP2 2024, points d'entretien (capture RAW du 2026-12-24, sha256:7410dc0b…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/Kia/9f1f29ff-d831-418a-9964-8c1c4ad70708/topics/t00675.html
+      Passages retenus : coupures, fissures, usure excessive, huile sur la courroie ; tension à contrôler et à régler ; contact coupé pendant le contrôle.
+      Portée : Kia SP2 2024.
+      Ne fonde PAS : un intervalle valable pour d'autres véhicules ni une valeur de tension.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_soupapes_abimees_distribution_20261224
+    title: 'MAHLE — Soupape cassée, piston contre soupape'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-30605c685b7b8500159ded7d625f9793b54e09a2d66da604634fe2a2d4b36950
+      expected_sha256: 'sha256:e63a600370532eef29392199fbb7f12c7a19618cabb6276b5bbeebc82df00790'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-soupape-cassee-distrib-30605c68.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur la soupape cassée (capture RAW du 2026-12-24, sha256:e63a6003…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/sheared-off-valves
+      Passages retenus : courroie de distribution qui saute ou casse ; piston qui heurte une soupape ; soupapes tordues, piston et culasse abîmés ; contrôle des pièces voisines.
+      Portée : générique, moteurs à quatre temps.
+      Ne fonde PAS : un intervalle, une méthode de calage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: febi_circuit_refroidissement_20261224
+    title: 'febi — Circuit de refroidissement, pompe à eau et courroie de distribution'
+    type: brochure                     # → max confidence: medium
+    publisher: 'febi (bilstein group)'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-864595ad2607e165231d518a4b30becc3c7ee1cfbd540906d85b5b449f1f647f
+      expected_sha256: 'sha256:200d910f71968dd4d65da192d76dc885770f8195f2402a7fee9a6673b803aa0e'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/febi-com-wl-mw-febi-circuit-refroidissement-20261224-864595ad.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page febi sur le refroidissement du moteur (capture RAW du 2026-12-24, sha256:200d910f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://www.febi.com/car/engine-thermal-management
+      Passages retenus : rôle de la pompe à eau ; fuite et surchauffe ; courroie de distribution qui entraîne la pompe, se déforme et durcit avec l'âge ; contenu des kits complets.
+      Portée : générique, voitures européennes.
+      Ne fonde PAS : un intervalle, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_entretien_refroidissement_20261224
+    title: 'MAHLE — Entretien du circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ec30623534c32e082d0d8f6351f8fbc278ee1cd1a90583235ee53ddbeaa43029
+      expected_sha256: 'sha256:bb7eb77ff4fe4fde0d8945ffafe29a4a46cded2ec7632ad0b15200ef518f4de0'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-entretien-refroidissem-ec306235.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le circuit de refroidissement (capture RAW du 2026-12-24, sha256:bb7eb77f…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/maintenance-cooling-circuit
+      Passages retenus : rinçage du circuit ; joints à remplacer ; air dans le circuit et surchauffe ; liquide approuvé par le constructeur.
+      Portée : générique, voitures à moteur thermique.
+      Ne fonde PAS : un intervalle, une quantité ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_purge_refroidissement_20261224
+    title: 'MAHLE — Chasser l''air du circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d5d7eee9cd03b1c8b8a956113d8a3a185a4000e8cf78a07f22129a1833accdcb
+      expected_sha256: 'sha256:7840dade0f393b7285669b48320d79190c04bd4cc1def7b730403d6063256eef'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-purge-refroidissement--d5d7eee9.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur la purge du circuit (capture RAW du 2026-12-24, sha256:7840dade…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/relief-through-venting
+      Passages retenus : air qui entre quand le circuit est ouvert ; surchauffe locale ; purge après réparation.
+      Portée : générique, écrit à propos du thermostat.
+      Ne fonde PAS : une méthode propre à une pompe à eau ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_joints_thermostat_20261224
+    title: 'MAHLE — Pâte à joint et circuit de refroidissement'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5afb8fd587419a9d4a0a3e05367473654bee02b12b763c30361b1f00a8b3b084
+      expected_sha256: 'sha256:627dc3627e0061becaf72b7a076da2a6f02c8b39a5e454e748783969f74dcc64'
+    archived_at: 'automecanik-raw/sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-joints-etancheite-2026-5afb8fd5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur les joints du thermostat (capture RAW du 2026-12-24, sha256:627dc362…, branche RAW du mandat MW, non fusionnée à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/completly-sealed
+      Passages retenus : excès de pâte à joint qui passe dans le circuit ; liquide qui circule mal ; purge soignée.
+      Portée : générique, écrit à propos du thermostat.
+      Ne fonde PAS : une règle propre au joint de la pompe à eau ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_manque_huile_turbo
+    title: 'Delphi — pannes liées à un manque d’huile (turbo)'
+    type: oem_workshop
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0b9e8a89d4f5f1be92baf6ebb76180d7c41f0d23c428950992f6ab6d818a65ec
+      expected_sha256: 'sha256:13285ca9358b1db5ca50690e027a95f257d9cd26db2b4deab86b88b0289206da'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/delphiautoparts-com-wl-mo-delphi-manque-huile-20261224-0b9e8a89.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://delphiautoparts.com/fra/fr/toolbox/pannes-liees-un-manque-dhuile
+      Gammes servies : filtre-a-huile.
+      Portée : page en français, turbo privé d’huile : reconnaître la panne, conséquences, contrôles.
+      Passage : « suite à une défaillance due à un manque d'huile, veillez à effectuer un test de pression d'huile dès que possible »
+  - slug: wikipedia_monoxyde_carbone
+    title: 'Wikipédia (fr) — Intoxication au monoxyde de carbone'
+    type: wiki_externe
+    publisher: 'Wikipedia'
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a682405c5a66f6d4c73ac328aa6c4eb7ccac5c0537d84e5611a258caa3383910
+      expected_sha256: 'sha256:f0d02053ec341986ff5516149c4b9de573b3787e07a5fe6b3c0aa859e0d0a281'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/fr-wikipedia-org-wl-mo-wikipedia-monoxyde-20261224-a682405c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone
+      Gammes servies : filtre-a-huile.
+      Portée : encyclopédie générale, à contenu modifiable. Page médicale, pas une source automobile.
+      Passage : « Le monoxyde de carbone est incolore, inodore, insipide et non irritant »
+  - slug: hella_filtres_huile
+    title: 'HELLA — Oil Filters'
+    type: marketing
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-8bb95f51b345b884b2ee64f835bb904316e32361aea9a3e588ec1088b328be80
+      expected_sha256: 'sha256:7dc3944b682e0c05d974e74d91882dcd3bb8df1fa95caaaf923dab972e365dbb'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-20261224-8bb95f51.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/au/passenger-car-parts/filters/oil-filters/
+      Gammes servies : filtre-a-huile.
+      Portée : page produit en anglais, filtres à huile HELLA. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « filters become saturated with debris and contaminants, reducing their effectiveness »
+  - slug: hella_filtration_premiere_monte
+    title: 'HELLA — PC Filters, HELLA Hengst Filtration Systems (Royaume-Uni)'
+    type: brochure
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2e8666921f0bf4405693f0313b512ddf372f37a61de0065340b41e5c221c6936
+      expected_sha256: 'sha256:88f97ea96eb00e61a6ded42f31a9a4296f2aa57734333878820c180300a8f020'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-filtres-uk-20261224-2e866692.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/partnerworld/uk/Product-range/Filters/PC-Filters-9944/
+      Gammes servies : filtre-a-huile.
+      Portée : page de gamme en anglais, filtres HELLA Hengst pour voitures. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « Mercedes-Benz, BMW, VW, GM, Porsche and many more trust our original filtration equipment. »
+  - slug: hella_manocontact_huile
+    title: 'HELLA — Oil pressure switch'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2368e1e86064f682b1463bea097ed7af5d0645312c633b746f977f46a2326814
+      expected_sha256: 'sha256:ed560f4a0b32b201133f44e700a89b9e128c2c0ce684c8b351116bae60b442c4'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-manocontact-20261224-2368e1e8.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/us/ti/oil-pressure-switch/index-2.jsp
+      Gammes servies : filtre-a-huile.
+      Portée : page technique en anglais, manocontact d’huile : rôle, causes de panne, contrôles.
+      Passage : « It monitors the oil pressure and turns off or on a warning light or controls an oil pressure indicator. »
+  - slug: hella_temoin_pompe_huile
+    title: 'HELLA — Suzuki Alto (GF), témoin de pression d’huile allumé pendant la marche'
+    type: oem_workshop
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-f0724c056b895cdcf82df225434af42df72e950a396f4513e174e6794cdf13c1
+      expected_sha256: 'sha256:ce98c0bf6c81057559fd7e9e279bf79f84ea95d8d37c636ca9d95daa5d5df91d'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/hella-com-wl-mo-hella-suzuki-20261224-f0724c05.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.hella.com/techworld/be-fr/bi/suzuki-alto-gf-le-temoin-davertissement-de-pression-dhuile-sallume-pendant-la-marche-le-niveau-dhuile-est-correct/
+      Gammes servies : filtre-a-huile.
+      Portée : Suzuki Alto (GF) 2009-2015, moteur 1.0 K10B seulement. Ne vaut pas pour un autre modèle.
+      Passage : « Si aucun défaut n'est alors détecté, la pompe à huile moteur doit être remplacée. »
+  - slug: mann_filter_qualite_origine
+    title: 'MANN-FILTER — première monte et rechange indépendante (qualité OE)'
+    type: marketing
+    publisher: 'MANN-FILTER'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0b6ae1f2b5772cf05f79e6c6c0191f396ed9f061104d3013af700a444c726253
+      expected_sha256: 'sha256:bd4a9ba597d95f735a1d6cbd03054c408c0c83421228c4ad290558394f438987'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/mann-filter-com-wl-mo-mann-qualite-oe-20261224-0b6ae1f2.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.mann-filter.com/mea-fr/actualites/qualite-oe.html
+      Gammes servies : filtre-a-huile.
+      Portée : page de marque en français. Arguments de vente à ne pas reprendre comme des preuves.
+      Passage : « MANN-FILTER – pour la première monte et la rechange indépendante. »
+  - slug: kia_precautions_compartiment_moteur
+    title: 'Kia, notice TK1 2026 — Maintenance services, précautions d’entretien'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7a1ceaf13ca088d0a8cee5000e3b65537de529913b60b17a35621139ade42fed
+      expected_sha256: 'sha256:78807d4d8cc2029c962d16c7c795641d172a1ae3e78058354c1de0ba27974e27'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-entretien-precautions-2026122-7a1ceaf1.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00769.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, code TK1 et année 2026 lus dans l’adresse (nom commercial non lu dans la page). Précautions diesel comprises.
+      Passage : « Never work on the injection system with the engine running or within 30 seconds after shutting off the engine. »
+  - slug: kia_niveau_huile_moteur
+    title: 'Kia, notice CK 2021 — Checking the engine oil level'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-ef47a5649a3ea255e2710d617f07943315800d9bfc75b376cf3badcf92dae55a
+      expected_sha256: 'sha256:86c62bbb9ab43dd78fe280a7a037d62f44b03fde729915cd213d7cf694afd08e'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-niveau-20261224-ef47a564.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/full_webhelp/CK/2021/fr_CA/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, code CK et année 2021 lus dans l’adresse (nom commercial non lu dans la page). Moteurs essence 2.5 T-GDi et 3.3 T-GDi : le temps d’attente ne vaut que pour eux.
+      Passage : « Do not overfill the engine oil. »
+  - slug: kia_temoin_pression_huile
+    title: 'Kia, notice en ligne — Warning lights, témoin de pression d’huile'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d8a42841f7aacc51f73bde1337d550d1482c2cdb10ec90665a9897bae92d9067
+      expected_sha256: 'sha256:be312a07db77fec155eb67c21fe858b0839e19e4c8dd7b88c0313da6c0fa36ca'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-temoin-pression-20261224-d8a42841.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/907b96c5-1ca7-44e2-9039-353689ff3f43/topics/chapter4_12_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, modèle et année non lus dans la page ni dans l’adresse.
+      Passage : « When engine oil pressure decreases due to insufficient engine oil, etc., the Engine Oil Pressure warning light will illuminate. »
+  - slug: kia_ventilateur_moteur
+    title: 'Kia, notice en ligne — Checking the coolant level, ventilateur électrique'
+    type: oem_manual
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6c6d64511ed44b43c714bf37677b04fd2e6becfd763e6d0ea8e044c4a8a9abf9
+      expected_sha256: 'sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/ownersmanual-kia-com-wl-mo-kia-ventilateur-20261224-6c6d6451.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://ownersmanual.kia.com/docview/webhelp/doc/dacd0df4-08d2-43db-a78f-508701913bca/topics/chapter7_7_1.html
+      Gammes servies : filtre-a-huile.
+      Portée : notice en anglais, modèle et année non lus dans la page ni dans l’adresse.
+      Passage : « Use extreme caution when working near the blades of the cooling fan »
+  - slug: ryco_clapets_filtre_huile
+    title: 'Ryco — What Are The Different Valves, Their Purpose and Operation'
+    type: oem_workshop
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-35a300683d69eebadd4586f18f397ca35659abf30bc071a81cdb6a3b8bb6dcc9
+      expected_sha256: 'sha256:bebe3eb9a2b036f9310e45d1ea18772edc058dc00dedeca6cd798766b7ec1c09'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-clapets-20261224-35a30068.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/oil-filter-valves
+      Gammes servies : filtre-a-huile.
+      Portée : page générale en anglais, datée du 15 février 2024 : clapet anti-retour et clapet de décharge.
+      Passage : « Allows oil to bypass the filter if it is blocked »
+  - slug: ryco_syntec_filtre_huile
+    title: 'Ryco — Why You Need Ryco SynTec for your Performance Car'
+    type: marketing
+    publisher: 'Ryco Filters'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-dea05e2e3318222380358089ec77c0b50736348270e99754c4bd61f028803c43
+      expected_sha256: 'sha256:f4b30e39092e432db5ff707557c719cb9a878c5cf9b7d19d74edac87e22a7d7b'
+    archived_at: 'automecanik-raw/sources/auto-captures/filtre-a-huile/rycofilters-com-au-wl-mo-ryco-syntec-20261224-dea05e2e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Capture level 2 du runner natif, 2026-12-24, droits unknown, texte seul.
+      URL : https://www.rycofilters.com.au/articles/why-you-need-ryco-syntec-for-your-performance-car
+      Gammes servies : filtre-a-huile.
+      Portée : article de vente en anglais, daté du 21 octobre 2024. Chiffre de filtration à ne pas reprendre.
+      Passage : « includes a silicone anti-drain valve that keeps the oil filter full of oil between start-ups »
+  - slug: hella_pompe_direction_20261224
+    title: 'HELLA — Pompe de direction assistée entraînée par courroie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-b49fce227abb23ec65bf75784c7d4ebc0625314edcba865f35cba7e1c6846bd6
+      expected_sha256: 'sha256:a9032b0e555fd99e40205e32ff16784a0d126b73698ed458da220ba366f9601d'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/hella-com-wl-mx-hella-pompe-direction-20261224-b49fce22.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur la pompe de direction assistée (capture RAW du 2026-12-24, sha256:a9032b0e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/car-electronics-and-electrics/hydraulic-steering-pump/
+      Passages retenus : pompe entraînée par courroie ; courroie abîmée ou mal tendue et défaut d'assistance ; tension selon le constructeur.
+      Portée : générique, pompes de direction hydrauliques.
+      Ne fonde PAS : une tension, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_courroie_20261224
+    title: 'Wikipedia FR — Courroie'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-47362671bbaa6b51de2b53d58f4a40096b114d5dc747e07e9c9b3d9b39ba0a36
+      expected_sha256: 'sha256:f09370ee4c5f283eed16374638bf7898ff78ce3a6a807b6be897fbe0c5a5d8b6'
+    archived_at: 'automecanik-raw/sources/auto-captures/galet-tendeur-de-courroie-d-accessoire/fr-wikipedia-org-wl-mx-wikipedia-courroie-20261224-47362671.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la courroie (capture RAW du 2026-12-24, sha256:f09370ee…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Courroie
+      Passages retenus : rôle du galet tendeur ; courroie détendue pour la mise en place, tendue en marche ; sifflement et rupture.
+      Portée : générique, toutes machines ; passages propres à l'automobile signalés.
+      Ne fonde PAS : une tension, un intervalle, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_distribution_20261224
+    title: 'Wikipedia FR — Distribution (moteur à explosion)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7ed46d960b993ad9419c7e50539e2ab433dce41f97e592597871cf64348ec34d
+      expected_sha256: 'sha256:55d126a8fe9165176d7042f9e2549c21c57771976b166a33a61a7aa03a3393b3'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/fr-wikipedia-org-wl-mx-wikipedia-distribution-20261224-7ed46d96.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution (capture RAW du 2026-12-24, sha256:55d126a8…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_(moteur)
+      Passages retenus : chaîne ou courroie entre vilebrequin et arbre à cames ; entretien moins fréquent de la chaîne mais vérification selon le constructeur ; chaîne allongée, tendeur défectueux.
+      Portée : générique, moteurs à explosion.
+      Ne fonde PAS : un intervalle, une méthode de calage, une durée de vie ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_circuit_huile_20261224
+    title: 'MAHLE — Circuit d''huile du moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-41323bfdeb6627416d4705490753e14b7769c1ca83b1bd5ce1687f9b8274db72
+      expected_sha256: 'sha256:109ae694a3b3a636508d706916cb0776b491e7123be70ff9283e3b7bf676d2f1'
+    archived_at: 'automecanik-raw/sources/auto-captures/chaine-de-distribution/workshop-heroes-mahle-com-wl-mx-mahle-running-20261224-41323bfd.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le circuit d'huile (capture RAW du 2026-12-24, sha256:109ae694…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/running-smoothly
+      Passages retenus : huile à changer aux intervalles prévus ; filtre à changer avec l'huile ; manque d'huile et casse du moteur.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un intervalle chiffré ni un lien avec la chaîne de distribution.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_montage_arbre_a_cames_20261224
+    title: 'MAHLE — Montage d''un arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7aa7c49c0229f72247777b87cf587ec85479dcb1d54058f799a985792e800631
+      expected_sha256: 'sha256:e364823234cc6784d5cee9a8da7fe54f881de3d5c5f485dfdd8fb80d599b477e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/mahle-aftermarket-com-wl-mx-mahle-pose-aac-20261224-7aa7c49c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE sur le montage d'un arbre à cames (capture RAW du 2026-12-24, sha256:e3648232…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.mahle-aftermarket.com/na/en/support/installation-tips/camshaft-installation.jsp
+      Passages retenus : les conseils ne remplacent pas la méthode du constructeur ; propreté, contrôle des pièces voisines, rotation libre.
+      Portée : générique, moteurs à combustion.
+      Ne fonde PAS : un couple, une méthode de calage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_capteur_arbre_a_cames_20261224
+    title: 'HELLA — Capteur de position d''arbre à cames'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-d7044e7a825f88f54279d972caf93188a267185c19f8301baf703e5e34ca86b1
+      expected_sha256: 'sha256:0771abbef1a0765d40c886dfd9c8a01c8db95c0b126e6061c637791e7cbd8d9e'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-capteur-aac-20261224-d7044e7a.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur le capteur d'arbre à cames (capture RAW du 2026-12-24, sha256:0771abbe…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/technical/sensors-and-actuators/camshaft-position-sensor/
+      Passages retenus : démarrage difficile, voyant moteur, code défaut quand le capteur est en panne.
+      Portée : générique, capteur.
+      Ne fonde PAS : une panne de la chaîne, de la poulie ou du déphaseur.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_vw_up_puissance_20261224
+    title: 'HELLA — VW Up, Seat Mii, Skoda Citigo : manque de puissance'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'HELLA Techworld'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-a269e9e5e5eb58f6c9c96a3cb4cadaf3a8b5754d73ac08d59c16314b3c87c5a8
+      expected_sha256: 'sha256:08fd661e24cf6f6e4a812df4afe38d09c1f06daa7e797a292e37a6f99e9900c0'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/hella-com-wl-mx-hella-vw-up-20261224-a269e9e5.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page HELLA Techworld sur un manque de puissance (capture RAW du 2026-12-24, sha256:08fd661e…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/us/bi/vw-up-seat-mii-skoda-citigo-engine-performance-poor/
+      Passages retenus : canaux d'huile bouchés et calage variable de l'arbre à cames perturbé.
+      Portée : VW Up, Seat Mii, Skoda Citigo seulement.
+      Ne fonde PAS : un symptôme général ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: mahle_montage_alternateur_20261224
+    title: 'MAHLE — Montage de l''alternateur et de sa poulie'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'MAHLE Aftermarket'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0e724c0612bc17eaa81694bd5719ab50ebb7be1b4f10d3b085e8ddf581e04627
+      expected_sha256: 'sha256:1c1669109f889d5f4c587d40226705f1569a6f076664051d84013440759ebc57'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/workshop-heroes-mahle-com-wl-mx-mahle-alternateur-20261224-0e724c06.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page MAHLE Workshop Heroes sur le montage d'un alternateur (capture RAW du 2026-12-24, sha256:1c166910…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://workshop-heroes.mahle.com/en/article/tips-for-short-circuit-2
+      Passages retenus : pas de clé à chocs sur l'écrou de poulie ; outil de blocage et clé dynamométrique ; ancienne poulie à contrôler, alignement.
+      Portée : alternateurs de type MG, atelier.
+      Ne fonde PAS : un couple général, un symptôme de la poulie à roue libre ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_roue_libre_20261224
+    title: 'Wikipedia FR — Roue libre'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-c9c043caecc2869f08a04906baa522dd9708d536651efdb9ac27dd883a8cba4e
+      expected_sha256: 'sha256:3e2fc53b5f171d1198437ecbff7c1a4e8a0e1bb51c81a8a32bcadc60824696f5'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-alternateur/fr-wikipedia-org-wl-mx-wikipedia-roue-libre-20261224-c9c043ca.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la roue libre (capture RAW du 2026-12-24, sha256:3e2fc53b…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Roue_libre
+      Passages retenus : principe de la roue libre : l'organe entraîné peut continuer de tourner librement.
+      Portée : générique, tous mécanismes.
+      Ne fonde PAS : un fait propre à l'alternateur, un symptôme ni une méthode de remplacement.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_distribution_variable_20261224
+    title: 'Wikipedia FR — Distribution variable'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-2f37e73c9ef1dddfd9ec0f31a592b3b4db8331af0b3056796b02a3af76ef62c4
+      expected_sha256: 'sha256:0e35f95ac8a34eea85fc62caa5557e9086ec654a98fc380f1c459cf52424afe4'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/fr-wikipedia-org-wl-mx-wikipedia-distri-variable-20261224-2f37e73c.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la distribution variable (capture RAW du 2026-12-24, sha256:0e35f95a…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Distribution_variable
+      Passages retenus : arbre à cames entraîné par le vilebrequin ; déphaseur qui avance ou retarde l'arbre à cames.
+      Portée : générique, moteurs à distribution variable.
+      Ne fonde PAS : un symptôme, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: delphi_huile_moteur_20261224
+    title: 'Delphi — Choisir une huile moteur adaptée'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Delphi'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-738dca729a032d554126945a98172ceb1b896e6e686d68200a0da6abad3321c0
+      expected_sha256: 'sha256:296828a413ca147866e4cbc6f975ff8d4e62b25f007c29397322987e16f754b2'
+    archived_at: 'automecanik-raw/sources/auto-captures/poulie-d-arbre-a-came/delphiautoparts-com-wl-mx-delphi-huile-20261224-738dca72.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page Delphi sur l'huile moteur inadaptée (capture RAW du 2026-12-24, sha256:296828a4…, commit RAW local du mandat MX, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.delphiautoparts.com/gbr/en/toolbox/what-happens-if-you-use-poor-quality-oil
+      Passages retenus : une bonne huile ne convient pas à toutes les voitures ; norme donnée par la notice du constructeur.
+      Portée : générique, moteurs essence et diesel.
+      Ne fonde PAS : un lien avec la distribution, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+
+
+  - slug: wikipedia_fr_bougie_allumage_20261224
+    title: 'Wikipedia FR — Bougie d''allumage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-33123d5d6b5bdc22bad3f638eb91a0ab3709a573a348aead06366b9446383997
+      expected_sha256: 'sha256:376292593a022bf4e94aaf9aeb843c25354a52e68cbe4419d74970bf10de028d'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/fr-wikipedia-org-wl-mz-bougie-allumage-wikipedia-20261224-33123d5d.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie d'allumage (capture RAW du 2026-12-24, sha256:37629259…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_d%27allumage
+      Passages retenus : rôle de la bougie ; moteurs à allumage commandé seulement ; écartement fixé par le constructeur ; indice thermique ; serrage au couple ; encrassement par l'huile.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un couple ou un écartement pour un véhicule, un intervalle ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+    title: 'Nissan Qashqai e-POWER (2024) — Éviter d''endommager le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-6b0c0429deadfb7be236ee617214434da13b7b1be29f6f4e2316d2e187bfcdab
+      expected_sha256: 'sha256:5fd96e3fbd4bb32f222d3d9a76ffd5110452a43792ede76c7296f950b48ddf7e'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/nissan-fr-wl-mz-allumage-nissan-catalyseur-dommage-20261224-6b0c0429.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le catalyseur (capture RAW du 2026-12-24, sha256:5fd96e3f…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/pour-viter-tout-risque-dendommagement-1.shtml
+      Passages retenus : arrêter de conduire en cas de ratés ; carburant non brûlé qui surchauffe le catalyseur ; faire vérifier le véhicule rapidement.
+      Portée : Qashqai e-POWER 2024, essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_cd_proceed2021_catalyseur_20261224
+    title: 'Kia — Précautions pour le catalyseur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-91f7d3ae4a30e5e4d33e0c40c1467c8cfe460d482ead49a34d8af3ac4b666b06
+      expected_sha256: 'sha256:c587db67d67272de38a0229a3079513629f1dd83d7cbf1cd81ce91dcbfb61335'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-catalyseur-20261224-91f7d3ae.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le catalyseur (capture RAW du 2026-12-24, sha256:c587db67…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/CD_PROCEED/2021/en_GB/topics/chapter8_22.html
+      Passages retenus : ne pas utiliser le véhicule en cas de ratés ou de perte de puissance ; ratés qui abîment le catalyseur.
+      Portée : notice Kia, moteur à essence.
+      Ne fonde PAS : une cause de panne, une méthode de remplacement ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: hella_aygo_rates_bougies_20261224
+    title: 'HELLA — Toyota Aygo, ratés d''allumage'
+    type: oem_technical_page                     # → max confidence: high
+    publisher: 'HELLA'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-135d684817eb0cea5b7b4fc1dba3b88e3c1435f4e431a868dd0517c613790476
+      expected_sha256: 'sha256:3d2a9a8b7332cee8239817d71bce2bad00f5a5927051c827b14e7b639cc2afbc'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/hella-com-wl-mz-allumage-hella-aygo-20261224-135d6848.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Conseil d'atelier HELLA sur la Toyota Aygo (capture RAW du 2026-12-24, sha256:3d2a9a8b…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.hella.com/techworld/uk/bi/toyota-aygo-misfire-engine-starts-poorly/
+      Passages retenus : dépôts de calamine sur les bougies ; ratés, démarrage difficile, voyant moteur ; lecture puis effacement des codes défaut.
+      Portée : Toyota Aygo.
+      Ne fonde PAS : un intervalle, un couple ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_dee2024_haute_tension_20261224
+    title: 'Kia — Démarrage de secours, haute tension de l''allumage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-702687df4731cb176d50504b20e2bd4b4c5a1666760acbdb905a01ed29c7318c
+      expected_sha256: 'sha256:d63de6ebbc10885d82ec64baa038bd3a26fa5a4540b1fe4d49cf66dd77a915de'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/ownersmanual-kia-com-wl-mz-allumage-kia-haute-tension-202612-702687df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le démarrage de secours (capture RAW du 2026-12-24, sha256:d63de6eb…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/full_webhelp/DEE/2024/fr_FR/topics/chapter8_4_1.html
+      Passages retenus : le circuit d'allumage fonctionne en haute tension ; ne jamais le toucher contact mis.
+      Portée : notice Kia.
+      Ne fonde PAS : une méthode de remplacement, une valeur de tension ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: nissan_xtrail2024_temoin_defaut_20261224
+    title: 'Nissan X-Trail (2024) — Témoin d''indication de défaut'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Nissan'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-1d08e2df8c82c45835681b1d8fdf43980ae034990e7aa46ea86495703a82e8a4
+      expected_sha256: 'sha256:f0fc2cfa548b135c3577c15444b7b4d6c0933bfac80f3ffe18b7cf1d7c39bfee'
+    archived_at: 'automecanik-raw/sources/auto-captures/bobine-d-allumage/nissan-fr-wl-mz-allumage-nissan-temoin-defaut-20261224-1d08e2df.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Nissan sur le témoin de défaut du moteur (capture RAW du 2026-12-24, sha256:f0fc2cfa…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/tmoin-lumineux-de-dfaut-1.shtml
+      Passages retenus : témoin qui clignote moteur tournant : dysfonctionnement possible, vérification immédiate.
+      Portée : X-Trail 2024.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_allumeur_20261224
+    title: 'Wikipedia FR — Allumeur'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-18ac448443860de5d416960704512a8f6ef15fb375d539931c96e90208a124d5
+      expected_sha256: 'sha256:fc26af307b53321850b61d6718e26ec06469c14289f34087902a79a4e726e128'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-allumeur-20261224-18ac4484.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumeur (capture RAW du 2026-12-24, sha256:fc26af30…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumeur
+      Passages retenus : haute tension répartie entre les bougies selon l'ordre d'allumage ; fils à rebrancher dans le bon ordre.
+      Portée : générique, allumeurs mécaniques.
+      Ne fonde PAS : un ordre d'allumage pour un véhicule ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_allumage_moteur_20261224
+    title: 'Wikipedia FR — Allumage (moteur)'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-afd8c250ce9bf62aa53dddbcc8e971c2e36c575638797a94b65b06d199fd6c4e
+      expected_sha256: 'sha256:b35c57140dbeeb870f3f63a5f7343ae62f357a551cf3a6b8aec0e5142e7f9ded'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/fr-wikipedia-org-wl-mz-allumage-wikipedia-moteur-20261224-afd8c250.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur l'allumage d'un moteur (capture RAW du 2026-12-24, sha256:b35c5714…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Allumage_(moteur)
+      Passages retenus : faisceau haute tension : fils isolés qui portent l'énergie aux bougies ; bobines posées sur les bougies, sans fils.
+      Portée : générique, moteurs à essence.
+      Ne fonde PAS : un symptôme, une résistance ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: renault_lavage_compartiment_moteur_20261224
+    title: 'Renault — Entretien de la carrosserie, lavage du compartiment moteur'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-7851601e766720c6cc33e9384204955a753b7507db7d9c7fe883329aa932ed32
+      expected_sha256: 'sha256:b5020df2e9f61e95e35a3afb782636ac787a4e5f3279de6c75593ed7bd8950de'
+    archived_at: 'automecanik-raw/sources/auto-captures/faisceau-d-allumage/user-manual-renault-com-wl-mz-allumage-renault-lavage-moteur-7851601e.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur le lavage de la voiture (capture RAW du 2026-12-24, sha256:b5020df2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/section-4-maintenance/bodywork-maintenance-8
+      Passages retenus : jamais de jet haute pression dans le compartiment moteur : risque pour le circuit électrique.
+      Portée : notice Renault.
+      Ne fonde PAS : un symptôme d'allumage ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: wikipedia_fr_bougie_prechauffage_20261224
+    title: 'Wikipedia FR — Bougie de préchauffage'
+    type: wiki_externe                     # → max confidence: medium
+    publisher: 'Wikipedia'
+    publisher_class: reference_externe
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-0642dde7841d2178a05fb0259fad890f3cd737d358d49b9210dde6eba57f1da1
+      expected_sha256: 'sha256:1e6d5ea2cf545d920125b47529ff7437537f6ac896647e40dab27c3acb38121a'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/fr-wikipedia-org-wl-mz-prechauffage-wikipedia-20261224-0642dde7.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Article Wikipédia sur la bougie de préchauffage (capture RAW du 2026-12-24, sha256:1e6d5ea2…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://fr.wikipedia.org/wiki/Bougie_de_pr%C3%A9chauffage
+      Passages retenus : rôle dans un diesel ; point chaud ; post-chauffage ; démarrage difficile sans préchauffage.
+      Portée : générique, moteurs diesel.
+      Ne fonde PAS : une méthode de remplacement, une valeur ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: kia_voyant_prechauffage_20261224
+    title: 'Kia — Voyant de préchauffage'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Kia'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-586aa458917891cf27847d10f4c456561b905848f4fe26a2cf839440205d2f23
+      expected_sha256: 'sha256:32dc853edc84d48b6cb8316a5f51f1eba64801d950017cc0b63672339ac277cf'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/ownersmanual-kia-com-wl-mz-prechauffage-kia-voyant-20261224-586aa458.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Kia sur le voyant de préchauffage (capture RAW du 2026-12-24, sha256:32dc853e…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://ownersmanual.kia.com/docview/webhelp/doc/77877899-7c15-4284-8936-c1f0ad99ff77/topics/chapter4_13_2.html
+      Passages retenus : voyant qui reste allumé ou clignote moteur chaud : défaut possible du préchauffage, contrôle en atelier.
+      Portée : notice Kia, diesel.
+      Ne fonde PAS : une cause précise de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.
+  - slug: renault_voyants_prechauffage_20261224
+    title: 'Renault — Voyants, préchauffage diesel'
+    type: oem_manual                     # → max confidence: high
+    publisher: 'Renault'
+    publisher_class: constructeur
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-e54c61e470bd1c408c649585302a216e8c68ffa2be742b1a6a851c3d36eae98c
+      expected_sha256: 'sha256:a21f30d601f6da4200c77d53c2db81462f860bae18cb1061a7a77b8b25ffd1fd'
+    archived_at: 'automecanik-raw/sources/auto-captures/bougie-de-prechauffage/user-manual-renault-com-wl-mz-prechauffage-renault-voyants-2-e54c61e4.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Notice Renault sur les voyants (capture RAW du 2026-12-24, sha256:a21f30d6…, commit RAW local du mandat MZ, non envoyé à l'écriture de cette entrée).
+      URL canonique : https://www.user-manual.renault.com/en/content/xfk/getting-know-your-vehicle/warning-lights
+      Passages retenus : voyant de préchauffage : bougies en marche, extinction quand le préchauffage est fini.
+      Portée : notice Renault, diesel.
+      Ne fonde PAS : une cause de panne ni une compatibilité.
+      Licence unknown ; examen interne WIKI uniquement.

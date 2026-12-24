@@ -306,7 +306,7 @@ entity_data:
       content_md: |-
         - **Mâchoires seules** : les mâchoires avec leur garniture, sans les autres pièces.
         - **Kit de mâchoires** : les mâchoires, les cylindres de roue et les accessoires.
-        - **Kit prémonté** : les pièces sont déjà assemblées, la pose est plus rapide.
+        - **Kit prémonté** : les pièces sont déjà assemblées, le montage est plus rapide.
       source_ids:
       - oem:hella_kits_machoires_20261224
       - oem:ate_freins_tambour_20261222
@@ -366,7 +366,7 @@ entity_data:
         - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes, les serrages et les produits à employer.
         - Des mâchoires seules, ou un kit avec les cylindres de roue.
         - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
-        - L'outil de dépose du tambour, le nettoyant et la graisse demandés par le fabricant.
+        - L'outil pour démonter le tambour, le nettoyant et la graisse demandés par le fabricant.
         - Kit avec cylindres : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
         - Un tambour neuf si l'ancien est abîmé ou trop usé.
       source_ids:
@@ -390,11 +390,11 @@ entity_data:
 
         Ne jamais travailler sous une voiture tenue par un cric seul.
 
-        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+        Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
         Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
-        Garnitures et tambour : ni graisse ni liquide de frein dessus.
+        Garnitures et tambour : ni graisse ni liquide de frein dessus, sinon la voiture freine mal.
       source_ids:
       - oem:ate_etriers_frein_20261222
       - oem:brembo_notice_machoires_20261222
@@ -429,7 +429,7 @@ entity_data:
         - Le tambour reste bloqué.
         - Une roue arrière s'est bloquée en roulant.
         - Un cylindre de roue fuit, ou vous ne pouvez pas purger le circuit.
-        - La pédale ne retrouve pas une course normale après la pose.
+        - La pédale ne retrouve pas une course normale après le remontage.
       source_ids:
       - oem:brembo_notice_machoires_20261222
       - oem:hella_notes_garnitures_20261224
@@ -441,12 +441,12 @@ entity_data:
       content_md: |-
         1. Mettre des gants et un masque.
         2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
-        3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-        4. Relâcher le frein à main et déposer le tambour sans forcer.
+        3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+        4. Relâcher le frein à main et démonter le tambour sans forcer.
         5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-        6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+        6. Noter la place des ressorts et des leviers, puis démonter les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
         7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-        8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+        8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant.
         9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
         10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
       source_ids:
@@ -656,7 +656,7 @@ Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
 - **Mâchoires seules** : les mâchoires avec leur garniture, sans les autres pièces.
 - **Kit de mâchoires** : les mâchoires, les cylindres de roue et les accessoires.
-- **Kit prémonté** : les pièces sont déjà assemblées, la pose est plus rapide.
+- **Kit prémonté** : les pièces sont déjà assemblées, le montage est plus rapide.
 
 ## Entretien & bonnes pratiques
 
@@ -669,7 +669,7 @@ Les mâchoires se remplacent sur les deux roues, gauche et droite. La méthode c
 - La notice du véhicule et celle de la pièce : elles donnent l'ordre des gestes, les serrages et les produits à employer.
 - Des mâchoires seules, ou un kit avec les cylindres de roue.
 - Des gants, un masque, un cric, des chandelles, des cales pour les roues et une clé dynamométrique, qui serre à la valeur voulue.
-- L'outil de dépose du tambour, le nettoyant et la graisse demandés par le fabricant.
+- L'outil pour démonter le tambour, le nettoyant et la graisse demandés par le fabricant.
 - Kit avec cylindres : du liquide de frein et du matériel de purge, selon les consignes du constructeur.
 - Un tambour neuf si l'ancien est abîmé ou trop usé.
 
@@ -679,11 +679,11 @@ Au moindre doute, confier le travail à un professionnel.
 
 Ne jamais travailler sous une voiture tenue par un cric seul.
 
-Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est déposé.
+Selon Brembo, ne jamais appuyer sur la pédale de frein quand un tambour est démonté.
 
 Ne pas souffler les freins à l'air comprimé : leur poussière est nocive.
 
-Garnitures et tambour : ni graisse ni liquide de frein dessus.
+Garnitures et tambour : ni graisse ni liquide de frein dessus, sinon la voiture freine mal.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -704,18 +704,18 @@ Confier le travail à un professionnel dans ces cas :
 - Le tambour reste bloqué.
 - Une roue arrière s'est bloquée en roulant.
 - Un cylindre de roue fuit, ou vous ne pouvez pas purger le circuit.
-- La pédale ne retrouve pas une course normale après la pose.
+- La pédale ne retrouve pas une course normale après le remontage.
 
 ## Dépose de la pièce
 
 1. Mettre des gants et un masque.
 2. Garer la voiture sur un sol plat et caler les roues qui restent au sol : le frein à main devra être relâché.
-3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et déposer la roue.
-4. Relâcher le frein à main et déposer le tambour sans forcer.
+3. Débloquer un peu les vis de roue, puis lever la voiture aux points prévus par le constructeur. La poser tout de suite sur des chandelles et démonter la roue.
+4. Relâcher le frein à main et démonter le tambour sans forcer.
 5. Tambour bloqué : le système qui rattrape l'usure peut retenir les mâchoires. Le ramener en position de départ avec la méthode du constructeur.
-6. Noter la place des ressorts et des leviers, puis déposer les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
+6. Noter la place des ressorts et des leviers, puis démonter les mâchoires et décrocher le câble du frein à main dans l'ordre donné par le fabricant.
 7. Contrôler le câble du frein à main et le remplacer s'il est usé.
-8. Kit avec cylindre : déposer l'ancien cylindre de roue avec la méthode du fabricant.
+8. Kit avec cylindre : démonter l'ancien cylindre de roue avec la méthode du fabricant.
 9. Nettoyer le tambour et le support des mâchoires avec le produit demandé par le fabricant.
 10. Contrôler le tambour. S'il est abîmé ou trop usé, le remplacer.
 
@@ -789,6 +789,8 @@ Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sa
 Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur. Les trois notices Brembo comptent pour un éditeur, les pages ATE aussi.
+
+Dangers complétés (mandat MV, 2026-12-24) : l'encadré dit maintenant que de la graisse ou du liquide sur les garnitures fait mal freiner la voiture (ATE et Brembo, donc sans nom). Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

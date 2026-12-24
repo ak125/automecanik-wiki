@@ -545,7 +545,7 @@ entity_data:
         source_ids:
         - oem:ate_flexibles_frein_20261222
         - oem:hella_liquide_frein_20261224
-content_hash: sha256:4064fde4fc5c333488d37c7538489c5e833eddd1562a4d7cb3f5c4ac5b3b4041
+content_hash: sha256:c7c26749aea11801a583e2bf08e56da63405013eb0b17b7399df695263b03a31
 ---
 
 ## Définition

@@ -633,7 +633,7 @@ entity_data:
         source_ids:
         - oem:brembo_notice_machoires_20261222
         - oem:hella_notes_garnitures_20261224
-content_hash: sha256:e151229d08c55bf6395b3da3c8bdab514b129ebc534ea4c2814a91606b3f2bfc
+content_hash: sha256:526faf0885104a39fb35034c2737040aa46072d34e509abe2820248447cc4143
 ---
 
 ## Définition

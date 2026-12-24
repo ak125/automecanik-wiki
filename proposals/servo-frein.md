@@ -565,7 +565,7 @@ entity_data:
         source_ids:
         - oem:brembo_notice_maitre_cylindre_20261222
         - oem:hella_pompe_depression_20261224
-content_hash: sha256:5b5427a7af1560a3e1578d683105c9b3b0a38186615d12a2f2b2bc9639c9c9b0
+content_hash: sha256:b3efe38120d74c54c794939cd502dea909215014a0753af20f1a53712c0ebedb
 ---
 
 ## Définition

@@ -514,7 +514,7 @@ entity_data:
         - oem:bremboparts_remplacement_kit
         - oem:hella_disques_frein_20261021
         - oem:hella_temoin_bmw_20261224
-content_hash: sha256:13a3ea7e808316214c7535fb54b4e55a4006afaabceea664a37e93ca38e06175
+content_hash: sha256:b50e7c8a79a787274ad019ca7d33f5ce817eaa9563bc30ee261d807322e0b295
 ---
 
 ## Définition

@@ -699,7 +699,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/plaquette-de-frein.md
   sha256: 64642c141f7ac36e6fad8bf1a7c8836568c70e17bda6329e92cdcada3aa62f01
-content_hash: sha256:a809d6df4032f781fcd87e19ea77a9cda30120dbdee9dd89f62d6ad8c7c6148b
+content_hash: sha256:8ead4ea21ba9b454008d446ee25a2730d8e3940dafedd8db2699ff7be23366e7
 ---
 
 ## Définition

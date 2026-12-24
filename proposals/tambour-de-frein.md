@@ -617,7 +617,7 @@ entity_data:
         source_ids:
         - oem:brembo_notice_freins_tambour_20261222
         - oem:hella_notes_garnitures_20261224
-content_hash: sha256:5486a8930cf9134eea09398ee26b2a6444799eb385b7777688cf442a5ff545af
+content_hash: sha256:8374b2bdb589d5b5822eb031536f3cd13a342d56fe5e0a77845d0249cdf7331b
 ---
 
 ## Définition

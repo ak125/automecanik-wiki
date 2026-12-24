@@ -553,7 +553,7 @@ entity_data:
         source_ids:
         - oem:hella_conduites_cables_20261224
         - oem:brembo_notice_machoires_20261222
-content_hash: sha256:6e875eb7bf1a7ba67d382b422edb3fd594133bc12dacb5015ad1973fe566afb1
+content_hash: sha256:95557fd42546b6fedb34064c42e8d67558bd2034162274ae73ce0c5528d3886d
 ---
 
 ## Définition

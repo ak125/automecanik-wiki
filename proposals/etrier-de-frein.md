@@ -623,7 +623,7 @@ entity_data:
         source_ids:
         - oem:ate_etriers_frein_20261222
         - oem:hella_liquide_frein_20261224
-content_hash: sha256:c5bd3c371803ea984b4d5321889959a94f76fe83e63baa4c3ba8ebae06dc52e8
+content_hash: sha256:b2dc402e9c27998ba08d181477cca17d3cdd7e8d09ac7c33074d548f09d8de2f
 ---
 
 ## Définition

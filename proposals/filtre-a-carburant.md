@@ -478,7 +478,7 @@ entity_data:
       content_md: |-
         1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit et comment sortir le filtre.
         2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
-        3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
+        3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser et prendre feu.
         4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
         5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections.
         6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
@@ -505,8 +505,8 @@ entity_data:
       content_md: |-
         1. Mettre un joint neuf à chaque remplacement et l'enduire de carburant propre.
         2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
-        3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
-        4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
+        3. Filtre vissé : le remplir de carburant avant le montage seulement si la notice du véhicule ou du filtre le demande.
+        4. Filtre en ligne ou cartouche : respecter le sens de montage indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
         5. Rebrancher les conduites comme avant. Selon MAHLE, ne pas les vriller ni les plier. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
         6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
       source_ids:
@@ -556,7 +556,7 @@ entity_data:
 
         ## Comment changer un filtre à carburant ?
 
-        La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Il faut sortir l'ancien filtre, poser le neuf avec un joint neuf, puis faire sortir l'air du circuit.
+        La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Il faut sortir l'ancien filtre, monter le neuf avec un joint neuf, puis faire sortir l'air du circuit.
 
         ## Peut-on nettoyer un filtre à carburant ?
 
@@ -616,7 +616,7 @@ entity_data:
         - oem:ryco_faq_filtres
         - oem:delphi_remplacer_filtre_carburant_20261115
       - question: Comment changer un filtre à carburant ?
-        answer_md: 'La méthode dépend du véhicule et de l''emplacement du filtre : la notice la donne. Il faut sortir l''ancien filtre, poser le neuf avec un joint neuf, puis faire sortir l''air du circuit.'
+        answer_md: 'La méthode dépend du véhicule et de l''emplacement du filtre : la notice la donne. Il faut sortir l''ancien filtre, monter le neuf avec un joint neuf, puis faire sortir l''air du circuit.'
         source_ids:
         - oem:ryco_faq_filtres
         - oem:ryco_entretien_4x4_filtre_carburant_20261223
@@ -761,7 +761,7 @@ Un professionnel peut aussi s'en charger.
 
 1. Lire la notice du véhicule : elle indique comment retirer la pression du circuit et comment sortir le filtre.
 2. Selon Renault et Nissan, arrêter le moteur et le laisser refroidir : il peut être très chaud.
-3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser.
+3. Retirer la pression du circuit avant de l'ouvrir : du carburant sous pression peut blesser et prendre feu.
 4. Si le véhicule est levé, le poser sur des chandelles. Ne jamais se glisser dessous s'il n'est tenu que par un cric.
 5. Placer un récipient sous le filtre pour recueillir le carburant. Essuyer tout de suite le carburant répandu : il peut prendre feu. Selon Renault, protéger l'alternateur, le démarreur et les supports du moteur des projections.
 6. Pincer la conduite de carburant avant de la débrancher, si c'est prévu pour ce véhicule.
@@ -775,8 +775,8 @@ Un professionnel peut aussi s'en charger.
 
 1. Mettre un joint neuf à chaque remplacement et l'enduire de carburant propre.
 2. Vérifier que le joint est bien en place dans sa gorge, ni vrillé ni pincé.
-3. Filtre vissé : le remplir de carburant avant la pose seulement si la notice du véhicule ou du filtre le demande.
-4. Filtre en ligne ou cartouche : respecter le sens de pose indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
+3. Filtre vissé : le remplir de carburant avant le montage seulement si la notice du véhicule ou du filtre le demande.
+4. Filtre en ligne ou cartouche : respecter le sens de montage indiqué par le fabricant du filtre, puis bien refermer le boîtier s'il y en a un.
 5. Rebrancher les conduites comme avant. Selon MAHLE, ne pas les vriller ni les plier. Selon Renault, ne modifier aucune partie du circuit de carburant : cela peut être dangereux.
 6. Purger l'air du circuit, c'est-à-dire le faire sortir, selon la méthode prévue pour le véhicule.
 
@@ -811,7 +811,7 @@ Avec le temps, il se bouche. Il réduit alors le débit de carburant, et le mote
 
 ### Comment changer un filtre à carburant ?
 
-La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Il faut sortir l'ancien filtre, poser le neuf avec un joint neuf, puis faire sortir l'air du circuit.
+La méthode dépend du véhicule et de l'emplacement du filtre : la notice la donne. Il faut sortir l'ancien filtre, monter le neuf avec un joint neuf, puis faire sortir l'air du circuit.
 
 ### Peut-on nettoyer un filtre à carburant ?
 
@@ -882,3 +882,5 @@ Complément MQ-7 (2026-12-24, relecture du pilote général). « Selon … » es
 À deux éditeurs : lunettes et gants (MAHLE, Delphi, HELLA) ; pression à retirer avant d'ouvrir le circuit (MAHLE, Delphi, Ryco, HELLA) ; ne pas fumer, rester loin des flammes (Delphi, Kia, Nissan) ; ventilateur qui peut démarrer seul (Renault, Kia) ; carburant répandu à essuyer (Delphi, Kia) ; véhicule levé posé sur des chandelles (Nissan, Delphi, Ryco) ; fuite de carburant et incendie (directive 2014/45/UE, Delphi).
 
 Sortis du texte, un seul éditeur et aucun danger dit pour les personnes : porter le filtre et le carburant à la déchèterie (ADEME). MAHLE et l'ADEME demandent tous deux d'éliminer le carburant sans polluer : cette phrase reste.
+
+Dangers complétés (mandat MV, 2026-12-24) : la consigne sur la pression du circuit dit maintenant que le carburant peut aussi prendre feu ; plusieurs éditeurs de la fiche le disent, aucun nom n'est donc affiché. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.

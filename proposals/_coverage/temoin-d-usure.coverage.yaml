@@ -540,7 +540,7 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-before-replacement-068
   section: '## Avant de remplacer la pièce'
-  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  text_anchor: il faut démonter la roue et accéder aux plaquettes
   source_slug: hella_temoin_usure_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -548,7 +548,7 @@ coverage_entries:
   source_status: pending_capture
 - claim_id: temoin-before-replacement-069
   section: '## Avant de remplacer la pièce'
-  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  text_anchor: il faut démonter la roue et accéder aux plaquettes
   source_slug: bremboparts_remplacement_kit
   evidence_type: oem_technical_page
   confidence: high
@@ -556,7 +556,7 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-before-replacement-070
   section: '## Avant de remplacer la pièce'
-  text_anchor: il faut déposer la roue et accéder aux plaquettes
+  text_anchor: il faut démonter la roue et accéder aux plaquettes
   source_slug: hella_disques_frein_20261021
   evidence_type: oem_technical_page
   confidence: high

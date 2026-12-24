@@ -307,7 +307,7 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Le témoin est monté sur la plaquette de frein. Pour le changer, il faut déposer la roue et accéder aux plaquettes.
+        Le témoin est monté sur la plaquette de frein. Pour le changer, il faut démonter la roue et accéder aux plaquettes.
 
         - Le bon nombre de témoins pour la voiture.
         - De quoi mesurer l'épaisseur des plaquettes. Si elles sont usées, des plaquettes neuves pour les deux roues du même essieu.
@@ -370,7 +370,7 @@ entity_data:
 
         - Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
         - La notice demande un appareil de diagnostic pour la remise à zéro.
-        - Le voyant reste allumé après la pose.
+        - Le voyant reste allumé après le remontage.
         - La pédale de frein ne retrouve pas sa course normale.
       source_ids:
       - oem:hella_disques_frein_20261021
@@ -386,7 +386,7 @@ entity_data:
         2. Frein à main électrique : mettre d'abord les étriers arrière en mode entretien avec l'outil de diagnostic. Sans cet outil, ne pas toucher aux plaquettes arrière.
         3. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
         4. Poser tout de suite la voiture sur des chandelles.
-        5. Mettre des gants et un masque, puis déposer la roue.
+        5. Mettre des gants et un masque, puis démonter la roue.
         6. Débrancher la prise du témoin et libérer son câble.
         7. Démonter l'étrier selon la notice du véhicule et l'accrocher : s'il pend, le flexible peut être abîmé.
         8. Noter la place du témoin, puis le retirer de la plaquette.
@@ -408,7 +408,7 @@ entity_data:
         3. Remettre le câble du témoin à sa place et brancher sa prise.
         4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
         5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
-        6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale. Sinon, ne pas rouler et appeler un professionnel.
+        6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale : selon ATE, sans cela, le premier freinage ne marche pas. Si la course reste anormale, ne pas rouler et appeler un professionnel.
         7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
       source_ids:
       - oem:bremboparts_remplacement_kit
@@ -430,7 +430,7 @@ entity_data:
     post_install_checks:
       content_md: |-
         - Vérifier que la pédale de frein a retrouvé une course normale.
-        - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
+        - Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
         - Vérifier que la prise du témoin est branchée.
         - Remise à zéro : la contrôler comme le demande la notice du véhicule.
         - Si tout est bon, faire un premier essai à basse vitesse.
@@ -577,7 +577,7 @@ Un témoin abîmé se remplace toujours. Pour un témoin intact, suivre la notic
 
 ## Avant de remplacer la pièce
 
-Le témoin est monté sur la plaquette de frein. Pour le changer, il faut déposer la roue et accéder aux plaquettes.
+Le témoin est monté sur la plaquette de frein. Pour le changer, il faut démonter la roue et accéder aux plaquettes.
 
 - Le bon nombre de témoins pour la voiture.
 - De quoi mesurer l'épaisseur des plaquettes. Si elles sont usées, des plaquettes neuves pour les deux roues du même essieu.
@@ -613,7 +613,7 @@ Confier le travail à un professionnel dans ces cas :
 
 - Le frein à main est électrique et vous n'avez pas l'outil de diagnostic.
 - La notice demande un appareil de diagnostic pour la remise à zéro.
-- Le voyant reste allumé après la pose.
+- Le voyant reste allumé après le remontage.
 - La pédale de frein ne retrouve pas sa course normale.
 
 ## Dépose de la pièce
@@ -622,7 +622,7 @@ Confier le travail à un professionnel dans ces cas :
 2. Frein à main électrique : mettre d'abord les étriers arrière en mode entretien avec l'outil de diagnostic. Sans cet outil, ne pas toucher aux plaquettes arrière.
 3. Débloquer un peu les vis de roue, puis lever la voiture aux points de levage prévus.
 4. Poser tout de suite la voiture sur des chandelles.
-5. Mettre des gants et un masque, puis déposer la roue.
+5. Mettre des gants et un masque, puis démonter la roue.
 6. Débrancher la prise du témoin et libérer son câble.
 7. Démonter l'étrier selon la notice du véhicule et l'accrocher : s'il pend, le flexible peut être abîmé.
 8. Noter la place du témoin, puis le retirer de la plaquette.
@@ -634,7 +634,7 @@ Confier le travail à un professionnel dans ces cas :
 3. Remettre le câble du témoin à sa place et brancher sa prise.
 4. Remonter la roue, reposer la voiture au sol, puis serrer les vis de roue à la valeur donnée par le constructeur.
 5. Frein à main électrique : le remettre en service avec l'outil de diagnostic, selon la méthode du constructeur.
-6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale. Sinon, ne pas rouler et appeler un professionnel.
+6. Avant de rouler, appuyer plusieurs fois sur la pédale de frein, jusqu'à retrouver une course normale : selon ATE, sans cela, le premier freinage ne marche pas. Si la course reste anormale, ne pas rouler et appeler un professionnel.
 7. Si le constructeur demande une remise à zéro de l'affichage, suivre sa méthode.
 
 ## Erreurs à éviter
@@ -645,7 +645,7 @@ Confier le travail à un professionnel dans ces cas :
 ## Contrôles après la pose
 
 - Vérifier que la pédale de frein a retrouvé une course normale.
-- Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum.
+- Vérifier que le niveau du liquide de frein est entre les repères minimum et maximum. Selon Brembo, un mauvais niveau peut faire fuir le liquide et affaiblir le freinage.
 - Vérifier que la prise du témoin est branchée.
 - Remise à zéro : la contrôler comme le demande la notice du véhicule.
 - Si tout est bon, faire un premier essai à basse vitesse.
@@ -687,6 +687,8 @@ Révision **proposée le 2026-12-24 (mandat MP, compléments MP-1 à MP-3)**, sa
 Compléments MP-2 à MP-5 (24 décembre 2026) : une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Aucun nom de source n'y figure, avec une seule exception : une précaution de sécurité à un seul éditeur s'affiche « Selon … » et reste à confirmer. Les pages en anglais et en chinois sont traduites.
 
 Règle de comptage : TRW est une marque de ZF et compte avec elle pour un éditeur.
+
+Dangers complétés (mandat MV, 2026-12-24) : le premier freinage ne marche pas si la pédale n'a pas été actionnée avant de rouler (« Selon ATE », seul éditeur) ; le risque d'un mauvais niveau de liquide de frein est écrit au contrôle après le remontage, avec « Selon Brembo », seul éditeur à le dire ainsi. Le texte affiché dit « démontage » et « remontage » au lieu de « dépose » et « pose » (consigne du pilote général du 2026-12-24, complément MV-1) ; les titres de section et les noms de champs ne changent pas, aucune consigne ne change de sens ni d'ordre.
 
 ### Écarts entre sources
 

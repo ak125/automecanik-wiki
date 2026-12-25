@@ -7,6 +7,8 @@
   "wiki_path": "wiki/gamme/filtre-a-huile.md",
   "content_hash": "sha256:773367f7531a2c35118530fad506092d8567879ecc0e01f4eb9edf098d8e8561",
   "generated_at": "2026-10-01T00:50:04+02:00",
+  "updated_at": "2026-10-01",
+  "reviewed_at": "2026-09-30T22:42:35+00:00",
   "builder_version": "1.1.0",
   "facts": [
     {

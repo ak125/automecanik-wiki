@@ -7,6 +7,8 @@
   "wiki_path": "wiki/gamme/filtre-d-habitacle.md",
   "content_hash": "sha256:28915d6cde4c6c3f88d21fd5c91541933befd2b75c37dc45bdda3447ccf66572",
   "generated_at": "2026-10-01T00:50:04+02:00",
+  "updated_at": "2026-06-12",
+  "reviewed_at": "2026-06-13T08:16:22+00:00",
   "builder_version": "1.1.0",
   "facts": [],
   "sources": [

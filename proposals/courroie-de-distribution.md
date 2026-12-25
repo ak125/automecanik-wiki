@@ -103,6 +103,11 @@ source_refs:
   cid: sha256:0eef0dd4038bc55f0b8667315f3db1c89c6cc28c5de27694346b76e9a960440c
   captured_at: '2026-12-24'
   confidence: medium
+- kind: raw
+  path: sources/auto-captures/kit-de-distribution/workshop-heroes-mahle-com-wl-mw-mahle-entretien-refroidissem-ec306235.md
+  cid: sha256:bb7eb77ff4fe4fde0d8945ffafe29a4a46cded2ec7632ad0b15200ef518f4de0
+  captured_at: '2026-12-24'
+  confidence: high
 - kind: external_url
   url: https://www.hella.com/techworld/sg/ti/toothed-belt-coolant-pump-kits/
   captured_at: '2026-12-23'
@@ -288,6 +293,7 @@ entity_data:
       - oem:brembo_epaisseur_disque_20261021
       - oem:hella_poulie_alternateur_20261021
       - oem:hella_pompe_eau_defaillante_20261223
+      - oem:mahle_entretien_refroidissement_20261224
       truth_level: sourced
     safety_warnings:
       content_md: |-
@@ -308,7 +314,7 @@ entity_data:
     pre_install_checks:
       content_md: |-
         - **Référence** : elle correspond au moteur et au numéro d'origine.
-        - **Courroie neuve** : elle est en bon état, sans pli ni fissure.
+        - **Courroie neuve** : elle est en bon état.
         - **Galets** : ils sont prévus pour le même moteur, si vous les changez.
       source_ids:
       - oem:hella_kits_distribution_pompe_20261223
@@ -384,7 +390,6 @@ entity_data:
     post_install_checks:
       content_md: |-
         - **Calage** : il a été contrôlé avant le premier démarrage.
-        - **Bruit** : si un bruit apparaît côté distribution, couper le moteur et faire contrôler le montage.
         - **Liquide de refroidissement** : aucune fuite, et un niveau correct si le circuit a été ouvert.
         - **Température** : le moteur ne chauffe pas trop.
         - **Carnet d'entretien** : la date et le kilométrage du changement sont notés.
@@ -461,7 +466,7 @@ entity_data:
         - oem:renault_entretien_distribution_20261223
         - oem:mahle_soupapes_abimees_distribution_20261224
         - oem:febi_distribution_courroies_chaines_20261223
-content_hash: sha256:0846450cbf001cb1bacc91cfd17ec595a266d600db9305056c89b1bee500e857
+content_hash: sha256:6d29f6bdb7cac5152fc83ba7451a6ec4efebfa5281b818a84f0a51c7fcd57bf6
 ---
 
 ## Définition
@@ -546,7 +551,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 ## Vérifier la pièce avant le remontage
 
 - **Référence** : elle correspond au moteur et au numéro d'origine.
-- **Courroie neuve** : elle est en bon état, sans pli ni fissure.
+- **Courroie neuve** : elle est en bon état.
 - **Galets** : ils sont prévus pour le même moteur, si vous les changez.
 
 ## Quand confier l'intervention à un professionnel
@@ -589,7 +594,6 @@ Demandez le contrôle des galets et de la pompe à eau. Faites noter la date et 
 ## Contrôles après le remontage
 
 - **Calage** : il a été contrôlé avant le premier démarrage.
-- **Bruit** : si un bruit apparaît côté distribution, couper le moteur et faire contrôler le montage.
 - **Liquide de refroidissement** : aucune fuite, et un niveau correct si le circuit a été ouvert.
 - **Température** : le moteur ne chauffe pas trop.
 - **Carnet d'entretien** : la date et le kilométrage du changement sont notés.
@@ -621,6 +625,8 @@ C'est un risque pour le moteur, car la courroie peut casser à tout moment. Fait
 C'est déconseillé sans la méthode de calage et les outils du constructeur. Une erreur de calage peut abîmer le moteur. Un atelier formé reste le choix sûr.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché : une courroie neuve ne doit avoir ni pli ni fissure ; un bruit côté distribution après le montage demande un contrôle, moteur coupé (HELLA seul pour les deux).
 
 Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 

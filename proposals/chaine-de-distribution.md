@@ -315,6 +315,7 @@ entity_data:
       - oem:febi_distribution_courroies_chaines_20261223
       - web:wikipedia_fr_distribution_20261224
       - oem:hella_poulie_alternateur_20261021
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-

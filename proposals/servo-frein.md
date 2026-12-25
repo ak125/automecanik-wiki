@@ -312,6 +312,7 @@ entity_data:
       - oem:zf_systemes_commande_freinage_20261222
       - oem:ate_servofreins_20261224
       - oem:hella_pompe_depression_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-

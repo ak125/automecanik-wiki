@@ -314,7 +314,7 @@ entity_data:
   editorial:
     function:
       content_md: |-
-        Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile et les performances du moteur.
+        Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi les performances du moteur.
 
         Il doit retenir les saletés, laisser passer assez d'huile et résister à la pression.
 
@@ -462,6 +462,7 @@ entity_data:
       - oem:kia_niveau_huile_moteur
       - oem:ate_changer_plaquettes_20261224
       - oem:ryco_mercedes_a200_entretien
+      - oem:ryco_bmw_x5_sdrive25d_entretien
       truth_level: sourced
     safety_warnings:
       content_md: |-
@@ -514,6 +515,7 @@ entity_data:
       - oem:ryco_entretien_4x4_filtre_carburant_20261223
       - oem:renault_clio5p1_alerte_pression_huile
       - oem:kia_temoin_pression_huile
+      - oem:kia_ceed2021_huile_filtre_remplacement
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -536,7 +538,7 @@ entity_data:
         2. **Laisser refroidir l'huile** : chaude, elle brûle. Attendre qu'elle soit tiède avant d'ouvrir un bouchon ou de vidanger.
         3. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
         4. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
-        5. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+        5. **Accéder au boîtier du filtre** : retirer les caches qui en gênent l'accès.
         6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
         7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
         8. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
@@ -573,6 +575,7 @@ entity_data:
         - oem:nissan_jukehybrid2023_huile_filtre_precautions
         - oem:kia_cric_20261224
         - oem:ate_changer_plaquettes_20261224
+        - oem:ryco_mercedes_a200_entretien
       - name: Cartouche
         hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
@@ -580,7 +583,7 @@ entity_data:
           2. **Laisser refroidir l'huile** : chaude, elle brûle. Attendre qu'elle soit tiède avant d'ouvrir un bouchon ou de vidanger.
           3. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
           4. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
-          5. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+          5. **Accéder au boîtier du filtre** : retirer les caches qui en gênent l'accès.
           6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
           7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
           8. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
@@ -649,7 +652,7 @@ entity_data:
 
         1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
         2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-        3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
+        3. **Loger le joint dans sa gorge** : selon Ryco, il ne doit être ni vrillé ni pincé, ni placé dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
         4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
         5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
         6. **Remettre le bouchon de vidange** : le nettoyer, le remonter avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -690,7 +693,7 @@ entity_data:
         content_md: |-
           1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
           2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-          3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
+          3. **Loger le joint dans sa gorge** : selon Ryco, il ne doit être ni vrillé ni pincé, ni placé dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
           4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
           5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
           6. **Remettre le bouchon de vidange** : le nettoyer, le remonter avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -792,6 +795,7 @@ entity_data:
         - oem:hella_manocontact_huile
         - web:wikipedia_monoxyde_carbone
         - oem:renault_clio5p1_alerte_pression_huile
+        - oem:mahle_module_couvercle_filtre_huile
       - name: Cartouche
         hint: Seul l'élément filtrant est changé ; il est logé dans un boîtier fermé par un couvercle.
         content_md: |-
@@ -847,6 +851,7 @@ entity_data:
         - oem:mahle_oem_conception_filtre_huile
         - oem:filtron_oem_clapets_filtre_huile
         - oem:hella_filtres_huile
+        - oem:mann_filter_filtres_huile_gamme
       - question: L'échéance est-elle la même en essence et en diesel ?
         answer_md: Elle dépend du véhicule et de son moteur. Regarder la ligne de son moteur dans le document d'entretien du véhicule.
         source_ids:
@@ -938,6 +943,7 @@ entity_data:
       - oem:kia_ceed2021_huile_filtre_remplacement
       - oem:ademe_dechet_filtre_huile
       - oem:ademe_dechet_huile_vidange
+      - oem:mann_filter_filtres_huile_gamme
       truth_level: sourced
   media:
   - slot: hero
@@ -957,7 +963,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-huile.md
   sha256: 773367f7531a2c35118530fad506092d8567879ecc0e01f4eb9edf098d8e8561
-content_hash: sha256:466a5209998a385f559b1a922e7eafc7c1cd80c2b45cb0273eb5786bba337616
+content_hash: sha256:4c1d162c9176cf8051700b4a334fdcf29f64c7f46b08a1ffd5a8daa27e5033c1
 ---
 
 ## Définition
@@ -973,7 +979,7 @@ Voir aussi : [[filtre-a-air]], [[filtre-a-carburant]], [[filtre-d-habitacle]].
 
 ## Rôle technique
 
-Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile et les performances du moteur.
+Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi les performances du moteur.
 
 ## En bref (facettes décisionnelles)
 
@@ -984,7 +990,7 @@ Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrifica
 
 ## Fonctionnement
 
-Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi la qualité de l'huile et les performances du moteur.
+Le filtre à huile empêche les impuretés d'entrer dans le circuit de lubrification. Il préserve ainsi les performances du moteur.
 
 Il doit retenir les saletés, laisser passer assez d'huile et résister à la pression.
 
@@ -1100,7 +1106,7 @@ Suivre aussi la notice du véhicule : elle donne l'accès au filtre et ses propr
 2. **Laisser refroidir l'huile** : chaude, elle brûle. Attendre qu'elle soit tiède avant d'ouvrir un bouchon ou de vidanger.
 3. **Ouvrir le capot et le bouchon de remplissage** : dévisser ce bouchon avant de vidanger l'huile.
 4. **Lever le véhicule si besoin** : le poser sur des chandelles. Retirer le cache sous le moteur, s'il y en a un.
-5. **Accéder au boîtier du filtre** : son emplacement dépend du véhicule. Retirer les caches qui en gênent l'accès.
+5. **Accéder au boîtier du filtre** : retirer les caches qui en gênent l'accès.
 6. **Vidanger l'huile** : placer un grand bac de récupération sous le bouchon de vidange, puis dévisser le ou les bouchons. Éviter le contact de l'huile usagée avec la peau et se laver les mains : un contact long et répété peut provoquer un cancer de la peau.
 7. **Contrôler le bouchon de vidange** : enlever l'ancienne rondelle. Selon Filtron, un bouchon abîmé doit être remplacé par un neuf.
 8. **Ouvrir le boîtier** : dévisser le couvercle avec un outil adapté.
@@ -1125,7 +1131,7 @@ Suivre la notice du véhicule pour le serrage et la quantité d'huile.
 
 1. **Prendre les joints neufs** : remplacer tous les joints par des neufs, à la bonne taille.
 2. **Huiler le joint** : l'enduire d'huile moteur propre. Ne mettre ni graisse ni autre lubrifiant solide.
-3. **Loger le joint dans sa gorge** : il ne doit être ni vrillé ni pincé. Selon Ryco, ne pas le placer dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
+3. **Loger le joint dans sa gorge** : selon Ryco, il ne doit être ni vrillé ni pincé, ni placé dans le dernier filet du couvercle : il s'abîmerait et l'huile fuirait.
 4. **Mettre la cartouche neuve** : la placer dans le boîtier ou dans le couvercle, selon le véhicule.
 5. **Refermer le couvercle** : le serrer au couple indiqué par le constructeur, avec un outil adapté.
 6. **Remettre le bouchon de vidange** : le nettoyer, le remonter avec une rondelle neuve et bien le serrer, au couple indiqué par le constructeur. Remonter ensuite les protections retirées.
@@ -1204,6 +1210,8 @@ Le filtre démonté et l'huile usagée sont des déchets dangereux. Ils ne vont 
 
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché, le filtre préserve la qualité de l'huile (MAHLE seul) ; l'emplacement du boîtier de cartouche dépend du véhicule (Ryco seul). Précaution à une seule source, gardée et attribuée : le joint du couvercle ni vrillé ni pincé (Ryco).
 
 Corrections de sens du 2026-12-24 (mandat NG), à relire : remarques de la relecture Codex du même jour, chacune vérifiée dans la page source. L'huile refroidit avant qu'on ouvre un bouchon (étape 2 des deux montages) et l'encadré le rappelle. Le témoin ne « s'allume que lorsque la pression est trop basse » était faux (il s'allume aussi au contact) : seul le conseil de lire la jauge reste. La FAQ ne dit plus que l'huile se vidange toujours avant de démonter le filtre : Ryco démonte la cartouche de deux moteurs pendant la vidange. Le clapet de dérivation « peut s'ouvrir » à froid. OE désigne les pièces montées à neuf, sans promesse de qualité. Consigne en plus si le témoin reste allumé, véhicule remis à plat avant le remplissage, clé du bouchon de vidange, déchèterie qui accepte les déchets dangereux. Chandelles, sol plat et ventilateur ont maintenant un éditeur hors du groupe Renault-Nissan (ATE, Kia). À confirmer par le 11, hors du texte affiché : récipient fermé et étanche pour l'huile usagée (ADEME seule).
 

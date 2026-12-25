@@ -1532,7 +1532,7 @@ coverage_entries:
   source_status: captured
 - claim_id: temoin-faq-192
   section: '### Pourquoi le voyant reste-t-il allumé après le changement ?'
-  text_anchor: Le constructeur demande parfois une remise à zéro
+  text_anchor: Si le constructeur demande une remise à zéro, suivre sa méthode
   source_slug: hella_temoin_bmw_20261224
   evidence_type: oem_technical_page
   confidence: high

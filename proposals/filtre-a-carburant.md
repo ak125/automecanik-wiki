@@ -408,7 +408,7 @@ entity_data:
         - Un joint neuf : vérifier s'il est vendu avec le filtre.
         - Des lunettes de protection et des gants.
         - Un récipient pour le carburant et des chiffons propres, aussi pour couvrir les conduites ouvertes.
-        - Un extincteur.
+        - Selon Delphi, un extincteur.
         - Des chandelles, si le véhicule doit être levé.
         - Une pince pour conduite de carburant, si le véhicule en demande une.
         - Un peu de carburant propre, pour enduire le joint.
@@ -653,7 +653,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-carburant.md
   sha256: cf85c2a5e56c6a64483a5119319991398b5dfdcf81260a1e67cc753f9d9f0208
-content_hash: sha256:eae33d71a3b097cacc13bb387ee965b2da07b25f7fe3e7968e29126e087b87d7
+content_hash: sha256:9101a7f44248d4515a33a0d8a9ca125d4beb1451bda040fbdb8ccf3136fda990
 ---
 
 ## Définition
@@ -727,7 +727,7 @@ Du carburant peut couler pendant ce remplacement. Les gestes changent avec le v�
 - Un joint neuf : vérifier s'il est vendu avec le filtre.
 - Des lunettes de protection et des gants.
 - Un récipient pour le carburant et des chiffons propres, aussi pour couvrir les conduites ouvertes.
-- Un extincteur.
+- Selon Delphi, un extincteur.
 - Des chandelles, si le véhicule doit être levé.
 - Une pince pour conduite de carburant, si le véhicule en demande une.
 - Un peu de carburant propre, pour enduire le joint.
@@ -835,6 +835,8 @@ Ne pas le jeter dans la nature : il doit être éliminé sans polluer.
 Oui. L'air doit sortir du circuit avant de démarrer le moteur, selon la méthode prévue pour le véhicule.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : l'extincteur, précaution à une seule source, est attribué à Delphi dans la liste du matériel aussi.
 
 Révision **proposée le 2026-12-23 (mandat MH)**, sans promotion. Elle remplace la proposition #158 : la section commune `replacement_guidance` est retirée et son contenu réparti dans les champs de `_meta/source-policy.md` §9.4. Les citations empilées sont réécrites en phrases courtes, chacune attribuée. Les pages en anglais (HELLA, MANN-FILTER, MAHLE, Ryco, Renault et deux pages Filtron) sont traduites.
 

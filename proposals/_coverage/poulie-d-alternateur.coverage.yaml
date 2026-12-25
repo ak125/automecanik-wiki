@@ -770,14 +770,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: poulie-alt-faq-097
-  section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
-  text_anchor: Le numéro d'origine de la pièce le dit
-  source_slug: hella_poulie_alternateur_20261021
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: poulie-alt-faq-098
   section: '### Comment savoir si une poulie d''alternateur est débrayable ?'
   text_anchor: laisse l'alternateur tourner librement dans un seul sens
@@ -970,3 +962,19 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: poulie-d-alternateur-nh-001
+  section: '## Critères de choix selon le véhicule'
+  text_anchor: le numéro d'origine de la poulie ou de l'alternateur
+  source_slug: delphi_catalogue_recherche_20261224
+  source_status: pending_capture
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant
+- claim_id: poulie-d-alternateur-nh-002
+  section: '## Vérifier la pièce avant le remontage'
+  text_anchor: il correspond à votre alternateur
+  source_slug: delphi_catalogue_recherche_20261224
+  source_status: pending_capture
+  evidence_type: oem_technical_page
+  confidence: medium
+  source_policy: 2_medium_concordant

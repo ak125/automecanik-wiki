@@ -343,6 +343,7 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:febi_entrainement_auxiliaire_20261223
       - oem:hella_kits_distribution_pompe_20261223
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-
@@ -412,6 +413,7 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:nissan_xtrail2024_courroie_20261223
       - oem:kia_sp2_2024_courroies_entrainement_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     professional_help:
       content_md: |-

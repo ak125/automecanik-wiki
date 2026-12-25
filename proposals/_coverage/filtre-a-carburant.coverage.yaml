@@ -732,7 +732,7 @@ coverage_entries:
   source_status: captured
 - claim_id: fac-before-replacement-092
   section: '## Avant de remplacer la pièce'
-  text_anchor: Un extincteur
+  text_anchor: Selon Delphi, un extincteur
   source_slug: delphi_pompe_carburant_securite_20261223
   evidence_type: oem_technical_page
   confidence: high

@@ -130,22 +130,6 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: aac-variants-017
-  section: '### Formes et types'
-  text_anchor: Un moteur à chaîne a un pignon à la place de la poulie
-  source_slug: wikipedia_fr_distribution_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: aac-variants-018
-  section: '### Formes et types'
-  text_anchor: Un moteur à chaîne a un pignon à la place de la poulie
-  source_slug: wikipedia_fr_distribution_variable_20261224
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: aac-selection-criteria-019
   section: '## Critères de choix selon le véhicule'
   text_anchor: le moteur exact de la voiture

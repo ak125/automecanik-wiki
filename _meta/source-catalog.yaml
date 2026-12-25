@@ -6565,3 +6565,26 @@ sources:
       Portée : notice Renault, diesel.
       Ne fonde PAS : une cause de panne ni une compatibilité.
       Licence unknown ; examen interne WIKI uniquement.
+
+  - slug: delphi_catalogue_recherche_20261224
+    title: 'Delphi — Parts catalog (recherche de pièces)'
+    type: oem_manual                    # → max confidence: high
+    publisher: 'Delphi Technologies'
+    publisher_class: equipementier
+    year: null
+    raw_ref:
+      repo: automecanik-raw
+      manifest_id: src-auto-capture-5d6d5d628a3c9891fe2f7aaa920055e7af0c16e7ca499fdbe8d4c1c64905edc1
+      expected_sha256: 'sha256:665ab784eff99e20dcd4afa4f4d873ec7fe024b9f342b4bad3d26e5c9c557d09'
+    archived_at: 'automecanik-raw/sources/auto-captures/courroie-d-accessoire/delphiautoparts-com-wl-nh-delphi-catalogue-numero-oe-2026122-5d6d5d62.md'
+    status: to_capture
+    license: captured_for_internal_review
+    notes: |
+      Page d'accueil du catalogue de pièces Delphi (capture RAW 2026-12-24, mandat NH, sur la branche RAW claude/nh-captures-deuxieme-source-20261224, pas encore sur RAW main).
+      URL canonique : https://www.delphiautoparts.com/parts-catalog
+      Passage retenu : « Find your part by vehicle, Delphi part number, OE number, cross-reference (XREF), or VIN using the search tools on the left. »
+      Portée : une pièce se cherche à partir du véhicule ou du numéro d'origine.
+      Ne fonde PAS : une compatibilité, une référence ou un contenu de kit.
+      Licence : la capture RAW porte license: null, license_status: unknown ;
+      valeur alignée sur les autres captures (revue interne).
+      STATUS to_capture : activation = signature de Marwane, après fusion de la PR RAW.

@@ -326,13 +326,14 @@ entity_data:
         - des pièces entraînées, par exemple avec ou sans climatisation ;
         - du montage, avec tendeur ou à tension réglable.
 
-        Cherchez la courroie à partir de votre voiture, puis vérifiez le numéro d'origine. Regardez aussi ce que contient l'offre : la courroie seule, ou un ensemble avec tendeur et galets.
+        Cherchez la courroie à partir de votre voiture, puis vérifiez le numéro d'origine. Regardez aussi ce que contient l'offre.
       source_ids:
       - oem:kia_dl3_2022_programme_entretien_20261223
       - oem:nissan_xtrail2024_courroie_20261223
       - oem:kia_sp2_2024_courroies_entrainement_20261224
       - oem:hella_poulie_alternateur_20261021
       - oem:febi_entrainement_auxiliaire_20261223
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-
@@ -409,6 +410,7 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:nissan_xtrail2024_courroie_20261223
       - oem:kia_sp2_2024_courroies_entrainement_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -515,7 +517,7 @@ entity_data:
 
         ## Faut-il changer le tendeur et les galets en même temps ?
 
-        Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés. Certains ensembles réunissent la courroie, le tendeur et les galets.
+        Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés.
 
         ## Peut-on changer une courroie d'accessoire soi-même ?
 
@@ -565,7 +567,7 @@ entity_data:
         - oem:kia_sp2_2024_courroies_entrainement_20261224
         - oem:nissan_qashqai2024_courroie_20261223
       - question: Faut-il changer le tendeur et les galets en même temps ?
-        answer_md: Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés. Certains ensembles réunissent la courroie, le tendeur et les galets.
+        answer_md: Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés.
         source_ids:
         - oem:hella_dommages_alternateur_20261223
         - oem:kia_dl3_2022_programme_entretien_20261223
@@ -576,7 +578,7 @@ entity_data:
         - oem:hella_poulie_alternateur_20261021
         - oem:nissan_xtrail2024_courroie_20261223
 confidence_score: 0.71
-content_hash: sha256:8c983dab86ed573f7560e4a8812b086b70416f590d73e1d16e86fbfdbf2450f3
+content_hash: sha256:ef25406894807b8ff2ed95f7f099a259eef1e07a2fd92a84191e584bf8819b85
 ---
 
 ## Définition
@@ -626,7 +628,7 @@ Aucune courroie ne convient à toutes les voitures. La bonne pièce dépend :
 - des pièces entraînées, par exemple avec ou sans climatisation ;
 - du montage, avec tendeur ou à tension réglable.
 
-Cherchez la courroie à partir de votre voiture, puis vérifiez le numéro d'origine. Regardez aussi ce que contient l'offre : la courroie seule, ou un ensemble avec tendeur et galets.
+Cherchez la courroie à partir de votre voiture, puis vérifiez le numéro d'origine. Regardez aussi ce que contient l'offre.
 
 ### Formes et types
 
@@ -731,13 +733,15 @@ Souvent, oui. La courroie qui entraîne l'alternateur est une courroie d'accesso
 
 ### Faut-il changer le tendeur et les galets en même temps ?
 
-Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés. Certains ensembles réunissent la courroie, le tendeur et les galets.
+Contrôlez-les à chaque changement de courroie et remplacez ceux qui sont usés ou abîmés.
 
 ### Peut-on changer une courroie d'accessoire soi-même ?
 
 Les fabricants recommandent un atelier qualifié. Le trajet, la tension et les outils changent selon le moteur : sans la méthode du constructeur, ne commencez pas.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché, des ensembles réunissent la courroie, le tendeur et les galets (febi seul). La recherche par numéro d'origine s'appuie sur HELLA et sur le catalogue Delphi, capture à signer.
 
 Fiche réécrite le **2026-12-24 (mandat MW)**, sans promotion. Elle remplace la proposition courte de main, tirée d'une seule page HELLA. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 

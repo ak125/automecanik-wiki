@@ -319,6 +319,7 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:hella_remplacement_roue_libre_alternateur_20261223
       - oem:mahle_montage_alternateur_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     failure_symptoms:
       content_md: |-
@@ -392,6 +393,7 @@ entity_data:
       - oem:hella_poulie_alternateur_20261021
       - oem:nissan_xtrail2024_courroie_20261223
       - oem:kia_sp2_2024_courroies_entrainement_20261224
+      - oem:delphi_catalogue_recherche_20261224
       truth_level: sourced
     professional_help:
       content_md: |-
@@ -469,7 +471,7 @@ entity_data:
       content_md: |-
         ## Comment savoir si une poulie d'alternateur est débrayable ?
 
-        Le numéro d'origine de la pièce le dit. Un atelier peut aussi le vérifier, courroie retirée : une poulie débrayable laisse l'alternateur tourner librement dans un seul sens.
+        Un atelier peut le vérifier, courroie retirée : une poulie débrayable laisse l'alternateur tourner librement dans un seul sens.
 
         ## À quoi sert une poulie d'alternateur à roue libre ?
 
@@ -504,7 +506,7 @@ entity_data:
       truth_level: sourced
       qa:
       - question: Comment savoir si une poulie d'alternateur est débrayable ?
-        answer_md: 'Le numéro d''origine de la pièce le dit. Un atelier peut aussi le vérifier, courroie retirée : une poulie débrayable laisse l''alternateur tourner librement dans un seul sens.'
+        answer_md: 'Un atelier peut le vérifier, courroie retirée : une poulie débrayable laisse l''alternateur tourner librement dans un seul sens.'
         source_ids:
         - oem:hella_poulie_alternateur_20261021
         - oem:wikipedia_fr_roue_libre_20261224
@@ -539,7 +541,7 @@ entity_data:
         - oem:hella_poulie_alternateur_20261021
         - oem:nissan_xtrail2024_courroie_20261223
         - oem:mahle_montage_alternateur_20261224
-content_hash: sha256:b2b9adde4b716f6461698757e7ed282489781a80d5b2f693764bcce6be600f03
+content_hash: sha256:13fb9eb00b0439cbe41abc55692601354e4c5da18b03ce53e6790b781168ffef
 ---
 
 ## Définition
@@ -667,7 +669,7 @@ Les fabricants réservent ce travail à un atelier qualifié. Il est préférabl
 
 ### Comment savoir si une poulie d'alternateur est débrayable ?
 
-Le numéro d'origine de la pièce le dit. Un atelier peut aussi le vérifier, courroie retirée : une poulie débrayable laisse l'alternateur tourner librement dans un seul sens.
+Un atelier peut le vérifier, courroie retirée : une poulie débrayable laisse l'alternateur tourner librement dans un seul sens.
 
 ### À quoi sert une poulie d'alternateur à roue libre ?
 
@@ -690,6 +692,8 @@ Gardez le type prévu à l'origine. En cas de doute, demandez à un atelier de v
 Les fabricants réservent ce travail à un atelier qualifié. Il faut un outil pour bloquer la poulie et une clé dynamométrique. Une clé à chocs peut casser l'arbre de l'alternateur.
 
 ## Provenance & qualité
+
+Mandat NH, 2026-12-24 : à confirmer, hors du texte affiché, le numéro d'origine dit si la poulie est débrayable (HELLA seul).
 
 Corrections de sens du 2026-12-24 (mandat NG), à relire : texte affiché inchangé. La consigne sur le ventilateur ne tenait que par Nissan et Renault, comptés pour un seul groupe : Kia (ventilateur) et HELLA (clé retirée) sont ajoutés comme sources, passages vérifiés dans RAW.
 

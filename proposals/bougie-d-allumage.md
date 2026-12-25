@@ -10,7 +10,7 @@ aliases:
 - bougie moteur
 lang: fr
 created_at: '2026-12-24'
-updated_at: '2026-12-24'
+updated_at: '2026-12-25'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -195,7 +195,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Une précaution à une seule source, écrite « Selon HELLA » (danger de mort par la haute tension), remise au département 11. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.
+review_notes: Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3. Fiche corrigée le 2026-12-25 (mandat NK) ; état de la relecture dans les exécutions déposées. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Sources nouvelles actives au catalogue au 2026-12-24. Aucune promotion demandée.
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -283,8 +283,8 @@ entity_data:
       content_md: |-
         Ces signes peuvent aussi venir de la bobine ou de l'injection. Un atelier peut lire les codes défaut pour trier.
 
-        - **Démarrage difficile, surtout à froid** : bougies usées ou encrassées.
-        - **Moteur qui a des ratés ou tremble** : une étincelle manque. Ne continuez pas à rouler ainsi : le catalyseur peut s'abîmer.
+        - **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture.
+        - **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle.
         - **Voyant moteur allumé** : faire lire le défaut avant d'acheter des pièces. S'il clignote, faire contrôler la voiture tout de suite.
         - **Bougie grasse, couverte d'un dépôt noir** : de l'huile peut arriver dans le cylindre. Faire chercher la cause.
       source_ids:
@@ -315,24 +315,29 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Le moteur doit être froid. Sur certaines voitures, les bougies sont cachées sous des pièces à démonter : regardez l'accès avant de commencer.
+        Coupez le contact et laissez refroidir le moteur. Sur certaines voitures, les bougies sont cachées sous des pièces à démonter : regardez l'accès avant de commencer.
 
         À réunir :
 
         - les bougies neuves, du type demandé ;
-        - la notice, avec le couple de serrage ;
+        - la notice, qui passe avant ces conseils, avec le couple de serrage ;
         - une clé à bougie de la bonne taille ;
         - une clé dynamométrique.
+
+        Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
       source_ids:
       - oem:kia_cd2022_bougies_allumage_20261223
       - oem:renault_captur2_niveau_vidange_huile
       - oem:nissan_juke2024_bougies_allumage_20261223
       - oem:hella_corsa_bougies_demarrage_20261223
       - web:wikipedia_fr_bougie_allumage_20261224
+      - oem:hella_controle_bobine_allumage_20261223
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Laissez le moteur refroidir : il peut brûler. Coupez le contact et retirez la clé avant de toucher aux bougies, aux bobines ou aux fils. L'allumage marche en haute tension : ne le touchez jamais contact mis ou moteur tournant. Selon HELLA, ce courant peut tuer. Si le moteur a des ratés, arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
+        Laissez le moteur refroidir : il peut brûler. Coupez le contact et retirez la clé avant de toucher aux bougies, aux bobines ou aux fils. L'allumage marche en haute tension : ne le touchez jamais contact mis ou moteur tournant. Selon HELLA, ce courant peut tuer, même du côté qui alimente la bobine. Si le moteur a des ratés ou une nette perte de puissance, arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
+
+        Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
       source_ids:
       - oem:kia_cd2022_bougies_allumage_20261223
       - oem:renault_captur2_niveau_vidange_huile
@@ -355,7 +360,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Confiez ce travail à un atelier si :
+        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Confiez ce travail à un atelier, surtout si :
 
         - une bougie est cassée ou ne se dévisse pas ;
         - il faut démonter d'autres pièces du moteur pour atteindre les bougies ;
@@ -369,10 +374,10 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Couper le contact, retirer la clé et serrer le frein de stationnement.
+        1. Couper le contact et retirer la clé. Selon Nissan, serrer aussi le frein de stationnement.
         2. Laisser refroidir le moteur.
-        3. Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles.
-        4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite, sans la tourner.
+        3. Retirer le cache du moteur, s'il y en a un.
+        4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite.
         5. Regarder dans le puits de la bougie : il ne doit y avoir ni eau, ni huile.
         6. Dévisser la bougie.
       source_ids:
@@ -401,10 +406,9 @@ entity_data:
       truth_level: sourced
     common_mistakes:
       content_md: |-
-        - **Serrer au jugé** : une bougie mal serrée évacue mal la chaleur et s'abîme → prendre une clé dynamométrique et respecter le couple.
+        - **Serrer au jugé** : une bougie mal serrée peut surchauffer et s'abîmer → prendre une clé dynamométrique et respecter le couple.
         - **Acheter une bougie seulement parce qu'elle se visse** : son indice thermique peut être faux → prendre le type demandé pour le moteur.
-        - **Tourner la bobine pour la sortir** : son embout peut casser → la tirer bien droite.
-        - **Rouler avec des ratés en attendant** : le catalyseur peut s'abîmer → faire contrôler la voiture sans tarder.
+        - **Sortir la bobine de travers** : une bobine crayon peut casser → la tirer bien droite.
       source_ids:
       - oem:hella_corsa_bougies_demarrage_20261223
       - web:wikipedia_fr_bougie_allumage_20261224
@@ -417,7 +421,7 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Moteur** : il démarre bien et tourne sans à-coups.
+        - **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
         - **Voyant moteur** : il reste éteint. Un défaut déjà enregistré peut demander un effacement en atelier.
         - **Petit essai sur route** : si les ratés reviennent, s'arrêter et faire contrôler l'allumage.
       source_ids:
@@ -426,16 +430,17 @@ entity_data:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
       - oem:kia_cd_proceed2021_catalyseur_20261224
+      - oem:renault_captur2_niveau_vidange_huile
       truth_level: sourced
     faq:
       content_md: |-
         ## Quels sont les signes d'une bougie d'allumage défectueuse ?
 
-        Le moteur démarre mal, surtout à froid, ou il a des ratés. Le voyant moteur peut s'allumer. Une bobine en panne donne les mêmes signes : faites lire les codes défaut avant d'acheter.
+        Le moteur peut démarrer mal, surtout à froid, ou avoir des ratés. Le voyant moteur peut s'allumer. Une bobine en panne peut donner les mêmes signes : faites lire les codes défaut avant d'acheter.
 
         ## Peut-on rouler avec une bougie d'allumage défectueuse ?
 
-        Non, si le moteur a des ratés. L'essence non brûlée part dans l'échappement et peut abîmer le catalyseur. Arrêtez-vous et faites contrôler la voiture.
+        Non, s'il y a des ratés ou une nette perte de puissance. L'essence non brûlée peut surchauffer le catalyseur. Arrêtez-vous dans un endroit sûr. Dans tous les cas, faites contrôler la voiture.
 
         ## Quand changer les bougies d'allumage ?
 
@@ -467,21 +472,21 @@ entity_data:
       - oem:kia_sg2_2023_programme_entretien_20261223
       - oem:nissan_qashqai_epower2024_bougies_iridium_20261223
       - oem:kia_cd2022_bougies_allumage_20261223
-      - oem:wikipedia_fr_bougie_allumage_20261224
+      - web:wikipedia_fr_bougie_allumage_20261224
       - oem:nissan_qashqai_epower2024_remplacement_bougies_20261223
       - oem:hella_controle_bobine_allumage_20261223
       - oem:delphi_conseils_bougies_prechauffage_20261223
       truth_level: sourced
       qa:
       - question: Quels sont les signes d'une bougie d'allumage défectueuse ?
-        answer_md: 'Le moteur démarre mal, surtout à froid, ou il a des ratés. Le voyant moteur peut s''allumer. Une bobine en panne donne les mêmes signes : faites lire les codes défaut avant d''acheter.'
+        answer_md: 'Le moteur peut démarrer mal, surtout à froid, ou avoir des ratés. Le voyant moteur peut s''allumer. Une bobine en panne peut donner les mêmes signes : faites lire les codes défaut avant d''acheter.'
         source_ids:
         - oem:hella_corsa_bougies_demarrage_20261223
         - oem:delphi_bougies_allumage_20261223
         - oem:hella_aygo_rates_bougies_20261224
         - oem:delphi_diagnostic_allumage_20261223
       - question: Peut-on rouler avec une bougie d'allumage défectueuse ?
-        answer_md: Non, si le moteur a des ratés. L'essence non brûlée part dans l'échappement et peut abîmer le catalyseur. Arrêtez-vous et faites contrôler la voiture.
+        answer_md: Non, s'il y a des ratés ou une nette perte de puissance. L'essence non brûlée peut surchauffer le catalyseur. Arrêtez-vous dans un endroit sûr. Dans tous les cas, faites contrôler la voiture.
         source_ids:
         - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
         - oem:kia_cd_proceed2021_catalyseur_20261224
@@ -498,7 +503,7 @@ entity_data:
         - oem:nissan_qashqai_epower2024_bougies_iridium_20261223
         - oem:delphi_bougies_allumage_20261223
         - oem:kia_cd2022_bougies_allumage_20261223
-        - oem:wikipedia_fr_bougie_allumage_20261224
+        - web:wikipedia_fr_bougie_allumage_20261224
       - question: Quelle bougie choisir pour rouler à l'éthanol E85 ?
         answer_md: Celle que demande le constructeur pour votre moteur. Si la voiture a été convertie à l'E85, posez la question à l'atelier qui a fait la conversion.
         source_ids:
@@ -512,10 +517,10 @@ entity_data:
       - question: Quelle différence entre une bougie d'allumage et une bougie de préchauffage ?
         answer_md: La bougie d'allumage fait une étincelle dans un moteur à essence. La bougie de préchauffage chauffe l'air d'un moteur diesel pour l'aider à démarrer à froid.
         source_ids:
-        - oem:wikipedia_fr_bougie_allumage_20261224
+        - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
         - oem:kia_cd2022_bougies_allumage_20261223
-content_hash: sha256:d2f04a076a272e2b686a388fb633feaa87ffc8ffa6d29569a1d3fb43fa0d3768
+content_hash: sha256:2577f59f604fd03c102318c505f64bd24a7820b19dcd1495fb6012b16bff4a7a
 ---
 
 ## Définition
@@ -535,7 +540,7 @@ Seuls les moteurs à essence ou assimilés en ont. Un diesel utilise des bougies
 - **À quoi elle sert** : enflammer le mélange d'air et d'essence.
 - **Le choix à ne pas manquer** : le type et l'indice thermique demandés pour le moteur.
 - **Le piège** : rouler avec des ratés, au risque d'abîmer le catalyseur.
-- **Qui la change** : un particulier équipé, moteur froid, si l'accès est simple ; sinon un atelier.
+- **Qui la change** : de préférence un atelier ; un particulier équipé seulement si l'accès est simple.
 
 ## Fonctionnement
 
@@ -545,8 +550,8 @@ La bobine envoie une haute tension à la bougie. Le courant saute entre les éle
 
 Ces signes peuvent aussi venir de la bobine ou de l'injection. Un atelier peut lire les codes défaut pour trier.
 
-- **Démarrage difficile, surtout à froid** : bougies usées ou encrassées.
-- **Moteur qui a des ratés ou tremble** : une étincelle manque. Ne continuez pas à rouler ainsi : le catalyseur peut s'abîmer.
+- **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture.
+- **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle.
 - **Voyant moteur allumé** : faire lire le défaut avant d'acheter des pièces. S'il clignote, faire contrôler la voiture tout de suite.
 - **Bougie grasse, couverte d'un dépôt noir** : de l'huile peut arriver dans le cylindre. Faire chercher la cause.
 
@@ -576,18 +581,20 @@ Les petits trajets et les démarrages à froid répétés les usent plus vite.
 
 ## Avant de remplacer la pièce
 
-Le moteur doit être froid. Sur certaines voitures, les bougies sont cachées sous des pièces à démonter : regardez l'accès avant de commencer.
+Coupez le contact et laissez refroidir le moteur. Sur certaines voitures, les bougies sont cachées sous des pièces à démonter : regardez l'accès avant de commencer.
 
 À réunir :
 
 - les bougies neuves, du type demandé ;
-- la notice, avec le couple de serrage ;
+- la notice, qui passe avant ces conseils, avec le couple de serrage ;
 - une clé à bougie de la bonne taille ;
 - une clé dynamométrique.
 
+Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mains loin du ventilateur du moteur : il peut démarrer à tout moment.
+
 ## Précautions de sécurité
 
-Laissez le moteur refroidir : il peut brûler. Coupez le contact et retirez la clé avant de toucher aux bougies, aux bobines ou aux fils. L'allumage marche en haute tension : ne le touchez jamais contact mis ou moteur tournant. Selon HELLA, ce courant peut tuer. Si le moteur a des ratés, arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
+Laissez le moteur refroidir : il peut brûler. Coupez le contact et retirez la clé avant de toucher aux bougies, aux bobines ou aux fils. L'allumage marche en haute tension : ne le touchez jamais contact mis ou moteur tournant. Selon HELLA, ce courant peut tuer, même du côté qui alimente la bobine. Si le moteur a des ratés ou une nette perte de puissance, arrêtez de rouler : l'essence non brûlée peut surchauffer le catalyseur.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -599,7 +606,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Confiez ce travail à un atelier si :
+Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Confiez ce travail à un atelier, surtout si :
 
 - une bougie est cassée ou ne se dévisse pas ;
 - il faut démonter d'autres pièces du moteur pour atteindre les bougies ;
@@ -608,10 +615,10 @@ Confiez ce travail à un atelier si :
 
 ## Démontage de la pièce
 
-1. Couper le contact, retirer la clé et serrer le frein de stationnement.
+1. Couper le contact et retirer la clé. Selon Nissan, serrer aussi le frein de stationnement.
 2. Laisser refroidir le moteur.
-3. Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles.
-4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite, sans la tourner.
+3. Retirer le cache du moteur, s'il y en a un.
+4. Débrancher la bobine ou le fil de la bougie. Une bobine se sort bien droite.
 5. Regarder dans le puits de la bougie : il ne doit y avoir ni eau, ni huile.
 6. Dévisser la bougie.
 
@@ -625,14 +632,13 @@ Confiez ce travail à un atelier si :
 
 ## Erreurs à éviter
 
-- **Serrer au jugé** : une bougie mal serrée évacue mal la chaleur et s'abîme → prendre une clé dynamométrique et respecter le couple.
+- **Serrer au jugé** : une bougie mal serrée peut surchauffer et s'abîmer → prendre une clé dynamométrique et respecter le couple.
 - **Acheter une bougie seulement parce qu'elle se visse** : son indice thermique peut être faux → prendre le type demandé pour le moteur.
-- **Tourner la bobine pour la sortir** : son embout peut casser → la tirer bien droite.
-- **Rouler avec des ratés en attendant** : le catalyseur peut s'abîmer → faire contrôler la voiture sans tarder.
+- **Sortir la bobine de travers** : une bobine crayon peut casser → la tirer bien droite.
 
 ## Contrôles après le remontage
 
-- **Moteur** : il démarre bien et tourne sans à-coups.
+- **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
 - **Voyant moteur** : il reste éteint. Un défaut déjà enregistré peut demander un effacement en atelier.
 - **Petit essai sur route** : si les ratés reviennent, s'arrêter et faire contrôler l'allumage.
 
@@ -640,11 +646,11 @@ Confiez ce travail à un atelier si :
 
 ### Quels sont les signes d'une bougie d'allumage défectueuse ?
 
-Le moteur démarre mal, surtout à froid, ou il a des ratés. Le voyant moteur peut s'allumer. Une bobine en panne donne les mêmes signes : faites lire les codes défaut avant d'acheter.
+Le moteur peut démarrer mal, surtout à froid, ou avoir des ratés. Le voyant moteur peut s'allumer. Une bobine en panne peut donner les mêmes signes : faites lire les codes défaut avant d'acheter.
 
 ### Peut-on rouler avec une bougie d'allumage défectueuse ?
 
-Non, si le moteur a des ratés. L'essence non brûlée part dans l'échappement et peut abîmer le catalyseur. Arrêtez-vous et faites contrôler la voiture.
+Non, s'il y a des ratés ou une nette perte de puissance. L'essence non brûlée peut surchauffer le catalyseur. Arrêtez-vous dans un endroit sûr. Dans tous les cas, faites contrôler la voiture.
 
 ### Quand changer les bougies d'allumage ?
 
@@ -668,14 +674,30 @@ La bougie d'allumage fait une étincelle dans un moteur à essence. La bougie de
 
 ## Provenance & qualité
 
-Mandat NH, 2026-12-24 : à confirmer, hors de l'étape de démontage, une douille inadaptée peut abîmer la bougie (Nissan seul). L'outil reste dans la liste « À réunir ».
+Fiche corrigée le 2026-12-25 (mandat NK) d'après les défauts trouvés sur les trois autres fiches d'allumage. L'état de la relecture se lit dans les exécutions déposées.
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Une précaution à une seule source reste dans le texte : le danger de mort par la haute tension (HELLA). Elle attend le département 11.
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : danger de mort par la haute tension, professionnel formé (HELLA) ; ventilateur et essuie-glaces (Renault) ; essais de démarrage répétés (Kia) ; démarrage en poussant, frein de stationnement (Nissan). Aucune source ne dit de retirer la clé ni de ne pas démarrer avec une bougie cassée : ce sont des consignes de prudence, pour le département 11.
 
 ### Limites
 
 L'arrêt de la voiture en cas de ratés vient de deux notices, Nissan et Kia. Le danger de la haute tension vient de HELLA et d'une notice Kia.
 
-Restent hors du texte, faute d'un second éditeur : l'état de l'isolant et du filetage, les bougies à plusieurs électrodes, les moteurs à deux bougies par cylindre (HELLA), essuyer l'isolant et l'embout de la bobine (Kia), ne pas nettoyer ni régler une bougie iridium pour la réutiliser (Nissan), le filetage cassé par un serrage trop fort (HELLA), la surconsommation (Delphi). Rien trouvé sur le vissage à la main, le rangement des bougies par cylindre, l'extraction d'une bougie cassée et les bougies pour l'E85. Les couples et les écartements trouvés valent pour une voiture ou diffèrent : aucun chiffre n'est écrit.
+Restent hors du texte, faute d'un second éditeur : les bougies à plusieurs électrodes (Wikipédia) et les moteurs à deux bougies par cylindre (HELLA). Rien trouvé sur le vissage à la main, le rangement des bougies par cylindre, l'extraction d'une bougie cassée et les bougies pour l'E85. Les couples et les écartements trouvés valent pour une voiture ou diffèrent : aucun chiffre n'est écrit.
+
+### À confirmer : conseils d'un seul éditeur, hors du texte affiché
+
+- Nissan : prendre une douille adaptée, car une douille inadaptée peut abîmer la bougie.
+- Nissan : ne pas nettoyer une bougie iridium platine ni régler son écartement pour la réutiliser.
+- Kia : au montage, essuyer avec un chiffon doux l'intérieur et l'extérieur du bas de l'embout de la bobine et l'isolant de la bougie, pour ne pas salir cet isolant.
+- HELLA : une bougie trop serrée peut avoir un corps qui fuit ou un filetage cassé ; une bougie pas assez serrée peut avoir un isolant cassé ou un filetage abîmé.
+- HELLA : ne pas tourner la bobine en la sortant, pour ne pas abîmer l'embout.
+- HELLA, pour une Toyota Aygo : devant un dépôt noir gras, contrôler le catalyseur, la sonde lambda, la compression et l'huile moteur utilisée.
+- Delphi : remplacer toutes les bougies en même temps que la bobine.
+- Delphi : une bougie usée ou défectueuse peut faire surchauffer la bobine et abîmer son isolant.
+- Delphi : soulever le cache du moteur doucement, sans forcer sur les câbles.
+- Delphi : poser la bobine en appuyant fermement, pour une bonne étanchéité.
+- Delphi : ne jamais forcer le connecteur dans la prise de la bobine ; il est bien pris quand on entend ou sent un déclic.
+- Delphi : l'eau autour de la bougie peut venir, par exemple, de la condensation de la climatisation.
+- Delphi : des bougies en mauvais état peuvent aussi donner un ralenti irrégulier et une consommation plus forte.

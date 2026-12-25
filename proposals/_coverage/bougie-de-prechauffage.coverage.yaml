@@ -628,7 +628,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bougie-de-prechauffage-nj-006
   section: '## Remontage de la pièce'
-  text_anchor: Selon Kia, serrer le frein de stationnement et mettre la boîte au point mort ou sur P
+  text_anchor: Selon Kia, serrer le frein de stationnement, mettre la boîte au point mort ou sur P et appuyer sur le frein
   source_slug: kia_sp2i_2020_demarrage_diesel_20261223
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
@@ -644,7 +644,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bougie-de-prechauffage-nj-008
   section: '### Comment démarrer un diesel à froid ?'
-  text_anchor: Selon Kia, serrez d'abord le frein de stationnement et mettez la boîte au point mort ou sur P
+  text_anchor: Selon Kia, serrez d'abord le frein de stationnement, mettez la boîte au point mort ou sur P
   source_slug: kia_sp2i_2020_demarrage_diesel_20261223
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
@@ -652,7 +652,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bougie-de-prechauffage-nj-009
   section: '### Comment démarrer un diesel à froid ?'
-  text_anchor: gardez le pied sur le frein tant que le moteur tourne vite
+  text_anchor: ne lâchez pas le frein tant que le moteur tourne vite
   source_slug: kia_sp2i_2020_demarrage_diesel_20261223
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
@@ -662,6 +662,30 @@ coverage_entries:
   section: '### Comment démarrer un diesel à froid ?'
   text_anchor: Selon Renault, ne démarrez jamais en roue libre dans une pente
   source_slug: renault_megane4_demarrage_cle_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nk-001
+  section: '## Précautions de sécurité'
+  text_anchor: Pour chaque véhicule, la notice du constructeur passe avant ces consignes
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nk2-002
+  section: '## Remontage de la pièce'
+  text_anchor: et sur l'embrayage en boîte manuelle
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nk2-003
+  section: '### Comment démarrer un diesel à froid ?'
+  text_anchor: et sur l'embrayage en boîte manuelle
+  source_slug: kia_sp2i_2020_demarrage_diesel_20261223
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
   confidence: high

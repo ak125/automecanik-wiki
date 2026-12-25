@@ -123,7 +123,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3, corrigée le même jour après une relecture de sens (mandat NJ) ; texte corrigé non relu. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier, sauf deux gestes cités en Provenance. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
+review_notes: 'Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3, corrigée après relecture de sens (mandats NJ et NK) ; état de la relecture : voir les exécutions déposées. Une phrase a deux éditeurs indépendants ou renvoie au constructeur ou à un atelier, sauf un geste cité en Provenance. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
 no_disputed_claims: true
 confidence_score: 0.72
 exportable:
@@ -230,7 +230,7 @@ entity_data:
       content_md: |-
         On change une bobine quand la panne est confirmée. Suivez aussi le carnet d'entretien, si le constructeur y parle des bobines.
 
-        Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau dans le puits de la bougie, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
+        Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau autour de la bougie ou dans les branchements, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
 
         Selon HELLA, ne lavez le moteur qu'à l'arrêt, contact coupé.
       source_ids:
@@ -240,7 +240,7 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Faites d'abord confirmer la panne, fusibles compris. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
+        Faites d'abord confirmer la panne : la batterie et les fusibles se contrôlent avant la bobine. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
 
         À réunir :
 
@@ -259,7 +259,9 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, un contact avec ces pièces sous tension peut être mortel. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés ou une nette perte de puissance, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
+        Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, toucher ces pièces sous tension peut tuer, même du côté du connecteur. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés ou une nette perte de puissance, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
+
+        Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
       source_ids:
       - oem:delphi_entretien_bobines_allumage_20261223
       - oem:hella_controle_bobine_allumage_20261223
@@ -285,8 +287,8 @@ entity_data:
         Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, passez par un atelier si :
 
         - vous n'avez pas d'outil de diagnostic pour trouver le cylindre en cause ;
-        - la bobine reste collée dans le puits ;
-        - il y a de l'huile ou de l'eau autour de la bougie ;
+        - vous n'avez pas l'outil prévu pour sortir la bobine bien droite : elle peut casser ;
+        - il y a de l'eau ou de l'huile autour de la bougie : l'huile peut venir du joint du couvre-culasse ;
         - la bobine neuve ne règle pas le problème : l'alimentation ou la commande peut être en cause.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
@@ -301,7 +303,7 @@ entity_data:
         3. Repérer la bobine à changer.
         4. Déverrouiller le connecteur électrique et le débrancher. Débrancher aussi le fil de la seconde bougie, si la bobine en a un.
         5. Retirer les vis de fixation.
-        6. Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher.
+        6. Tirer la bobine bien droite, dans l'axe du puits, sans la pencher.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:delphi_entretien_bobines_allumage_20261223
@@ -313,7 +315,7 @@ entity_data:
     installation_procedure:
       content_md: |-
         1. Présenter la bobine neuve droite, dans l'axe de la bougie.
-        2. L'enfoncer jusqu'au bout : l'embout doit coiffer complètement la bougie.
+        2. La mettre en place : l'embout doit être bien emboîté sur la bougie.
         3. Remettre les vis et les serrer au couple du constructeur.
         4. Remettre le fil de la seconde bougie, s'il existe.
         5. Rebrancher le connecteur à fond et vérifier son verrou.
@@ -327,8 +329,7 @@ entity_data:
     common_mistakes:
       content_md: |-
         - **Changer la bobine sans contrôler la bougie** : une bougie usée donne les mêmes ratés, et la panne reste → regarder les deux.
-        - **Faire levier ou tourner pour la sortir** : la bobine ou son embout peut casser dans le puits → tirer droit, avec l'outil prévu si besoin.
-        - **Mal enfoncer l'embout** : le contact est mauvais et les ratés continuent → pousser jusqu'au bout.
+        - **Sortir la bobine de travers** : elle peut casser → tirer bien droit, avec l'outil prévu si besoin.
         - **Laisser l'huile ou l'eau dans le puits** : la bobine neuve s'abîme à son tour → réparer la fuite d'abord.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
@@ -418,7 +419,7 @@ entity_data:
         - oem:hella_controle_bobine_allumage_20261223
         - oem:delphi_entretien_bobines_allumage_20261223
         - oem:delphi_diagnostic_allumage_20261223
-content_hash: sha256:949ef312a9f624dee5c2b38731f8fda33afcc148c60065b6a31c64d68bb7b981
+content_hash: sha256:cd7574a652c01a5c90eea077d2c2900753a7eab93151f05a852026fcbdd2fc57
 ---
 
 ## Définition
@@ -437,7 +438,7 @@ Selon la voiture, une bobine sert un seul cylindre, deux cylindres ou tout le mo
 
 - **À quoi elle sert** : fournir la haute tension à une ou plusieurs bougies.
 - **Le contrôle à faire d'abord** : code défaut, état de la bougie, huile ou eau dans le puits.
-- **Le geste qui compte** : la sortir droite, puis l'enfoncer jusqu'au bout.
+- **Le geste qui compte** : la sortir bien droite.
 - **Quand la changer** : quand la panne est confirmée.
 
 ## Fonctionnement
@@ -475,13 +476,13 @@ Partez de la voiture et de l'ancienne bobine. À vérifier :
 
 On change une bobine quand la panne est confirmée. Suivez aussi le carnet d'entretien, si le constructeur y parle des bobines.
 
-Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau dans le puits de la bougie, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
+Ce qui l'abîme : la chaleur du moteur, l'huile ou l'eau autour de la bougie ou dans les branchements, un fil abîmé, une alimentation électrique trop faible. Changer la bobine sans traiter la cause expose à une nouvelle panne.
 
 Selon HELLA, ne lavez le moteur qu'à l'arrêt, contact coupé.
 
 ## Avant de remplacer la pièce
 
-Faites d'abord confirmer la panne, fusibles compris. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
+Faites d'abord confirmer la panne : la batterie et les fusibles se contrôlent avant la bobine. Une bobine se teste, et un code de raté d'allumage ne prouve pas à lui seul qu'elle est morte.
 
 À réunir :
 
@@ -494,7 +495,7 @@ Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mai
 
 ## Précautions de sécurité
 
-Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, un contact avec ces pièces sous tension peut être mortel. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés ou une nette perte de puissance, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
+Une bobine produit une haute tension. Ne débranchez rien et ne touchez ni bobine, ni fil quand le moteur tourne ou que le contact est mis. Selon HELLA, toucher ces pièces sous tension peut tuer, même du côté du connecteur. Coupez le contact et attendez que le moteur soit froid, car il brûle. Avec des ratés ou une nette perte de puissance, ne roulez pas en attendant la pièce : le catalyseur peut surchauffer.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -510,8 +511,8 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, passez par un atelier si :
 
 - vous n'avez pas d'outil de diagnostic pour trouver le cylindre en cause ;
-- la bobine reste collée dans le puits ;
-- il y a de l'huile ou de l'eau autour de la bougie ;
+- vous n'avez pas l'outil prévu pour sortir la bobine bien droite : elle peut casser ;
+- il y a de l'eau ou de l'huile autour de la bougie : l'huile peut venir du joint du couvre-culasse ;
 - la bobine neuve ne règle pas le problème : l'alimentation ou la commande peut être en cause.
 
 ## Démontage de la pièce
@@ -521,12 +522,12 @@ Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
 3. Repérer la bobine à changer.
 4. Déverrouiller le connecteur électrique et le débrancher. Débrancher aussi le fil de la seconde bougie, si la bobine en a un.
 5. Retirer les vis de fixation.
-6. Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher.
+6. Tirer la bobine bien droite, dans l'axe du puits, sans la pencher.
 
 ## Remontage de la pièce
 
 1. Présenter la bobine neuve droite, dans l'axe de la bougie.
-2. L'enfoncer jusqu'au bout : l'embout doit coiffer complètement la bougie.
+2. La mettre en place : l'embout doit être bien emboîté sur la bougie.
 3. Remettre les vis et les serrer au couple du constructeur.
 4. Remettre le fil de la seconde bougie, s'il existe.
 5. Rebrancher le connecteur à fond et vérifier son verrou.
@@ -535,8 +536,7 @@ Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
 ## Erreurs à éviter
 
 - **Changer la bobine sans contrôler la bougie** : une bougie usée donne les mêmes ratés, et la panne reste → regarder les deux.
-- **Faire levier ou tourner pour la sortir** : la bobine ou son embout peut casser dans le puits → tirer droit, avec l'outil prévu si besoin.
-- **Mal enfoncer l'embout** : le contact est mauvais et les ratés continuent → pousser jusqu'au bout.
+- **Sortir la bobine de travers** : elle peut casser → tirer bien droit, avec l'outil prévu si besoin.
 - **Laisser l'huile ou l'eau dans le puits** : la bobine neuve s'abîme à son tour → réparer la fuite d'abord.
 
 ## Contrôles après le remontage
@@ -576,9 +576,9 @@ Demandez-la au constructeur ou à un atelier. La chaleur, l'huile, l'eau ou des 
 
 Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune fiche n'existait sur main. Les sources sont dans `source_ids`, champ par champ, et dans le fichier de couverture, phrase par phrase. Les pages en anglais sont traduites.
 
-Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Deux gestes n'ont qu'un éditeur : retirer la bobine « sans la tourner » (HELLA) et l'embout enfoncé jusqu'au bout (Delphi). Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : contact mortel, professionnel formé, lavage du moteur, injecteurs coupés (HELLA) ; ventilateur et essuie-glaces (Renault) ; essais de démarrage répétés (Kia) ; démarrage en poussant (Nissan).
+Une phrase affichée a deux éditeurs indépendants, ou elle renvoie à la notice, au constructeur ou à un professionnel. Un geste n'a qu'un éditeur : débrancher, au démontage, le fil de la seconde bougie (HELLA) ; Delphi ne parle de ce fil qu'au remontage. Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : contact mortel, professionnel formé, lavage du moteur, injecteurs coupés (HELLA) ; ventilateur et essuie-glaces (Renault) ; essais de démarrage répétés (Kia) ; démarrage en poussant (Nissan).
 
-Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens qui a échoué. Le texte corrigé n'a pas encore été relu.
+Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens qui a échoué, puis le 2026-12-25 (mandat NK). L'état de la relecture se lit dans les exécutions déposées.
 
 ### Limites
 
@@ -586,4 +586,21 @@ L'arrêt de la voiture en cas de ratés vient de deux notices, Nissan et Kia ; e
 
 Désaccord : HELLA et Delphi donnent des résistances différentes. Aucun chiffre n'est écrit, le texte renvoie à la valeur du constructeur.
 
-Restent hors du texte, faute d'un second éditeur : la durée de vie en kilomètres, l'effet d'une bougie usée sur la bobine, la graisse sur l'embout, le changement des bougies en même temps que la bobine, les retours de flamme, les vibrations et les conseils de manipulation de la bobine (Delphi), l'essuyage de l'embout (Kia), l'humidité du câblage et la diode haute tension (HELLA), l'échange de deux bobines pour trouver la panne (HELLA, pour une voiture). Aucune source ne décrit une panne qui n'apparaît qu'à chaud : la réponse de la FAQ renvoie ce cas à l'atelier.
+Aucune source ne décrit une panne qui n'apparaît qu'à chaud : la réponse de la FAQ renvoie ce cas à l'atelier.
+
+### À confirmer : conseils d'un seul éditeur, hors du texte affiché
+
+- Delphi : avant de poser la bobine neuve, mettre de la graisse diélectrique à sa base et dans sa prise électrique, contre la corrosion et pour une bonne connexion.
+- Delphi : remplacer toutes les bougies en même temps que la bobine.
+- Delphi : les vibrations du moteur peuvent abîmer les enroulements et l'isolant de la bobine, et casser une bobine crayon.
+- Delphi : ne jamais séparer l'embout de la bobine ; ne pas rayer ni frapper la bobine ; poser un fil à la main, jamais au marteau ; ne mettre aucun produit non approuvé sur la tour haute tension ; ne rien pulvériser sur les connecteurs ; ne pas laisser l'allumage pendre à son câblage ou à un fil de bougie.
+- Delphi : soulever le cache du moteur doucement, sans forcer sur les câbles.
+- Delphi : un embout mal en place peut donner des ratés.
+- Delphi : une bobine dure en général de 60 000 à 80 000 km, et plusieurs facteurs peuvent réduire cette durée.
+- Delphi : une bougie usée demande plus de tension et peut faire surchauffer la bobine.
+- Delphi : une bobine en panne peut aussi faire caler le moteur, augmenter la consommation et donner des retours de flamme.
+- Kia : au montage, essuyer avec un chiffon doux l'intérieur et l'extérieur du bas de l'embout et l'isolant de la bougie, pour ne pas salir cet isolant.
+- HELLA : ne pas tourner la bobine en la sortant, pour ne pas abîmer l'embout.
+- HELLA : l'humidité entrée dans le câblage, souvent après un lavage du moteur ou un hiver sur routes traitées, crée un mauvais contact.
+- HELLA : si la bobine contient une diode haute tension, la résistance secondaire ne peut pas être mesurée.
+- HELLA, pour une seule voiture : échanger deux bobines identiques pour trouver la panne.

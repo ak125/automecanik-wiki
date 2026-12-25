@@ -666,3 +666,11 @@ coverage_entries:
   evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
+- claim_id: bougie-de-prechauffage-nk-001
+  section: '## Précautions de sécurité'
+  text_anchor: Pour chaque véhicule, la notice du constructeur passe avant ces consignes
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high

@@ -364,7 +364,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-046
   section: '## Précautions de sécurité'
-  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
+  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez aucun
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -372,7 +372,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-047
   section: '## Précautions de sécurité'
-  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez jamais un
+  text_anchor: Moteur tournant, ne les touchez pas et n'en débranchez aucun
   source_slug: kia_dee2024_haute_tension_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -380,7 +380,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-048
   section: '## Précautions de sécurité'
-  text_anchor: le choc électrique peut être mortel
+  text_anchor: le choc électrique peut tuer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -436,7 +436,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-055
   section: '## Précautions de sécurité'
-  text_anchor: l'essence non brûlée peut surchauffer le catalyseur
+  text_anchor: le catalyseur peut surchauffer
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -444,7 +444,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-safety-warnings-056
   section: '## Précautions de sécurité'
-  text_anchor: l'essence non brûlée peut surchauffer le catalyseur
+  text_anchor: le catalyseur peut surchauffer
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -676,7 +676,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-installation-procedure-085
   section: '## Remontage de la pièce'
-  text_anchor: Pousser les embouts jusqu'au bout des deux côtés
+  text_anchor: Bien emboîter les embouts des deux côtés
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -684,7 +684,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-installation-procedure-086
   section: '## Remontage de la pièce'
-  text_anchor: Pousser les embouts jusqu'au bout des deux côtés
+  text_anchor: Bien emboîter les embouts des deux côtés
   source_slug: delphi_conseils_reparation_bobines_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -710,22 +710,6 @@ coverage_entries:
   section: '## Erreurs à éviter'
   text_anchor: l'étincelle part dans le mauvais cylindre
   source_slug: hella_controle_bobine_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: faisceau-all-common-mistakes-090
-  section: '## Erreurs à éviter'
-  text_anchor: Laisser un embout à moitié enfoncé
-  source_slug: hella_controle_bobine_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: faisceau-all-common-mistakes-091
-  section: '## Erreurs à éviter'
-  text_anchor: Laisser un embout à moitié enfoncé
-  source_slug: delphi_conseils_reparation_bobines_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1110,6 +1094,86 @@ coverage_entries:
   section: '## Contrôles après le remontage'
   text_anchor: Ne le faites jamais tourner dans un local fermé
   source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-001
+  section: '## Précautions de sécurité'
+  text_anchor: même du côté qui alimente la bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-002
+  section: '## Précautions de sécurité'
+  text_anchor: Pour chaque véhicule, la notice du constructeur passe avant ces consignes
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-003
+  section: '## Symptômes & diagnostic'
+  text_anchor: Un fil abîmé peut aussi abîmer la bobine
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-004
+  section: '## Symptômes & diagnostic'
+  text_anchor: Un fil abîmé peut aussi abîmer la bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-005
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: elle peut venir du joint du couvre-culasse
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-006
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: elle peut venir du joint du couvre-culasse
+  source_slug: delphi_entretien_bobines_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-007
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la panne peut venir d'ailleurs
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-008
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: la panne peut venir d'ailleurs
+  source_slug: delphi_diagnostic_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-009
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne pulvérisez aucun produit sur les branchements
+  source_slug: delphi_conseils_reparation_bobines_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk-010
+  section: '## Entretien & bonnes pratiques'
+  text_anchor: Ne pulvérisez aucun produit sur les branchements
+  source_slug: renault_lavage_compartiment_moteur_20261224
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
   confidence: high

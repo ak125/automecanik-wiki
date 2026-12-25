@@ -260,7 +260,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-failure-symptoms-033
   section: '## Symptômes & diagnostic'
-  text_anchor: Moteur qui a des ratés ou tremble
+  text_anchor: Moteur qui a des ratés
   source_slug: hella_corsa_bougies_demarrage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -268,7 +268,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-failure-symptoms-034
   section: '## Symptômes & diagnostic'
-  text_anchor: Moteur qui a des ratés ou tremble
+  text_anchor: Moteur qui a des ratés
   source_slug: delphi_bougies_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -276,7 +276,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-failure-symptoms-035
   section: '## Symptômes & diagnostic'
-  text_anchor: Ne continuez pas à rouler ainsi
+  text_anchor: Arrêtez de rouler
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -284,23 +284,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-failure-symptoms-036
   section: '## Symptômes & diagnostic'
-  text_anchor: Ne continuez pas à rouler ainsi
-  source_slug: kia_cd_proceed2021_catalyseur_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-failure-symptoms-037
-  section: '## Symptômes & diagnostic'
-  text_anchor: le catalyseur peut s'abîmer
-  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-failure-symptoms-038
-  section: '## Symptômes & diagnostic'
-  text_anchor: le catalyseur peut s'abîmer
+  text_anchor: Arrêtez de rouler
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -420,7 +404,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-before-replacement-053
   section: '## Avant de remplacer la pièce'
-  text_anchor: Le moteur doit être froid
+  text_anchor: laissez refroidir le moteur
   source_slug: kia_cd2022_bougies_allumage_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -428,7 +412,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-before-replacement-054
   section: '## Avant de remplacer la pièce'
-  text_anchor: Le moteur doit être froid
+  text_anchor: laissez refroidir le moteur
   source_slug: renault_captur2_niveau_vidange_huile
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -636,7 +620,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-professional-help-080
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Confiez ce travail à un atelier
+  text_anchor: confiez ce travail à un atelier
   source_slug: nissan_qashqai_epower2024_remplacement_bougies_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -644,7 +628,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-professional-help-081
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: Confiez ce travail à un atelier
+  text_anchor: confiez ce travail à un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -668,7 +652,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-084
   section: '## Démontage de la pièce'
-  text_anchor: Couper le contact, retirer la clé et serrer le frein de stationnement
+  text_anchor: Couper le contact
   source_slug: nissan_juke2024_bougies_allumage_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -676,7 +660,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-085
   section: '## Démontage de la pièce'
-  text_anchor: Couper le contact, retirer la clé et serrer le frein de stationnement
+  text_anchor: Couper le contact
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -684,7 +668,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-086
   section: '## Démontage de la pièce'
-  text_anchor: Couper le contact, retirer la clé et serrer le frein de stationnement
+  text_anchor: Couper le contact
   source_slug: nissan_juke2024_bougies_allumage_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -708,7 +692,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-089
   section: '## Démontage de la pièce'
-  text_anchor: Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles
+  text_anchor: Retirer le cache du moteur, s'il y en a un
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -716,7 +700,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-090
   section: '## Démontage de la pièce'
-  text_anchor: Retirer le cache du moteur, s'il y en a un, sans tirer sur les câbles
+  text_anchor: Retirer le cache du moteur, s'il y en a un
   source_slug: delphi_remplacement_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -724,7 +708,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-091
   section: '## Démontage de la pièce'
-  text_anchor: Une bobine se sort bien droite, sans la tourner
+  text_anchor: Une bobine se sort bien droite
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -732,7 +716,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-removal-procedure-092
   section: '## Démontage de la pièce'
-  text_anchor: Une bobine se sort bien droite, sans la tourner
+  text_anchor: Une bobine se sort bien droite
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -820,7 +804,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-103
   section: '## Erreurs à éviter'
-  text_anchor: une bougie mal serrée évacue mal la chaleur et s'abîme
+  text_anchor: une bougie mal serrée peut surchauffer et s'abîmer
   source_slug: hella_corsa_bougies_demarrage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -828,7 +812,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-104
   section: '## Erreurs à éviter'
-  text_anchor: une bougie mal serrée évacue mal la chaleur et s'abîme
+  text_anchor: une bougie mal serrée peut surchauffer et s'abîmer
   source_slug: wikipedia_fr_bougie_allumage_20261224
   evidence_type: brochure_marketing
   confidence: medium
@@ -892,7 +876,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-112
   section: '## Erreurs à éviter'
-  text_anchor: son embout peut casser
+  text_anchor: elle peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -900,49 +884,9 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-113
   section: '## Erreurs à éviter'
-  text_anchor: son embout peut casser
+  text_anchor: elle peut casser
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-common-mistakes-114
-  section: '## Erreurs à éviter'
-  text_anchor: le catalyseur peut s'abîmer
-  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-common-mistakes-115
-  section: '## Erreurs à éviter'
-  text_anchor: le catalyseur peut s'abîmer
-  source_slug: kia_cd_proceed2021_catalyseur_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-common-mistakes-116
-  section: '## Erreurs à éviter'
-  text_anchor: faire contrôler la voiture sans tarder
-  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-common-mistakes-117
-  section: '## Erreurs à éviter'
-  text_anchor: faire contrôler la voiture sans tarder
-  source_slug: kia_cd_proceed2021_catalyseur_20261224
-  evidence_type: oem_owner_manual_excerpt
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bougie-all-common-mistakes-118
-  section: '## Erreurs à éviter'
-  text_anchor: faire contrôler la voiture sans tarder
-  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
-  evidence_type: oem_owner_manual_excerpt
   confidence: high
   source_policy: 1_high
   source_status: captured
@@ -996,7 +940,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-125
   section: '### Quels sont les signes d''une bougie d''allumage défectueuse ?'
-  text_anchor: Le moteur démarre mal, surtout à froid, ou il a des ratés
+  text_anchor: Le moteur peut démarrer mal, surtout à froid, ou avoir des ratés
   source_slug: hella_corsa_bougies_demarrage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1004,7 +948,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-126
   section: '### Quels sont les signes d''une bougie d''allumage défectueuse ?'
-  text_anchor: Le moteur démarre mal, surtout à froid, ou il a des ratés
+  text_anchor: Le moteur peut démarrer mal, surtout à froid, ou avoir des ratés
   source_slug: delphi_bougies_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1028,7 +972,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-129
   section: '### Quels sont les signes d''une bougie d''allumage défectueuse ?'
-  text_anchor: Une bobine en panne donne les mêmes signes
+  text_anchor: Une bobine en panne peut donner les mêmes signes
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1036,7 +980,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-130
   section: '### Quels sont les signes d''une bougie d''allumage défectueuse ?'
-  text_anchor: Une bobine en panne donne les mêmes signes
+  text_anchor: Une bobine en panne peut donner les mêmes signes
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1044,7 +988,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-131
   section: '### Peut-on rouler avec une bougie d''allumage défectueuse ?'
-  text_anchor: peut abîmer le catalyseur
+  text_anchor: L'essence non brûlée peut surchauffer le catalyseur
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1052,7 +996,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-132
   section: '### Peut-on rouler avec une bougie d''allumage défectueuse ?'
-  text_anchor: peut abîmer le catalyseur
+  text_anchor: L'essence non brûlée peut surchauffer le catalyseur
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1060,7 +1004,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-133
   section: '### Peut-on rouler avec une bougie d''allumage défectueuse ?'
-  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  text_anchor: faites contrôler la voiture
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1068,7 +1012,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-faq-134
   section: '### Peut-on rouler avec une bougie d''allumage défectueuse ?'
-  text_anchor: Arrêtez-vous et faites contrôler la voiture
+  text_anchor: faites contrôler la voiture
   source_slug: kia_cd_proceed2021_catalyseur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1242,3 +1186,131 @@ coverage_entries:
   confidence: medium
   source_policy: 2_medium_concordant
   source_status: captured
+- claim_id: bougie-d-allumage-nk-001
+  section: '## Précautions de sécurité'
+  text_anchor: même du côté qui alimente la bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-002
+  section: '## Précautions de sécurité'
+  text_anchor: Pour chaque véhicule, la notice du constructeur passe avant ces consignes
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-003
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-004
+  section: '## Précautions de sécurité'
+  text_anchor: une nette perte de puissance
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-005
+  section: '## Symptômes & diagnostic'
+  text_anchor: comme en cas de nette baisse de puissance
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-006
+  section: '## Symptômes & diagnostic'
+  text_anchor: comme en cas de nette baisse de puissance
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-007
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Kia, n'insistez pas au démarreur
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-008
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Nissan, ne démarrez pas en poussant la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-009
+  section: '## Avant de remplacer la pièce'
+  text_anchor: Selon Renault, mettez la commande des essuie-glaces sur arrêt
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-010
+  section: '## Avant de remplacer la pièce'
+  text_anchor: gardez les mains loin du ventilateur du moteur
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-011
+  section: '## Avant de remplacer la pièce'
+  text_anchor: la notice, qui passe avant ces conseils
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-012
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: seul un professionnel formé doit contrôler ou réparer l'allumage
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-013
+  section: '## Démontage de la pièce'
+  text_anchor: Selon Nissan, serrer aussi le frein de stationnement
+  source_slug: nissan_juke2024_bougies_allumage_20261223
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-014
+  section: '## Contrôles après le remontage'
+  text_anchor: Ne le faites jamais tourner dans un local fermé
+  source_slug: renault_captur2_niveau_vidange_huile
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-015
+  section: '## Symptômes & diagnostic'
+  text_anchor: le catalyseur peut s'abîmer
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk-016
+  section: '## Symptômes & diagnostic'
+  text_anchor: le catalyseur peut s'abîmer
+  source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high

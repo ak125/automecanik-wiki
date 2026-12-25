@@ -364,7 +364,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-maintenance-interval-046
   section: '## Entretien & bonnes pratiques'
-  text_anchor: l'huile ou l'eau dans le puits de la bougie
+  text_anchor: l'huile ou l'eau autour de la bougie ou dans les branchements
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -372,7 +372,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-maintenance-interval-047
   section: '## Entretien & bonnes pratiques'
-  text_anchor: l'huile ou l'eau dans le puits de la bougie
+  text_anchor: l'huile ou l'eau autour de la bougie ou dans les branchements
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -380,7 +380,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-maintenance-interval-048
   section: '## Entretien & bonnes pratiques'
-  text_anchor: l'huile ou l'eau dans le puits de la bougie
+  text_anchor: l'huile ou l'eau autour de la bougie ou dans les branchements
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -388,7 +388,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-maintenance-interval-049
   section: '## Entretien & bonnes pratiques'
-  text_anchor: l'huile ou l'eau dans le puits de la bougie
+  text_anchor: l'huile ou l'eau autour de la bougie ou dans les branchements
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -532,7 +532,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-safety-warnings-067
   section: '## Précautions de sécurité'
-  text_anchor: un contact avec ces pièces sous tension peut être mortel
+  text_anchor: toucher ces pièces sous tension peut tuer
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -668,7 +668,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-084
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: il y a de l'huile ou de l'eau autour de la bougie
+  text_anchor: il y a de l'eau ou de l'huile autour de la bougie
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -676,7 +676,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-085
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: il y a de l'huile ou de l'eau autour de la bougie
+  text_anchor: il y a de l'eau ou de l'huile autour de la bougie
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -812,7 +812,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-removal-procedure-102
   section: '## Démontage de la pièce'
-  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher
+  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la pencher
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -820,7 +820,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-removal-procedure-103
   section: '## Démontage de la pièce'
-  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher
+  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la pencher
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -828,7 +828,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-removal-procedure-104
   section: '## Démontage de la pièce'
-  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la tourner ni la pencher
+  text_anchor: Tirer la bobine bien droite, dans l'axe du puits, sans la pencher
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -852,7 +852,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-installation-procedure-107
   section: '## Remontage de la pièce'
-  text_anchor: l'embout doit coiffer complètement la bougie
+  text_anchor: l'embout doit être bien emboîté sur la bougie
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -860,7 +860,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-installation-procedure-108
   section: '## Remontage de la pièce'
-  text_anchor: l'embout doit coiffer complètement la bougie
+  text_anchor: l'embout doit être bien emboîté sur la bougie
   source_slug: delphi_remplacement_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -868,7 +868,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-installation-procedure-109
   section: '## Remontage de la pièce'
-  text_anchor: l'embout doit coiffer complètement la bougie
+  text_anchor: l'embout doit être bien emboîté sur la bougie
   source_slug: delphi_conseils_reparation_bobines_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -940,7 +940,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-118
   section: '## Erreurs à éviter'
-  text_anchor: la bobine ou son embout peut casser dans le puits
+  text_anchor: elle peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -948,7 +948,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-119
   section: '## Erreurs à éviter'
-  text_anchor: la bobine ou son embout peut casser dans le puits
+  text_anchor: elle peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -956,32 +956,8 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-120
   section: '## Erreurs à éviter'
-  text_anchor: la bobine ou son embout peut casser dans le puits
+  text_anchor: elle peut casser
   source_slug: delphi_diagnostic_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bobine-all-common-mistakes-121
-  section: '## Erreurs à éviter'
-  text_anchor: Mal enfoncer l'embout
-  source_slug: hella_controle_bobine_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bobine-all-common-mistakes-122
-  section: '## Erreurs à éviter'
-  text_anchor: Mal enfoncer l'embout
-  source_slug: delphi_remplacement_bobine_allumage_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: bobine-all-common-mistakes-123
-  section: '## Erreurs à éviter'
-  text_anchor: Mal enfoncer l'embout
-  source_slug: delphi_conseils_reparation_bobines_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -1340,7 +1316,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bobine-d-allumage-nj-008
   section: '## Avant de remplacer la pièce'
-  text_anchor: fusibles compris
+  text_anchor: la batterie et les fusibles se contrôlent
   source_slug: hella_controle_bobine_allumage_20261223
   source_status: captured
   evidence_type: oem_technical_page
@@ -1348,7 +1324,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bobine-d-allumage-nj-009
   section: '## Avant de remplacer la pièce'
-  text_anchor: fusibles compris
+  text_anchor: la batterie et les fusibles se contrôlent
   source_slug: delphi_diagnostic_allumage_20261223
   source_status: captured
   evidence_type: oem_technical_page
@@ -1406,6 +1382,62 @@ coverage_entries:
   section: '### Comment tester une bobine d''allumage ?'
   text_anchor: Selon HELLA, il coupe les injecteurs avant tout essai au démarreur
   source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-001
+  section: '## Précautions de sécurité'
+  text_anchor: même du côté du connecteur
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-002
+  section: '## Précautions de sécurité'
+  text_anchor: Pour chaque véhicule, la notice du constructeur passe avant ces consignes
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-003
+  section: '## Avant de remplacer la pièce'
+  text_anchor: la batterie et les fusibles se contrôlent avant la bobine
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-004
+  section: '## Avant de remplacer la pièce'
+  text_anchor: la batterie et les fusibles se contrôlent avant la bobine
+  source_slug: delphi_diagnostic_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-005
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: 'sortir la bobine bien droite : elle peut casser'
+  source_slug: delphi_diagnostic_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-006
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: l'huile peut venir du joint du couvre-culasse
+  source_slug: hella_controle_bobine_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk-007
+  section: '## Quand confier l''intervention à un professionnel'
+  text_anchor: l'huile peut venir du joint du couvre-culasse
+  source_slug: delphi_entretien_bobines_allumage_20261223
   source_status: captured
   evidence_type: oem_technical_page
   confidence: high

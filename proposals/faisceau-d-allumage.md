@@ -163,7 +163,7 @@ provenance:
 review_status: proposed
 reviewed_by: null
 reviewed_at: null
-review_notes: 'Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3, corrigée le même jour après une relecture de sens incomplète (mandat NJ) ; texte corrigé non relu. Une phrase a deux éditeurs indépendants ou renvoie au constructeur, à un atelier ou à un geste de rangement. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
+review_notes: 'Fiche nouvelle, proposée le 2026-12-24 (mandat MZ) dans les champs R3, corrigée après relecture de sens (mandats NJ et NK) ; état de la relecture : voir les exécutions déposées. Une phrase a deux éditeurs indépendants ou renvoie au constructeur, à un atelier ou à un geste de rangement. Les précautions à une seule source, écrites « Selon … », sont remises au département 11. Aucune promotion demandée.'
 no_disputed_claims: true
 confidence_score: 0.71
 exportable:
@@ -177,7 +177,7 @@ diagnostic_relations:
 - symptom_slug: perte_puissance_injection
   system_slug: injection
   relation_to_part: possible_cause
-  part_role: 'hypothèse — fil d''allumage abîmé ou humide : ratés, perte de puissance, voyant moteur possible'
+  part_role: 'hypothèse — un fil d''allumage abîmé peut donner des ratés ; une perte de puissance ou un voyant allumé peut aussi venir de la bobine ou d''une panne mécanique'
   evidence:
     confidence: medium
     source_policy: 2_medium_concordant
@@ -186,6 +186,7 @@ diagnostic_relations:
   sources:
   - hella_getz_rates_allumage_20261223
   - delphi_entretien_bobines_allumage_20261223
+  - hella_controle_bobine_allumage_20261223
 entity_data:
   pg_id: 685
   family: allumage
@@ -244,7 +245,7 @@ entity_data:
         - **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
         - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
         - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
-        - **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier.
+        - **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier. Un fil abîmé peut aussi abîmer la bobine.
       source_ids:
       - oem:hella_getz_rates_allumage_20261223
       - oem:delphi_entretien_bobines_allumage_20261223
@@ -258,10 +259,11 @@ entity_data:
       content_md: |-
         Suivez le carnet d'entretien de votre voiture. En cas de ratés, faites contrôler les fils par un atelier.
 
-        Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
+        Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Ne pulvérisez aucun produit sur les branchements. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:renault_lavage_compartiment_moteur_20261224
+      - oem:delphi_conseils_reparation_bobines_20261223
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -282,7 +284,9 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : l'essence non brûlée peut surchauffer le catalyseur.
+        Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez aucun. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut tuer, même du côté qui alimente la bobine. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : le catalyseur peut surchauffer.
+
+        Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
       source_ids:
       - web:wikipedia_fr_allumage_moteur_20261224
       - oem:hella_controle_bobine_allumage_20261223
@@ -309,13 +313,14 @@ entity_data:
         Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
 
         - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
-        - les ratés continuent avec un faisceau neuf ;
-        - il y a de l'huile dans les puits de bougie ;
+        - les ratés continuent avec un faisceau neuf : la panne peut venir d'ailleurs ;
+        - il y a de l'huile dans les puits de bougie : elle peut venir du joint du couvre-culasse ;
         - vous voulez faire mesurer la résistance des fils : la bonne valeur est celle du constructeur.
       source_ids:
       - oem:hella_controle_bobine_allumage_20261223
       - oem:nissan_qashqai_epower2024_catalyseur_dommage_20261224
       - oem:delphi_entretien_bobines_allumage_20261223
+      - oem:delphi_diagnostic_allumage_20261223
       truth_level: sourced
     removal_procedure:
       content_md: |-
@@ -339,7 +344,7 @@ entity_data:
       content_md: |-
         1. Faire suivre à chaque fil le même chemin que l'ancien, sans pli.
         2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine ou de distributeur, d'après les repères.
-        3. Pousser les embouts jusqu'au bout des deux côtés.
+        3. Bien emboîter les embouts des deux côtés.
         4. Relire le branchement avec la photo ou le schéma.
         5. Remettre le cache, puis démarrer.
       source_ids:
@@ -351,7 +356,6 @@ entity_data:
     common_mistakes:
       content_md: |-
         - **Mélanger les fils** : l'étincelle part dans le mauvais cylindre → marquer chaque fil avant de le débrancher.
-        - **Laisser un embout à moitié enfoncé** : le contact est mauvais → pousser jusqu'au bout.
         - **Plier ou écraser un fil** : il s'abîme → reprendre le chemin d'origine.
         - **Remonter dans un puits humide** : l'eau gêne le passage du courant → trouver d'où elle vient avant de remonter.
       source_ids:
@@ -445,7 +449,7 @@ entity_data:
         - web:wikipedia_fr_allumage_moteur_20261224
         - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
-content_hash: sha256:29498f2f376f687147a783b398d5feaf7f3080f0a19e053e661228c4a8bbb4af
+content_hash: sha256:83debdb09cc0780a00ee2f15c91386f9baf2ebffa172e2e1f33fa74e4c2a8e81
 ---
 
 ## Définition
@@ -478,7 +482,7 @@ Une bougie ou une bobine en panne peut donner les mêmes signes : contrôlez les
 - **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
 - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
 - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
-- **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier.
+- **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier. Un fil abîmé peut aussi abîmer la bobine.
 
 Un même signe peut avoir plusieurs causes : seul un contrôle le confirme.
 
@@ -500,7 +504,7 @@ Comparez avec le faisceau en place :
 
 Suivez le carnet d'entretien de votre voiture. En cas de ratés, faites contrôler les fils par un atelier.
 
-Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
+Ne lavez pas le moteur au jet à haute pression : l'eau peut entrer dans le circuit électrique. Ne pulvérisez aucun produit sur les branchements. Selon HELLA, ne le lavez qu'à l'arrêt, contact coupé.
 
 ## Avant de remplacer la pièce
 
@@ -517,7 +521,7 @@ Selon Renault, mettez la commande des essuie-glaces sur arrêt et gardez les mai
 
 ## Précautions de sécurité
 
-Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez jamais un pour faire un essai. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut être mortel. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : l'essence non brûlée peut surchauffer le catalyseur.
+Ces fils portent une très haute tension. Moteur tournant, ne les touchez pas et n'en débranchez aucun. Selon HELLA, cela vaut aussi pour les embouts et la tête de distributeur, et le choc électrique peut tuer, même du côté qui alimente la bobine. Avant tout geste, contact coupé et moteur refroidi : les pièces voisines brûlent. Si le moteur a des ratés ou une nette perte de puissance, arrêtez la voiture : le catalyseur peut surchauffer.
 
 Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
@@ -533,8 +537,8 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
 
 - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
-- les ratés continuent avec un faisceau neuf ;
-- il y a de l'huile dans les puits de bougie ;
+- les ratés continuent avec un faisceau neuf : la panne peut venir d'ailleurs ;
+- il y a de l'huile dans les puits de bougie : elle peut venir du joint du couvre-culasse ;
 - vous voulez faire mesurer la résistance des fils : la bonne valeur est celle du constructeur.
 
 ## Démontage de la pièce
@@ -550,14 +554,13 @@ Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
 
 1. Faire suivre à chaque fil le même chemin que l'ancien, sans pli.
 2. Brancher chaque fil sur sa bougie et sur sa sortie de bobine ou de distributeur, d'après les repères.
-3. Pousser les embouts jusqu'au bout des deux côtés.
+3. Bien emboîter les embouts des deux côtés.
 4. Relire le branchement avec la photo ou le schéma.
 5. Remettre le cache, puis démarrer.
 
 ## Erreurs à éviter
 
 - **Mélanger les fils** : l'étincelle part dans le mauvais cylindre → marquer chaque fil avant de le débrancher.
-- **Laisser un embout à moitié enfoncé** : le contact est mauvais → pousser jusqu'au bout.
 - **Plier ou écraser un fil** : il s'abîme → reprendre le chemin d'origine.
 - **Remonter dans un puits humide** : l'eau gêne le passage du courant → trouver d'où elle vient avant de remonter.
 
@@ -599,10 +602,22 @@ Fiche **nouvelle, proposée le 2026-12-24 (mandat MZ)**, sans promotion. Aucune 
 
 Une phrase affichée a deux éditeurs indépendants, ou elle renvoie au constructeur, à un professionnel ou à un geste de rangement (photo, repères). Aucune source ne décrit pas à pas le remplacement d'un faisceau : les étapes viennent de pages sur la bobine et la bougie, qui parlent des mêmes fils et des mêmes embouts. Les précautions à une seule source sont écrites « Selon … » et attendent le département 11 : choc mortel, embouts et tête de distributeur, professionnel formé, lavage du moteur (HELLA) ; ventilateur et essuie-glaces (Renault) ; frein de stationnement (Nissan).
 
-Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens incomplète qui a échoué. Le texte corrigé n'a pas encore été relu.
+Fiche corrigée le 2026-12-24 (mandat NJ) après une relecture de sens incomplète qui a échoué, puis le 2026-12-25 (mandat NK). L'état de la relecture se lit dans les exécutions déposées.
 
 ### Limites
 
 Le lien entre un fil abîmé et les ratés vient de Delphi (page générique). HELLA (Hyundai Getz) demande de contrôler les fils, mais la cause trouvée y est mécanique : un pignon de vilebrequin usé.
 
-Restent hors du texte, faute d'un second éditeur : les morsures de martre (HELLA), le démarrage difficile, l'interdiction du marteau, celle de laisser la bobine pendre aux fils et la mesure de résistance par le client (Delphi). Rien trouvé sur la résistance attendue, un intervalle de remplacement et la façon de tirer sur l'embout. L'ordre 1-3-4-2 cité par Wikipédia vaut pour un moteur à quatre cylindres : il n'est pas écrit, car l'ordre dépend du moteur.
+Rien trouvé sur la résistance attendue, un intervalle de remplacement et la façon de tirer sur l'embout. L'ordre 1-3-4-2 cité par Wikipédia vaut pour un moteur à quatre cylindres : il n'est pas écrit, car l'ordre dépend du moteur.
+
+### À confirmer : conseils d'un seul éditeur, hors du texte affiché
+
+- HELLA : les morsures de martre peuvent abîmer les câbles d'allumage.
+- HELLA, pour une Hyundai Getz : des ratés avec perte de puissance et voyant allumé peuvent venir d'une cause mécanique, un pignon de vilebrequin usé.
+- Delphi : un fil de bougie défectueux peut aussi rendre le démarrage difficile.
+- Delphi : poser un fil sur la tour haute tension de la bobine à la main, jamais au marteau, et ne frapper aucune pièce de l'allumage.
+- Delphi : ne pas laisser le système d'allumage pendre à un fil de bougie ou au câblage.
+- Delphi : ne mettre aucun produit non approuvé sur la surface de la tour haute tension qui reçoit les fils, car la haute tension peut fuir.
+- Delphi : soulever le cache du moteur doucement, sans forcer sur les câbles.
+- Delphi : un embout mal en place peut donner des ratés.
+- Delphi : contrôler que la résistance du fil respecte la valeur du constructeur.

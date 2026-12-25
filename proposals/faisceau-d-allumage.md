@@ -10,7 +10,7 @@ aliases:
 - câble d'allumage
 lang: fr
 created_at: '2026-12-24'
-updated_at: '2026-12-24'
+updated_at: '2026-12-25'
 truth_level: L2
 source_refs:
 - kind: raw

@@ -620,7 +620,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-professional-help-080
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: confiez ce travail à un atelier
+  text_anchor: Confiez ce travail à un atelier
   source_slug: nissan_qashqai_epower2024_remplacement_bougies_20261223
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -628,7 +628,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-professional-help-081
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: confiez ce travail à un atelier
+  text_anchor: Confiez ce travail à un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -876,7 +876,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-112
   section: '## Erreurs à éviter'
-  text_anchor: elle peut casser
+  text_anchor: une bobine crayon peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -884,7 +884,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bougie-all-common-mistakes-113
   section: '## Erreurs à éviter'
-  text_anchor: elle peut casser
+  text_anchor: une bobine crayon peut casser
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1244,7 +1244,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bougie-d-allumage-nk-008
   section: '## Symptômes & diagnostic'
-  text_anchor: Selon Nissan, ne démarrez pas en poussant la voiture
+  text_anchor: Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
@@ -1310,6 +1310,14 @@ coverage_entries:
   section: '## Symptômes & diagnostic'
   text_anchor: le catalyseur peut s'abîmer
   source_slug: kia_cd_proceed2021_catalyseur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bougie-d-allumage-nk2-017
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
   confidence: high

@@ -283,8 +283,8 @@ entity_data:
       content_md: |-
         Ces signes peuvent aussi venir de la bobine ou de l'injection. Un atelier peut lire les codes défaut pour trier.
 
-        - **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas en poussant la voiture.
-        - **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer.
+        - **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture.
+        - **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle.
         - **Voyant moteur allumé** : faire lire le défaut avant d'acheter des pièces. S'il clignote, faire contrôler la voiture tout de suite.
         - **Bougie grasse, couverte d'un dépôt noir** : de l'huile peut arriver dans le cylindre. Faire chercher la cause.
       source_ids:
@@ -360,7 +360,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, confiez ce travail à un atelier si :
+        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Confiez ce travail à un atelier, surtout si :
 
         - une bougie est cassée ou ne se dévisse pas ;
         - il faut démonter d'autres pièces du moteur pour atteindre les bougies ;
@@ -408,7 +408,7 @@ entity_data:
       content_md: |-
         - **Serrer au jugé** : une bougie mal serrée peut surchauffer et s'abîmer → prendre une clé dynamométrique et respecter le couple.
         - **Acheter une bougie seulement parce qu'elle se visse** : son indice thermique peut être faux → prendre le type demandé pour le moteur.
-        - **Sortir la bobine de travers** : elle peut casser → la tirer bien droite.
+        - **Sortir la bobine de travers** : une bobine crayon peut casser → la tirer bien droite.
       source_ids:
       - oem:hella_corsa_bougies_demarrage_20261223
       - web:wikipedia_fr_bougie_allumage_20261224
@@ -421,7 +421,7 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé.
+        - **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
         - **Voyant moteur** : il reste éteint. Un défaut déjà enregistré peut demander un effacement en atelier.
         - **Petit essai sur route** : si les ratés reviennent, s'arrêter et faire contrôler l'allumage.
       source_ids:
@@ -520,7 +520,7 @@ entity_data:
         - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
         - oem:kia_cd2022_bougies_allumage_20261223
-content_hash: sha256:395d0b8ce81a6dfbe85e72ed966d8eba71405b88e046d2bdd684eb078f87fd28
+content_hash: sha256:2577f59f604fd03c102318c505f64bd24a7820b19dcd1495fb6012b16bff4a7a
 ---
 
 ## Définition
@@ -550,8 +550,8 @@ La bobine envoie une haute tension à la bougie. Le courant saute entre les éle
 
 Ces signes peuvent aussi venir de la bobine ou de l'injection. Un atelier peut lire les codes défaut pour trier.
 
-- **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas en poussant la voiture.
-- **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer.
+- **Démarrage difficile, surtout à froid** : les bougies peuvent être usées ou encrassées. Selon Kia, n'insistez pas au démarreur : l'antipollution peut s'abîmer. Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture.
+- **Moteur qui a des ratés** : une bougie usée ou encrassée peut en être la cause. Arrêtez de rouler, comme en cas de nette baisse de puissance : le catalyseur peut s'abîmer. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle.
 - **Voyant moteur allumé** : faire lire le défaut avant d'acheter des pièces. S'il clignote, faire contrôler la voiture tout de suite.
 - **Bougie grasse, couverte d'un dépôt noir** : de l'huile peut arriver dans le cylindre. Faire chercher la cause.
 
@@ -606,7 +606,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, confiez ce travail à un atelier si :
+Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Confiez ce travail à un atelier, surtout si :
 
 - une bougie est cassée ou ne se dévisse pas ;
 - il faut démonter d'autres pièces du moteur pour atteindre les bougies ;
@@ -634,11 +634,11 @@ Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
 
 - **Serrer au jugé** : une bougie mal serrée peut surchauffer et s'abîmer → prendre une clé dynamométrique et respecter le couple.
 - **Acheter une bougie seulement parce qu'elle se visse** : son indice thermique peut être faux → prendre le type demandé pour le moteur.
-- **Sortir la bobine de travers** : elle peut casser → la tirer bien droite.
+- **Sortir la bobine de travers** : une bobine crayon peut casser → la tirer bien droite.
 
 ## Contrôles après le remontage
 
-- **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé.
+- **Moteur** : il démarre bien et tourne sans à-coups. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
 - **Voyant moteur** : il reste éteint. Un défaut déjà enregistré peut demander un effacement en atelier.
 - **Petit essai sur route** : si les ratés reviennent, s'arrêter et faire contrôler l'allumage.
 
@@ -697,4 +697,7 @@ Restent hors du texte, faute d'un second éditeur : les bougies à plusieurs él
 - Delphi : remplacer toutes les bougies en même temps que la bobine.
 - Delphi : une bougie usée ou défectueuse peut faire surchauffer la bobine et abîmer son isolant.
 - Delphi : soulever le cache du moteur doucement, sans forcer sur les câbles.
+- Delphi : poser la bobine en appuyant fermement, pour une bonne étanchéité.
+- Delphi : ne jamais forcer le connecteur dans la prise de la bobine ; il est bien pris quand on entend ou sent un déclic.
+- Delphi : l'eau autour de la bougie peut venir, par exemple, de la condensation de la climatisation.
 - Delphi : des bougies en mauvais état peuvent aussi donner un ralenti irrégulier et une consommation plus forte.

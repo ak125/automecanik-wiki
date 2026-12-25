@@ -500,7 +500,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-professional-help-063
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: demandez un contrôle à un atelier
+  text_anchor: Demandez un contrôle à un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -508,7 +508,7 @@ coverage_entries:
   source_status: captured
 - claim_id: faisceau-all-professional-help-064
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: demandez un contrôle à un atelier
+  text_anchor: Demandez un contrôle à un atelier
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -1174,6 +1174,22 @@ coverage_entries:
   section: '## Entretien & bonnes pratiques'
   text_anchor: Ne pulvérisez aucun produit sur les branchements
   source_slug: renault_lavage_compartiment_moteur_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk2-011
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: faisceau-d-allumage-nk2-012
+  section: '## Symptômes & diagnostic'
+  text_anchor: Ne démarrez pas le moteur en poussant ou en remorquant la voiture
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
   confidence: high

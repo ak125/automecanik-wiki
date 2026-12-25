@@ -652,7 +652,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-082
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: passez par un atelier
+  text_anchor: Passez par un atelier
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -660,7 +660,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-professional-help-083
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: passez par un atelier
+  text_anchor: Passez par un atelier
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -940,7 +940,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-118
   section: '## Erreurs à éviter'
-  text_anchor: elle peut casser
+  text_anchor: une bobine crayon peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -948,7 +948,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-119
   section: '## Erreurs à éviter'
-  text_anchor: elle peut casser
+  text_anchor: une bobine crayon peut casser
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -956,7 +956,7 @@ coverage_entries:
   source_status: captured
 - claim_id: bobine-all-common-mistakes-120
   section: '## Erreurs à éviter'
-  text_anchor: elle peut casser
+  text_anchor: une bobine crayon peut casser
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -1115,7 +1115,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: bobine-all-faq-143
-  section: '### Pourquoi une bobine d''allumage tombe-t-elle en panne à chaud ?'
+  section: '### La chaleur peut-elle abîmer une bobine d''allumage ?'
   text_anchor: La chaleur du moteur fatigue la bobine
   source_slug: hella_controle_bobine_allumage_20261223
   evidence_type: oem_technical_page
@@ -1123,7 +1123,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: bobine-all-faq-144
-  section: '### Pourquoi une bobine d''allumage tombe-t-elle en panne à chaud ?'
+  section: '### La chaleur peut-elle abîmer une bobine d''allumage ?'
   text_anchor: La chaleur du moteur fatigue la bobine
   source_slug: delphi_entretien_bobines_allumage_20261223
   evidence_type: oem_technical_page
@@ -1131,7 +1131,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: bobine-all-faq-145
-  section: '### Pourquoi une bobine d''allumage tombe-t-elle en panne à chaud ?'
+  section: '### La chaleur peut-elle abîmer une bobine d''allumage ?'
   text_anchor: La chaleur du moteur fatigue la bobine
   source_slug: delphi_diagnostic_allumage_20261223
   evidence_type: oem_technical_page
@@ -1284,7 +1284,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bobine-d-allumage-nj-004
   section: '## Symptômes & diagnostic'
-  text_anchor: Selon Nissan, ne démarrez pas en poussant la voiture
+  text_anchor: Selon Nissan, ne démarrez pas le moteur en poussant ou en remorquant la voiture
   source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
   source_status: captured
   evidence_type: oem_owner_manual_excerpt
@@ -1420,7 +1420,7 @@ coverage_entries:
   source_policy: 1_high
 - claim_id: bobine-d-allumage-nk-005
   section: '## Quand confier l''intervention à un professionnel'
-  text_anchor: 'sortir la bobine bien droite : elle peut casser'
+  text_anchor: 'sortir la bobine bien droite : une bobine crayon peut casser'
   source_slug: delphi_diagnostic_allumage_20261223
   source_status: captured
   evidence_type: oem_technical_page
@@ -1438,6 +1438,22 @@ coverage_entries:
   section: '## Quand confier l''intervention à un professionnel'
   text_anchor: l'huile peut venir du joint du couvre-culasse
   source_slug: delphi_entretien_bobines_allumage_20261223
+  source_status: captured
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk2-008
+  section: '## Symptômes & diagnostic'
+  text_anchor: Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle
+  source_slug: nissan_qashqai_epower2024_catalyseur_dommage_20261224
+  source_status: captured
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+- claim_id: bobine-d-allumage-nk2-009
+  section: '### Comment tester une bobine d''allumage ?'
+  text_anchor: pour protéger le catalyseur
+  source_slug: hella_controle_bobine_allumage_20261223
   source_status: captured
   evidence_type: oem_technical_page
   confidence: high

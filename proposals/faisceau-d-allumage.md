@@ -243,7 +243,7 @@ entity_data:
         Une bougie ou une bobine en panne peut donner les mêmes signes : contrôlez les trois ensemble.
 
         - **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
-        - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
+        - **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle. Ne démarrez pas le moteur en poussant ou en remorquant la voiture.
         - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
         - **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier. Un fil abîmé peut aussi abîmer la bobine.
       source_ids:
@@ -310,7 +310,7 @@ entity_data:
       truth_level: sourced
     professional_help:
       content_md: |-
-        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
+        Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Demandez un contrôle à un atelier, surtout si :
 
         - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
         - les ratés continuent avec un faisceau neuf : la panne peut venir d'ailleurs ;
@@ -367,7 +367,7 @@ entity_data:
       truth_level: sourced
     post_install_checks:
       content_md: |-
-        - **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé.
+        - **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
         - **Sur un court trajet** : pas de ratés à l'accélération.
         - **Tableau de bord** : le voyant moteur reste éteint. Un ancien défaut s'efface avec un outil de diagnostic.
       source_ids:
@@ -449,7 +449,7 @@ entity_data:
         - web:wikipedia_fr_allumage_moteur_20261224
         - web:wikipedia_fr_bougie_allumage_20261224
         - oem:delphi_conseils_bougies_prechauffage_20261223
-content_hash: sha256:83debdb09cc0780a00ee2f15c91386f9baf2ebffa172e2e1f33fa74e4c2a8e81
+content_hash: sha256:9c6ac2f8d11e9f7fd110e316a6408bc5556b3ebe08f0fe3f029d1294beee58a2
 ---
 
 ## Définition
@@ -480,7 +480,7 @@ La haute tension sort de la bobine et suit un fil isolé jusqu'à la bougie. Sur
 Une bougie ou une bobine en panne peut donner les mêmes signes : contrôlez les trois ensemble.
 
 - **Ratés** : un fil abîmé peut en être la cause. Arrêtez de rouler : le catalyseur peut surchauffer et s'abîmer.
-- **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler.
+- **Perte de puissance avec le voyant moteur allumé** : faire lire le code défaut. Si la perte est nette, arrêtez de rouler. Selon Nissan, arrêtez-vous aussi si le moteur marche de façon inhabituelle. Ne démarrez pas le moteur en poussant ou en remorquant la voiture.
 - **Ratés après un lavage du moteur** : de l'eau a pu entrer dans les embouts ou les puits de bougie.
 - **Fil abîmé, plié ou contact oxydé** : faites contrôler le faisceau par un atelier. Un fil abîmé peut aussi abîmer la bobine.
 
@@ -534,7 +534,7 @@ Pour chaque véhicule, la notice du constructeur passe avant ces consignes.
 
 ## Quand confier l'intervention à un professionnel
 
-Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Dans tous les cas, demandez un contrôle à un atelier si :
+Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage. Demandez un contrôle à un atelier, surtout si :
 
 - vous ne savez plus où va chaque fil et vous n'avez pas le schéma ;
 - les ratés continuent avec un faisceau neuf : la panne peut venir d'ailleurs ;
@@ -566,7 +566,7 @@ Selon HELLA, seul un professionnel formé doit contrôler ou réparer l'allumage
 
 ## Contrôles après le remontage
 
-- **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé.
+- **Au ralenti** : le moteur tourne rond. Ne le faites jamais tourner dans un local fermé : les gaz d'échappement sont toxiques.
 - **Sur un court trajet** : pas de ratés à l'accélération.
 - **Tableau de bord** : le voyant moteur reste éteint. Un ancien défaut s'efface avec un outil de diagnostic.
 
@@ -619,5 +619,7 @@ Rien trouvé sur la résistance attendue, un intervalle de remplacement et la fa
 - Delphi : ne pas laisser le système d'allumage pendre à un fil de bougie ou au câblage.
 - Delphi : ne mettre aucun produit non approuvé sur la surface de la tour haute tension qui reçoit les fils, car la haute tension peut fuir.
 - Delphi : soulever le cache du moteur doucement, sans forcer sur les câbles.
+- Delphi : ne jamais forcer le connecteur dans la prise de la bobine ; il est bien pris quand on entend ou sent un déclic.
+- Delphi : l'eau autour de la bougie peut venir, par exemple, de la condensation de la climatisation.
 - Delphi : un embout mal en place peut donner des ratés.
 - Delphi : contrôler que la résistance du fil respecte la valeur du constructeur.

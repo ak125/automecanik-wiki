@@ -224,8 +224,10 @@ provenance:
   promoted_from: proposals/filtre-a-air.md
   promoted_at: '2026-06-13T08:16:22+00:00'
 review_status: in_review
-review_notes: Nettoyage contradictoire dans la notice du Sorento 2022, sans préconisation retenue pour ce modèle. Les intervalles des fabricants ne sont pas généralisés.
-no_disputed_claims: true
+review_notes: >-
+  La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
+  Divergence non résolue sur le nettoyage, sans qu’une même cartouche soit en cause : Nissan permet de nettoyer et de réutiliser l’élément en papier sec du X-Trail 2024 et décrit le secouage de la cartouche du Qashqai e-POWER 2024 ; FILTRON déconseille tout nettoyage mécanique ; Ryco déconseille de souffler ou de tapoter un filtre standard jetable ; Kia interdit le lavage pour le BD 2023.
+  Les intervalles des fabricants ne sont pas généralisés.
 confidence_score: 0.9
 exportable:
   rag: false
@@ -362,11 +364,38 @@ entity_data:
         La notice Kia BD de 2023 prévoit des remplacements plus fréquents dans les zones extrêmement poussiéreuses ou sablonneuses.
 
         Selon Delphi, des trajets fréquents sur des routes de terre ou de gravier peuvent justifier un remplacement plus rapproché.
+
+        ### Précautions lors du remplacement
+
+        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+
+        Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
+
+        Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut provoquer des brûlures. Le manuel du Juke mentionne aussi le risque pour les personnes à proximité. Restez prudent lors de tout travail sur le moteur quand le filtre est retiré.
+
+        Pour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.
+
+        Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.
+
+        Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
+
+        Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
+
+        Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
+
+        Avant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations conformément à la notice du véhicule.
       source_ids:
       - oem:renault_clio5p1_niveaux_filtres_20261115
       - oem:nissan_xtrail2024_filtre_air_20261222
       - oem:kia_bd2023_remplacement_filtre_air_20261223
       - oem:delphi_filtre_air_debitmetre_20261022
+      - oem:nissan_precautions_entretien_20261224
+      - oem:kia_sorento2022_remplacement_filtre_air_20261222
+      - oem:nissan_juke2024_filtre_air_20261223
+      - oem:kia_cd2023_ventilateur_moteur_20261224
+      - oem:filtron_remplacement_filtre_air_20261223
+      - oem:ryco_filtre_air_bons_gestes_20261223
+      - oem:ryco_faq_filtres
       truth_level: sourced
     before_replacement:
       content_md: |-
@@ -380,6 +409,8 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
+        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+
         Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
         Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut provoquer des brûlures. Le manuel du Juke mentionne aussi le risque pour les personnes à proximité. Restez prudent lors de tout travail sur le moteur quand le filtre est retiré.
@@ -393,6 +424,7 @@ entity_data:
       - oem:nissan_xtrail2024_filtre_air_20261222
       - oem:nissan_juke2024_filtre_air_20261223
       - oem:kia_cd2023_ventilateur_moteur_20261224
+      - oem:nissan_precautions_entretien_20261224
       truth_level: sourced
     pre_install_checks:
       content_md: |-
@@ -407,22 +439,6 @@ entity_data:
       content_md: En cas de doute sur l’entretien de son Qashqai e-POWER 2024, Nissan demande de contacter systématiquement un concessionnaire Nissan ou un atelier qualifié.
       source_ids:
       - oem:nissan_precautions_entretien_20261224
-      truth_level: sourced
-    removal_procedure:
-      content_md: |-
-        1. Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
-        2. Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
-      source_ids:
-      - oem:kia_bd2023_remplacement_filtre_air_20261223
-      - oem:kia_sorento2022_remplacement_filtre_air_20261222
-      - oem:filtron_remplacement_filtre_air_20261223
-      truth_level: sourced
-    installation_procedure:
-      content_md: |-
-        1. Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
-      source_ids:
-      - oem:ryco_filtre_air_bons_gestes_20261223
-      - oem:filtron_remplacement_filtre_air_20261223
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -446,7 +462,7 @@ entity_data:
 
         ## Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-        Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la réutilisation du papier sec du X-Trail 2024. Ryco signale qu’un filtre jetable peut être endommagé par le soufflage ou le tapotement.
+        Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
         ## Peut-on rouler sans filtre à air ?
 
@@ -466,7 +482,7 @@ entity_data:
 
         ## Peut-on changer le filtre à air soi-même ?
 
-        Delphi envisage le remplacement par le conducteur. En cas de doute sur l’entretien du Qashqai e-POWER 2024, Nissan demande de contacter son réseau ou un atelier qualifié.
+        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
         ## Filtre à air d'origine ou d'une autre marque ?
 
@@ -500,10 +516,11 @@ entity_data:
         - oem:hella_debitmetre_signes_20261224
         - oem:hella_techworld_filtres_air_gamme_20261022
       - question: Peut-on nettoyer le filtre à air au lieu de le changer ?
-        answer_md: Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la réutilisation du papier sec du X-Trail 2024. Ryco signale qu’un filtre jetable peut être endommagé par le soufflage ou le tapotement.
+        answer_md: Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
         source_ids:
-        - oem:kia_bd2023_remplacement_filtre_air_20261223
         - oem:nissan_xtrail2024_filtre_air_20261222
+        - oem:kia_bd2023_remplacement_filtre_air_20261223
+        - oem:filtron_nettoyer_remplacer_filtre_air_20261115
         - oem:ryco_idees_recues_filtre_air_20261224
       - question: Peut-on rouler sans filtre à air ?
         answer_md: Non. Ne roulez jamais sans filtre à air. Kia prévient du risque d’usure excessive du moteur.
@@ -526,9 +543,8 @@ entity_data:
         source_ids:
         - oem:delphi_filtre_air_debitmetre_20261022
       - question: Peut-on changer le filtre à air soi-même ?
-        answer_md: Delphi envisage le remplacement par le conducteur. En cas de doute sur l’entretien du Qashqai e-POWER 2024, Nissan demande de contacter son réseau ou un atelier qualifié.
+        answer_md: Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
         source_ids:
-        - oem:delphi_filtre_air_debitmetre_20261022
         - oem:nissan_precautions_entretien_20261224
       - question: Filtre à air d'origine ou d'une autre marque ?
         answer_md: Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une pièce d’origine et avertit qu’une autre pièce peut endommager le capteur de débit d’air.
@@ -552,7 +568,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:22ebe527277b64f6fc15cd63889b47648bfba7f4e3e74475911404e683185f6f
+content_hash: sha256:b4e070c45a55022477490ca2141aa4b0df3ed741be3adb5d9682dca1a9b5a7f0
 ---
 
 ## Définition
@@ -611,6 +627,26 @@ La notice Kia BD de 2023 prévoit des remplacements plus fréquents dans les zon
 
 Selon Delphi, des trajets fréquents sur des routes de terre ou de gravier peuvent justifier un remplacement plus rapproché.
 
+### Précautions lors du remplacement
+
+Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+
+Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
+
+Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut provoquer des brûlures. Le manuel du Juke mentionne aussi le risque pour les personnes à proximité. Restez prudent lors de tout travail sur le moteur quand le filtre est retiré.
+
+Pour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.
+
+Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.
+
+Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
+
+Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
+
+Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
+
+Avant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations conformément à la notice du véhicule.
+
 ## Avant de remplacer la pièce
 
 Les fixations varient selon le véhicule : suivez sa notice.
@@ -618,6 +654,8 @@ Les fixations varient selon le véhicule : suivez sa notice.
 Avant toute intervention sous le capot de la Clio 5 phase 1, Renault demande de couper le contact et de placer la manette des essuie-vitres sur arrêt. Le moteur peut être chaud et le ventilateur peut démarrer à tout instant, avec un risque de blessure.
 
 ## Précautions de sécurité
+
+Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
@@ -635,15 +673,6 @@ Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même mot
 ## Quand confier l'intervention à un professionnel
 
 En cas de doute sur l’entretien de son Qashqai e-POWER 2024, Nissan demande de contacter systématiquement un concessionnaire Nissan ou un atelier qualifié.
-
-## Démontage de la pièce
-
-1. Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
-2. Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
-
-## Remontage de la pièce
-
-1. Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
 
 ## Erreurs à éviter
 
@@ -666,7 +695,7 @@ Une inspection visuelle permet de voir si le filtre est sale. Une perte de puiss
 
 ### Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la réutilisation du papier sec du X-Trail 2024. Ryco signale qu’un filtre jetable peut être endommagé par le soufflage ou le tapotement.
+Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
 ### Peut-on rouler sans filtre à air ?
 
@@ -686,7 +715,7 @@ Selon Delphi, si des impuretés passent au-delà du filtre et atteignent le déb
 
 ### Peut-on changer le filtre à air soi-même ?
 
-Delphi envisage le remplacement par le conducteur. En cas de doute sur l’entretien du Qashqai e-POWER 2024, Nissan demande de contacter son réseau ou un atelier qualifié.
+Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 ### Filtre à air d'origine ou d'une autre marque ?
 
@@ -696,4 +725,4 @@ Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une p
 
 La FAQ Ryco propose un repère annuel même à faible kilométrage, alors que son article sur les conditions australiennes renvoie au constructeur et à l’usage. FILTRON donne des exemples de fréquence mais demande de respecter la période fixée par le constructeur. Pour la Clio 5 phase 1, Renault renvoie au document d’entretien.
 
-La rubrique du Sorento 2022 se contredit sur le nettoyage. Elle le proscrit puis évoque l’air comprimé.
+La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.

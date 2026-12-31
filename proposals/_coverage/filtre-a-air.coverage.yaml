@@ -347,7 +347,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: air-rev27-048
-  section: '## Démontage de la pièce'
+  section: '### Précautions lors du remplacement'
   text_anchor: Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
@@ -355,7 +355,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: air-rev27-050
-  section: '## Démontage de la pièce'
+  section: '### Précautions lors du remplacement'
   text_anchor: Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
@@ -363,7 +363,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: air-rev27-051
-  section: '## Démontage de la pièce'
+  section: '### Précautions lors du remplacement'
   text_anchor: Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur.
   source_slug: filtron_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
@@ -371,7 +371,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: air-rev27-053
-  section: '## Remontage de la pièce'
+  section: '### Précautions lors du remplacement'
   text_anchor: Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est
   source_slug: ryco_filtre_air_bons_gestes_20261223
   evidence_type: oem_technical_page
@@ -379,7 +379,7 @@ coverage_entries:
   source_policy: 1_high
   source_status: captured
 - claim_id: air-rev27-054
-  section: '## Remontage de la pièce'
+  section: '### Précautions lors du remplacement'
   text_anchor: Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est
   source_slug: filtron_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
@@ -492,7 +492,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-072
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
-  text_anchor: Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la
+  text_anchor: 'Cette indication ne vaut pas pour tous les filtres.'
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -500,7 +500,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-073
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
-  text_anchor: Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la
+  text_anchor: 'Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024.'
   source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -508,7 +508,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-074
   section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
-  text_anchor: Le type de filtre compte. Le manuel Kia BD 2023 interdit le lavage. Nissan autorise le nettoyage et la
+  text_anchor: 'Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.'
   source_slug: ryco_idees_recues_filtre_air_20261224
   evidence_type: oem_technical_page
   confidence: high
@@ -578,17 +578,9 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
-- claim_id: air-rev27-084
-  section: '### Peut-on changer le filtre à air soi-même ?'
-  text_anchor: Delphi envisage le remplacement par le conducteur. En cas de doute sur l’entretien du Qashqai e-POWER 2024, Nissan
-  source_slug: delphi_filtre_air_debitmetre_20261022
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
 - claim_id: air-rev27-085
   section: '### Peut-on changer le filtre à air soi-même ?'
-  text_anchor: Delphi envisage le remplacement par le conducteur. En cas de doute sur l’entretien du Qashqai e-POWER 2024, Nissan
+  text_anchor: 'Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT.'
   source_slug: nissan_precautions_entretien_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -636,9 +628,206 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-091
   section: '## Provenance & qualité'
-  text_anchor: La rubrique du Sorento 2022 se contredit sur le nettoyage. Elle le proscrit puis évoque l’air comprimé.
+  text_anchor: 'La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune'
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: air-rev27-092
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-093
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-095
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Avant toute intervention, consultez les précautions d’entretien de la notice Nissan.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-096
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-097
+  section: '## Précautions de sécurité'
+  text_anchor: 'Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-098
+  section: '## Précautions de sécurité'
+  text_anchor: 'Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-100
+  section: '## Précautions de sécurité'
+  text_anchor: 'Avant toute intervention, consultez les précautions d’entretien de la notice Nissan.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-101
+  section: '## Précautions de sécurité'
+  text_anchor: 'En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-102
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: 'Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-104
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: 'Avant toute intervention, consultez les précautions d’entretien de la notice Nissan.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-105
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: 'En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.'
+  source_slug: nissan_precautions_entretien_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-106
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.'
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-107
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.'
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-108
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.'
+  source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-109
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut'
+  source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-110
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut'
+  source_slug: nissan_juke2024_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-111
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Pour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans'
+  source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-112
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et'
+  source_slug: kia_cd2023_ventilateur_moteur_20261224
+  evidence_type: oem_owner_manual_excerpt
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-113
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Avant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations'
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-114
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Avant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations'
+  source_slug: kia_sorento2022_remplacement_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-115
+  section: '### Précautions lors du remplacement'
+  text_anchor: 'Avant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations'
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-116
+  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
+  text_anchor: 'Suivez la notice du véhicule pour le type de filtre installé.'
+  source_slug: nissan_xtrail2024_filtre_air_20261222
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-117
+  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
+  text_anchor: 'Suivez la notice du véhicule pour le type de filtre installé.'
+  source_slug: kia_bd2023_remplacement_filtre_air_20261223
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-118
+  section: '### Peut-on nettoyer le filtre à air au lieu de le changer ?'
+  text_anchor: 'Cette indication ne vaut pas pour tous les filtres.'
+  source_slug: filtron_nettoyer_remplacer_filtre_air_20261115
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+notes: >-
+  Divergence non résolue sur le nettoyage, sans qu’une même cartouche soit en cause : Nissan permet de nettoyer et de réutiliser l’élément en papier sec du X-Trail 2024 et décrit le secouage de la cartouche du Qashqai e-POWER 2024 ; FILTRON déconseille tout nettoyage mécanique ; Ryco déconseille de souffler ou de tapoter un filtre standard jetable ; Kia interdit le lavage pour le BD 2023.
+  Portée : X-Trail 2024, sections « Entretien & bonnes pratiques » et FAQ ; filtre jetable selon Ryco, sections « Erreurs à éviter » et FAQ.
+  La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
+  « Cette fiche ne décrit pas l’intervention sur ce modèle » décrit la portée de la fiche : phrase sans source externe.

@@ -8,7 +8,7 @@ aliases:
 - filtre à air moteur
 lang: fr
 created_at: '2026-04-29'
-updated_at: '2026-12-27'
+updated_at: '2026-12-31'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -370,7 +370,7 @@ entity_data:
       truth_level: sourced
     before_replacement:
       content_md: |-
-        Les fixations varient. La notice du Nissan X-Trail 2024 mentionne des goupilles d’arrêt. Celle du Kia BD 2023 décrit des attaches de couvercle.
+        Les fixations varient selon le véhicule : suivez sa notice.
 
         Avant toute intervention sous le capot de la Clio 5 phase 1, Renault demande de couper le contact et de placer la manette des essuie-vitres sur arrêt. Le moteur peut être chaud et le ventilateur peut démarrer à tout instant, avec un risque de blessure.
       source_ids:
@@ -386,7 +386,7 @@ entity_data:
 
         Pour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.
 
-        Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Kia appelle à la plus grande prudence près des pales.
+        Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.
       source_ids:
       - oem:kia_sorento2022_remplacement_filtre_air_20261222
       - oem:kia_bd2023_remplacement_filtre_air_20261223
@@ -410,7 +410,7 @@ entity_data:
       truth_level: sourced
     removal_procedure:
       content_md: |-
-        1. Sur le Kia BD 2023, la notice indique de défaire les attaches du couvercle et de l’ouvrir. Pour le BD et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
+        1. Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
         2. Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
       source_ids:
       - oem:kia_bd2023_remplacement_filtre_air_20261223
@@ -420,11 +420,9 @@ entity_data:
     installation_procedure:
       content_md: |-
         1. Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
-        2. Sur le Kia BD 2023, la notice précise qu’il faut insérer la charnière du couvercle puis verrouiller les attaches.
       source_ids:
       - oem:ryco_filtre_air_bons_gestes_20261223
       - oem:filtron_remplacement_filtre_air_20261223
-      - oem:kia_bd2023_remplacement_filtre_air_20261223
       truth_level: sourced
     common_mistakes:
       content_md: |-
@@ -435,14 +433,6 @@ entity_data:
       - oem:ryco_filtre_air_bons_gestes_20261223
       - oem:filtron_remplacement_filtre_air_20261223
       - oem:filtron_joint_filtre_air_20261223
-      truth_level: sourced
-    post_install_checks:
-      content_md: |-
-        - Sur le Kia BD 2023, vérifiez que la charnière est engagée et que les attaches verrouillent le couvercle.
-        - Sur le Nissan Qashqai e-POWER 2024 à filtre en papier sec, la notice prévoit le remontage du filtre, du couvercle et du conduit dans l’ordre inverse du démontage.
-      source_ids:
-      - oem:kia_bd2023_remplacement_filtre_air_20261223
-      - oem:nissan_qashqai_epower2024_filtre_air_20261222
       truth_level: sourced
     faq:
       content_md: |-
@@ -562,7 +552,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:b6cf8ecbecf672814c9e9ecab2ca5b8f1cee5e16c839cd3177544136755e42bd
+content_hash: sha256:22ebe527277b64f6fc15cd63889b47648bfba7f4e3e74475911404e683185f6f
 ---
 
 ## Définition
@@ -623,7 +613,7 @@ Selon Delphi, des trajets fréquents sur des routes de terre ou de gravier peuve
 
 ## Avant de remplacer la pièce
 
-Les fixations varient. La notice du Nissan X-Trail 2024 mentionne des goupilles d’arrêt. Celle du Kia BD 2023 décrit des attaches de couvercle.
+Les fixations varient selon le véhicule : suivez sa notice.
 
 Avant toute intervention sous le capot de la Clio 5 phase 1, Renault demande de couper le contact et de placer la manette des essuie-vitres sur arrêt. Le moteur peut être chaud et le ventilateur peut démarrer à tout instant, avec un risque de blessure.
 
@@ -635,7 +625,7 @@ Sur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare
 
 Pour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.
 
-Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Kia appelle à la plus grande prudence près des pales.
+Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.
 
 ## Vérifier la pièce avant le remontage
 
@@ -648,23 +638,17 @@ En cas de doute sur l’entretien de son Qashqai e-POWER 2024, Nissan demande de
 
 ## Démontage de la pièce
 
-1. Sur le Kia BD 2023, la notice indique de défaire les attaches du couvercle et de l’ouvrir. Pour le BD et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
+1. Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.
 2. Pendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.
 
 ## Remontage de la pièce
 
 1. Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.
-2. Sur le Kia BD 2023, la notice précise qu’il faut insérer la charnière du couvercle puis verrouiller les attaches.
 
 ## Erreurs à éviter
 
 - Ne confondez pas le nettoyage du boîtier et celui de la cartouche. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’abîmer sans dommage visible.
 - Selon FILTRON, une fuite à un raccord ou sur un autre élément du boîtier empêche le filtre de remplir son rôle.
-
-## Contrôles après le remontage
-
-- Sur le Kia BD 2023, vérifiez que la charnière est engagée et que les attaches verrouillent le couvercle.
-- Sur le Nissan Qashqai e-POWER 2024 à filtre en papier sec, la notice prévoit le remontage du filtre, du couvercle et du conduit dans l’ordre inverse du démontage.
 
 ## Marques & qualité
 

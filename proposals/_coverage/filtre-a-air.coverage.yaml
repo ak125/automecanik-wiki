@@ -1,6 +1,6 @@
 fiche: filtre-a-air
 schema_version: 1.0.0
-generated_at: '2026-12-27'
+generated_at: '2026-12-31'
 coverage_entries:
 - claim_id: air-rev27-001
   section: '## Définition'
@@ -236,7 +236,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-031
   section: '## Avant de remplacer la pièce'
-  text_anchor: Les fixations varient. La notice du Nissan X-Trail 2024 mentionne des goupilles d’arrêt. Celle du Kia BD 2023
+  text_anchor: 'Les fixations varient selon le véhicule : suivez sa notice.'
   source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -244,7 +244,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-032
   section: '## Avant de remplacer la pièce'
-  text_anchor: Les fixations varient. La notice du Nissan X-Trail 2024 mentionne des goupilles d’arrêt. Celle du Kia BD 2023
+  text_anchor: 'Les fixations varient selon le véhicule : suivez sa notice.'
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -308,7 +308,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-043
   section: '## Précautions de sécurité'
-  text_anchor: Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Kia appelle à la plus
+  text_anchor: Sur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin
   source_slug: kia_cd2023_ventilateur_moteur_20261224
   evidence_type: oem_owner_manual_excerpt
   confidence: high
@@ -348,7 +348,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-048
   section: '## Démontage de la pièce'
-  text_anchor: Sur le Kia BD 2023, la notice indique de défaire les attaches du couvercle et de l’ouvrir. Pour le BD et le Sorento
+  text_anchor: Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission
   source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
@@ -356,7 +356,7 @@ coverage_entries:
   source_status: captured
 - claim_id: air-rev27-050
   section: '## Démontage de la pièce'
-  text_anchor: Sur le Kia BD 2023, la notice indique de défaire les attaches du couvercle et de l’ouvrir. Pour le BD et le Sorento
+  text_anchor: Pour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission
   source_slug: kia_sorento2022_remplacement_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
@@ -382,14 +382,6 @@ coverage_entries:
   section: '## Remontage de la pièce'
   text_anchor: Avant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est
   source_slug: filtron_remplacement_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: air-rev27-055
-  section: '## Remontage de la pièce'
-  text_anchor: Sur le Kia BD 2023, la notice précise qu’il faut insérer la charnière du couvercle puis verrouiller les attaches.
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -430,22 +422,6 @@ coverage_entries:
   section: '## Erreurs à éviter'
   text_anchor: Selon FILTRON, une fuite à un raccord ou sur un autre élément du boîtier empêche le filtre de remplir son rôle.
   source_slug: filtron_joint_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: air-rev27-061
-  section: '## Contrôles après le remontage'
-  text_anchor: Sur le Kia BD 2023, vérifiez que la charnière est engagée et que les attaches verrouillent le couvercle.
-  source_slug: kia_bd2023_remplacement_filtre_air_20261223
-  evidence_type: oem_technical_page
-  confidence: high
-  source_policy: 1_high
-  source_status: captured
-- claim_id: air-rev27-063
-  section: '## Contrôles après le remontage'
-  text_anchor: Sur le Nissan Qashqai e-POWER 2024 à filtre en papier sec, la notice prévoit le remontage du filtre, du couvercle
-  source_slug: nissan_qashqai_epower2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high

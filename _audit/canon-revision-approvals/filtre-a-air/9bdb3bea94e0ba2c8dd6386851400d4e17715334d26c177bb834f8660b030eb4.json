@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "canon": {
+      "path": "wiki/gamme/filtre-a-air.md",
+      "sha256": "3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671"
+    },
+    "cases": [
+      "disagreement",
+      "safety",
+      "unsourced_figure",
+      "identity_change"
+    ],
+    "kind": "canon-revision-owner-approval",
+    "proposal": {
+      "path": "proposals/filtre-a-air.md",
+      "sha256": "d7bb1467378ca480d5baf2bfc4fa4876ea21c9c8ec57bb71e8750ecb9a1315f5"
+    },
+    "rule": "P54",
+    "slug": "filtre-a-air"
+  },
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1J3PpmfFNKkLMCe3v5SJVhp1/C\nfco3n+Y3b8cojimR0AAAAeY2Fub24tcmV2aXNpb25AYXV0b21lY2FuaWsuY29tAAAAAAAA\nAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQPDBWUT53SInrlwYKLmvvHHlVSngGh\nvP4uS7yhJHZiK88SbXEXVm/UffBYOsPx2cBLKBjzieBtK4iBImwFDj0gg=\n-----END SSH SIGNATURE-----\n"
+}

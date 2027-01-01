@@ -369,7 +369,7 @@ entity_data:
 
         ### Précautions lors du remplacement
 
-        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
         Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
@@ -411,7 +411,7 @@ entity_data:
       truth_level: sourced
     safety_warnings:
       content_md: |-
-        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
         Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
@@ -484,7 +484,7 @@ entity_data:
 
         ## Peut-on changer le filtre à air soi-même ?
 
-        Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
         ## Filtre à air d'origine ou d'une autre marque ?
 
@@ -545,7 +545,7 @@ entity_data:
         source_ids:
         - oem:delphi_filtre_air_debitmetre_20261022
       - question: Peut-on changer le filtre à air soi-même ?
-        answer_md: Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        answer_md: Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
         source_ids:
         - oem:delphi_filtre_air_debitmetre_20261022
         - oem:nissan_xtrail2024_filtre_air_20261222
@@ -572,7 +572,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:527f6656fe03136a720999f538d8036775df7c71a5ada8b2c251dd9225b82f68
+content_hash: sha256:a5d1df0ba73a0b88f1a0e8b13d657532d9c551f183f1e7e792973dc393e37727
 ---
 
 ## Définition
@@ -635,7 +635,7 @@ Selon Delphi, des trajets fréquents sur des routes de terre ou de gravier peuve
 
 ### Précautions lors du remplacement
 
-Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
@@ -661,7 +661,7 @@ Avant toute intervention sous le capot de la Clio 5 phase 1, Renault demande de 
 
 ## Précautions de sécurité
 
-Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 Ne roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.
 
@@ -721,7 +721,7 @@ Selon Delphi, si des impuretés passent au-delà du filtre et atteignent le déb
 
 ### Peut-on changer le filtre à air soi-même ?
 
-Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 ### Filtre à air d'origine ou d'une autre marque ?
 

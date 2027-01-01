@@ -837,7 +837,7 @@ coverage_entries:
 - claim_id: air-rev27-120
   section: '### Peut-on changer le filtre à air soi-même ?'
   text_anchor: 'Oui, sur certains véhicules.'
-  source_slug: ryco_faq_filtres
+  source_slug: nissan_xtrail2024_filtre_air_20261222
   evidence_type: oem_technical_page
   confidence: high
   source_policy: 1_high
@@ -848,3 +848,5 @@ notes: >-
   La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
   « Cette fiche ne décrit pas l’intervention sur ce modèle » décrit la portée de la fiche : phrase sans source externe.
   FAQ « Peut-on changer le filtre à air soi-même ? » : vérifier la notice de son véhicule et confier le remplacement à un atelier si les précautions ne peuvent pas être respectées est une précaution éditoriale, sans source externe.
+  FAQ « Peut-on changer le filtre à air soi-même ? » : la notice du X-Trail 2024, rubrique « Entretien et interventions à effectuer soi-même », est un exemple limité à ce véhicule.
+  Perte de puissance, section « Symptômes & diagnostic » : Garrett fonde la diversité des causes sur un moteur turbo. Faire contrôler le véhicule sans attendre la prochaine révision est une précaution éditoriale, sans source externe. « Cette fiche ne permet pas de déterminer » décrit la portée de la fiche.

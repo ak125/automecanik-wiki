@@ -341,6 +341,8 @@ entity_data:
         Ces signes ne suffisent pas pour désigner le filtre. Un débitmètre défectueux peut aussi entraîner une mauvaise réponse à l’accélération ou une surconsommation.
 
         Sur un moteur turbo, Garrett cite aussi des défauts d’injection ou d’échappement parmi les causes possibles de perte de puissance.
+
+        En cas de perte de puissance à l’accélération, faites contrôler le véhicule sans attendre la prochaine révision. Cette fiche ne permet pas de déterminer si vous pouvez continuer à rouler en sécurité.
       source_ids:
       - oem:hella_techworld_filtres_air_gamme_20261022
       - oem:delphi_filtre_air_debitmetre_20261022
@@ -501,7 +503,6 @@ entity_data:
       - oem:mahle_turbo_perte_puissance_20261022
       - oem:garrett_diagnostic_turbo_20261022
       - oem:nissan_precautions_entretien_20261224
-      - oem:ryco_faq_filtres
       truth_level: sourced
       qa:
       - question: Quand faut-il changer le filtre à air ?
@@ -547,7 +548,7 @@ entity_data:
         answer_md: Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
         source_ids:
         - oem:delphi_filtre_air_debitmetre_20261022
-        - oem:ryco_faq_filtres
+        - oem:nissan_xtrail2024_filtre_air_20261222
         - oem:nissan_precautions_entretien_20261224
       - question: Filtre à air d'origine ou d'une autre marque ?
         answer_md: Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une pièce d’origine et avertit qu’une autre pièce peut endommager le capteur de débit d’air.
@@ -571,7 +572,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:76d1ed4bbbb6856973588fe056239dc8dc016a77a628c78acbe4ccb091a7e014
+content_hash: sha256:527f6656fe03136a720999f538d8036775df7c71a5ada8b2c251dd9225b82f68
 ---
 
 ## Définition
@@ -605,6 +606,8 @@ Un manque de puissance ou une hausse de consommation peut signaler un filtre enc
 Ces signes ne suffisent pas pour désigner le filtre. Un débitmètre défectueux peut aussi entraîner une mauvaise réponse à l’accélération ou une surconsommation.
 
 Sur un moteur turbo, Garrett cite aussi des défauts d’injection ou d’échappement parmi les causes possibles de perte de puissance.
+
+En cas de perte de puissance à l’accélération, faites contrôler le véhicule sans attendre la prochaine révision. Cette fiche ne permet pas de déterminer si vous pouvez continuer à rouler en sécurité.
 
 ## Critères de choix selon le véhicule
 

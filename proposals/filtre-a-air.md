@@ -465,7 +465,7 @@ entity_data:
 
         ## Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-        Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+        Respectez le programme de remplacement du véhicule. Les consignes de nettoyage varient selon le véhicule et le filtre installé. Pour le BD 2023, Kia indique de ne pas laver le filtre. Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
         ## Peut-on rouler sans filtre à air ?
 
@@ -519,10 +519,11 @@ entity_data:
         - oem:hella_debitmetre_signes_20261224
         - oem:hella_techworld_filtres_air_gamme_20261022
       - question: Peut-on nettoyer le filtre à air au lieu de le changer ?
-        answer_md: Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+        answer_md: Respectez le programme de remplacement du véhicule. Les consignes de nettoyage varient selon le véhicule et le filtre installé. Pour le BD 2023, Kia indique de ne pas laver le filtre. Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
         source_ids:
         - oem:nissan_xtrail2024_filtre_air_20261222
         - oem:kia_bd2023_remplacement_filtre_air_20261223
+        - oem:kia_sorento2022_remplacement_filtre_air_20261222
         - oem:filtron_nettoyer_remplacer_filtre_air_20261115
         - oem:ryco_idees_recues_filtre_air_20261224
       - question: Peut-on rouler sans filtre à air ?
@@ -573,7 +574,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:98eb97a01accd7fc794ae90473a293285b81e36698cf75276f05e4bf74ead680
+content_hash: sha256:f290870c48f1909a5c3adc292f6feb95e96140a3acb998aae5cd942645fd6ef0
 ---
 
 ## Définition
@@ -702,7 +703,7 @@ Une inspection visuelle permet de voir si le filtre est sale. Une perte de puiss
 
 ### Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+Respectez le programme de remplacement du véhicule. Les consignes de nettoyage varient selon le véhicule et le filtre installé. Pour le BD 2023, Kia indique de ne pas laver le filtre. Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
 ### Peut-on rouler sans filtre à air ?
 

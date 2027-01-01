@@ -1,6 +1,6 @@
 fiche: filtre-a-air
 schema_version: 1.0.0
-generated_at: '2026-12-31'
+generated_at: '2027-01-01'
 coverage_entries:
 - claim_id: air-rev27-001
   section: '## Définition'
@@ -826,8 +826,25 @@ coverage_entries:
   confidence: high
   source_policy: 1_high
   source_status: captured
+- claim_id: air-rev27-119
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: 'Oui, sur certains véhicules.'
+  source_slug: delphi_filtre_air_debitmetre_20261022
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
+- claim_id: air-rev27-120
+  section: '### Peut-on changer le filtre à air soi-même ?'
+  text_anchor: 'Oui, sur certains véhicules.'
+  source_slug: ryco_faq_filtres
+  evidence_type: oem_technical_page
+  confidence: high
+  source_policy: 1_high
+  source_status: captured
 notes: >-
   Divergence non résolue sur le nettoyage, sans qu’une même cartouche soit en cause : Nissan permet de nettoyer et de réutiliser l’élément en papier sec du X-Trail 2024 et décrit le secouage de la cartouche du Qashqai e-POWER 2024 ; FILTRON déconseille tout nettoyage mécanique ; Ryco déconseille de souffler ou de tapoter un filtre standard jetable ; Kia interdit le lavage pour le BD 2023.
   Portée : X-Trail 2024, sections « Entretien & bonnes pratiques » et FAQ ; filtre jetable selon Ryco, sections « Erreurs à éviter » et FAQ.
   La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
   « Cette fiche ne décrit pas l’intervention sur ce modèle » décrit la portée de la fiche : phrase sans source externe.
+  FAQ « Peut-on changer le filtre à air soi-même ? » : vérifier la notice de son véhicule et confier le remplacement à un atelier si les précautions ne peuvent pas être respectées est une précaution éditoriale, sans source externe.

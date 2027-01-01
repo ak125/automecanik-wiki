@@ -8,7 +8,7 @@ aliases:
 - filtre à air moteur
 lang: fr
 created_at: '2026-04-29'
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 truth_level: L2
 source_refs:
 - kind: raw
@@ -482,7 +482,7 @@ entity_data:
 
         ## Peut-on changer le filtre à air soi-même ?
 
-        Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
         ## Filtre à air d'origine ou d'une autre marque ?
 
@@ -501,6 +501,7 @@ entity_data:
       - oem:mahle_turbo_perte_puissance_20261022
       - oem:garrett_diagnostic_turbo_20261022
       - oem:nissan_precautions_entretien_20261224
+      - oem:ryco_faq_filtres
       truth_level: sourced
       qa:
       - question: Quand faut-il changer le filtre à air ?
@@ -543,8 +544,10 @@ entity_data:
         source_ids:
         - oem:delphi_filtre_air_debitmetre_20261022
       - question: Peut-on changer le filtre à air soi-même ?
-        answer_md: Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+        answer_md: Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
         source_ids:
+        - oem:delphi_filtre_air_debitmetre_20261022
+        - oem:ryco_faq_filtres
         - oem:nissan_precautions_entretien_20261224
       - question: Filtre à air d'origine ou d'une autre marque ?
         answer_md: Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une pièce d’origine et avertit qu’une autre pièce peut endommager le capteur de débit d’air.
@@ -568,7 +571,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:b4e070c45a55022477490ca2141aa4b0df3ed741be3adb5d9682dca1a9b5a7f0
+content_hash: sha256:76d1ed4bbbb6856973588fe056239dc8dc016a77a628c78acbe4ccb091a7e014
 ---
 
 ## Définition
@@ -715,7 +718,7 @@ Selon Delphi, si des impuretés passent au-delà du filtre et atteignent le déb
 
 ### Peut-on changer le filtre à air soi-même ?
 
-Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
+Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.
 
 ### Filtre à air d'origine ou d'une autre marque ?
 

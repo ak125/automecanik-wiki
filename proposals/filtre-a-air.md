@@ -226,8 +226,9 @@ provenance:
 review_status: in_review
 review_notes: >-
   La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
-  Divergence non résolue sur le nettoyage, sans qu’une même cartouche soit en cause : Nissan permet de nettoyer et de réutiliser l’élément en papier sec du X-Trail 2024 et décrit le secouage de la cartouche du Qashqai e-POWER 2024 ; FILTRON déconseille tout nettoyage mécanique ; Ryco déconseille de souffler ou de tapoter un filtre standard jetable ; Kia interdit le lavage pour le BD 2023.
+  Divergence non résolue sur le nettoyage, sans qu’une même cartouche soit en cause : Nissan permet de nettoyer et de réutiliser l’élément en papier sec du X-Trail 2024 et décrit le secouage de la cartouche du Qashqai e-POWER 2024 ; FILTRON déconseille tout nettoyage mécanique ; Ryco déconseille de souffler ou de tapoter un filtre standard jetable ; Kia interdit le lavage pour le BD 2023. La divergence documentaire reste ouverte. La fiche ne recommande aucune méthode de nettoyage de la cartouche et ne se prononce pas sur sa réutilisation.
   Les intervalles des fabricants ne sont pas généralisés.
+no_disputed_claims: true
 confidence_score: 0.9
 exportable:
   rag: false
@@ -359,7 +360,7 @@ entity_data:
       content_md: |-
         Pour la Clio 5 phase 1, Renault renvoie au document d’entretien du véhicule pour la périodicité du filtre à air.
 
-        Nissan renvoie au carnet d’entretien du X-Trail 2024 pour le remplacement et indique que l’élément en papier sec de ce modèle peut être nettoyé et réutilisé.
+        Nissan renvoie au carnet d’entretien du X-Trail 2024 pour le remplacement du filtre à air.
 
         ### Quand faut-il rapprocher les remplacements ?
 
@@ -464,7 +465,7 @@ entity_data:
 
         ## Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-        Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+        Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
         ## Peut-on rouler sans filtre à air ?
 
@@ -518,7 +519,7 @@ entity_data:
         - oem:hella_debitmetre_signes_20261224
         - oem:hella_techworld_filtres_air_gamme_20261022
       - question: Peut-on nettoyer le filtre à air au lieu de le changer ?
-        answer_md: Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+        answer_md: Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
         source_ids:
         - oem:nissan_xtrail2024_filtre_air_20261222
         - oem:kia_bd2023_remplacement_filtre_air_20261223
@@ -572,7 +573,7 @@ entity_data:
 revision_of:
   path: wiki/gamme/filtre-a-air.md
   sha256: 3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671
-content_hash: sha256:a5d1df0ba73a0b88f1a0e8b13d657532d9c551f183f1e7e792973dc393e37727
+content_hash: sha256:98eb97a01accd7fc794ae90473a293285b81e36698cf75276f05e4bf74ead680
 ---
 
 ## Définition
@@ -625,7 +626,7 @@ FILTRON utilise notamment des fibres de cellulose ou des fibres synthétiques.
 
 Pour la Clio 5 phase 1, Renault renvoie au document d’entretien du véhicule pour la périodicité du filtre à air.
 
-Nissan renvoie au carnet d’entretien du X-Trail 2024 pour le remplacement et indique que l’élément en papier sec de ce modèle peut être nettoyé et réutilisé.
+Nissan renvoie au carnet d’entretien du X-Trail 2024 pour le remplacement du filtre à air.
 
 ### Quand faut-il rapprocher les remplacements ?
 
@@ -701,7 +702,7 @@ Une inspection visuelle permet de voir si le filtre est sale. Une perte de puiss
 
 ### Peut-on nettoyer le filtre à air au lieu de le changer ?
 
-Suivez la notice du véhicule pour le type de filtre installé. Nissan autorise le nettoyage et la réutilisation de l’élément en papier sec du X-Trail 2024. Cette indication ne vaut pas pour tous les filtres. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
+Respectez le programme de remplacement du véhicule. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.
 
 ### Peut-on rouler sans filtre à air ?
 
@@ -731,4 +732,4 @@ Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une p
 
 La FAQ Ryco propose un repère annuel même à faible kilométrage, alors que son article sur les conditions australiennes renvoie au constructeur et à l’usage. FILTRON donne des exemples de fréquence mais demande de respecter la période fixée par le constructeur. Pour la Clio 5 phase 1, Renault renvoie au document d’entretien.
 
-La notice du Sorento 2022 interdit le nettoyage du filtre puis demande de le nettoyer à l’air comprimé. Nous ne retenons aucune méthode de nettoyage pour ce modèle.
+Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. En cas de doute, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié.

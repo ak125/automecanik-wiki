@@ -3,17 +3,17 @@
   "entity_type": "gamme",
   "schema_version": "1.1.0",
   "projection_contract_version": "1.0.0",
-  "source_wiki_commit": "a47833486352626442939dd04b5a6fd3674cb0a7",
+  "source_wiki_commit": "b491899fd722e1a4afd1d1b5256eb613320d86eb",
   "wiki_path": "wiki/gamme/filtre-a-air.md",
-  "content_hash": "sha256:3217ce282740ae50f5caadef5b78b9a8fd994680890bf09a926d632440eb8671",
-  "generated_at": "2026-10-01T00:50:04+02:00",
-  "updated_at": "2026-06-12",
-  "reviewed_at": "2026-06-13T08:16:22+00:00",
+  "content_hash": "sha256:5aa27a512ac19b832351505ffc12f2894d3632ce5aea0909dc48de3ae713fe78",
+  "generated_at": "2027-01-01T18:41:50+01:00",
+  "updated_at": "2027-01-01",
+  "reviewed_at": "2027-01-01T17:06:39+00:00",
   "builder_version": "1.1.0",
   "facts": [
     {
       "key": "pg_id",
-      "value": 510,
+      "value": 8,
       "source_id": "db:pieces_gamme"
     },
     {
@@ -37,15 +37,260 @@
       "id": "src-2",
       "type": "manual",
       "url": null
+    },
+    {
+      "id": "src-3",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-4",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-5",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-6",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-7",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-8",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-9",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-10",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-11",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-12",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-13",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-14",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-15",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-16",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-17",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-18",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-19",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-20",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-21",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-22",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-23",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-24",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-25",
+      "type": "manual",
+      "url": null
+    },
+    {
+      "id": "src-26",
+      "type": "manual",
+      "url": "https://www.delphiautoparts.com/resource-center/article/protect-your-maf-sensor-with-a-clean-air-filter"
+    },
+    {
+      "id": "src-27",
+      "type": "manual",
+      "url": "https://www.hella.com/techworld/en/car-parts/filters/air-filters/"
+    },
+    {
+      "id": "src-28",
+      "type": "manual",
+      "url": "https://www.mann-filter.com/en/parts/air-filter.html"
+    },
+    {
+      "id": "src-29",
+      "type": "manual",
+      "url": "https://filtron.eu/fr/insights/filter-guide/air-filter-gasket.html"
+    },
+    {
+      "id": "src-30",
+      "type": "manual",
+      "url": "https://filtron.eu/en/automotive-filters/car-air-filters.html"
+    },
+    {
+      "id": "src-31",
+      "type": "manual",
+      "url": "https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/juke/0f16/e0/2024/filtre-air-1.shtml"
+    },
+    {
+      "id": "src-32",
+      "type": "manual",
+      "url": "https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/xtrail/0t33/e0/2024/filtre-air-1.shtml"
+    },
+    {
+      "id": "src-33",
+      "type": "manual",
+      "url": "https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/elment-de-filtre-en-papier-sec-1.shtml"
+    },
+    {
+      "id": "src-34",
+      "type": "manual",
+      "url": "https://fr.wikipedia.org/wiki/Filtre_%C3%A0_air"
+    },
+    {
+      "id": "src-35",
+      "type": "manual",
+      "url": "https://ownersmanual.kia.com/full_webhelp/BD/2023/en_RG/topics/chapter9_11_1.html"
+    },
+    {
+      "id": "src-36",
+      "type": "manual",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/fr_FR/topics/chapter8_11_1.html"
+    },
+    {
+      "id": "src-37",
+      "type": "manual",
+      "url": "https://www.user-manual.renault.com/fr/chapitre-2-la-conduite/conseils-entretien-et-antipollution"
+    },
+    {
+      "id": "src-38",
+      "type": "manual",
+      "url": "https://www.garrettmotion.com/turbo-replacement/turbo-diagnostics/"
+    },
+    {
+      "id": "src-39",
+      "type": "manual",
+      "url": "https://rycofilters.com.au/articles/air-filter-servicing-dos-and-donts"
+    },
+    {
+      "id": "src-40",
+      "type": "manual",
+      "url": "https://filtron.eu/fr/insights/filter-guide/clean-or-replace-car-air-filter.html"
+    },
+    {
+      "id": "src-41",
+      "type": "manual",
+      "url": "https://www.user-manual.renault.com/fr/chapitre4-entretien/niveaux-filtres"
+    },
+    {
+      "id": "src-42",
+      "type": "manual",
+      "url": "https://filtron.eu/fr/insights/filter-guide/how-to-change-air-filter-in-car.html"
+    },
+    {
+      "id": "src-43",
+      "type": "manual",
+      "url": "https://www.rycofilters.com.au/articles/how-to-ford-ranger-raptor-service"
+    },
+    {
+      "id": "src-44",
+      "type": "manual",
+      "url": "https://workshop-heroes.mahle.com/en/article/turbochargers-lose-power"
+    },
+    {
+      "id": "src-45",
+      "type": "manual",
+      "url": "https://www.hella.com/partnerworld/cz/Support-materials/Brief-Product-Information/BRIEF-INFORMATION-Air-Mass-Sensor-54516/"
+    },
+    {
+      "id": "src-46",
+      "type": "manual",
+      "url": "https://www.mahle-aftermarket.com/na/en/products-and-services/filters/air-filters/"
+    },
+    {
+      "id": "src-47",
+      "type": "manual",
+      "url": "https://www.rycofilters.com.au/articles/busting-air-filter-myths"
+    },
+    {
+      "id": "src-48",
+      "type": "manual",
+      "url": "https://rycofilters.com.au/faqs"
+    },
+    {
+      "id": "src-49",
+      "type": "manual",
+      "url": "https://www.carglass.fr/faq/answers/6218/quel-type-de-filtre-d-habitacle-pour-ma-voiture"
+    },
+    {
+      "id": "src-50",
+      "type": "manual",
+      "url": "https://www.nissan.fr/etre-proprietaire-d-une-nissan/manuels-utilisation/manuels/iom/qashqaiepower/hj12/e0/2024/prcautions-dentretien-1.shtml"
+    },
+    {
+      "id": "src-51",
+      "type": "manual",
+      "url": "https://ownersmanual.kia.com/full_webhelp/CD/2023/en_GB/topics/t00879.html"
     }
   ],
   "blocks": [
     {
       "role": "R3_CONSEILS",
       "section": "maintenance",
-      "content_md": "Remplacement typique tous les 30 000 km, plus fréquent en milieu poussiéreux ou usage tout-terrain.",
+      "content_md": "Pour la Clio 5 phase 1, Renault renvoie au document d’entretien du véhicule pour la périodicité du filtre à air.",
       "source_ids": [
-        "raw:recycled/rag-knowledge/_raw/evidence/filtre-a-air.yml"
+        "raw:sources/auto-captures/filtre-a-air/delphiautoparts-com-wl-filtre-a-air-delphi-maf-20261022-7dcb9723.md"
       ],
       "truth_level": "editorial",
       "usefulness_target": "achat"
@@ -53,12 +298,275 @@
     {
       "role": "R4_REFERENCE",
       "section": "related",
-      "content_md": "Pièces de la même famille d'entretien : filtre-habitacle, filtre-a-huile, filtre-a-carburant.",
+      "content_md": "Pièces de la même famille d'entretien : filtre-a-huile, filtre-a-carburant, filtre-d-habitacle, debitmetre-d-air.",
       "source_ids": [
         "db:pieces_gamme"
       ],
       "truth_level": "db_owned",
       "usefulness_target": "maillage"
+    },
+    {
+      "role": "R6_GUIDE_ACHAT",
+      "section": "selection",
+      "content_md": "Critères de choix : Choisir le filtre selon le véhicule et son moteur ; Vérifier que le joint est bien ajusté ; Vérifier les exigences de la notice sur les pièces d’origine.",
+      "source_ids": [
+        "db:pieces_gamme"
+      ],
+      "truth_level": "inferred",
+      "usefulness_target": "achat"
+    },
+    {
+      "role": "R4_REFERENCE",
+      "section": "definition",
+      "content_md": "Le filtre à air empêche les saletés d'entrer dans le moteur.",
+      "source_ids": [
+        "db:pieces_gamme"
+      ],
+      "truth_level": "inferred",
+      "usefulness_target": "page_indexable"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "function",
+      "content_md": "Le filtre à air protège le moteur en retenant notamment la poussière, la suie et le pollen.\n\nSur de nombreux véhicules récents, il protège aussi le débitmètre situé en aval. Ce capteur mesure la quantité d’air qui entre dans le moteur.\n\nLe joint assure l’étanchéité entre le filtre et son boîtier.",
+      "source_ids": [
+        "oem:delphi_filtre_air_debitmetre_20261022",
+        "oem:mann_filter_filtre_air_gamme_20261222",
+        "oem:filtron_joint_filtre_air_20261223",
+        "oem:filtron_remplacement_filtre_air_20261223"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "function"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "failure_symptoms",
+      "content_md": "Un manque de puissance ou une hausse de consommation peut signaler un filtre encrassé.\n\nCes signes ne suffisent pas pour désigner le filtre. Un débitmètre défectueux peut aussi entraîner une mauvaise réponse à l’accélération ou une surconsommation.\n\nSur un moteur turbo, Garrett cite aussi des défauts d’injection ou d’échappement parmi les causes possibles de perte de puissance.\n\nEn cas de perte de puissance à l’accélération, faites contrôler le véhicule sans attendre la prochaine révision. Cette fiche ne permet pas de déterminer si vous pouvez continuer à rouler en sécurité.",
+      "source_ids": [
+        "oem:hella_techworld_filtres_air_gamme_20261022",
+        "oem:delphi_filtre_air_debitmetre_20261022",
+        "oem:hella_debitmetre_signes_20261224",
+        "oem:garrett_diagnostic_turbo_20261022"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "failure_symptoms"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "maintenance_interval",
+      "content_md": "Pour la Clio 5 phase 1, Renault renvoie au document d’entretien du véhicule pour la périodicité du filtre à air.\n\nNissan renvoie au carnet d’entretien du X-Trail 2024 pour le remplacement du filtre à air.\n\n### Quand faut-il rapprocher les remplacements ?\n\nLa notice Kia BD de 2023 prévoit des remplacements plus fréquents dans les zones extrêmement poussiéreuses ou sablonneuses.\n\nSelon Delphi, des trajets fréquents sur des routes de terre ou de gravier peuvent justifier un remplacement plus rapproché.\n\n### Précautions lors du remplacement\n\nSur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.\n\nNe roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.\n\nSur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut provoquer des brûlures. Le manuel du Juke mentionne aussi le risque pour les personnes à proximité. Restez prudent lors de tout travail sur le moteur quand le filtre est retiré.\n\nPour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.\n\nSur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.\n\nPour le BD 2023 et le Sorento 2022, Kia avertit du risque de dommages si des impuretés entrent dans l’admission lors du retrait du filtre.\n\nPendant toute l’intervention, évitez de faire entrer des impuretés dans le conduit d’admission qui mène au moteur. FILTRON conseille un chiffon humide pour le fond du boîtier.\n\nAvant de remettre le couvercle, vérifiez que le joint du filtre neuf repose bien dans son logement et qu’il n’est pas pincé.\n\nAvant de rouler, vérifiez que le filtre est en place et que le couvercle du boîtier est fermé et maintenu par ses fixations conformément à la notice du véhicule.",
+      "source_ids": [
+        "oem:renault_clio5p1_niveaux_filtres_20261115",
+        "oem:nissan_xtrail2024_filtre_air_20261222",
+        "oem:kia_bd2023_remplacement_filtre_air_20261223",
+        "oem:delphi_filtre_air_debitmetre_20261022",
+        "oem:nissan_precautions_entretien_20261224",
+        "oem:kia_sorento2022_remplacement_filtre_air_20261222",
+        "oem:nissan_juke2024_filtre_air_20261223",
+        "oem:kia_cd2023_ventilateur_moteur_20261224",
+        "oem:filtron_remplacement_filtre_air_20261223",
+        "oem:ryco_filtre_air_bons_gestes_20261223",
+        "oem:ryco_faq_filtres"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "maintenance_interval"
+    },
+    {
+      "role": "R4_REFERENCE",
+      "section": "variants",
+      "content_md": "MAHLE décrit des éléments plats et ronds pour les voitures particulières, ainsi que des filtres en papier.\n\nFILTRON utilise notamment des fibres de cellulose ou des fibres synthétiques.",
+      "source_ids": [
+        "oem:mahle_filtres_air_types_20261224",
+        "oem:filtron_filtres_air_gamme_20261223"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "variants"
+    },
+    {
+      "role": "R6_GUIDE_ACHAT",
+      "section": "selection_criteria",
+      "content_md": "HELLA permet de chercher une pièce par véhicule ou par code moteur. MANN-FILTER propose aussi un catalogue pour trouver le filtre adapté au moteur.\n\nLa notice du Kia Sorento 2022 demande des pièces d’origine Kia et signale un risque pour le capteur de débit d’air avec une autre pièce.",
+      "source_ids": [
+        "oem:hella_techworld_filtres_air_gamme_20261022",
+        "oem:mann_filter_filtre_air_gamme_20261222",
+        "oem:kia_sorento2022_remplacement_filtre_air_20261222"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "selection_criteria"
+    },
+    {
+      "role": "R6_GUIDE_ACHAT",
+      "section": "quality_tiers",
+      "content_md": "Le catalogue MANN-FILTER aide à trouver le filtre adapté au moteur. FILTRON détaille le rôle du joint dans l’étanchéité du boîtier.",
+      "source_ids": [
+        "oem:mann_filter_filtre_air_gamme_20261222",
+        "oem:filtron_joint_filtre_air_20261223"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "quality_tiers"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "before_replacement",
+      "content_md": "Les fixations varient selon le véhicule : suivez sa notice.\n\nAvant toute intervention sous le capot de la Clio 5 phase 1, Renault demande de couper le contact et de placer la manette des essuie-vitres sur arrêt. Le moteur peut être chaud et le ventilateur peut démarrer à tout instant, avec un risque de blessure.",
+      "source_ids": [
+        "oem:nissan_xtrail2024_filtre_air_20261222",
+        "oem:kia_bd2023_remplacement_filtre_air_20261223",
+        "oem:renault_clio5p1_niveaux_filtres_20261115"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "before_replacement"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "safety_warnings",
+      "content_md": "Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.\n\nNe roulez jamais sans filtre à air. Kia avertit que cela peut entraîner une usure excessive du moteur.\n\nSur le X-Trail et le Juke 2024, Nissan précise que le filtre sert aussi de pare-étincelles. Sans lui, un retour de flamme peut provoquer des brûlures. Le manuel du Juke mentionne aussi le risque pour les personnes à proximité. Restez prudent lors de tout travail sur le moteur quand le filtre est retiré.\n\nPour le X-Trail 2024, Nissan interdit de verser du carburant sur le corps de papillon et de tenter de démarrer le moteur sans filtre. Il existe un risque de blessure grave.\n\nSur le Kia CD 2023, le ventilateur de refroidissement peut fonctionner même moteur arrêté. Gardez les mains loin des pales et suivez la notice complète du véhicule avant toute intervention.",
+      "source_ids": [
+        "oem:kia_sorento2022_remplacement_filtre_air_20261222",
+        "oem:kia_bd2023_remplacement_filtre_air_20261223",
+        "oem:nissan_xtrail2024_filtre_air_20261222",
+        "oem:nissan_juke2024_filtre_air_20261223",
+        "oem:kia_cd2023_ventilateur_moteur_20261224",
+        "oem:nissan_precautions_entretien_20261224"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "safety_warnings"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "pre_install_checks",
+      "content_md": "- FILTRON recommande de contrôler le boîtier, ses joints, ses crochets ou ses vis ainsi que les durites d’admission. Recherchez les fissures du boîtier et les fuites aux raccords.\n- Vérifiez la référence pour votre moteur dans le catalogue du fabricant.",
+      "source_ids": [
+        "oem:filtron_remplacement_filtre_air_20261223",
+        "oem:hella_techworld_filtres_air_gamme_20261022",
+        "oem:mann_filter_filtre_air_gamme_20261222"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "pre_install_checks"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "professional_help",
+      "content_md": "En cas de doute sur l’entretien de son Qashqai e-POWER 2024, Nissan demande de contacter systématiquement un concessionnaire Nissan ou un atelier qualifié.",
+      "source_ids": [
+        "oem:nissan_precautions_entretien_20261224"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "professional_help"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "common_mistakes",
+      "content_md": "- Ne confondez pas le nettoyage du boîtier et celui de la cartouche. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’abîmer sans dommage visible.\n- Selon FILTRON, une fuite à un raccord ou sur un autre élément du boîtier empêche le filtre de remplir son rôle.",
+      "source_ids": [
+        "oem:ryco_idees_recues_filtre_air_20261224",
+        "oem:ryco_filtre_air_bons_gestes_20261223",
+        "oem:filtron_remplacement_filtre_air_20261223",
+        "oem:filtron_joint_filtre_air_20261223"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "common_mistakes"
+    },
+    {
+      "role": "R3_CONSEILS",
+      "section": "faq",
+      "content_md": "## Quand faut-il changer le filtre à air ?\n\nConsultez le programme d’entretien du véhicule pour connaître l’échéance. La notice Kia BD 2023 prévoit un intervalle plus court en cas de poussière ou de sable extrêmes.\n\n## Comment savoir si le filtre à air est sale ?\n\nUne inspection visuelle permet de voir si le filtre est sale. Une perte de puissance ou une hausse de consommation ne suffit pas pour conclure.\n\n## Peut-on nettoyer le filtre à air au lieu de le changer ?\n\nRespectez le programme de remplacement du véhicule. Les consignes de nettoyage varient selon le véhicule et le filtre installé. Pour le BD 2023, Kia indique de ne pas laver le filtre. Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.\n\n## Peut-on rouler sans filtre à air ?\n\nNon. Ne roulez jamais sans filtre à air. Kia prévient du risque d’usure excessive du moteur.\n\n## Le filtre à air et le filtre d'habitacle sont-ils la même pièce ?\n\nNon. Le filtre à air protège le moteur. Le filtre d’habitacle traite l’air qui entre dans l’habitacle par la ventilation ou la climatisation.\n\n## Un filtre à air encrassé gêne-t-il un moteur turbo ?\n\nUn filtre bouché peut limiter la pression de suralimentation et réduire la puissance. L’injection ou l’échappement peuvent aussi être en cause.\n\n## Un filtre à air peut-il abîmer le débitmètre ?\n\nSelon Delphi, si des impuretés passent au-delà du filtre et atteignent le débitmètre, elles peuvent l’endommager ou fausser ses mesures.\n\n## Peut-on changer le filtre à air soi-même ?\n\nOui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.\n\n## Filtre à air d'origine ou d'une autre marque ?\n\nVérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une pièce d’origine et avertit qu’une autre pièce peut endommager le capteur de débit d’air.",
+      "source_ids": [
+        "oem:renault_clio5p1_niveaux_filtres_20261115",
+        "oem:kia_bd2023_remplacement_filtre_air_20261223",
+        "oem:filtron_nettoyer_remplacer_filtre_air_20261115",
+        "oem:delphi_filtre_air_debitmetre_20261022",
+        "oem:hella_debitmetre_signes_20261224",
+        "oem:hella_techworld_filtres_air_gamme_20261022",
+        "oem:nissan_xtrail2024_filtre_air_20261222",
+        "oem:ryco_idees_recues_filtre_air_20261224",
+        "oem:kia_sorento2022_remplacement_filtre_air_20261222",
+        "web:web_carglass_types_filtre_habitacle_20261224",
+        "oem:mahle_turbo_perte_puissance_20261022",
+        "oem:garrett_diagnostic_turbo_20261022",
+        "oem:nissan_precautions_entretien_20261224"
+      ],
+      "truth_level": "sourced",
+      "usefulness_target": "faq",
+      "qa": [
+        {
+          "question": "Quand faut-il changer le filtre à air ?",
+          "answer_md": "Consultez le programme d’entretien du véhicule pour connaître l’échéance. La notice Kia BD 2023 prévoit un intervalle plus court en cas de poussière ou de sable extrêmes.",
+          "source_ids": [
+            "oem:renault_clio5p1_niveaux_filtres_20261115",
+            "oem:kia_bd2023_remplacement_filtre_air_20261223",
+            "oem:filtron_nettoyer_remplacer_filtre_air_20261115"
+          ]
+        },
+        {
+          "question": "Comment savoir si le filtre à air est sale ?",
+          "answer_md": "Une inspection visuelle permet de voir si le filtre est sale. Une perte de puissance ou une hausse de consommation ne suffit pas pour conclure.",
+          "source_ids": [
+            "oem:delphi_filtre_air_debitmetre_20261022",
+            "oem:hella_debitmetre_signes_20261224",
+            "oem:hella_techworld_filtres_air_gamme_20261022"
+          ]
+        },
+        {
+          "question": "Peut-on nettoyer le filtre à air au lieu de le changer ?",
+          "answer_md": "Respectez le programme de remplacement du véhicule. Les consignes de nettoyage varient selon le véhicule et le filtre installé. Pour le BD 2023, Kia indique de ne pas laver le filtre. Pour le Sorento 2022, les consignes de nettoyage de la notice Kia se contredisent. Avant d’envisager un nettoyage, vérifiez les consignes du constructeur et celles du fabricant du filtre installé. Si elles sont absentes, ambiguës ou contradictoires, ne nettoyez pas la cartouche et demandez conseil à un atelier qualifié. Ryco avertit que souffler de l’air comprimé sur un filtre jetable ou le tapoter peut l’endommager.",
+          "source_ids": [
+            "oem:nissan_xtrail2024_filtre_air_20261222",
+            "oem:kia_bd2023_remplacement_filtre_air_20261223",
+            "oem:kia_sorento2022_remplacement_filtre_air_20261222",
+            "oem:filtron_nettoyer_remplacer_filtre_air_20261115",
+            "oem:ryco_idees_recues_filtre_air_20261224"
+          ]
+        },
+        {
+          "question": "Peut-on rouler sans filtre à air ?",
+          "answer_md": "Non. Ne roulez jamais sans filtre à air. Kia prévient du risque d’usure excessive du moteur.",
+          "source_ids": [
+            "oem:nissan_xtrail2024_filtre_air_20261222",
+            "oem:kia_sorento2022_remplacement_filtre_air_20261222",
+            "oem:kia_bd2023_remplacement_filtre_air_20261223"
+          ]
+        },
+        {
+          "question": "Le filtre à air et le filtre d'habitacle sont-ils la même pièce ?",
+          "answer_md": "Non. Le filtre à air protège le moteur. Le filtre d’habitacle traite l’air qui entre dans l’habitacle par la ventilation ou la climatisation.",
+          "source_ids": [
+            "oem:delphi_filtre_air_debitmetre_20261022",
+            "web:web_carglass_types_filtre_habitacle_20261224"
+          ]
+        },
+        {
+          "question": "Un filtre à air encrassé gêne-t-il un moteur turbo ?",
+          "answer_md": "Un filtre bouché peut limiter la pression de suralimentation et réduire la puissance. L’injection ou l’échappement peuvent aussi être en cause.",
+          "source_ids": [
+            "oem:mahle_turbo_perte_puissance_20261022",
+            "oem:garrett_diagnostic_turbo_20261022"
+          ]
+        },
+        {
+          "question": "Un filtre à air peut-il abîmer le débitmètre ?",
+          "answer_md": "Selon Delphi, si des impuretés passent au-delà du filtre et atteignent le débitmètre, elles peuvent l’endommager ou fausser ses mesures.",
+          "source_ids": [
+            "oem:delphi_filtre_air_debitmetre_20261022"
+          ]
+        },
+        {
+          "question": "Peut-on changer le filtre à air soi-même ?",
+          "answer_md": "Oui, sur certains véhicules. Vérifiez d’abord si la notice de votre véhicule prévoit ce remplacement par le conducteur. Si vous ne trouvez pas la procédure adaptée ou si vous ne pouvez pas respecter toutes les précautions indiquées, confiez le remplacement à un atelier qualifié. Sur le Qashqai e-POWER 2024, Nissan avertit que le moteur peut démarrer sans prévenir en mode PRÊT. Ne touchez jamais aux composants haute tension, aux faisceaux orange ni à leurs connecteurs. Nissan avertit qu’un contact peut provoquer de graves brûlures ou un choc électrique et entraîner des blessures graves, voire mortelles. Cette fiche ne décrit pas l’intervention sur ce modèle. Avant toute intervention, consultez les précautions d’entretien de la notice Nissan. En cas de doute, adressez-vous à un concessionnaire Nissan ou à un atelier qualifié.",
+          "source_ids": [
+            "oem:delphi_filtre_air_debitmetre_20261022",
+            "oem:nissan_xtrail2024_filtre_air_20261222",
+            "oem:nissan_precautions_entretien_20261224"
+          ]
+        },
+        {
+          "question": "Filtre à air d'origine ou d'une autre marque ?",
+          "answer_md": "Vérifiez les exigences de votre notice. Pour le Sorento 2022, Kia demande une pièce d’origine et avertit qu’une autre pièce peut endommager le capteur de débit d’air.",
+          "source_ids": [
+            "oem:kia_sorento2022_remplacement_filtre_air_20261222"
+          ]
+        }
+      ]
     }
   ],
   "roles_allowed": [

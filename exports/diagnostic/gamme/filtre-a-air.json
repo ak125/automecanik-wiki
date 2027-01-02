@@ -4,48 +4,113 @@
   "export_kind": "diagnostic_gamme",
   "gamme_slug": "filtre-a-air",
   "wiki_path": "wiki/gamme/filtre-a-air.md",
-  "source_wiki_commit": "a47833486352626442939dd04b5a6fd3674cb0a7",
+  "source_wiki_commit": "b491899fd722e1a4afd1d1b5256eb613320d86eb",
   "source_catalog_commit": "7bf6a927b08eebd3081038a34c1974b32ff19f99",
-  "content_hash": "sha256:3425808a4ac0d7563c4283098917d6fe79b948269cca905b3833c408c1061c24",
+  "content_hash": "sha256:a6ac60bf31273b463b5dfffc25cd2d211e29a551d362922d47cee4ec097c8f7c",
   "relations": [
     {
       "relation_index": 0,
-      "relation_sha256": "sha256:daf43f0db7044fea6f175ae3b2907f29248d23935f7fe433de7d0e7e265ba264",
+      "relation_sha256": "sha256:1cbbf4c3d806ec705bc907e19a87f774272c7f6a3787efd4680bd1e26e4e6cb4",
       "symptom_slug": "perte_puissance_filtration",
       "system_slug": "filtration",
       "relation_to_part": "possible_cause",
-      "part_role": "perte de puissance moteur progressive — filtre à air colmaté réduisant le débit d'admission, dégradant la combustion. Symptôme typique après dépassement intervalle entretien ou usage en milieu poussiéreux.",
+      "part_role": "cause possible non établie — liste de Delphi des signes d'un filtre à air à remplacer : voyant moteur, perte de puissance, bruits moteur inhabituels, fumée noire excessive à l'échappement ; selon HELLA, un filtre sale ou colmaté réduit l'admission d'air : performances molles.",
       "evidence": {
-        "confidence": "medium",
-        "source_policy": "2_medium_concordant",
+        "confidence": "low",
+        "source_policy": "manual_review",
         "reviewed": false,
         "diagnostic_safe": false
       },
-      "confidence_score_computed": 1.0,
+      "confidence_score_computed": 0.8,
       "sources": [
         {
-          "slug": "oem_filter_maintenance_general",
-          "catalog_slug": "oem_filter_maintenance_general",
+          "slug": "delphi_filtre_air_debitmetre_20261022",
+          "catalog_slug": "delphi_filtre_air_debitmetre_20261022",
           "type": "oem_manual",
-          "status": "to_capture",
+          "status": "active",
           "raw_ref": {
             "repo": "automecanik-raw",
-            "manifest_id": "oem_filter_maintenance_general",
-            "expected_sha256": null
+            "manifest_id": "src-auto-capture-7dcb9723b96f69562f4d7bb4ac99470ff16b7170e2602793bb907259b7d2fbd5",
+            "expected_sha256": "sha256:00e8b895ce2f192c631b2620e0c258eb8ebb626116388b9637f790b931079e0d"
           },
-          "raw_proven": false
+          "raw_proven": true
         },
         {
-          "slug": "bosch_fad_2020",
-          "catalog_slug": "bosch_fad_2020",
-          "type": "brochure",
-          "status": "to_capture",
+          "slug": "hella_techworld_filtres_air_gamme_20261022",
+          "catalog_slug": "hella_techworld_filtres_air_gamme_20261022",
+          "type": "marketing",
+          "status": "active",
           "raw_ref": {
             "repo": "automecanik-raw",
-            "manifest_id": "bosch_fad_2020",
-            "expected_sha256": null
+            "manifest_id": "src-auto-capture-67bfbd42706c28974049131d0fc3b78e8580f244e19cdd14b63146cbbc620e0a",
+            "expected_sha256": "sha256:08ae8ce52750d10f3d8ff1a7ce42251d6bbb6203ea8d46a23d913f9227728669"
           },
-          "raw_proven": false
+          "raw_proven": true
+        },
+        {
+          "slug": "mahle_turbo_perte_puissance_20261022",
+          "catalog_slug": "mahle_turbo_perte_puissance_20261022",
+          "type": "oem_manual",
+          "status": "active",
+          "raw_ref": {
+            "repo": "automecanik-raw",
+            "manifest_id": "src-auto-capture-2c6bceb4c85fa0bd682cd307164254e64abb3cbbb0d08d08a54bb60980b0ec12",
+            "expected_sha256": "sha256:2c31e83dc90db805841b51f74d5249389eed95f13bdbf00bef4f6f6d0f7548f6"
+          },
+          "raw_proven": true
+        },
+        {
+          "slug": "garrett_diagnostic_turbo_20261022",
+          "catalog_slug": "garrett_diagnostic_turbo_20261022",
+          "type": "oem_workshop",
+          "status": "active",
+          "raw_ref": {
+            "repo": "automecanik-raw",
+            "manifest_id": "src-auto-capture-66489c27e97091d8c4c3c1a4d8f1f7ea43dd0beff87ded017f102ed81e500d57",
+            "expected_sha256": "sha256:18149bcc337dc670a516e25de5aea6ef89db6bc004542ccba2b60ab4086240a3"
+          },
+          "raw_proven": true
+        }
+      ]
+    },
+    {
+      "relation_index": 1,
+      "relation_sha256": "sha256:ceb7b236414689e2a3c290d00f08ee07c75cd5e1e4abcdade362172c6fa363de",
+      "symptom_slug": "surconsommation_carburant",
+      "system_slug": "filtration",
+      "relation_to_part": "possible_cause",
+      "part_role": "cause possible non établie — selon HELLA, un filtre sale ou colmaté réduit l'admission d'air, d'où une hausse de la consommation de carburant ; Delphi cite une consommation de carburant médiocre dans sa liste de signes d'un filtre à air à remplacer.",
+      "evidence": {
+        "confidence": "low",
+        "source_policy": "manual_review",
+        "reviewed": false,
+        "diagnostic_safe": false
+      },
+      "confidence_score_computed": 0.8,
+      "sources": [
+        {
+          "slug": "delphi_filtre_air_debitmetre_20261022",
+          "catalog_slug": "delphi_filtre_air_debitmetre_20261022",
+          "type": "oem_manual",
+          "status": "active",
+          "raw_ref": {
+            "repo": "automecanik-raw",
+            "manifest_id": "src-auto-capture-7dcb9723b96f69562f4d7bb4ac99470ff16b7170e2602793bb907259b7d2fbd5",
+            "expected_sha256": "sha256:00e8b895ce2f192c631b2620e0c258eb8ebb626116388b9637f790b931079e0d"
+          },
+          "raw_proven": true
+        },
+        {
+          "slug": "hella_techworld_filtres_air_gamme_20261022",
+          "catalog_slug": "hella_techworld_filtres_air_gamme_20261022",
+          "type": "marketing",
+          "status": "active",
+          "raw_ref": {
+            "repo": "automecanik-raw",
+            "manifest_id": "src-auto-capture-67bfbd42706c28974049131d0fc3b78e8580f244e19cdd14b63146cbbc620e0a",
+            "expected_sha256": "sha256:08ae8ce52750d10f3d8ff1a7ce42251d6bbb6203ea8d46a23d913f9227728669"
+          },
+          "raw_proven": true
         }
       ]
     }
